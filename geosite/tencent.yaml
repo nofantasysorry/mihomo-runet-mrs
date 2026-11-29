@@ -1,6 +1,6 @@
 payload:
-    - +.exmailgz.com
-    - +.dnspod.com
+    - +.itopsdk.com
+    - +.tdnsv1.com
     - +.acimg.cn
     - +.apcdns.net
     - +.foxmail.com
@@ -15,19 +15,19 @@ payload:
     - +.qpic.cn
     - +.qq.com
     - +.qq.wang
-    - +.sogoucdn.com
-    - +.yeyousg.com
-    - +.xinyan.cn
+    - +.coding.net
+    - +.coding.me
+    - +.cnb.space
     - +.qqmail.com
     - +.qzone.com
-    - +.xiangrikuisite.com
-    - +.xiangrikuijianzhan.com
+    - +.cnb.cool
+    - +.weui.io
     - +.servicewechat.com
     - +.tencent.cn
     - +.tencent.com
-    - +.wannianqingjianzhan.com
+    - +.weixinbridge.com
     - +.tencent.net
-    - +.teemo.cn
+    - +.wegamedeveloper.com
     - +.tencentmiying.com
     - +.tengmed.com
     - +.tenpay.com
@@ -74,30 +74,15 @@ payload:
     - +.fymallqa7.com
     - +.fymallqa9.com
     - +.tdnsdl1.cn
-    - +.sososnap.com
+    - +.tjstats.com
     - +.tdnsdl2.cn
-    - +.yidianliulan.com
+    - +.tencentcloud.com
     - +.tdnsdl3.cn
-    - +.soso.com
+    - +.tencent.design
     - +.tdnsdl4.cn
-    - +.sogou-op.org
+    - +.tencent-cloud.com
     - +.tdnsdl5.cn
     - +.qq.xn--fiqs8s
-    - +.openmidas.com
-    - +.qq.design
-    - +.qqgamedesign.com
-    - +.tencent-cloud.cn
-    - +.tencent-cloud.com
-    - +.tencent.design
-    - +.tencentcloud.com
-    - +.tjstats.com
-    - +.wegamedeveloper.com
-    - +.weixinbridge.com
-    - +.weui.io
-    - +.cnb.cool
-    - +.cnb.space
-    - +.coding.me
-    - +.coding.net
     - +.yxdmgame.com
     - +.pubgtool.com
     - +.gameloop.com
@@ -176,12 +161,12 @@ payload:
     - +.scsentry.cn
     - +.supercellcommunity.cn
     - +.supercellsupport.cn
-    - +.sogou-inc.com
-    - +.sogouimecdn.com
-    - +.sg.cn
-    - +.ggoplay.com
-    - +.yuweikuijianzhan.com
-    - +.sogou.net
+    - +.tencent-cloud.cn
+    - +.qqgamedesign.com
+    - +.qq.design
+    - +.openmidas.com
+    - +.sogoucdn.com
+    - +.yeyousg.com
     - +.fanxingliveshow.com
     - +.kugoustore.com
     - +.ximalaya.com
@@ -211,10 +196,10 @@ payload:
     - +.kugouliveshow.com
     - +.kugouringtone.com
     - +.kugousenior.com
-    - +.sogou.com
-    - +.sogou.cn
-    - +.sogo.com
-    - +.fsphere.cn
+    - +.xinyan.cn
+    - +.xiangrikuisite.com
+    - +.xiangrikuijianzhan.com
+    - +.aireads.cn
     - +.chatdrama.cn
     - +.chatdrama.net
     - +.chatqidian.cn
@@ -229,7 +214,7 @@ payload:
     - +.qidian.com
     - +.readnovel.com
     - +.rongshuxia.com
-    - +.tingbook.com
+    - +.my-imcloud.com
     - +.xs.cn
     - +.xs8.cn
     - +.xxsy.net
@@ -279,9 +264,9 @@ payload:
     - +.edgeone.cool
     - +.edgeonedy1.com
     - +.essurl.com
-    - +.sgyouxi.com
-    - +.aireads.cn
-    - +.xn--r70as2s.xn--fiqs8s
+    - +.exmailgz.com
+    - +.fsphere.cn
+    - +.gaapqcloud.com
     - +.gitdrone.cn
     - +.gmedev.cn
     - +.govqcloud.com
@@ -294,9 +279,9 @@ payload:
     - +.igtm.pub
     - +.isd.com
     - +.ispqcloud.com
-    - +.itopsdk.com
-    - +.my-imcloud.com
-    - +.my-qcloud.com
+    - +.wannianqingjianzhan.com
+    - +.tingbook.com
+    - +.xn--r70as2s.xn--fiqs8s
     - +.doh.pub
     - +.myelasticsearch.com
     - +.myqcloud.com
@@ -442,7 +427,7 @@ payload:
     - +.wework-studio.com
     - +.xqymuy.com
     - +.yufuid.com
-    - +.gaapqcloud.com
+    - +.dnspod.com
     - +.yufuid.net
     - +.yunjitele.com
     - +.dnse0.cn
@@ -457,7 +442,7 @@ payload:
     - +.dnse3.com
     - +.dnse4.com
     - +.dnse5.com
-    - +.tdnsv1.com
+    - +.my-qcloud.com
     - +.tdnsv2.com
     - +.tdnsv3.com
     - +.tdnsv4.com
@@ -504,6 +489,21 @@ payload:
     - +.m9.run
     - +.m1.run
     - +.m6.run
+    - +.teemo.cn
+    - +.sososnap.com
+    - +.yidianliulan.com
+    - +.soso.com
+    - +.sogou-op.org
+    - +.sogou-inc.com
+    - +.sogouimecdn.com
+    - +.sg.cn
+    - +.ggoplay.com
+    - +.yuweikuijianzhan.com
+    - +.sogou.net
+    - +.sogou.com
+    - +.sogou.cn
+    - +.sogo.com
+    - +.sgyouxi.com
     - +.sgyeyou.com
     - +.sgtmos.com
     - +.binglianhuajianzhan.com
@@ -513,36 +513,36 @@ payload:
     - +.ggowan.com
     - +.yidianliulan.cn
     - +.sogoucdndl.com
-    - +.werepository.com.cn
-    - +.tdnsdl4.com.cn
-    - +.timatrix.com.cn
-    - +.jrzk.net.cn
-    - +.qcloudcos.com.cn
-    - +.testjrzk.net.cn
-    - +.tencentcos.com.cn
-    - +.tencentcdb.com.cn
-    - +.oracle-tencent.net.cn
-    - +.sogou.com.cn
-    - +.qq.com.cn
+    - +.tencent.com.cn
+    - +.ectencent.com.cn
     - +.foxmail.com.cn
-    - +.gtimg.com.cn
+    - +.qq.cn.com
+    - +.qq.com.cn
+    - +.oracle-tencent.net.cn
+    - +.tencentcdb.com.cn
+    - +.tencentcos.com.cn
+    - +.testjrzk.net.cn
+    - +.qcloudcos.com.cn
+    - +.jrzk.net.cn
+    - +.timatrix.com.cn
     - +.oracle-tencent.com.cn
     - +.yufuid.com.cn
     - +.dnsv1.com.cn
-    - +.qq.cn.com
-    - +.soso.com.cn
-    - +.ectencent.com.cn
+    - +.dnspod.com.cn
+    - +.gtimg.com.cn
+    - +.rtx.com.cn
     - +.tdnsdl5.com.cn
     - +.goto-game.net.cn
+    - +.soso.com.cn
     - +.tencentclb.com.cn
     - +.wegame.com.cn
-    - +.dnspod.com.cn
+    - +.werepository.com.cn
+    - +.tdnsdl4.com.cn
     - +.tdnsdl3.com.cn
     - +.tdnsdl2.com.cn
     - +.tdnsdl1.com.cn
     - +.tencent.net.cn
-    - +.tencent.com.cn
-    - +.rtx.com.cn
+    - +.sogou.com.cn
     - +.tencent.co.id
     - +.tencent.com.hk
     - +.tencentads.com
@@ -599,7 +599,6 @@ payload:
     - +.trace.qq.com
     - +.ugdtimg.com
     - +.wit.qq.com
-    - +.badjs.weixinbridge.com
     - +.tencentgames.com
     - +.levelinfinite.com
     - +.nikke-en.com
@@ -688,3 +687,4 @@ payload:
     - +.theta.sogoucdn.com
     - +.uranus.sogou.com
     - +.wuliao.epro.sogou.com
+    - +.badjs.weixinbridge.com
