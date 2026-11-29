@@ -1,4 +1,14 @@
 payload:
+    - http-intake.logs.us5.datadoghq.com
+    - o1158394.ingest.us.sentry.io
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - sentry.ppy.sh
+    - sentry.ppy.sh
+    - +.akstat.io
+    - +.cloudflareinsights.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -13,19 +23,10 @@ payload:
     - copilot-telemetry.githubusercontent.com
     - dc.services.visualstudio.com
     - rt.services.visualstudio.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
+    - +.adobestats.io
     - incoming.telemetry.mozilla.org
     - incoming-telemetry.thunderbird.net
-    - +.adobestats.io
-    - http-intake.logs.us5.datadoghq.com
-    - o1158394.ingest.us.sentry.io
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - +.cloudflareinsights.com
-    - +.akstat.io
     - +.paypalbeacon.com
-    - sentry.ppy.sh
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
@@ -34,4 +35,3 @@ payload:
     - rt.services.visualstudio.com
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
-    - sentry.ppy.sh
