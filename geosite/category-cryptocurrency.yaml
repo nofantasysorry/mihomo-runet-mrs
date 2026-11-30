@@ -1,14 +1,14 @@
 payload:
+    - onekey.zendesk.com
     - bybit-exchange.github.io
     - bybit.ada.support
-    - deribit.cdn.prismic.io
-    - zftksc.cdn-settings.appsflyersdk.com
-    - zftksc.launches.appsflyersdk.com
     - d3r7nsslvs6aaf.cloudfront.net
     - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-    - onekey.zendesk.com
-    - +.okx-dns2.com
-    - +.okx.cab
+    - zftksc.cdn-settings.appsflyersdk.com
+    - zftksc.launches.appsflyersdk.com
+    - deribit.cdn.prismic.io
+    - +.okx.com
+    - +.onekey-asset.com
     - +.base.org
     - +.bingx.com
     - +.bitbank.cc
@@ -103,6 +103,32 @@ payload:
     - +.web3modal.org
     - +.wintermute.com
     - +.zapper.fi
+    - +.bestchange.com
+    - +.bestchange.net
+    - +.bestchange.ru
+    - +.trustwallet.com
+    - +.zb.app
+    - +.zb.com
+    - +.zb.io
+    - +.zb.live
+    - +.localbitcoins.com
+    - +.localbitcoinschain.com
+    - +.coinonecore.com
+    - +.coinonecorp.com
+    - +.kucoin.com
+    - +.kucoin.plus
+    - +.okex.com
+    - +.okx-dns.com
+    - +.okx-dns1.com
+    - +.okx-dns2.com
+    - +.safepal.com
+    - +.aave.com
+    - +.cryptocompare.com
+    - +.xlayer.tech
+    - +.okx.cab
+    - +.onekey.so
+    - +.huobitoken.com
+    - +.onekeycn.com
     - +.bybit.com
     - +.bycsi.com
     - +.bytick.com
@@ -117,31 +143,28 @@ payload:
     - +.bybit-global.com
     - +.bybit.cloud
     - +.bybitglobal.com
+    - +.redotpay.com
+    - +.huobigroup.com
+    - +.huobiasia.vip
+    - +.huobi.sc
+    - +.huobi.pro
+    - +.huobi.me
+    - +.huobi.com
+    - +.straitsx.com
+    - +.bisq.io
+    - +.bisq.network
+    - +.bitsquare.io
+    - +.kraken.com
+    - +.kraken.onl
     - +.wisecoin.com
     - +.wiseid.com
     - +.wisekey.com
-    - +.okex.com
-    - +.kucoin.plus
-    - +.aave.com
-    - +.cryptocompare.com
-    - +.okx.ac
-    - +.okx-dns1.com
-    - +.okx.com
-    - +.xlayer.tech
-    - +.trustwallet.com
-    - +.deribit.com
-    - +.redotpay.com
+    - +.hbfile.net
+    - +.lighter.exchange
+    - +.lighter.xyz
+    - +.hbabit.com
     - +.asproex.com
     - +.asproexapi.com
-    - +.bestchange.com
-    - +.bestchange.net
-    - +.bestchange.ru
-    - +.localbitcoins.com
-    - +.localbitcoinschain.com
-    - +.zb.app
-    - +.zb.com
-    - +.zb.io
-    - +.zb.live
     - +.binance.cc
     - +.binance.charity
     - +.binance.cloud
@@ -185,35 +208,13 @@ payload:
     - +.saasexch.com
     - +.saasexch.info
     - +.saasexch.io
+    - +.isafepal.com
+    - +.okx.ac
     - +.bitflyer.com
     - +.bitflyer.jp
-    - +.htx.com
-    - +.hbabit.com
-    - +.hbfile.net
-    - +.huobi.com
-    - +.huobi.me
-    - +.huobi.pro
-    - +.huobi.sc
-    - +.huobiasia.vip
-    - +.huobigroup.com
-    - +.huobitoken.com
+    - +.deribit.com
     - +.nexo.com
     - +.nexo.io
-    - +.bisq.io
-    - +.bisq.network
-    - +.bitsquare.io
-    - +.kraken.com
-    - +.kraken.onl
-    - +.coinonecore.com
-    - +.coinonecorp.com
-    - +.safepal.com
-    - +.isafepal.com
-    - +.kucoin.com
-    - +.okx-dns.com
-    - +.lighter.exchange
-    - +.lighter.xyz
-    - +.onekeycn.com
-    - +.straitsx.com
     - +.wyndlabs.ai
     - +.wynd.network
     - +.devcon.org
@@ -228,15 +229,14 @@ payload:
     - +.gateimg.com
     - +.gateio.live
     - +.gateio.services
-    - +.onekey-asset.com
-    - +.onekey.so
+    - +.htx.com
     - +.zklighter.elliot.ai
-    - +.coinone.co.kr
     - +.wisekey.com.hk
-    - +.btcbox.co.jp
-    - +.redotpay.zendesk.com
-    - +.pod-15-sunco-ws.zendesk.com
     - +.xhpjc6-cdn-settings.appsflyersdk.com
-    - +.okx.com.cdn.cloudflare.net
+    - +.pod-15-sunco-ws.zendesk.com
+    - +.redotpay.zendesk.com
+    - +.coinone.co.kr
+    - +.btcbox.co.jp
     - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
+    - +.okx.com.cdn.cloudflare.net
     - +.oklink.com

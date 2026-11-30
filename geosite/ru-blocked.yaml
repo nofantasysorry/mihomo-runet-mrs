@@ -1,9 +1,487 @@
 payload:
-    - +.tingasof.com
-    - +.18gaz.ru
+    - +.mupart.ru
+    - +.classichomeporn.com
+    - +.4pda.to
+    - +.7tv.app
+    - +.zona.media
+    - +.abook-club.ru
+    - +.zohomail.com
+    - +.znanija.com
+    - +.zimbra.org
+    - +.zimbra.com
+    - +.zetflix.online
+    - +.youtu.be
+    - +.yeggi.com
+    - +.xvideos.com
+    - +.adblockplus.org
+    - +.adguard.com
+    - +.xnxx.com
+    - +.xhamsterlive.com
+    - +.xhamster.com
+    - +.agents.media
+    - +.agentura.ru
+    - +.alberta.ca
+    - +.alphacoders.com
+    - +.amnezia.org
+    - +.anilibria.tv
+    - +.animestars.org
+    - +.ansys.com
+    - +.xerox.com
+    - +.x.com
+    - +.x.ai
+    - +.wunderground.com
+    - +.wixmp.com
+    - +.windsurf.com
+    - +.windguru.cz
+    - +.wheather.com
+    - +.wetransfer.com
+    - +.welt.de
+    - +.aplawrence.com
+    - +.weather.com
+    - +.watchguard.com
+    - +.wallpapercave.com
+    - +.vyos.net
+    - +.vyos.io
+    - +.appstorrent.ru
+    - +.vrv.co
+    - +.aqicn.org
+    - +.vot-tak.tv
+    - +.archiveofourown.org
+    - +.arm.com
+    - +.vndb.org
+    - +.atlassian.com
+    - +.vipdrive.net
+    - +.viber.com
+    - +.verstka.media
+    - +.veritas.com
+    - +.velocidrone.com
+    - +.bbc.com
+    - +.veeam.com
+    - +.bestchange.ru
+    - +.bitbucket.org
+    - +.bitcoin.org
+    - +.bitru.org
+    - +.booktracker.org
+    - +.boosteroid.com
+    - +.bosch-home.com
+    - +.bradyid.com
+    - +.broadcom.com
+    - +.vectorworks.net
+    - +.uniongang.tv
+    - +.unian.net
+    - +.underver.se
+    - +.ufile.io
+    - +.canva.com
+    - +.twitter.com
+    - +.tvrain.ru
+    - +.tutanota.com
+    - +.cdn2site.com
+    - +.cdninstagram.com
+    - +.certifytheweb.com
+    - +.torrent.by
+    - +.chatgpt.com
+    - +.torproject.org
+    - +.cherta.media
+    - +.chess.com
+    - +.cisco.com
+    - +.citrix.com
+    - +.clamav.net
+    - +.claude.ai
+    - +.tmdb.org
+    - +.cloudflare-dns.com
+    - +.cloudflare-ech.com
+    - +.codeium.com
+    - +.colta.ru
+    - +.tjournal.ru
+    - +.coomer.su
+    - +.timberland.com
+    - +.tiktok.com
+    - +.crunchyroll.com
+    - +.cub.red
+    - +.czx.to
+    - +.tidal.com
+    - +.thepiratebay.org
+    - +.meduza.io
+    - +.themoviedb.org
+    - +.deepl.com
+    - +.deezer.com
+    - +.dell.com
+    - +.deviantart.com
+    - +.devops.com
+    - +.digitalocean.com
+    - +.discord.com
+    - +.discord.gg
+    - +.discord.media
+    - +.discordapp.com
+    - +.discordapp.io
+    - +.discordapp.org
+    - +.discordstatus.com
+    - +.theins.ru
+    - +.theins.press
+    - +.terraform.io
+    - +.tayga.info
+    - +.t.co
+    - +.sysdig.com
+    - +.swagger.io
+    - +.svtv.org
+    - +.svoboda.org
+    - +.stulchik.net
+    - +.doxajournal.ru
+    - +.strava.com
+    - +.dw.com
+    - +.spotify.com
+    - +.soundcloud.com
+    - +.sora.com
+    - +.ehorussia.com
+    - +.ej.ru
+    - +.envato.com
+    - +.epg.one
+    - +.etsy.com
+    - +.1337x.to
+    - +.euronews.com
+    - +.10minutemail.com
+    - +.exler.ru
+    - +.facebook.com
+    - +.fb.com
+    - +.fbcdn.net
+    - +.fbsbx.com
+    - +.fex.net
+    - +.snapmagic.com
+    - +.slideshare.net
+    - +.fitgirl-repacks.site
+    - +.flashscore.com
+    - +.megapeer.ru
+    - +.fluke.com
+    - +.fork.pet
+    - +.forklog.com
+    - +.medium.com
+    - +.skyscanner.com
+    - +.freecodecamp.org
+    - +.skladchik.com
+    - +.singlekey-id.com
+    - +.serpstat.com
+    - +.sentry.io
+    - +.semnasem.org
+    - +.geekyfuroshiki.com
+    - +.sebeanus.online
+    - +.geni.us
+    - +.genius.com
+    - +.githubcopilot.com
+    - +.gitlab.io
+    - +.searchfloor.org
+    - +.gnome-look.org
+    - +.golosameriki.com
+    - +.googletagmanager.com
+    - +.gordonua.com
+    - +.grammarly.com
+    - +.grazie.ai
+    - +.grok.com
+    - +.gulagu.net
+    - +.habr.com
+    - +.happycolorapp.com
+    - +.saverudata.info
+    - +.hdkinoteatr.com
+    - +.hdrezka.fm
+    - +.helioadditive.com
+    - +.saveeditonline.com
+    - +.rutracker.ru
+    - +.holod.media
+    - +.honeywell.com
+    - +.hyperhost.ua
+    - +.rutracker.org
+    - +.rutor.org
+    - +.rutor.is
+    - +.iichan.hk
+    - +.rutor.info
+    - +.rustorka.com
+    - +.instagram.com
+    - +.rus-media.org
+    - +.ridl.io
+    - +.rezka.ag
+    - +.resp.app
+    - +.intel.com
+    - +.republic.ru
+    - +.island-of-pleasure.site
+    - +.istories.media
+    - +.it-tools.tech
+    - +.jut.su
+    - +.kasparov.ru
+    - +.kavkaz-uzel.eu
+    - +.kemono.party
+    - +.kemono.su
+    - +.kino.pub
+    - +.kinobase.org
+    - +.kinogo.ec
+    - +.kinokopilka.pro
+    - +.kinovod.net
+    - +.kinozal.me
+    - +.kinozal.tv
+    - +.korrespondent.net
+    - +.kpapp.link
+    - +.lenovo.com
+    - +.refinitiv.com
+    - +.libgen.rs
+    - +.linkedin.com
+    - +.linuxiac.com
+    - +.localbitcoins.com
+    - +.refactoring.guru
+    - +.lostfilm.run
+    - +.lostfilm.today
+    - +.lostfilm.tv
+    - +.lostfilm.win
+    - +.redtube.com
+    - +.macpaw.com
+    - +.macvendors.com
+    - +.redis.io
+    - +.malwarebytes.com
+    - +.redis.com
+    - +.radiosvoboda.org
+    - +.mattermost.com
+    - +.mdza.io
+    - +.mediazona.ca
+    - +.mediazona.online
+    - +.formula1.com
+    - +.quora.com
+    - +.flibusta.is
+    - +.melord.net
+    - +.memohrc.org
+    - +.metacritic.com
+    - +.protonmail.com
+    - +.proekt.media
+    - +.monster.ie
+    - +.mouser.com
+    - +.mrakopedia.net
+    - +.pornolab.net
+    - +.pornhub.com
+    - +.naps2.com
+    - +.nasvsehtoshnit.ru
+    - +.navalny.com
+    - +.netapp.com
+    - +.netflix.com
+    - +.polit.ru
+    - +.newstudio.tv
+    - +.newtimes.ru
+    - +.nih.gov
+    - +.nnmclub.to
+    - +.nordvpn.com
+    - +.notepad-plus-plus.org
+    - +.notion.com
+    - +.novayagazeta.eu
+    - +.novayagazeta.ru
+    - +.nsf.gov
+    - +.ntc.party
+    - +.nxp.com
+    - +.nyaa.si
+    - +.plab.site
+    - +.oaistatic.com
+    - +.oasis.app
+    - +.omv-extras.org
+    - +.onlineradiobox.com
+    - +.onlinesim.ru
+    - +.pixiv.net
+    - +.openrouter.ai
+    - +.pixabay.com
+    - +.orbit-games.com
+    - +.piccy.info
+    - +.ovdinfo.org
+    - +.php.su
+    - +.pages.dev
+    - +.pandasecurity.com
+    - +.paperpaper.ru
+    - +.parallels.com
+    - +.photopea.com
+    - +.patreon.com
+    - +.phoenixcontact.com
+    - +.paypal.com
+    - +.pb.wtf
+    - +.pepperl-fuchs.com
+    - +.pcbway.com
+    - +.pcbway.ru
+    - +.muzroom.online
+    - +.tripscans63.cc
     - +.007dom.ru
     - +.007tur.ru
     - +.00news.ru
+    - +.slutsyes.com
+    - +.slutmature.org
+    - +.slutinspection.com
+    - +.slushpoolmarkets.com
+    - +.slushkina.ru
+    - +.slushay-knigi.com
+    - +.slushamkniga.com
+    - +.sluhi.org
+    - +.sluhai.me
+    - +.sluhai.club
+    - +.sluga-narodu.com
+    - +.sluttyandhorny.com
+    - +.slprofessionalcaregivers.lk
+    - +.sluzhebnyy-roman.ru
+    - +.slowoodstudios.com
+    - +.slowfood-biziona.fr
+    - +.slowfolder.com
+    - +.slowdashing.com
+    - +.slowbranch.com
+    - +.slovoshop.cc
+    - +.slovonevorobey.today
+    - +.slovonevorobey.sbs
+    - +.slovonevorobey.cloud
+    - +.slovonevorobey.biz
+    - +.slovonevorobey.art
+    - +.slovonevorobei.ru
+    - +.slovolom.ru
+    - +.slovoidilo.ua
+    - +.slovodel.com
+    - +.slovo.ws
+    - +.sluzhivuy.top
+    - +.slovo.news
+    - +.slovo-zashite.org
+    - +.slovo-pacana.org
+    - +.slovo-pacana-7-seriya.com
+    - +.slovo-istiny.ru
+    - +.slovelas.ru
+    - +.slotland.com
+    - +.sloot-onlinus.com
+    - +.slonwear.ru
+    - +.slonam.ru
+    - +.slon-nk.ru
+    - +.slobozhanshchyna.org
+    - +.slwcref-amp.com
+    - +.slwcref-amp.ru
+    - +.sloboda66.ru
+    - +.slo-vo.ru
+    - +.slmodels.ru
+    - +.sll0tozall.net
+    - +.sliwbl.biz
+    - +.sliw.su
+    - +.slivysklad.com
+    - +.slivup.net
+    - +.slivup.me
+    - +.slivup.cc
+    - +.slivteam.com
+    - +.slivskladchin.com
+    - +.slivskladchik.net
+    - +.slivshkur.club
+    - +.slivshkur.cc
+    - +.slivkursov.pro
+    - +.slivkursov.net
+    - +.slivhub.net
+    - +.slivhub.info
+    - +.slivhb.com
+    - +.slivfoto.top
+    - +.slivbox.com
+    - +.slivbiz.com
+    - +.slivap.ru
+    - +.slivap.net
+    - +.sliv0k.ru
+    - +.slishu-ponimay-govory.ru
+    - +.slingovse.ru
+    - +.slimt-3.ru
+    - +.slimpussy.com
+    - +.slimpics.com
+    - +.slimpeptide.online
+    - +.slimfinlore-app.com
+    - +.slimewave.org
+    - +.slimeporn.com
+    - +.slim-peptide.ru
+    - +.slim-peptide.com
+    - +.slim-anna.ru
+    - +.slilp.ru
+    - +.slifki.biz
+    - +.slidelonoxlab-platform.com
+    - +.slidelegend.com
+    - +.slfoto.ru
+    - +.sleymp3.ru
+    - +.mupbho.ru
+    - +.slet74.ru
+    - +.sleek.bio
+    - +.sledstvie.info
+    - +.sledstv.org
+    - +.sledstv.com
+    - +.sledst.org
+    - +.sledst.net
+    - +.sledst.com
+    - +.sleds.pro
+    - +.sledkom-rt.ru
+    - +.sledcomrf.ru
+    - +.sleazyneasy.com
+    - +.slb.market
+    - +.slavyanka128.ru
+    - +.slavyanka-prim.info
+    - +.slavyanka-hotel-anapa.ru
+    - +.slavutych.info
+    - +.slavuo.ru
+    - +.slavnoe-rk.ru
+    - +.slavjankamarket.ru
+    - +.slyber.icu
+    - +.slavicsac.com
+    - +.slavestube.com
+    - +.slave-selection.com
+    - +.slavarest.ru
+    - +.slavaptz.ru
+    - +.slyclub.online
+    - +.slastivers.ru
+    - +.slastenacoffee.ru
+    - +.slashlib.me
+    - +.slasha.info
+    - +.sm-club.biz
+    - +.sm-club.center
+    - +.sm-club.es
+    - +.slanet.kz
+    - +.slamik.ru
+    - +.slaguna.com
+    - +.sladko.tv
+    - +.sladko-shop.ru
+    - +.slabakoff.net
+    - +.sla2024.ru
+    - +.sl8.online
+    - +.sl0tvip.club
+    - +.sl0tozal.xyz
+    - +.sl0tozal.space
+    - +.sl0tozal.rocks
+    - +.sl0tozal.org
+    - +.sl0tozal.click
+    - +.sm-club.group
+    - +.sm-club.in
+    - +.sm-club.info
+    - +.sm-club.news
+    - +.sm-club.one
+    - +.sm-club.org
+    - +.sm-club.pro
+    - +.sm-club.sk
+    - +.skywil.com
+    - +.skywardinvexa.com
+    - +.skytorrents.net
+    - +.skyrimonline.com
+    - +.skyragnarok.online
+    - +.skypearls.top
+    - +.skypactz.com
+    - +.skymarijuanashop.com
+    - +.skylum.com
+    - +.skylinetrading.com
+    - +.skylinenexuspro-soft.com
+    - +.skylinenexuspro-app.com
+    - +.skyline4x.com
+    - +.skylimitnow.com
+    - +.skyledigitalsassets.com
+    - +.skyladigitaloption.com
+    - +.skylab24.top
+    - +.skylab24.cc
+    - +.skylab24.biz
+    - +.sm-ru.to
+    - +.skyfortvaltaris.com
+    - +.skyforbs.co
+    - +.skyflow.live
+    - +.skyflo.ru
+    - +.skyfilm.org
+    - +.skyegolf.net
+    - +.skydreams.space
+    - +.skycrypto.net
+    - +.skycrestvaltrio.com
+    - +.skybrookedge.com
+    - +.skybountygame.top
+    - +.skyblockassets.com
+    - +.skyblenta.com
+    - +.skybit.org
     - +.01-klinika-21.ru
     - +.0123movie.net
     - +.0123movies.ltd
@@ -178,7 +656,6 @@ payload:
     - +.10mail.org
     - +.10minemail.com
     - +.10minut.info
-    - +.10minutemail.com
     - +.zrywevolux.com
     - +.10proga.ru
     - +.10rdfilm.online
@@ -285,7 +762,6 @@ payload:
     - +.zrelieporno.click
     - +.130nsk.ru
     - +.1337x.st
-    - +.1337x.to
     - +.13agovor-rest.ru
     - +.13b.click
     - +.13cra.cc
@@ -393,7 +869,7 @@ payload:
     - +.18dreams.net
     - +.18e.click
     - +.18gayteen.com
-    - +.timurtrading.com
+    - +.18gaz.ru
     - +.18girlsporn.com
     - +.18in.biz
     - +.18kami.com
@@ -535,7 +1011,7 @@ payload:
     - +.1go-lichh10.top
     - +.1go-lichh2.top
     - +.1go-lichh3.top
-    - +.1go-lichh5.top
+    - +.soapui.org
     - +.1go-lichh6.top
     - +.1go-lichh7.top
     - +.1go-lichh8.top
@@ -632,7 +1108,6 @@ payload:
     - +.zona.ru
     - +.1newsmaker.ru
     - +.zona.mobi
-    - +.zona.media
     - +.1nt1m.ru
     - +.1olga.ru
     - +.1omgup.at
@@ -1016,7 +1491,7 @@ payload:
     - +.zolotopartiy.ru
     - +.zolotoloto.com
     - +.zolotoidalyan.ru
-    - +.muzroom.online
+    - +.zolotoi-lev.ru
     - +.zolotoeruno61.ru
     - +.zoloto-severa.ru
     - +.zoloto-loto.com
@@ -1027,7 +1502,6 @@ payload:
     - +.zolintexplatform.com
     - +.zoleen-tax-software.com
     - +.zol865.com
-    - +.zohomail.com
     - +.zoechip.org
     - +.zoechip.com
     - +.zodiac-markets.online
@@ -1041,7 +1515,6 @@ payload:
     - +.znaychay.ru
     - +.znatokdonbassa.ru
     - +.znanije.ru
-    - +.znanija.com
     - +.znanietula.ru
     - +.2000sovetov.com
     - +.znaniesaratov.ru
@@ -1800,7 +2273,6 @@ payload:
     - +.4nations-perm.ru
     - +.4og.ru
     - +.4pda.ru
-    - +.4pda.to
     - +.4pets4you.com
     - +.4porn.com
     - +.zelvionx-engine.com
@@ -2619,7 +3091,6 @@ payload:
     - +.youtube-nocookie.com
     - +.youtube-monitor.ru
     - +.youtube---radar.ru
-    - +.youtu.be
     - +.youtor.org
     - +.youthbusiness.ru
     - +.youthassembly.org
@@ -2716,7 +3187,6 @@ payload:
     - +.abkhaziatour.com
     - +.ablackmaster.com
     - +.abmilf.com
-    - +.abook-club.ru
     - +.abooks.zone
     - +.abordazh.com
     - +.about.me
@@ -2956,7 +3426,6 @@ payload:
     - +.adguard-vpn.com
     - +.adguard-vpnx.help
     - +.adguard-vpnxy.help
-    - +.adguard.com
     - +.adguardvpn-help.com
     - +.adguardvpn-help.net
     - +.adguardvpn.app
@@ -3222,8 +3691,6 @@ payload:
     - +.agenceurope.eu
     - +.agency-ego.com
     - +.agencydw.xyz
-    - +.agents.media
-    - +.agentura.ru
     - +.agenziatag.it
     - +.agepacenter.ru
     - +.ychanger.net
@@ -3621,7 +4088,6 @@ payload:
     - +.yanudist.com
     - +.albathagroupltd.com
     - +.albatros-dveri.ru
-    - +.alberta.ca
     - +.albertawork.com
     - +.albico.ru
     - +.albiongranit.ru
@@ -4414,7 +4880,6 @@ payload:
     - +.amnestyfilmfest.ca
     - +.amnezia.app
     - +.amnezia.ltd
-    - +.amnezia.org
     - +.amnezia.team
     - +.amnezia.xyz
     - +.amneziavpn.help
@@ -4759,7 +5224,6 @@ payload:
     - +.anilibria.best
     - +.xxxpawn.com
     - +.xxxp.vip
-    - +.anilibria.tv
     - +.anilibrtop.ru
     - +.aniline.uz
     - +.anilingus.bar
@@ -5208,7 +5672,6 @@ payload:
     - +.apkmb.com
     - +.apkmirror.com
     - +.apkoll.com
-    - +.aplawrence.com
     - +.aplaycasino.com
     - +.apmil.com
     - +.apmmarketsvr.com
@@ -5283,7 +5746,6 @@ payload:
     - +.apps4b-demo.ru
     - +.appsnews.ru
     - +.xxdbxx.com
-    - +.appstorrent.ru
     - +.apptv.space
     - +.appyo.xyz
     - +.apr-technology.ru
@@ -5322,7 +5784,6 @@ payload:
     - +.xvidgay.xyz
     - +.xvidgay.com
     - +.aqibepay.live
-    - +.aqicn.org
     - +.xvideosyo.cfd
     - +.aqraacademy.com
     - +.aqreqator.az
@@ -5400,7 +5861,6 @@ payload:
     - +.archive.md
     - +.xvideosdi.cfd
     - +.archive.vn
-    - +.archiveofourown.org
     - +.archiveofsins.com
     - +.archivkotlas.ru
     - +.archivohot.com
@@ -5533,7 +5993,6 @@ payload:
     - +.arki-lab.ru
     - +.arki01.ru
     - +.arkoselabs.com
-    - +.xvideos.com
     - +.xvideos.club
     - +.arkreich-system.com
     - +.arktur-vending.ru
@@ -6056,7 +6515,6 @@ payload:
     - +.atlasgame.buzz
     - +.atlasgrowthltd.com
     - +.atlaspromarkets.com
-    - +.atlassian.com
     - +.atlasstandardunion.org
     - +.atlasventures.company
     - +.atlasvpn.com
@@ -6901,7 +7359,6 @@ payload:
     - +.xnxx.health
     - +.xnxx.haus
     - +.xnxx.es
-    - +.xnxx.com
     - +.xnxx.club
     - +.xnxx.boutique
     - +.xnxx.bar
@@ -7526,7 +7983,6 @@ payload:
     - +.bbc-ccnn.com
     - +.bbc-gay.com
     - +.xn---8-7kcsblwdgokhw.xyz
-    - +.bbc.com
     - +.bbcazeri.com
     - +.bbcccnn.org
     - +.xn---8-7kcctbbp2adiqmj0amq.xyz
@@ -8613,7 +9069,6 @@ payload:
     - +.bikskerq.online
     - +.xhamsterporno.mx
     - +.xhamstermania.com
-    - +.xhamsterlive.com
     - +.xhamsterhq.com
     - +.bildkombinat.de
     - +.bilet1.ru
@@ -8680,7 +9135,6 @@ payload:
     - +.xhamster.xxx
     - +.xhamster.tv
     - +.xhamster.desi
-    - +.xhamster.com
     - +.xhamster.ceo
     - +.bingoporno.com
     - +.bingxlive.com
@@ -8773,7 +9227,6 @@ payload:
     - +.bitblue-gainward-engine.com
     - +.bitbnbglobal.click
     - +.bitbox.space
-    - +.bitbucket.org
     - +.bitbycoinglobal.com
     - +.bitch-show.com
     - +.bitchain.info
@@ -8792,7 +9245,6 @@ payload:
     - +.xgore.net
     - +.bitcoin-translated.ru
     - +.xgolye.xyz
-    - +.bitcoin.org
     - +.bitcoinal.net
     - +.bitcoinalphaedge.com
     - +.bitcoinalrex.app
@@ -8906,7 +9358,6 @@ payload:
     - +.bitronex-pro.online
     - +.bitronx.xyz
     - +.bitrox.xyz
-    - +.bitru.org
     - +.bitrustvest.com
     - +.bits-asset.org
     - +.bits-currency.com
@@ -9468,8 +9919,6 @@ payload:
     - +.x1080hd.com
     - +.x102.ru
     - +.x100000.com
-    - +.x.com
-    - +.x.ai
     - +.x-xx.pro
     - +.x-x-x.tube
     - +.x-vpn.info
@@ -9713,7 +10162,6 @@ payload:
     - +.booksto.ru
     - +.bookstoremaps.com
     - +.bookstoru.ru
-    - +.booktracker.org
     - +.booktracker.website
     - +.x-chel.com
     - +.bookzip.ru
@@ -9745,7 +10193,6 @@ payload:
     - +.boostedex-400-tech.com
     - +.booster-online.ru
     - +.boosterfestival.com
-    - +.boosteroid.com
     - +.boostonics.com
     - +.boostreaction-tech.com
     - +.boostsparkle.com
@@ -9809,7 +10256,6 @@ payload:
     - +.www-bs2bestat.com
     - +.bos918.space
     - +.bosch-club.ru
-    - +.bosch-home.com
     - +.bosch-master24.ru
     - +.bosch-plus.ru
     - +.boschvidnoe.online
@@ -9892,7 +10338,6 @@ payload:
     - +.wushendm.com
     - +.box4u.ru
     - +.wuseimg4.com
-    - +.wunderground.com
     - +.wunden.tech
     - +.wul-kancl.com
     - +.wul-can9.com
@@ -9979,7 +10424,6 @@ payload:
     - +.br62.ru
     - +.bra24.biz
     - +.bradleyscontracting.com
-    - +.bradyid.com
     - +.brahmashop.biz
     - +.brahmashop24.biz
     - +.brainlabsuk.com
@@ -10148,7 +10592,6 @@ payload:
     - +.bro05.org
     - +.bro365.biz
     - +.broadcast-park.ru
-    - +.broadcom.com
     - +.broadvape.ru
     - +.broadviewstream.com
     - +.brockerassets.org
@@ -11130,7 +11573,6 @@ payload:
     - +.canoncams.ru
     - +.cantinamandys.ru
     - +.cantrust-platformapp.com
-    - +.canva.com
     - +.canvasfusionworks.click
     - +.canvasguardpro.digital
     - +.canwaz.com
@@ -11162,7 +11604,6 @@ payload:
     - +.capstonestartesk.com
     - +.capt-professionallt.com
     - +.captainamerica.biz
-    - +.wixmp.com
     - +.wixis.ru
     - +.captierstrading.com
     - +.capture.tech
@@ -11322,7 +11763,6 @@ payload:
     - +.cat-promotions.com
     - +.wired-warex-tech.com
     - +.wiqobygpq.com
-    - +.windguru.cz
     - +.wimdi.ru
     - +.wimdi.online
     - +.wim-paket.cc
@@ -11486,7 +11926,6 @@ payload:
     - +.widebush.com
     - +.widebud.com
     - +.wickr.com
-    - +.cdninstagram.com
     - +.cdnpdf.com
     - +.cdo-rostov.ru
     - +.cdo-yugra.ru
@@ -11609,7 +12048,6 @@ payload:
     - +.ceramicapalace.ru
     - +.whiteteensblackcocks.com
     - +.certaa.online
-    - +.certifytheweb.com
     - +.certu.ru
     - +.cervantes148.ru
     - +.cervezas.com
@@ -11749,7 +12187,6 @@ payload:
     - +.chaostub.cc
     - +.chaosya.org
     - +.chap24.biz
-    - +.wheather.com
     - +.chaplin24.biz
     - +.chapo24.cc
     - +.chaptersfinance.com
@@ -11789,7 +12226,6 @@ payload:
     - +.chat18.top
     - +.chatasy.com
     - +.chatbtc-app.com
-    - +.chatgpt.com
     - +.whatsapp.info
     - +.chathamhouse.org
     - +.whatsapp.com
@@ -12018,7 +12454,6 @@ payload:
     - +.cherrypornhd.com
     - +.cherryteam.ru
     - +.cherryvalleylilacs.com
-    - +.cherta.media
     - +.wforex.biz
     - +.chery-omsk-sale.ru
     - +.chery-sta.ru
@@ -12029,7 +12464,6 @@ payload:
     - +.chesno.org
     - +.chess-up.school
     - +.chess-yozh.ru
-    - +.chess.com
     - +.chessandsciencefestival.com
     - +.chessclubmoscow.com
     - +.chessfed-hmao.ru
@@ -12077,7 +12511,6 @@ payload:
     - +.chikenking.ru
     - +.wexon.pro
     - +.weukraine.tv
-    - +.wetransfer.com
     - +.wetpussyporn.com
     - +.wetom.ru
     - +.wetgif.com
@@ -12347,7 +12780,6 @@ payload:
     - +.cirkdusoley.ru
     - +.cirkkrasnodar.ru
     - +.cirugiagenero.com
-    - +.cisco.com
     - +.welvura13.me
     - +.cisevent.ru
     - +.cismag.ru
@@ -12366,7 +12798,6 @@ payload:
     - +.citilink-promo.ru
     - +.citkit.ru
     - +.cito-vestnik.ru
-    - +.citrix.com
     - +.citroen-silver.ru
     - +.citroen-sto.ru
     - +.citroen-yaroslavl.ru
@@ -12425,7 +12856,6 @@ payload:
     - +.claimlostandfound.com
     - +.claireforlani.ru
     - +.clairi.ru
-    - +.clamav.net
     - +.clanbaza.ru
     - +.clanvest.com
     - +.clarionproject.org
@@ -12457,7 +12887,7 @@ payload:
     - +.classic-restaurant.online
     - +.classic-restaurant.ru
     - +.welvura.ru
-    - +.classichomeporn.com
+    - +.mupnd.ru
     - +.classichyperbarics.com
     - +.classicjoker6reels.top
     - +.classicluxepro.com
@@ -12465,7 +12895,6 @@ payload:
     - +.welvura.pro
     - +.welvura.media
     - +.clati11.ru
-    - +.claude.ai
     - +.claudeusercontent.com
     - +.clawar.net
     - +.clayfold.icu
@@ -12565,7 +12994,6 @@ payload:
     - +.welva1.link
     - +.welv.link
     - +.clonmusik.ru
-    - +.welt.de
     - +.clory.space
     - +.closetheskyoverukraine.com
     - +.cloud-amp8.info
@@ -12577,8 +13005,6 @@ payload:
     - +.cloudcointech.com
     - +.wellwood-ufa.ru
     - +.cloudfi.app
-    - +.cloudflare-dns.com
-    - +.cloudflare-ech.com
     - +.cloudflareclient.com
     - +.cloudflarecn.net
     - +.cloudkgn.cc
@@ -12893,7 +13319,6 @@ payload:
     - +.colorit.icu
     - +.colormann.ru
     - +.colorwave.icu
-    - +.colta.ru
     - +.columb.net
     - +.wedmak.site
     - +.columbiacountymag.com
@@ -12938,7 +13363,7 @@ payload:
     - +.comfyvpn.com
     - +.comichara.com
     - +.comicless.com
-    - +.timurich.ru
+    - +.comicporn.xxx
     - +.comics-moon.com
     - +.comics-pics.mobi
     - +.comics-porn.club
@@ -13567,7 +13992,6 @@ payload:
     - +.cruizerapp.com
     - +.crumblecrm.com
     - +.crumbpenza.ru
-    - +.crunchyroll.com
     - +.web2sexe.com
     - +.crw24.cc
     - +.crwn24.cc
@@ -13761,7 +14185,6 @@ payload:
     - +.web-present.ru
     - +.ctvast.com
     - +.cuaderno.ru
-    - +.cub.red
     - +.cubes2.top
     - +.cubian.org
     - +.cubicrobotics.ru
@@ -13862,7 +14285,6 @@ payload:
     - +.cutiecomics.com
     - +.cutycomp.ru
     - +.weathermanfoundation.org
-    - +.weather.com
     - +.wearforest.com
     - +.weareukraine.info
     - +.wearerepost.com
@@ -13940,7 +14362,6 @@ payload:
     - +.czprav63.ru
     - +.czshop.ru
     - +.czstudy.ru
-    - +.czx.to
     - +.d-academy.ru
     - +.wealthstarterkit.com
     - +.d-fin.ru
@@ -14248,7 +14669,6 @@ payload:
     - +.datawav.club
     - +.datawebglobal.com
     - +.datdrop.com
-    - +.watchguard.com
     - +.watchgayporn.cc
     - +.watchanime.biz
     - +.dateforyou.ru
@@ -14482,7 +14902,6 @@ payload:
     - +.deepfakeporn.site
     - +.deepformers.com
     - +.deepgoretube.site
-    - +.deepl.com
     - +.deeplush.com
     - +.deepnewz.com
     - +.deeprism.com
@@ -14494,7 +14913,6 @@ payload:
     - +.deepweb.business
     - +.deepweb.to
     - +.deepxtube.com
-    - +.deezer.com
     - +.defaazz.com
     - +.defeatedsexfight.com
     - +.defence-line.org
@@ -14549,7 +14967,6 @@ payload:
     - +.delice-mebel.ru
     - +.delighted.com
     - +.delivery-vodka.ru
-    - +.dell.com
     - +.dellsolutionsforum.ru
     - +.wankgod.com
     - +.wankgames.com
@@ -14624,7 +15041,6 @@ payload:
     - +.dengi-1000rub.fun
     - +.dengi-za-info.com
     - +.dengi.ua
-    - +.wallpapercave.com
     - +.dengidela.com
     - +.dengivsem.online
     - +.dengivsem.tech
@@ -14871,7 +15287,6 @@ payload:
     - +.wa.me
     - +.development-team.ru
     - +.devi-devi.ru
-    - +.deviantart.com
     - +.device102.ru
     - +.devilmind.club
     - +.devilscrossroad.top
@@ -14891,7 +15306,6 @@ payload:
     - +.devonki.net
     - +.devonki.sex
     - +.devonshirechurch.org
-    - +.devops.com
     - +.vzyal-vsyo-s-pinko.ru
     - +.devstvennici-porno.ru
     - +.devwhatyoulove.com
@@ -14980,7 +15394,6 @@ payload:
     - +.vyro-echange.com
     - +.vyrensolis.net
     - +.vypiska-egrul.ru
-    - +.vyos.io
     - +.vynosgainexsolution.com
     - +.vymaps.com
     - +.diagtest.ru
@@ -15094,7 +15507,6 @@ payload:
     - +.digitalmaxprochang.com
     - +.digitalmicrotrading.com
     - +.digitalminerexchanges.com
-    - +.digitalocean.com
     - +.digitalpipset.live
     - +.digitalpress.news
     - +.digitalpropel.top
@@ -15241,26 +15653,21 @@ payload:
     - +.discord-activities.com
     - +.vyezzhai-segodnya.online
     - +.discord.co
-    - +.discord.com
     - +.discord.design
     - +.discord.dev
-    - +.discord.gg
     - +.discord.gift
     - +.discord.gifts
-    - +.discord.media
     - +.discord.new
     - +.discord.store
     - +.discord.tools
     - +.discord1.ru
     - +.discordactivities.com
-    - +.discordapp.com
     - +.discordapp.net
     - +.discordcdn.com
     - +.vychegda11.ru
     - +.discordmerch.com
     - +.discordpartygames.com
     - +.discordsays.com
-    - +.discordstatus.com
     - +.discountbaby63.ru
     - +.discours.co
     - +.discours.io
@@ -16049,7 +16456,6 @@ payload:
     - +.vs-club.ru
     - +.vrymnex-platform.com
     - +.vrybinka.ru
-    - +.vrv.co
     - +.vrsumo.com
     - +.vrsport.org
     - +.vrpornmania.com
@@ -16172,7 +16578,6 @@ payload:
     - +.dox-voronezh.com
     - +.doxa.team
     - +.doxajournal.com
-    - +.doxajournal.ru
     - +.doxbin.com
     - +.doxbin.net
     - +.doxbin.org
@@ -16802,7 +17207,6 @@ payload:
     - +.dvtp.ru
     - +.vpnnet.help
     - +.dw.business
-    - +.dw.com
     - +.dwelle.eu
     - +.dwfddgmb.com
     - +.dwh.su
@@ -17214,7 +17618,6 @@ payload:
     - +.echelonyieldai-engine.com
     - +.echiman.com
     - +.echo-books.com
-    - +.vot-tak.tv
     - +.echoclub.live
     - +.echoclub.site
     - +.echoecho.site
@@ -17521,7 +17924,6 @@ payload:
     - +.vorkutamerlen.ru
     - +.ehlektroshoker.ru
     - +.ehlita.ru
-    - +.ehorussia.com
     - +.ehotpics.com
     - +.ehrh.org
     - +.ehtuish.com
@@ -17539,7 +17941,6 @@ payload:
     - +.eiu92.cc
     - +.eixoinviolex.com
     - +.eizvestia.com
-    - +.ej.ru
     - +.vorkomstroy.ru
     - +.ejalonibu.org
     - +.eje-dexlink-software.com
@@ -18606,7 +19007,6 @@ payload:
     - +.etrehome.ru
     - +.etroxpro1000solution.com
     - +.etselectrofishing.com
-    - +.etsy.com
     - +.etudenn.ru
     - +.eu-dpo.ru
     - +.eu-objective.online
@@ -18649,7 +19049,6 @@ payload:
     - +.euromebel22.ru
     - +.euromedi.tv
     - +.euromillionsgroup.com
-    - +.euronews.com
     - +.euronews.today
     - +.europackcompany.ru
     - +.europalibera.org
@@ -18867,7 +19266,6 @@ payload:
     - +.exler.fit
     - +.exler.me
     - +.exler.pics
-    - +.exler.ru
     - +.exler.wiki
     - +.exmatube.com
     - +.exme.su
@@ -19215,7 +19613,6 @@ payload:
     - +.fabryka.news
     - +.fabulous-global.com
     - +.faceangel.ru
-    - +.facebook.com
     - +.vkurier.info
     - +.vkurier.by
     - +.facedownassup.com
@@ -19597,7 +19994,6 @@ payload:
     - +.fazify.com
     - +.vkmartech.ru
     - +.vkm55.ru
-    - +.fb.com
     - +.fb.me
     - +.vkly-b.com
     - +.fb2-epub.ru
@@ -19609,7 +20005,6 @@ payload:
     - +.fb7.online
     - +.fba-tiger.ru
     - +.vklook.online
-    - +.fbcdn.net
     - +.fbcoh.org
     - +.fbf.kz
     - +.fbi.gov
@@ -19833,7 +20228,6 @@ payload:
     - +.vk7tor.at
     - +.vk6tor.at
     - +.fewporn.pro
-    - +.fex.net
     - +.fexano.com
     - +.fexokirantera-soft.com
     - +.fexorium-pro-expert.org
@@ -20390,7 +20784,6 @@ payload:
     - +.fit.porn
     - +.fit4life.ru
     - +.fitexpert.biz
-    - +.fitgirl-repacks.site
     - +.fitnes-mitino.ru
     - +.fitnescatalog.ru
     - +.fitness-zelenograd.ru
@@ -20525,7 +20918,6 @@ payload:
     - +.flibs.cloud
     - +.visionavapro300.net
     - +.visionaryvoyage.xyz
-    - +.flibusta.is
     - +.visionaryvalley.xyz
     - +.visionarydesk.com
     - +.vision-maxalt-pip.com
@@ -20604,7 +20996,6 @@ payload:
     - +.vishnay24.vip
     - +.fluffylychees.com
     - +.fluix-fi.com
-    - +.fluke.com
     - +.flusso-finthor-app.com
     - +.flussomontalux-software.com
     - +.flux-invexussoftware.com
@@ -20982,8 +21373,6 @@ payload:
     - +.forgeqlydentech.com
     - +.forinsurer.com
     - +.forjafinlux.com
-    - +.fork.pet
-    - +.forklog.com
     - +.virtualrealtrans.com
     - +.virtualrealporn.com
     - +.virtualrealpassion.com
@@ -21007,7 +21396,6 @@ payload:
     - +.formula-gaza-msk.ru
     - +.formula-opt.ru
     - +.formula-project.ru
-    - +.formula1.com
     - +.formula55.tj
     - +.formulavendinga.ru
     - +.formulavkusa23.ru
@@ -21080,7 +21468,6 @@ payload:
     - +.viralporn.com
     - +.vipleague.ws
     - +.vipleague.im
-    - +.vipdrive.net
     - +.vipbox.lc
     - +.viomakets.ru
     - +.viomakets.online
@@ -21916,7 +22303,6 @@ payload:
     - +.fun-time.online
     - +.vibish.co
     - +.funcalls.com
-    - +.viber.com
     - +.funcodechallenge.com
     - +.fund-panteleimon.ru
     - +.fundaizol.ru
@@ -22855,7 +23241,6 @@ payload:
     - +.gcoption.pro
     - +.gcs-corporate-services.com
     - +.gcskins.gg
-    - +.verstka.media
     - +.versten.ru
     - +.versten.online
     - +.gd2-shkola.ru
@@ -22977,7 +23362,6 @@ payload:
     - +.gellios.ru
     - +.gelmetop.ltd
     - +.gelnogti.ru
-    - +.veritas.com
     - +.gelpnd.ru
     - +.gem.cy
     - +.gemava.ru
@@ -23042,11 +23426,9 @@ payload:
     - +.genesist.space
     - +.genessis.biz
     - +.genet-konf.com
-    - +.geni.us
     - +.genichesk.info
     - +.genienights.top
     - +.genius-tds.com
-    - +.genius.com
     - +.geniusxm.com
     - +.genix.digital
     - +.genmens.ru
@@ -23555,9 +23937,7 @@ payload:
     - +.gitelu.info
     - +.gitem.ru
     - +.giters.com
-    - +.githubcopilot.com
     - +.githubusercontent.com
-    - +.gitlab.io
     - +.velthornpeakapp.com
     - +.gitmanga.com
     - +.gitmemories.com
@@ -23698,7 +24078,6 @@ payload:
     - +.glaza-boga.pro
     - +.glazaboga.ru
     - +.glazbog.com
-    - +.velocidrone.com
     - +.glazboga.bot
     - +.glazboga.co
     - +.glazboga.help
@@ -23840,7 +24219,6 @@ payload:
     - +.gnbsklad.ru
     - +.gnezdo-rvp.ru
     - +.gnezdovo-school.ru
-    - +.gnome-look.org
     - +.gnomers.biz
     - +.gnomesgarden.pl
     - +.gnomesgiants.top
@@ -23894,7 +24272,6 @@ payload:
     - +.vedavrat.org
     - +.ved-online.com
     - +.vectoryaviation.com
-    - +.vectorworks.net
     - +.vector.im
     - +.vector-pro.ru
     - +.vector-fin.com
@@ -24070,7 +24447,6 @@ payload:
     - +.golos.ua
     - +.vdlx.fun
     - +.vdk-amp-mypomnn.ru
-    - +.golosameriki.com
     - +.vdi3805.org
     - +.golosinfo.org
     - +.golosislama.com
@@ -24198,7 +24574,6 @@ payload:
     - +.googleadservices.com
     - +.googledino.ru
     - +.vbs2best.cc
-    - +.googletagmanager.com
     - +.googlevideo.com
     - +.googoobutt.com
     - +.goojara.to
@@ -24227,7 +24602,6 @@ payload:
     - +.gordinhas.top
     - +.gordonsart.com
     - +.vblok.ru
-    - +.gordonua.com
     - +.gorecenter.com
     - +.goredb.com
     - +.goregrish.com
@@ -24566,7 +24940,6 @@ payload:
     - +.gramcorepro.com
     - +.graminrajasthan.com
     - +.gramm45.biz
-    - +.grammarly.com
     - +.gramrc.cc
     - +.gramster.ru
     - +.granadapeople.com
@@ -24624,7 +24997,6 @@ payload:
     - +.vavaada13.com
     - +.grazhdane-sssr.ru
     - +.grazia-mebel.ru
-    - +.grazie.ai
     - +.grbproject.org
     - +.grclip.com
     - +.gre4ka.info
@@ -24787,7 +25159,6 @@ payload:
     - +.vaughn.live
     - +.vatnikov.net
     - +.grok-ai-system.com
-    - +.grok.com
     - +.grokfin.org
     - +.grolga.info
     - +.grom-ua.org
@@ -25210,7 +25581,6 @@ payload:
     - +.haberturk.com
     - +.habiteats.com
     - +.habitek.ru
-    - +.habr.com
     - +.vantagemarkets.co
     - +.hack-forum.ru
     - +.hackandyou.org
@@ -25583,7 +25953,6 @@ payload:
     - +.hdkinolife.space
     - +.hdkinolife.store
     - +.hdkinomax.com
-    - +.hdkinoteatr.com
     - +.hdkinoteatr.net
     - +.hdklubnichka.net
     - +.hdlava.me
@@ -26444,7 +26813,6 @@ payload:
     - +.holod-delo.ru
     - +.holod.click
     - +.holod.help
-    - +.holod.media
     - +.uzbitchka.com
     - +.holod5-6.ru
     - +.holodnayarechka.ru
@@ -27133,7 +27501,6 @@ payload:
     - +.hypercube1.ru
     - +.hyperedgecfd.com
     - +.hyperforge-aisolution.com
-    - +.hyperhost.ua
     - +.hyperhuboption.com
     - +.hyperion-production.ru
     - +.usdt-staking.org
@@ -27558,7 +27925,6 @@ payload:
     - +.ihworld.com
     - +.upwms.ru
     - +.iibooru.org
-    - +.iichan.hk
     - +.iiconi.com
     - +.iiiuminate.com
     - +.upwikies.top
@@ -28206,7 +28572,6 @@ payload:
     - +.instafixincome.com
     - +.instaforex.com
     - +.instaforex.org
-    - +.instagram.com
     - +.universalcms.ru
     - +.instalelectro.ru
     - +.instalker.org
@@ -28299,7 +28664,6 @@ payload:
     - +.intel-eprexsys-platform.com
     - +.intel-erymax-pro.net
     - +.intel-lidex-xp.com
-    - +.intel.com
     - +.univer-molodye.com
     - +.intelcodrixhub.net
     - +.inteldexair-lab-software.com
@@ -28495,7 +28859,6 @@ payload:
     - +.ip-printx.ru
     - +.ip-shnik.ru
     - +.ip77.ru
-    - +.uniongang.tv
     - +.ipadis.ru
     - +.ipadizer.ru
     - +.ipadnik.ru
@@ -28629,7 +28992,6 @@ payload:
     - +.is.fi
     - +.unic-plus.ru
     - +.unian.ua
-    - +.unian.net
     - +.isa5417.com
     - +.isabekov.live
     - +.isaev.info
@@ -28678,7 +29040,6 @@ payload:
     - +.islamrk.ru
     - +.islamvmoldove.com
     - +.islamwww.com
-    - +.island-of-pleasure.site
     - +.uni-co.io
     - +.islands.lol
     - +.ungazeta.info
@@ -28709,7 +29070,6 @@ payload:
     - +.issuu.com
     - +.undori.ru
     - +.undetectable.io
-    - +.underver.se
     - +.istanbullgbti.org
     - +.isterbost.ru
     - +.underflower.ru
@@ -28724,7 +29084,6 @@ payload:
     - +.istore-net.online
     - +.istore-net.ru
     - +.istorex.ru
-    - +.istories.media
     - +.und-online.ch
     - +.uncmarkets.com
     - +.uncensoredhentai.xxx
@@ -29718,7 +30077,6 @@ payload:
     - +.jut-suu.net
     - +.jut-suu.ws
     - +.jut-zu.pro
-    - +.jut.su
     - +.jutsu.cc
     - +.jutsu.fit
     - +.jutsu.one
@@ -29779,7 +30137,6 @@ payload:
     - +.ufmsko.ru
     - +.ufms-ural.ru
     - +.ufmgutu.ru
-    - +.ufile.io
     - +.ufcrussian.ru
     - +.ufcfreepass.xyz
     - +.ufc-rpl.online
@@ -30178,7 +30535,6 @@ payload:
     - +.kavenapartners.com
     - +.kavioliitossa.fi
     - +.kavkaz-rif.ru
-    - +.kavkaz-uzel.eu
     - +.kavkaz-uzel.media
     - +.kavkaz-uzel.org
     - +.kavkaz-uzel.ru
@@ -30391,7 +30747,6 @@ payload:
     - +.ubuntism.ru
     - +.kemono.cr
     - +.kemono.im
-    - +.kemono.party
     - +.kenenti.com
     - +.kengashqipe.com
     - +.kengucity.ru
@@ -30702,13 +31057,10 @@ payload:
     - +.kinkyfamily.com
     - +.kinkyhookup.com
     - +.kinkyporno.biz
-    - +.kino.pub
     - +.kinoger.co
     - +.kinogoo.cc
     - +.kinokrad.co
     - +.kinokz.net
-    - +.kinozal.me
-    - +.kinozal.tv
     - +.uafriendsfoundation.org
     - +.kintor.org
     - +.kinup.ru
@@ -31332,7 +31684,6 @@ payload:
     - +.korepin.online
     - +.korinsop.online
     - +.korinsop.ru
-    - +.twitter.com
     - +.twirpx.org
     - +.twirpx.com
     - +.twirpx.co
@@ -31357,7 +31708,6 @@ payload:
     - +.korr-russia2.info
     - +.twicopy.com
     - +.korrespondent.az
-    - +.korrespondent.net
     - +.korsc.online
     - +.korsc.ru
     - +.korsosch.ru
@@ -31447,7 +31797,6 @@ payload:
     - +.tvseries.watch
     - +.tvru.club
     - +.kp.ua
-    - +.kpapp.link
     - +.kpeir.org
     - +.kpfilm.org
     - +.kpk-narodniy.ru
@@ -31754,7 +32103,6 @@ payload:
     - +.ksivasu.su
     - +.ksivki.su
     - +.ksivnet.su
-    - +.tvrain.ru
     - +.kskarena.com
     - +.ksm36.ru
     - +.ksokursk.ru
@@ -32243,7 +32591,6 @@ payload:
     - +.kzvid.info
     - +.l-experts.ru
     - +.tutchecks.ru
-    - +.tutanota.com
     - +.tutankhamun.site
     - +.tuta.com
     - +.tut.im
@@ -32896,7 +33243,6 @@ payload:
     - +.lenmfc.ru
     - +.turkru.click
     - +.lenovo-battery.ru
-    - +.lenovo.com
     - +.lenporno.com
     - +.lenporno.link
     - +.lenporno.name
@@ -33307,7 +33653,6 @@ payload:
     - +.libgen.li
     - +.libgen.me
     - +.turka-lounge.ru
-    - +.libgen.rs
     - +.libgen.st
     - +.turk1tv.site
     - +.turizm-volgograd.ru
@@ -33565,7 +33910,6 @@ payload:
     - +.tumblrpics.com
     - +.linkbreakers.com
     - +.linkdunk.com
-    - +.linkedin.com
     - +.linkenova.com
     - +.linkfinest.ru
     - +.linkgoto.click
@@ -33595,7 +33939,6 @@ payload:
     - +.linqto.me
     - +.linshop.biz
     - +.linsis-gorizont.ru
-    - +.linuxiac.com
     - +.linuxthebest.net
     - +.lion-fold.top
     - +.lion5.club
@@ -33883,7 +34226,6 @@ payload:
     - +.tubaskan.ru
     - +.tualetnaya-bumaga.ru
     - +.localasset.org
-    - +.localbitcoins.com
     - +.localbitcoins.fi
     - +.localferma.ru
     - +.localmart.kz
@@ -34109,8 +34451,6 @@ payload:
     - +.lossless71.ru
     - +.lost-quests.ru
     - +.lost-series.ru
-    - +.lostfilm.today
-    - +.lostfilm.tv
     - +.lostlife.me
     - +.lostroom.me
     - +.lostseries.ru
@@ -35220,12 +35560,10 @@ payload:
     - +.macmix.ru
     - +.maconikazan.ru
     - +.macosworld.ru
-    - +.macpaw.com
     - +.macpaw.foundation
     - +.macro-cap.org
     - +.macron360ai.com
     - +.macroventuregroup.net
-    - +.macvendors.com
     - +.macvspc.ru
     - +.trahino.net
     - +.trahen.org
@@ -35504,7 +35842,6 @@ payload:
     - +.malta-mebel.ru
     - +.tradifix.com
     - +.malva.tv
-    - +.malwarebytes.com
     - +.malwares.com
     - +.malyarno-kuzovnoy.ru
     - +.mama-medik.ru
@@ -36214,7 +36551,6 @@ payload:
     - +.matstock.ru
     - +.mattbyrdhomes.com
     - +.matteozannisommelier.it
-    - +.mattermost.com
     - +.matters.news
     - +.matthewokrah.com
     - +.matural.nl
@@ -36698,7 +37034,6 @@ payload:
     - +.mediastationx.ru
     - +.tortugacorp.ru
     - +.mediavektor.org
-    - +.mediazona.ca
     - +.mediazonaby.com
     - +.medideal.ru
     - +.medina-a.ru
@@ -36706,7 +37041,6 @@ payload:
     - +.medit-norma.info
     - +.mediton.kz
     - +.tort-po-dukanu.ru
-    - +.medium.com
     - +.medlecture.ru
     - +.medlibook.ru
     - +.medliter.ru
@@ -36756,7 +37090,6 @@ payload:
     - +.torrifilms.top
     - +.torrentz2.is
     - +.torrentz2.eu
-    - +.meduza.io
     - +.medve-gonok.online
     - +.medve-gonok.ru
     - +.medvedevaalyona.ru
@@ -36902,7 +37235,6 @@ payload:
     - +.meganotes.ru
     - +.megapay.store
     - +.torrentinka.me
-    - +.megapeer.ru
     - +.megapeer.vip
     - +.megapesni.re
     - +.megapesni.vip
@@ -37088,7 +37420,6 @@ payload:
     - +.torrent24.org
     - +.torrent.games
     - +.torrent.email
-    - +.torrent.by
     - +.torrent-windows.online
     - +.mellstroy-game55.store
     - +.mellstroy-games.uno
@@ -37142,7 +37473,6 @@ payload:
     - +.torrent-igruha.co
     - +.memo.site
     - +.memocast.com
-    - +.memohrc.org
     - +.memopzk.org
     - +.memorial-czechia.cz
     - +.memorial-montormel.org
@@ -37230,7 +37560,6 @@ payload:
     - +.torraknigi.org
     - +.torqumin.pro
     - +.torque-min.co
-    - +.torproject.org
     - +.torplanets.net
     - +.toros-holod.ru
     - +.torontovka.com
@@ -37287,7 +37616,6 @@ payload:
     - +.metacrawler.com
     - +.metacredex.agency
     - +.metacrephoenix.com
-    - +.metacritic.com
     - +.metadigitalx.com
     - +.metafinc.com
     - +.metafundingqfs.com
@@ -38504,7 +38832,6 @@ payload:
     - +.monsnode.com
     - +.monster-game.biz
     - +.topgoal1.live
-    - +.monster.ie
     - +.topgoal.xyz
     - +.monstercockland.com
     - +.monstersexporn.net
@@ -38857,7 +39184,6 @@ payload:
     - +.mountainrocktreks.com
     - +.topbidassets.com
     - +.mousearth.ru
-    - +.mouser.com
     - +.moushakovka.ru
     - +.moushi.ca
     - +.mouuley.ru
@@ -39091,7 +39417,6 @@ payload:
     - +.mra42.at
     - +.mra44.at
     - +.mrakleva.ru
-    - +.mrakopedia.net
     - +.mrantifun.dev
     - +.mrbit.email
     - +.mrbit.online
@@ -39392,9 +39717,9 @@ payload:
     - +.muntian.org
     - +.muntov-lui.ru
     - +.mup-bolsheivanovskoe-zkh.ru
-    - +.mupart.ru
-    - +.mupbho.ru
-    - +.mupnd.ru
+    - +.1go-lichh5.top
+    - +.skybit.one
+    - +.sobesednik.ru
     - +.muprsp.ru
     - +.mupteplo-korsakov.ru
     - +.muptvs.ru
@@ -39705,7 +40030,6 @@ payload:
     - +.mwmilitariauniform.com
     - +.tmgroup.su
     - +.tmfabrika.ru
-    - +.tmdb.org
     - +.tmbdetdom.ru
     - +.mwqfilm.buzz
     - +.tmatchup.com
@@ -39815,7 +40139,6 @@ payload:
     - +.tk-avtoglobal.ru
     - +.tk-artec.ru
     - +.tjseks.ru
-    - +.tjournal.ru
     - +.tjlogistic.pl
     - +.tjchajmx.ru
     - +.tizenschool.org
@@ -39873,9 +40196,9 @@ payload:
     - +.tinkercad.com
     - +.tinkantrust.com
     - +.tingered.ru
-    - +.zolotoi-lev.ru
-    - +.tripscans63.cc
-    - +.comicporn.xxx
+    - +.tingasof.com
+    - +.timurtrading.com
+    - +.timurich.ru
     - +.timstep.com
     - +.timsmith.com
     - +.timrom.ru
@@ -40151,7 +40474,6 @@ payload:
     - +.myskyguru.ru
     - +.myslavegirl.org
     - +.mysopdbs.info
-    - +.timberland.com
     - +.mysports-hit.ru
     - +.myspot.su
     - +.mysputnik.space
@@ -40246,7 +40568,6 @@ payload:
     - +.tiktokcdn-us.com
     - +.tiktokcdn-eu.com
     - +.tiktokari.ru
-    - +.tiktok.com
     - +.tikkuo5.com
     - +.tikhvindosaaf.ru
     - +.tik-tokapi.com
@@ -40274,7 +40595,6 @@ payload:
     - +.tierlists.com
     - +.tiea.info
     - +.tidbi.ru
-    - +.tidal.com
     - +.tickle.porn
     - +.ticketmix.ru
     - +.tica-ru.ru
@@ -40692,7 +41012,6 @@ payload:
     - +.nava-dis.world
     - +.navadis.xyz
     - +.navalny-film.io
-    - +.navalny.com
     - +.thesquare.kz
     - +.navalny.memorial
     - +.navalny.shop
@@ -40978,7 +41297,6 @@ payload:
     - +.netfact.org
     - +.netfapx.com
     - +.netfapx.net
-    - +.netflix.com
     - +.netforextradingplatform.com
     - +.netgain-matrixapp.com
     - +.netgrivan.info
@@ -41097,7 +41415,6 @@ payload:
     - +.thepiratebay.zone
     - +.thepiratebay.plus
     - +.thepiratebay.party
-    - +.thepiratebay.org
     - +.thepiratebay.host
     - +.thepiratebay.help
     - +.thepiratebay.gl
@@ -41205,7 +41522,6 @@ payload:
     - +.thenewspocket.com
     - +.thenerdstash.com
     - +.thenaturism.xyz
-    - +.themoviedb.org
     - +.themoscowtimes.com
     - +.themoonrest.ru
     - +.themodafinil.org
@@ -41372,7 +41688,6 @@ payload:
     - +.theinsider.pro
     - +.newtime.ua
     - +.newtime24.biz
-    - +.newtimes.ru
     - +.newtir.info
     - +.newtoki468.com
     - +.newtorrent.top
@@ -41383,11 +41698,9 @@ payload:
     - +.newvrporn.com
     - +.newwavestudio.ru
     - +.theinsider.digital
-    - +.theins.ru
     - +.newyorkbakery.ru
     - +.newyorkoperafest.org
     - +.newzheldor.ru
-    - +.theins.press
     - +.nexaanalysis.com
     - +.nexachainpro.com
     - +.nexai-ltd.com
@@ -41550,7 +41863,6 @@ payload:
     - +.nightpornvideo.com
     - +.nigkamsktrud.ru
     - +.nigroll.com
-    - +.nih.gov
     - +.nihaohotel.ru
     - +.nihaotomita.es
     - +.nihonkai.ru
@@ -41778,7 +42090,6 @@ payload:
     - +.nnm.club
     - +.nnm.me
     - +.nnm.photos
-    - +.nnmclub.to
     - +.nnov-miit.ru
     - +.thefap.net
     - +.theemosex.com
@@ -41904,7 +42215,6 @@ payload:
     - +.nordnet-finance.icu
     - +.nordnews.md
     - +.nordportal.ru
-    - +.nordvpn.com
     - +.thebook.pub
     - +.theblondebeans.com
     - +.nordvps.lol
@@ -41946,7 +42256,6 @@ payload:
     - +.notebooklm.google
     - +.thebestsecretary.ru
     - +.noteikts-bitlineplatform.com
-    - +.notepad-plus-plus.org
     - +.noteserv.ru
     - +.notevericaa.com
     - +.notfans.com
@@ -41955,7 +42264,6 @@ payload:
     - +.nothingtoxic.com
     - +.notification-letter.com
     - +.notion-konsalt.ru
-    - +.notion.com
     - +.notion.site
     - +.notion.so
     - +.notitotal.com
@@ -42007,8 +42315,6 @@ payload:
     - +.novaya.no
     - +.novaya.shop
     - +.novayagazeta.ee
-    - +.novayagazeta.eu
-    - +.novayagazeta.ru
     - +.thebestdance.com
     - +.novayapolsha.com
     - +.novayapolsha.eu
@@ -42251,7 +42557,6 @@ payload:
     - +.nt24.biz
     - +.nta-permapatch.ru
     - +.ntatv.ru
-    - +.ntc.party
     - +.ntcdl0i.com
     - +.ntclub.store
     - +.ntcsis.ru
@@ -42485,7 +42790,6 @@ payload:
     - +.nxpip.com
     - +.nxt-comics.net
     - +.thaigirlswild.com
-    - +.nyaa.si
     - +.thaichokdee.ru
     - +.th-cam.com
     - +.th-1x.com
@@ -42557,7 +42861,6 @@ payload:
     - +.tfile1.cc
     - +.tfile-music.cc
     - +.oagaresort.com
-    - +.oaistatic.com
     - +.oaiusercontent.com
     - +.oakbridgefin.org
     - +.oakfordvaltrion.com
@@ -42568,7 +42871,6 @@ payload:
     - +.oao-niti.com
     - +.oao-tmz.ru
     - +.oasis-matrix.com
-    - +.oasis.app
     - +.oasisbasementwaterproofingdetroitmi.com
     - +.oasisconf.kz
     - +.oaskz.io
@@ -43013,7 +43315,6 @@ payload:
     - +.terraininc.com
     - +.terraguitar.ru
     - +.olegumerenkov.ru
-    - +.terraform.io
     - +.olemskoe.ru
     - +.olenevod-export.ru
     - +.olesport.tv
@@ -43263,7 +43564,6 @@ payload:
     - +.terminator-3.ru
     - +.omutinsk2.ru
     - +.omutstore.com
-    - +.omv-extras.org
     - +.omvd-temryuk.ru
     - +.omxz8.com
     - +.on-cinema.com
@@ -43458,8 +43758,6 @@ payload:
     - +.tentnsk.ru
     - +.tentmsk.ru
     - +.onlinegambling.com
-    - +.onlineradiobox.com
-    - +.onlinesim.ru
     - +.onlinewhiteboard.com
     - +.onlitabac.com
     - +.onltabac.com
@@ -44172,7 +44470,6 @@ payload:
     - +.ovd.info
     - +.ovd.legal
     - +.ovd.news
-    - +.ovdinfo.org
     - +.overblends.com
     - +.overceepen.com
     - +.overclock-checking-tool.ru
@@ -44338,7 +44635,6 @@ payload:
     - +.pagalsongs.in
     - +.pagandom.ru
     - +.pagegen.ru
-    - +.pages.dev
     - +.paihdelinkki.fi
     - +.paihhi.com
     - +.painart.club
@@ -44398,7 +44694,6 @@ payload:
     - +.pandalino.ru
     - +.pandamonium.ru
     - +.pandamovies.pw
-    - +.pandasecurity.com
     - +.pandaskins.com
     - +.pandavpnpro.com
     - +.pandemicresilience.click
@@ -44664,7 +44959,6 @@ payload:
     - +.pathlights.com
     - +.pathoanatomical.com
     - +.pathsuccess.icu
-    - +.patreon.com
     - +.teensexmania.com
     - +.patrikidaily.ru
     - +.teenset.al
@@ -44712,7 +45006,6 @@ payload:
     - +.payoneer.com
     - +.payout.by
     - +.payoutz.com
-    - +.paypal.com
     - +.paypass.ru
     - +.payperhead.com
     - +.paypinky.com
@@ -44728,7 +45021,6 @@ payload:
     - +.pazon.ru
     - +.pb-akcent.ru
     - +.pb-news.info
-    - +.pb.wtf
     - +.pbase.com
     - +.pbc.xxx
     - +.pbclub.top
@@ -44766,8 +45058,6 @@ payload:
     - +.teenextube.mobi
     - +.teenergizer.org
     - +.pca.st
-    - +.pcbway.com
-    - +.pcbway.ru
     - +.pccs.ru
     - +.pccs.space
     - +.pceaheadoffice.org
@@ -45174,7 +45464,6 @@ payload:
     - +.phototrend.fr
     - +.photoudom.ru
     - +.photoxxx.net
-    - +.php.su
     - +.phpimprove.com
     - +.phpinside.ru
     - +.techguru-remont.ru
@@ -45201,7 +45490,6 @@ payload:
     - +.techcircuit.ru
     - +.pic2.me
     - +.picarto.tv
-    - +.piccy.info
     - +.picgrandma.com
     - +.pichunter.vip
     - +.pickastudio.com
@@ -45448,7 +45736,6 @@ payload:
     - +.pivoale.ru
     - +.pivovar-vlg.ru
     - +.pivzavod-germes.ru
-    - +.pixabay.com
     - +.teachersguide.net
     - +.pixarmov.com
     - +.pixbook.ru
@@ -45460,7 +45747,6 @@ payload:
     - +.teachers-union.ru
     - +.pixhentai.com
     - +.pixiv.moe
-    - +.pixiv.net
     - +.pixli.ru
     - +.pixmedia.ru
     - +.pixv.ws
@@ -46060,7 +46346,6 @@ payload:
     - +.pokatili.ru
     - +.pokayanie.org
     - +.pokazz.net
-    - +.tayga.info
     - +.pokedex3d.com
     - +.pokemon-moon.com
     - +.pokemon-sun.com
@@ -46157,7 +46442,6 @@ payload:
     - +.polishit.icu
     - +.polishme.icu
     - +.taxido.ru
-    - +.polit.ru
     - +.politconsultant.org
     - +.taxiborovichi.ru
     - +.politech47.ru
@@ -46556,7 +46840,6 @@ payload:
     - +.pornhoarders.com
     - +.pornhost.com
     - +.pornhub-pics.com
-    - +.pornhub.com
     - +.pornhub.run
     - +.pornhubru.co
     - +.pornhubshemale.pro
@@ -47057,7 +47340,6 @@ payload:
     - +.pornokrol.com
     - +.pornolab.biz
     - +.pornolab.cc
-    - +.pornolab.net
     - +.pornolabe.click
     - +.pornolabvideo.ru
     - +.pornolampa.net
@@ -48171,7 +48453,6 @@ payload:
     - +.proeb.xyz
     - +.proeby.me
     - +.proedge-invhub.com
-    - +.proekt.media
     - +.proektero.ru
     - +.proektmagnit.ru
     - +.taker.city
@@ -48514,7 +48795,6 @@ payload:
     - +.proton.me
     - +.protonchem.com
     - +.protonmail.ch
-    - +.protonmail.com
     - +.protonvpn.blog
     - +.protonvpn.com
     - +.protonvpn.help
@@ -48837,7 +49117,6 @@ payload:
     - +.t00l.ru
     - +.t00.buzz
     - +.t.me
-    - +.t.co
     - +.t-wow.ru
     - +.t-vest.ru
     - +.t-techcryptonac.com
@@ -49047,7 +49326,6 @@ payload:
     - +.pzd-otopitely.ru
     - +.syslinux.ru
     - +.sysertapart.ru
-    - +.sysdig.com
     - +.syscheck.icu
     - +.sysattack.com
     - +.sysadmins.ws
@@ -49315,7 +49593,6 @@ payload:
     - +.quman.ru
     - +.qunea.com
     - +.quocoin.com
-    - +.quora.com
     - +.quorixblink-ai-system.com
     - +.quorumcode.com
     - +.quotesgram.com
@@ -49485,7 +49762,6 @@ payload:
     - +.swap-17x-exalgo.com
     - +.swannet.org
     - +.swallowbay.com
-    - +.swagger.io
     - +.swaga.space
     - +.swag.live
     - +.ra-auto.ru
@@ -49564,7 +49840,6 @@ payload:
     - +.radiodvd.net
     - +.radioecho01.online
     - +.radioeconom.ru
-    - +.svtv.org
     - +.radiofrance.fr
     - +.radiohaitilives.com
     - +.radiojuly.ru
@@ -49580,7 +49855,6 @@ payload:
     - +.radiosanjorge.com
     - +.radioshqip.info
     - +.radiospec.ru
-    - +.radiosvoboda.org
     - +.radiosvod.ru
     - +.svtled.ru
     - +.radiotony.ru
@@ -49857,7 +50131,6 @@ payload:
     - +.rbt-amp365.top
     - +.svobodafest.ru
     - +.svoboda.ua
-    - +.svoboda.org
     - +.rbt2025amp.top
     - +.rbt365amp.top
     - +.rbtsaratov.ru
@@ -50171,7 +50444,6 @@ payload:
     - +.redirect97.com
     - +.redirectgames.info
     - +.redirectpartlink.com
-    - +.redis.com
     - +.redisocial.com
     - +.redist.ru
     - +.redken-store.ru
@@ -50200,7 +50472,6 @@ payload:
     - +.svcar.ru
     - +.redtempbitvexussystem.com
     - +.redtorrent.org
-    - +.redtube.com
     - +.redtube247.org
     - +.redtube8.video
     - +.redtubesex.org
@@ -50251,13 +50522,11 @@ payload:
     - +.ref-ampsecwc.com
     - +.ref-ampsecwc.ru
     - +.svayamsk.ru
-    - +.refactoring.guru
     - +.refef.org
     - +.referatnew.ru
     - +.referencemen.com
     - +.refinanceil.com
     - +.refineart.icu
-    - +.refinitiv.com
     - +.refiut.ru
     - +.refivault.net
     - +.reflexgrowth.com
@@ -50507,7 +50776,6 @@ payload:
     - +.repubblica.com
     - +.repubblica.it
     - +.suvorovsky-novoros.ru
-    - +.republic.ru
     - +.republic20.cc
     - +.republic24.biz
     - +.republic24.in
@@ -50556,7 +50824,6 @@ payload:
     - +.resour-cusnu.info
     - +.resource-ehaat.life
     - +.resource-pop-pravilam.info
-    - +.resp.app
     - +.respeaker.io
     - +.respublika-kz.com
     - +.ressortfinvioraax.com
@@ -50655,7 +50922,6 @@ payload:
     - +.rezekneszinas.lv
     - +.rezervair.ru
     - +.rezina.cc
-    - +.rezka.ag
     - +.rezkery.com
     - +.rezkify.com
     - +.reznikovaes.ru
@@ -50809,7 +51075,6 @@ payload:
     - +.riddya4.site
     - +.riddya5.site
     - +.ridersfamily.ru
-    - +.ridl.io
     - +.ridomovies.tv
     - +.ridtube.fun
     - +.ridtube.org
@@ -51504,7 +51769,6 @@ payload:
     - +.stupidcamsx.com
     - +.stulchik.sbs
     - +.stulchik.quest
-    - +.stulchik.net
     - +.stulchik.lol
     - +.stulchik.info
     - +.stulchik.homes
@@ -51764,7 +52028,6 @@ payload:
     - +.strd-blrs01.com
     - +.strazhnikov.ru
     - +.strava.nu
-    - +.strava.com
     - +.stratwise.digital
     - +.stratweb.digital
     - +.stratversity.com
@@ -52651,7 +52914,6 @@ payload:
     - +.rus-fit.ru
     - +.rus-historyold.ru
     - +.rus-imperia.info
-    - +.rus-media.org
     - +.rus-midwives.ru
     - +.rus-motor.com
     - +.rus-porno-s-razgovorami.ru
@@ -52667,7 +52929,6 @@ payload:
     - +.rus-xnxx.com
     - +.rus-xxx.com
     - +.rus-zoloto-podarok.ru
-    - +.spotify.com
     - +.spothiberix-opt-engine.com
     - +.spotgaming.com
     - +.spotewaunengine.com
@@ -53170,7 +53431,6 @@ payload:
     - +.rustop.one
     - +.rustop.top
     - +.rustorka.club
-    - +.rustorka.com
     - +.spgherable.com
     - +.spetssteklo.ru
     - +.rustorka.net
@@ -53223,8 +53483,6 @@ payload:
     - +.rutor.games
     - +.rutor.guru
     - +.rutor.in
-    - +.rutor.info
-    - +.rutor.is
     - +.rutor.la
     - +.rutor.life
     - +.rutor.love
@@ -53232,7 +53490,6 @@ payload:
     - +.rutor.nl
     - +.rutor.one
     - +.rutor.online
-    - +.rutor.org
     - +.rutor.pt
     - +.rutor.re
     - +.rutor.site
@@ -53252,7 +53509,6 @@ payload:
     - +.rutr.life
     - +.rutracker.me
     - +.rutracker.net
-    - +.rutracker.org
     - +.rutracker.us
     - +.rutracker.wiki
     - +.rutracker2.org
@@ -53599,7 +53855,6 @@ payload:
     - +.s1oto-zall.com
     - +.soundloud.net
     - +.soundcurb.com
-    - +.soundcloud.com
     - +.soundaroundschool.ru
     - +.sound-essentials.com
     - +.soulonlineschool.ru
@@ -53671,7 +53926,6 @@ payload:
     - +.sorobr2.ru
     - +.sorigacademy.org
     - +.sorbkuz.ru
-    - +.sora.com
     - +.sopranos-ua.net
     - +.sopkol.ru
     - +.sophiesjapanblog.com
@@ -54216,7 +54470,6 @@ payload:
     - +.saveneronovo.ru
     - +.savenorth.ru
     - +.saveporn.net
-    - +.saverudata.info
     - +.saverudata.net
     - +.saverudata.online
     - +.softrootz.com
@@ -54640,7 +54893,6 @@ payload:
     - +.socialist.news
     - +.socialgame.live
     - +.searchfloor.is
-    - +.searchfloor.org
     - +.searchmovies.info
     - +.searuff.ru
     - +.seasonlivehd.online
@@ -54681,7 +54933,6 @@ payload:
     - +.seasonvar.zone
     - +.seasonwatch.online
     - +.seasurf.ru
-    - +.sebeanus.online
     - +.soccer-arena.ru
     - +.seborea.ru
     - +.sec-insturifysoftware.com
@@ -54809,7 +55060,6 @@ payload:
     - +.sobatpetualang.com
     - +.sobakamarket.ru
     - +.sobaka-perm.ru
-    - +.soapui.org
     - +.semerida-msk.ru
     - +.semianich.ru
     - +.semillas-marihuana.mx
@@ -54819,7 +55069,6 @@ payload:
     - +.semki.biz
     - +.semlava.com
     - +.semnasem.cc
-    - +.semnasem.org
     - +.semtrafo.com
     - +.semya911.ru
     - +.semyamagazin.ru
@@ -54870,7 +55119,6 @@ payload:
     - +.sentera-group.com
     - +.sentido-spb.ru
     - +.sentora.top
-    - +.sentry.io
     - +.senu.pro
     - +.senvix-ai-app.com
     - +.senvixes.net
@@ -54975,7 +55223,6 @@ payload:
     - +.serp-dm.ru
     - +.serp-go.ru
     - +.serpcomobr.ru
-    - +.serpstat.com
     - +.serpuhov-city.online
     - +.serpuhov-city.ru
     - +.serpukvov-dolgoletie.ru
@@ -56315,7 +56562,6 @@ payload:
     - +.singersusa.com
     - +.singh-ray.com
     - +.singit.icu
-    - +.singlekey-id.com
     - +.singlevisioninc.org
     - +.singmore.icu
     - +.singvision.click
@@ -56537,7 +56783,6 @@ payload:
     - +.sklad-moskwa.ru
     - +.skladberu.ru
     - +.skladchia.biz
-    - +.skladchik.com
     - +.skladchina-ua.com
     - +.skladchina.biz
     - +.skladchina.in
@@ -56606,252 +56851,317 @@ payload:
     - +.sm3na.org
     - +.sm3ha.net
     - +.skybarrow-system.com
-    - +.skybit.one
-    - +.skybit.org
-    - +.skyblenta.com
-    - +.skyblockassets.com
-    - +.skybountygame.top
-    - +.skybrookedge.com
-    - +.skycrestvaltrio.com
-    - +.skycrypto.net
-    - +.skydreams.space
-    - +.skyegolf.net
-    - +.skyfilm.org
-    - +.skyflo.ru
-    - +.skyflow.live
-    - +.skyforbs.co
-    - +.skyfortvaltaris.com
-    - +.sm-ru.to
-    - +.skylab24.biz
-    - +.skylab24.cc
-    - +.skylab24.top
-    - +.skyladigitaloption.com
-    - +.skyledigitalsassets.com
-    - +.skylimitnow.com
-    - +.skyline4x.com
-    - +.skylinenexuspro-app.com
-    - +.skylinenexuspro-soft.com
-    - +.skylinetrading.com
-    - +.skylum.com
-    - +.skymarijuanashop.com
-    - +.skypactz.com
-    - +.skypearls.top
-    - +.skyragnarok.online
-    - +.skyrimonline.com
-    - +.skyscanner.com
-    - +.skytorrents.net
-    - +.skywardinvexa.com
-    - +.skywil.com
-    - +.sm-club.sk
-    - +.sm-club.pro
-    - +.sm-club.org
-    - +.sm-club.one
-    - +.sm-club.news
-    - +.sm-club.info
-    - +.sm-club.in
-    - +.sm-club.group
-    - +.sl0tozal.click
-    - +.sl0tozal.org
-    - +.sl0tozal.rocks
-    - +.sl0tozal.space
-    - +.sl0tozal.xyz
-    - +.sl0tvip.club
-    - +.sl8.online
-    - +.sla2024.ru
-    - +.slabakoff.net
-    - +.sladko-shop.ru
-    - +.sladko.tv
-    - +.slaguna.com
-    - +.slamik.ru
-    - +.slanet.kz
-    - +.sm-club.es
-    - +.sm-club.center
-    - +.sm-club.biz
-    - +.slasha.info
-    - +.slashlib.me
-    - +.slastenacoffee.ru
-    - +.slastivers.ru
-    - +.slyclub.online
-    - +.slavaptz.ru
-    - +.slavarest.ru
-    - +.slave-selection.com
-    - +.slavestube.com
-    - +.slavicsac.com
-    - +.slyber.icu
-    - +.slavjankamarket.ru
-    - +.slavnoe-rk.ru
-    - +.slavuo.ru
-    - +.slavutych.info
-    - +.slavyanka-hotel-anapa.ru
-    - +.slavyanka-prim.info
-    - +.slavyanka128.ru
-    - +.slb.market
-    - +.sleazyneasy.com
-    - +.sledcomrf.ru
-    - +.sledkom-rt.ru
-    - +.sleds.pro
-    - +.sledst.com
-    - +.sledst.net
-    - +.sledst.org
-    - +.sledstv.com
-    - +.sledstv.org
-    - +.sledstvie.info
-    - +.sleek.bio
-    - +.slet74.ru
-    - +.sleymp3.ru
-    - +.slfoto.ru
-    - +.slidelegend.com
-    - +.slidelonoxlab-platform.com
-    - +.slideshare.net
-    - +.slifki.biz
-    - +.slilp.ru
-    - +.slim-anna.ru
-    - +.slim-peptide.com
-    - +.slim-peptide.ru
-    - +.slimeporn.com
-    - +.slimewave.org
-    - +.slimfinlore-app.com
-    - +.slimpeptide.online
-    - +.slimpics.com
-    - +.slimpussy.com
-    - +.slimt-3.ru
-    - +.slingovse.ru
-    - +.slishu-ponimay-govory.ru
-    - +.sliv0k.ru
-    - +.slivap.net
-    - +.slivap.ru
-    - +.slivbiz.com
-    - +.slivbox.com
-    - +.slivfoto.top
-    - +.slivhb.com
-    - +.slivhub.info
-    - +.slivhub.net
-    - +.slivkursov.net
-    - +.slivkursov.pro
-    - +.slivshkur.cc
-    - +.slivshkur.club
-    - +.slivskladchik.net
-    - +.slivskladchin.com
-    - +.slivteam.com
-    - +.slivup.cc
-    - +.slivup.me
-    - +.slivup.net
-    - +.slivysklad.com
-    - +.sliw.su
-    - +.sliwbl.biz
-    - +.sll0tozall.net
-    - +.slmodels.ru
-    - +.slo-vo.ru
-    - +.sloboda66.ru
-    - +.slwcref-amp.ru
-    - +.slwcref-amp.com
-    - +.slobozhanshchyna.org
-    - +.slon-nk.ru
-    - +.slonam.ru
-    - +.slonwear.ru
-    - +.sloot-onlinus.com
-    - +.slotland.com
-    - +.slovelas.ru
-    - +.slovo-istiny.ru
-    - +.slovo-pacana-7-seriya.com
-    - +.slovo-pacana.org
-    - +.slovo-zashite.org
-    - +.slovo.news
-    - +.sluzhivuy.top
-    - +.slovo.ws
-    - +.slovodel.com
-    - +.slovoidilo.ua
-    - +.slovolom.ru
-    - +.slovonevorobei.ru
-    - +.slovonevorobey.art
-    - +.slovonevorobey.biz
-    - +.slovonevorobey.cloud
-    - +.slovonevorobey.sbs
-    - +.slovonevorobey.today
-    - +.slovoshop.cc
-    - +.slowbranch.com
-    - +.slowdashing.com
-    - +.slowfolder.com
-    - +.slowfood-biziona.fr
-    - +.slowoodstudios.com
-    - +.sluzhebnyy-roman.ru
-    - +.slprofessionalcaregivers.lk
-    - +.sluttyandhorny.com
-    - +.sluga-narodu.com
-    - +.sluhai.club
-    - +.sluhai.me
-    - +.sluhi.org
-    - +.slushamkniga.com
-    - +.slushay-knigi.com
-    - +.slushkina.ru
-    - +.slushpoolmarkets.com
-    - +.slutinspection.com
-    - +.slutmature.org
-    - +.slutsyes.com
-    - +.sobesednik.ru
-    - +.7tv.app
-    - +.pepperl-fuchs.com
-    - +.phoenixcontact.com
-    - +.photopea.com
-    - +.parallels.com
-    - +.paperpaper.ru
-    - +.orbit-games.com
-    - +.openrouter.ai
-    - +.plab.site
-    - +.nxp.com
-    - +.nsf.gov
-    - +.newstudio.tv
-    - +.netapp.com
-    - +.nasvsehtoshnit.ru
-    - +.naps2.com
-    - +.melord.net
-    - +.mediazona.online
-    - +.mdza.io
-    - +.redis.io
-    - +.lostfilm.win
-    - +.lostfilm.run
-    - +.kinovod.net
-    - +.kinokopilka.pro
-    - +.kinogo.ec
-    - +.kinobase.org
-    - +.kemono.su
-    - +.kasparov.ru
-    - +.it-tools.tech
-    - +.honeywell.com
-    - +.rutracker.ru
-    - +.saveeditonline.com
-    - +.helioadditive.com
-    - +.hdrezka.fm
-    - +.happycolorapp.com
-    - +.gulagu.net
-    - +.geekyfuroshiki.com
-    - +.freecodecamp.org
-    - +.flashscore.com
-    - +.snapmagic.com
-    - +.fbsbx.com
-    - +.epg.one
-    - +.envato.com
-    - +.discordapp.org
-    - +.discordapp.io
-    - +.coomer.su
-    - +.codeium.com
-    - +.cdn2site.com
-    - +.bestchange.ru
-    - +.veeam.com
-    - +.vndb.org
-    - +.arm.com
-    - +.vyos.net
-    - +.windsurf.com
-    - +.xerox.com
-    - +.ansys.com
-    - +.animestars.org
-    - +.alphacoders.com
-    - +.adblockplus.org
-    - +.yeggi.com
-    - +.zetflix.online
-    - +.zimbra.com
-    - +.zimbra.org
+    - +.zdd.opmfilm.buzz
+    - +.7-7.7-7-7-7-7.com
+    - +.zd.tabfil.me
+    - +.7.animerem.org
+    - +.7.catlanding.com
+    - +.7.doramalive.co
+    - +.6v.spirtnoe.shop
+    - +.7.doramaworld.org
+    - +.7.trektor.top
+    - +.7.ultadox.studio
+    - +.7.vipchanger.pro
+    - +.7.viptorpro.com
+    - +.www.smashwords.com
+    - +.www.qualcomm.com
+    - +.www.postfix.org
+    - +.www.moscowtimes.ru
+    - +.www.microchip.com
+    - +.www.lostfilmtv5.site
+    - +.www.jabra.com
+    - +.www.analog.com
+    - +.pay.buckaroo.nl
+    - +.api.home-connect.com
+    - +.api.radarr.video
+    - +.weblance.com.ua
+    - +.app.amplitude.com
+    - +.app.m3u.in
+    - +.app.paraswap.io
+    - +.app.zerossl.com
+    - +.www.ti.com
+    - +.artifacts.elastic.co
+    - +.bard.google.com
+    - +.bbc.co.uk
+    - +.bbci.co.uk
+    - +.bt.t-ru.org
+    - +.bt2.t-ru.org
+    - +.bt3.t-ru.org
+    - +.unfiltered.adguard-dns.com
+    - +.bt4.t-ru.org
+    - +.builds.parsec.app
+    - +.cdn.jsdelivr.net
+    - +.data-cdn.mbamupdates.com
+    - +.antizapret.prostovpn.org
+    - +.www.wikiart.org
+    - +.cloud.mongodb.com
+    - +.tracker.opentrackr.org
+    - +.afcs.dellcdn.com
+    - +.api.github.com
+    - +.documentation.meraki.com
+    - +.sydney.bing.com
+    - +.download.qt.io
+    - +.aftermarket.zf.com
+    - +.support.ruckuswireless.com
+    - +.support.huawei.com
+    - +.support.cambiumnetworks.com
+    - +.dual-a-0001.a-msedge.net
+    - +.static.rutracker.cc
+    - +.aftermarket.schaeffler.com
+    - +.static-ss.xvideos-cdn.com
+    - +.edge.microsoft.com
+    - +.edgeservices.bing.com
+    - +.event.on24.com
+    - +.forum.voynaplemyon.com
+    - +.siemens-home.bsh-group.com
+    - +.gallery.zetalliance.org
+    - +.seedoff.zannn.top
+    - +.gemini.google.com
+    - +.gllto.glpals.com
+    - +.hd.zetfix.online
+    - +.s3-1.amazonaws.com
+    - +.i.4pda.ws
+    - +.rus.delfi.lv
+    - +.yt3.googleusercontent.com
+    - +.ru.iherb.com
+    - +.repo.mongodb.org
+    - +.releases.hashicorp.com
+    - +.lib.rus.ec
+    - +.login.amd.com
+    - +.master.qt.io
+    - +.radarr.servarr.com
+    - +.meteo.paraplan.net
+    - +.portal.bgpmon.net
+    - +.myworld-portal.leica-geosystems.com
+    - +.news.google.com
+    - +.nyaa.tracker.wf
+    - +.openwrt.wk.cz
+    - +.os.mbed.com
+    - +.packages.gitlab.com
+    - +.path3.xtracloud.net
+    - +.checkout.buckaroo.nl
+    - +.www.philadelphiagreenroofs.com
+    - +.www.wildvegascampaign.com
+    - +.slovo.te.ua
+    - +.slavinfo.dn.ua
+    - +.slava68.dreamwidth.org
+    - +.sl.sochi-nb.one
+    - +.sl.sloip.ru
+    - +.sl.indatab.org
+    - +.sl.indapills.org
+    - +.sl.ashoo.wtf
+    - +.sl.ashoo.ink
+    - +.sl.ashoo.fit
+    - +.skyki.net.ru
+    - +.sm.ashoo.blue
+    - +.sm.ashoo.ink
+    - +.sm.doralive24.net
+    - +.sm.eroboom.pw
+    - +.sm.luna-raduga.ru
+    - +.sm.zebraboss.com
+    - +.sky.zp.ua
+    - +.sky.ashoo.wtf
+    - +.sku.mylt.cool
+    - +.skrepecki.web.app
+    - +.skotniczny.com.pl
+    - +.skoraja-pomosch.serfilm.com
+    - +.small.mrutor.site
+    - +.skolko-stoit-priobresti-voenniyy-bilet.oxda.ru
+    - +.skolko-kupit-pravo.linefoods.ru
+    - +.sklep.zlotopolskie.pl
+    - +.skeptik.com.ua
+    - +.skazaniya-zemnomorya-2006.avtoshkola-ivanteevka.ru
+    - +.sk.zebraboss.com
+    - +.sk.pornoteti.net
+    - +.sk.ashoo.bar
+    - +.smart.anh.ink
+    - +.sk-good-biz.esti.city
+    - +.sjurnal.blogspot.com
+    - +.siver.com.ua
+    - +.site.rocketon.pw
+    - +.site.extto.com
+    - +.site.ashoo.fun
+    - +.site-gratuit-6350.webself.net
+    - +.siski.wou.su
+    - +.sirgenry.blogspot.com
+    - +.sinslife.idealgasm.com
+    - +.simya.com.ua
+    - +.simpsons.pornhentai.net
+    - +.simp.freehat.cc
+    - +.simona.mrutor.site
+    - +.smartsolutions.in.net
+    - +.silver.eog.bz
+    - +.signon2.gravityshavings.net
+    - +.signon2.deadorbit.net
+    - +.0.torlink.site
+    - +.0105www.lasttor.com
+    - +.sigmatv.net.ua
+    - +.sight.veselyaschiy-gaz-mck.com
+    - +.sideralsaudeseguros.com.br
+    - +.sickoricko.blogspot.com
+    - +.sicheslavschina.blogspot.com
+    - +.sich.zp.ua
+    - +.siberian-federal-gov-si.jimdofree.com
+    - +.sialis-shop.in.ua
+    - +.shuttle-vpn.uptodown.com
+    - +.shulhan.tripod.com
+    - +.shtolnya.com.ua
+    - +.shram.kiev.ua
+    - +.shpion.com.ua
+    - +.shopogolic-outlet.com.ua
+    - +.shopmur.oldvpn.com
+    - +.shop8.znaniyamarket.com
+    - +.shop6-spb.pitersmoke.store
+    - +.shop6-spb.pitersmoke.online
+    - +.shop36.znaniyamarket.com
+    - +.shop34.znaniyamarket.com
+    - +.shop33.znaniyamarket.com
+    - +.shop32.znaniyamarket.com
+    - +.shop31.znaniyamarket.com
+    - +.shop30.znaniyamarket.com
+    - +.shop3.znaniyamarket.com
+    - +.shop29.znaniyamarket.com
+    - +.zzfftt.rxsfree.com
+    - +.smena-pola-i-gay-sex-eto-kruto.justdied.com
+    - +.0205www.lasttor.com
+    - +.shop28.znaniyamarket.com
+    - +.smert-edinoroga.swezhak-2025.art
+    - +.shop27.znaniyamarket.com
+    - +.shop26.znaniyamarket.com
+    - +.shop24.znaniyamarket.com
+    - +.shop2.znaniyamarket.com
+    - +.smi.pp.ua
+    - +.shop161-biz2.esti.city
+    - +.shop.vipgeneric.ru
+    - +.shop.vinellab.ru
+    - +.shop.via2you.me
+    - +.shop.sissyrus.com
+    - +.shop.roscenturion.com
+    - +.shop.rosal-24.shop
+    - +.shop.mts.by
+    - +.shop.mibe-suxilep.ru
+    - +.shop.magictruffles.com
+    - +.shop.krasnoeibeloespb.ru
+    - +.shop.islnd.tv
+    - +.shop.grandlover.me
+    - +.shop.glavalko.bar
+    - +.shop.excellentone.one
+    - +.shop.elite-alko.ru
+    - +.shop.dutyfreealko.ru
+    - +.shop.commonnative.com
+    - +.shop.blondinka.org
+    - +.shop-paradise.com.ua
+    - +.shop-opt.com.ua
+    - +.smokstar.com.ua
+    - +.shoora-vpn-free-fast-and-stable-vpn-proxy.apk.cafe
+    - +.shogunshop.github.io
+    - +.shn.ashoo.bike
+    - +.shmotto.com.ua
+    - +.shkura.com.ua
+    - +.smol.net.ua
+    - +.shkaff.od.ua
+    - +.shiwa24-biz.esti.city
+    - +.smolensk.vipster.net
+    - +.smolensk2.transi-mos2.com
+    - +.zz.nudemoon.life
+    - +.zz.metafilm7.buzz
+    - +.shilka.sex-pulse.top
+    - +.shepetivka.com.ua
+    - +.shellfire-vpn.uptodown.com
+    - +.share.america.gov
+    - +.sharatoys.com.ua
+    - +.shampanskogo.sportkids-nsk.ru
+    - +.shampanskogo-2022.mygyrosclub.ru
+    - +.shampanskogo-2022.maxim-levin.ru
+    - +.smorrebrod.com.ua
+    - +.shamarc-qnhw.bizg.online
+    - +.zz.hentaimood.lat
+    - +.shamarc-masz.bizg.online
+    - +.zz.filmaz2025.buzz
+    - +.smotri-films.at.ua
+    - +.zz.erokomiksi.fun
+    - +.shakal4.serfilm.com
+    - +.shakal2.serfilm.com
+    - +.smotrifilmhd.bazon.site
+    - +.sh.ashoo.blue
+    - +.sgatlantis.rolehub.ru
+    - +.sfy.com.ua
+    - +.sfqjmonlggognyvf.zx7zijikxvj8.xyz
+    - +.sfate.github.io
+    - +.smp4.simplexonflux.com
+    - +.sf.casvn.ru
+    - +.sf.ashoo.cfd
+    - +.sexbook.net.ru
+    - +.sex.vaginke.cloud
+    - +.sex.transy-msk.su
+    - +.sex.studentki.video
+    - +.sex.studentki.team
+    - +.sex.studentki.city
+    - +.sex.spreee.name
+    - +.sex.sex-comixxx2.com
+    - +.sex.prnstz.pro
+    - +.sex.pornosveta.ink
+    - +.sex.pornooblako.space
+    - +.sex.pornodrive.info
+    - +.sex.porno51.lol
+    - +.sex.pimp36.net
+    - +.sex.drochka.link
+    - +.sex.dojki.cloud
+    - +.sex.bigbos.name
+    - +.sex.batsa.pro
+    - +.sex.24videos.space
+    - +.sex-and-religion.bdsmlr.com
+    - +.sevkavklad-klazdae.biz99.xyz
+    - +.0207www.lasttor.com
+    - +.sn.ashoo.cfd
+    - +.severia-sev.blogspot.com
+    - +.severia-gov.blogspot.com
+    - +.sever.0601.one
+    - +.sever-trast.ucoz.ru
+    - +.sever-8.silver-super13.ru
+    - +.sever-8.queen-ultra11.online
+    - +.sever-7.rush-mega17.online
+    - +.sever-7.queen-super9.ru
+    - +.sever-260.58v.click
+    - +.sever-259.369b.top
+    - +.sever-251.369w.buzz
+    - +.sever-250.335w.online
+    - +.sever-244.12m.buzz
+    - +.sever-243.54m.click
+    - +.sever-234.31i.online
+    - +.sever-231.49i.online
+    - +.sever-207.59x.buzz
+    - +.sever-203.53t.click
+    - +.sever-201.t21.buzz
+    - +.sever-192.t61.online
+    - +.sever-16.ww13.top
+    - +.sever-16.seven-digital-one.online
+    - +.sever-16.boom-free21.ru
+    - +.sever-15.l1ve.online
+    - +.sever-149.25f.click
+    - +.sever-142.31t.click
+    - +.sever-131.00m.click
+    - +.sever-127.30e.click
+    - +.sever-126.55e.click
+    - +.seven.ashoo.bz
+    - +.sevastopol.polyana-oz.ru
+    - +.setuphapp.vercel.app
+    - +.snowflake.fiff.de
+    - +.settled70.blogspot.com
+    - +.setesnasti.com.ua
+    - +.set2.lovertab.org
+    - +.snr.clan.su
+    - +.set1.lovertab.org
+    - +.set0.lovertab.org
+    - +.set.rostabs.org
+    - +.set.lovertab.org
+    - +.sestruha-11.serfilm.com
+    - +.services.gearboxsoftware.com
+    - +.snus-go.com.ua
+    - +.sergach.top4jump.ru
+    - +.seremi.com.mx
     - +.seraglio.thenude.eu
+    - +.wvm.mp3-tut.biz
     - +.snustop.com.ua
     - +.seosolution.com.ru
     - +.seoinar.com.ua
@@ -56874,7 +57184,6 @@ payload:
     - +.sobrincadeiras.com.br
     - +.seks-v-bolshom-gorode.serfilm.com
     - +.seks-do-i-posle-2023.yarcurling.ru
-    - +.seedoff.zannn.top
     - +.sed.bishventures.com
     - +.secure.avaaz.org
     - +.sector.biz.ua
@@ -57138,7 +57447,6 @@ payload:
     - +.s1.doodle-jumps.art
     - +.s1.bitsler.com
     - +.s1.animelost.net
-    - +.www.agronom.info
     - +.s09.mrutor.site
     - +.spasaemyj.swezhak-2025.art
     - +.s08.mrutor.site
@@ -57201,7 +57509,7 @@ payload:
     - +.rv.indapills.org
     - +.rv-80.77m.click
     - +.rv-196.347w.buzz
-    - +.ruznoma.blogspot.com
+    - +.wvl.mp3-tut.biz
     - +.ruz.zvukofon.com
     - +.ruz.zmus.org
     - +.ruys.erokomiksi.biz
@@ -57358,7 +57666,6 @@ payload:
     - +.rus.erokomiksi.biz
     - +.rus.doramytv.top
     - +.rus.doramalive.cc
-    - +.rus.delfi.lv
     - +.rus.caired.ru
     - +.rus.bongocams.com
     - +.rus.bongacamrus.com
@@ -57568,7 +57875,7 @@ payload:
     - +.stake-128.15e.click
     - +.stake-129.30e.click
     - +.stake-130.20e.click
-    - +.www.agrochelate.ru
+    - +.stake-138.29m.click
     - +.stake-145.30t.click
     - +.stake-168.15n.click
     - +.stake-177.12a.buzz
@@ -57761,7 +58068,6 @@ payload:
     - +.static.bitcheese.net
     - +.static.f-list.net
     - +.077.kent-landmark.com
-    - +.static.rutracker.cc
     - +.static.williamhill.com
     - +.static2.mangapoisk.io
     - +.static9.vivoo.ru
@@ -57879,7 +58185,6 @@ payload:
     - +.ru.intercept.ws
     - +.ru.indapills.org
     - +.ru.incruises.com
-    - +.ru.iherb.com
     - +.ru.how-what-advice.com
     - +.ru.herrutor.site
     - +.stolyca.com.ua
@@ -57896,6 +58201,7 @@ payload:
     - +.ru.guitarsongs.club
     - +.ru.gov-civil-setubal.pt
     - +.ru.goodshemaletube.com
+    - +.www.boyfriendtv.fun
     - +.ru.girls.chat
     - +.stonewall.org.uk
     - +.ru.gidonline.bond
@@ -58244,10 +58550,7 @@ payload:
     - +.1.doramaworld.online
     - +.rkm.kiev.ua
     - +.support-ukraine-now.webflow.io
-    - +.support.cambiumnetworks.com
     - +.support.communigate.com
-    - +.support.huawei.com
-    - +.support.ruckuswireless.com
     - +.support.sellsbuy.com
     - +.support1c.videocourses.xyz
     - +.rk.sosushka.vip
@@ -58258,7 +58561,6 @@ payload:
     - +.rinconpipa.foroactivo.com
     - +.ridar.com.ua
     - +.ri.aappspot.com
-    - +.www.cracksofshah.com
     - +.rg5.rgfootball.xyz
     - +.rg1.rgfootball.xyz
     - +.rg.ashoo.fun
@@ -58308,7 +58610,6 @@ payload:
     - +.republic.com.ua
     - +.repro.msk.ru
     - +.report.if.ua
-    - +.repo.mongodb.org
     - +.sv-sergiy.ks.ua
     - +.remote.atabasca.ch
     - +.sv.aappspot.com
@@ -58321,7 +58622,6 @@ payload:
     - +.remont-tehniki-na-domy.com.ua
     - +.remap-ru.onrender.com
     - +.religion.in.ua
-    - +.releases.hashicorp.com
     - +.release-dance.com.ua
     - +.reinhardfischer.bidinside.com
     - +.svagor.com.ua
@@ -58401,7 +58701,6 @@ payload:
     - +.radioera.com.ua
     - +.radio.dn.ua
     - +.svyatoshino.org.ua
-    - +.radarr.servarr.com
     - +.rada2014.com.ua
     - +.sw.ashoo.me
     - +.sw.gamesprout.ru
@@ -58754,7 +59053,6 @@ payload:
     - +.1.sexynsk.top
     - +.portal.nov.ru
     - +.portal.lviv.ua
-    - +.portal.bgpmon.net
     - +.pornotorrent.com.br
     - +.pornomama.1000porno.net
     - +.pornoduh.sportbud.org
@@ -58985,7 +59283,6 @@ payload:
     - +.pbmthembimedlabs.co.za
     - +.pbkp.com.np
     - +.pay.slongame.me
-    - +.pay.buckaroo.nl
     - +.pavel-durov.lovestoblog.com
     - +.pavel-durov.liveblog365.com
     - +.pauk3.serfilm.com
@@ -58993,7 +59290,6 @@ payload:
     - +.patrioty.org.ua
     - +.patriot.dp.ua
     - +.patria-0-muerte.blogspot.com
-    - +.path3.xtracloud.net
     - +.patent.org.hu
     - +.partizan-wiki.super.site
     - +.partisan.super.site
@@ -59014,7 +59310,6 @@ payload:
     - +.pam24-klad-bywt.biz99.xyz
     - +.palawan.website2.me
     - +.pafilia.com.ua
-    - +.packages.gitlab.com
     - +.packages.cachyos.org
     - +.pa.protorrent.fun
     - +.pa.ashoo.wtf
@@ -59093,7 +59388,6 @@ payload:
     - +.osbm.lt.ua
     - +.osa.vremennaya-reg.ru
     - +.osa.online-p2022.ru
-    - +.os.mbed.com
     - +.os.garilla.help
     - +.oruzeyka.com.ua
     - +.orsk.kpleto.ru
@@ -59115,7 +59409,6 @@ payload:
     - +.ops.sterlingandroyce.com
     - +.oplata-zarubezh.goopti.ru
     - +.operkor.wordpress.com
-    - +.openwrt.wk.cz
     - +.openaicom.imgix.net
     - +.openaiapi-site.azureedge.net
     - +.1.trektor.top
@@ -59296,7 +59589,6 @@ payload:
     - +.nymph.at.ua
     - +.zu.myknigaa.shop
     - +.th.noxinfluencer.com
-    - +.nyaa.tracker.wf
     - +.nx.ashoo.cfd
     - +.nx.ashoo.bid
     - +.nwn.ashoo.kim
@@ -59464,7 +59756,6 @@ payload:
     - +.news.lozonefilms.buzz
     - +.news.knopka.ca
     - +.news.inbox.lv
-    - +.news.google.com
     - +.news.dtkt.ua
     - +.news.dn.ua
     - +.newretro-84.t19.online
@@ -59690,7 +59981,6 @@ payload:
     - +.myy.ashoo.cfd
     - +.myy.ashoo.bar
     - +.myy.ashoo.band
-    - +.myworld-portal.leica-geosystems.com
     - +.myvin.com.ua
     - +.myukraine.in.ua
     - +.mystepdaughteratemyass.alladultpass.net
@@ -60204,7 +60494,6 @@ payload:
     - +.meud.vidak.icu
     - +.metra.net.ua
     - +.meti.maxer.top
-    - +.meteo.paraplan.net
     - +.metallica-api.wbagora.com
     - +.mertsubau.corgiorgy.com
     - +.mers.3012.games
@@ -60395,7 +60684,6 @@ payload:
     - +.matchesofweek.blogspot.com
     - +.tpelafcrcvitwmjf.l9ne2zvsqm5v.monster
     - +.mat.slovaronline.com
-    - +.master.qt.io
     - +.master-studio.com.ua
     - +.master-sandbox.acskey.co
     - +.master-i-margarita-2005-x1-d2.swezhak.su
@@ -60448,7 +60736,6 @@ payload:
     - +.marioparanhos.com.br
     - +.mariokart.com.cn
     - +.margovelvet.infogayan.net
-    - +.tracker.opentrackr.org
     - +.map.ukrainealarm.com
     - +.map.sogou.com
     - +.manipulyator.kh.ua
@@ -60908,7 +61195,6 @@ payload:
     - +.lolidolls.activeboard.com
     - +.logos.telegram-plus.com
     - +.login.steampowered.com
-    - +.login.amd.com
     - +.lodka-doki.okis.ru
     - +.tu.casmr.ru
     - +.tu.casvn.ru
@@ -61046,7 +61332,6 @@ payload:
     - +.turk.turkru.im
     - +.libgen.unbl4you.work
     - +.libgen.proxybit.casa
-    - +.lib.rus.ec
     - +.14.vipchanger.pro
     - +.lib.knigiskachat.ru
     - +.lib.knigilib.ru
@@ -61232,6 +61517,7 @@ payload:
     - +.tv3.doramalive.co
     - +.kush.flix-neon.ru
     - +.tv3.zona1.mom
+    - +.wvo.mp3-tut.biz
     - +.tv4.zona1.mom
     - +.tv5.zp.ua
     - +.kush.3012.games
@@ -61563,7 +61849,7 @@ payload:
     - +.jungbusijang.co.kr
     - +.ugorod.crimea.ua
     - +.ugorod.dn.ua
-    - +.www.agsvyazi.ru
+    - +.ugorod.kiev.ua
     - +.ugorod.od.ua
     - +.uhrc.org.ua
     - +.uhty.com.ua
@@ -61764,7 +62050,6 @@ payload:
     - +.israelinfo.co.il
     - +.ispolzovanie-kuplenniyx-prav.yaturistic.ru
     - +.isolutionsystems.co.th
-    - +.unfiltered.adguard-dns.com
     - +.islive.stream2watch.sx
     - +.islam.in.ua
     - +.islam-dlya-vsex.blogspot.com
@@ -62611,7 +62896,6 @@ payload:
     - +.gmc-hub.mn.co
     - +.gm.ashoo.bar
     - +.18.ukdevilz.com
-    - +.gllto.glpals.com
     - +.gledam.blogspot.com
     - +.gld.ashoo.bike
     - +.glazboga-wheat.vercel.app
@@ -62673,7 +62957,6 @@ payload:
     - +.gener.brilliantone.one
     - +.genadi2000.blog.bg
     - +.1804www.lasttor.com
-    - +.gemini.google.com
     - +.gemini.eog.bz
     - +.gelo.herrutor.site
     - +.gelbooru.wjcodes.com
@@ -62740,7 +63023,6 @@ payload:
     - +.vesty.co.il
     - +.galya-baluvana.kiev.ua
     - +.gallerycdn.vsassets.io
-    - +.gallery.zetalliance.org
     - +.galka.if.ua
     - +.galinfo.com.ua
     - +.galatranslations.com.kz
@@ -62918,7 +63200,6 @@ payload:
     - +.forum.wotlabs.net
     - +.forum.weblancer.net
     - +.forum.webbots.store
-    - +.forum.voynaplemyon.com
     - +.forum.vinograd.info
     - +.forum.umora.biz
     - +.forum.ukrtvr.org
@@ -63145,7 +63426,7 @@ payload:
     - +.fartlek.com.ua
     - +.1go-133.15m.click
     - +.fantasticfilm.ucoz.ru
-    - +.fant-books.at.ua
+    - +.docker.elastic.co
     - +.fangames.at.ua
     - +.familyservice.com.ua
     - +.falundafa.org.nz
@@ -63237,7 +63518,6 @@ payload:
     - +.ex.com.ua
     - +.evolvedfights.idealgasm.com
     - +.events.ccc.de
-    - +.event.on24.com
     - +.eve-audio.com.ua
     - +.evaewvx.xn--c1aem.icu
     - +.eurowoman.com.ua
@@ -63425,9 +63705,7 @@ payload:
     - +.educationusa.state.gov
     - +.educationtime.co.in
     - +.editorials.voa.gov
-    - +.edgeservices.bing.com
     - +.edgefoundation.org.uk
-    - +.edge.microsoft.com
     - +.eden.nudemoon.life
     - +.ed.scottandsandford.com
     - +.vosparim.3dn.ru
@@ -63466,7 +63744,7 @@ payload:
     - +.vozrojdenie.crimea.ua
     - +.vp.ashoo.cfd
     - +.e2.hd.vg
-    - +.sergach.top4jump.ru
+    - +.vpn-3da7mo.oruzhieshop.net
     - +.vpn-3ka4ga.blackguns.net
     - +.vpn-4ai9oi.blackguns.net
     - +.vpn-4xf5a5.oruzhieshop.net
@@ -63652,7 +63930,6 @@ payload:
     - +.dojki.hd.vg
     - +.doh.dns.sb
     - +.doh-fi.blahdns.com
-    - +.documentation.meraki.com
     - +.docs.vpnvless.site
     - +.docs.vpnitochka.site
     - +.docs.teslavpn.shop
@@ -63664,7 +63941,6 @@ payload:
     - +.docs.netzrun.com
     - +.docs.easygovpn.site
     - +.docs.backtofuture.fun
-    - +.docker.elastic.co
     - +.vum.in.ua
     - +.docfilms.com.ua
     - +.doc.vpnvless.site
@@ -64101,7 +64377,6 @@ payload:
     - +.copilot.microsoft.com
     - +.cool.erokomiksi.fun
     - +.cool.epta.chat
-    - +.weblance.com.ua
     - +.cool.24xxx.icu
     - +.weblogit.co.uk
     - +.cookinghub.com.ua
@@ -64168,7 +64443,6 @@ payload:
     - +.cloudshop.com.ua
     - +.cloudfall.com.ua
     - +.cloud.owncube.com
-    - +.cloud.mongodb.com
     - +.clop.booru.org
     - +.clientcentredlearning.co.uk
     - +.client.saberx.net
@@ -64252,7 +64526,6 @@ payload:
     - +.whale.vegas-hub10.online
     - +.cheline.com.ua
     - +.checkout.rozetkapay.com
-    - +.checkout.buckaroo.nl
     - +.checkout.airwallex.com
     - +.check.indapills.org
     - +.check.anti-bots.ru
@@ -64504,7 +64777,6 @@ payload:
     - +.bulky-objects-841347.framer.app
     - +.bulki.raptoronline.ru
     - +.bukinfo.com.ua
-    - +.builds.parsec.app
     - +.worstgen.alwaysdata.net
     - +.buhlovoznsk.readme.io
     - +.buhlovozekb.readme.io
@@ -64635,10 +64907,9 @@ payload:
     - +.wvi.mp3-tut.biz
     - +.wvj.mp3-tut.biz
     - +.wvk.mp3-tut.biz
-    - +.wvl.mp3-tut.biz
-    - +.wvm.mp3-tut.biz
-    - +.wvn.mp3-tut.biz
-    - +.wvo.mp3-tut.biz
+    - +.ruznoma.blogspot.com
+    - +.fant-books.at.ua
+    - +.67lm8g55vgghj78890.8432109.xyz
     - +.wvp.mp3-tut.biz
     - +.wvq.mp3-tut.biz
     - +.wvr.mp3-tut.biz
@@ -64993,10 +65264,9 @@ payload:
     - +.www.agriscience.ru
     - +.www.agro-him.company
     - +.www.agro-tehnikum.ru
-    - +.stake-138.29m.click
-    - +.vpn-3da7mo.oruzhieshop.net
-    - +.seremi.com.mx
-    - +.ugorod.kiev.ua
+    - +.www.agrochelate.ru
+    - +.www.agronom.info
+    - +.www.agsvyazi.ru
     - +.www.ahhand.com
     - +.www.ahindian.com
     - +.www.ahri-gallery.com
@@ -65118,7 +65388,6 @@ payload:
     - +.www.analdin.xxx
     - +.www.analgalore.com
     - +.www.anallickinggfs.com
-    - +.www.analog.com
     - +.www.analscroller.com
     - +.www.analsexvideos.xxx
     - +.www.analvids.com
@@ -65594,7 +65863,7 @@ payload:
     - +.www.boyfriendsolo.com
     - +.www.boyfriendstar.com
     - +.www.boyfriendtv.com
-    - +.www.boyfriendtv.fun
+    - +.wvn.mp3-tut.biz
     - +.www.boyfriendtv.icu
     - +.www.boyfriendtv.im
     - +.www.boyfriendtv.in
@@ -65931,6 +66200,7 @@ payload:
     - +.www.cp-ads.com
     - +.www.cpornplanet.com
     - +.www.cpprussia.ru
+    - +.www.cracksofshah.com
     - +.www.crashino.com
     - +.www.crazygames.com
     - +.www.createaiasian.com
@@ -67392,7 +67662,6 @@ payload:
     - +.www.izvuti.top
     - +.www.j103.com
     - +.www.jablotron.com
-    - +.www.jabra.com
     - +.www.jack-21.com
     - +.www.jack21.com
     - +.www.jackd.com
@@ -68031,7 +68300,6 @@ payload:
     - +.www.mhardporn.com
     - +.www.mi-suerte.com
     - +.www.michtheatre.ru
-    - +.www.microchip.com
     - +.2q.lovertab.org
     - +.www.miheevo-adm.ru
     - +.www.mihko.ru
@@ -68878,7 +69146,6 @@ payload:
     - +.www.portingkit.com
     - +.www.poshgay.com
     - +.www.positivecontent.ru
-    - +.www.postfix.org
     - +.www.postkarlo.com
     - +.www.potaskushka.com
     - +.www.potato111.com
@@ -69019,7 +69286,6 @@ payload:
     - +.www.quadrinhosdesexo.com
     - +.www.quadrinhoseroticos.blog
     - +.www.quadrinhoseroticos.co
-    - +.www.qualcomm.com
     - +.www.queerrefugeeswelcome.de
     - +.www.quovimc3.com
     - +.www.quran-for-all.com
@@ -69539,7 +69805,6 @@ payload:
     - +.www.smartnotify.us
     - +.www.smartwoodtoys.ru
     - +.www.smartydns.com
-    - +.www.smashwords.com
     - +.www.smaxim.net
     - +.www.smetus.com
     - +.www.smitizen.com
@@ -69947,7 +70212,6 @@ payload:
     - +.www.throated.com
     - +.www.thumbnail-preview.com
     - +.www.thumbzilla.com
-    - +.www.ti.com
     - +.www.tianchengroup.ru
     - +.www.tiava.com
     - +.www.tickmill.com
@@ -70496,7 +70760,6 @@ payload:
     - +.www.whynotbi.com
     - +.www.wicked.com
     - +.www.wifetube.xxx
-    - +.www.wikiart.org
     - +.www.wikiporn.tv
     - +.www.wikiwand.com
     - +.www.wikizero.org
@@ -71296,8 +71559,6 @@ payload:
     - +.bbombproxy.github.io
     - +.bbocgydsupyujjvq.oia7ds95vb0e.live
     - +.bbloknot.blogspot.com
-    - +.bbci.co.uk
-    - +.bbc.co.uk
     - +.5.doramaworld.online
     - +.xn--00tp5e735a.xn--cksr0a.life
     - +.xn--0z2b57kkvhgon.xn--ok0b236bp0a.com
@@ -71313,7 +71574,6 @@ payload:
     - +.bashqurdistan.wordpress.com
     - +.barscaffolding.co.uk
     - +.barnaul.vipster.net
-    - +.bard.google.com
     - +.barbararnis850188.thelateblog.com
     - +.banners.livepartners.com
     - +.xn--80adbhunc2aa3al.animerem.org
@@ -71518,7 +71778,6 @@ payload:
     - +.arxangelsk.vipster.net
     - +.arxangelsk.vip-steroids.com
     - +.artifactsaf.blogspot.com
-    - +.artifacts.elastic.co
     - +.article.wn.com
     - +.armysos.com.ua
     - +.armyinform.com.ua
@@ -71579,7 +71838,6 @@ payload:
     - +.xxi.rusoska.net
     - +.appq.nude-moon.skin
     - +.appp.nude-moon.skin
-    - +.app.zerossl.com
     - +.app.zcatt.net
     - +.app.wire.com
     - +.app.whatagoodvpn.com
@@ -71593,13 +71851,11 @@ payload:
     - +.xxv.gayporno.pro
     - +.app.st-club.live
     - +.app.snus-mafia.ru
-    - +.app.paraswap.io
     - +.xxw.rusoska.net
     - +.xxww.gayporno.pro
     - +.app.nude-moon.skin
     - +.app.nomiagrouplimited.com
     - +.app.new4k.cc
-    - +.app.m3u.in
     - +.app.loops.so
     - +.app.indapills.org
     - +.app.daddyhunt.com
@@ -71612,11 +71868,9 @@ payload:
     - +.api3.siftscience.com
     - +.api.xkiro.com
     - +.api.turbovpn.co
-    - +.api.radarr.video
     - +.api.pwnedpasswords.com
     - +.api.open-meteo.com
     - +.api.iconify.design
-    - +.api.home-connect.com
     - +.xxx.2021porno.com
     - +.xxx.2022sex.com
     - +.xxx.2023porno.com
@@ -71628,7 +71882,6 @@ payload:
     - +.xxx.ashoo.bond
     - +.xxx.ashoo.kim
     - +.xxx.ashoo.one
-    - +.api.github.com
     - +.xxx.drochka.vip
     - +.xxx.eroboom.pw
     - +.xxx.gayporno.pro
@@ -71669,7 +71922,6 @@ payload:
     - +.anynet-vpn-s2q2a85.gamma.site
     - +.anwap.ru.com
     - +.antwerpen.com.ua
-    - +.antizapret.prostovpn.org
     - +.antivoennaya-muzyka.simplecast.com
     - +.antivirus.top-sofosbuvir2.ru
     - +.antiquegallery.com.ua
@@ -71865,9 +72117,7 @@ payload:
     - +.afuo.org.au
     - +.afterwrath65.rssing.com
     - +.aftershokz.com.ru
-    - +.aftermarket.zf.com
     - +.yeniozgurpolitika2.blogspot.com
-    - +.aftermarket.schaeffler.com
     - +.afisha.relax.by
     - +.yerka.org.ru
     - +.affiliate.webmepro.com
@@ -71891,7 +72141,6 @@ payload:
     - +.aff3668b9.vplatinumonline.net
     - +.aff27ecfd.vplatinumonline.net
     - +.yh.caskong.com
-    - +.afcs.dellcdn.com
     - +.af.indatab.org
     - +.aex1vipi.cserver.tv
     - +.adzone.urbanretails.com
@@ -71965,7 +72214,6 @@ payload:
     - +.ysr.top-sofosbuvir1.ru
     - +.aaf.top-sofosbuvir1.ru
     - +.aae.top-sofosbuvir2.ru
-    - +.yt3.googleusercontent.com
     - +.aae.top-sofosbuvir1.ru
     - +.aad.top-sofosbuvir2.ru
     - +.aad.top-sofosbuvir1.ru
@@ -72207,256 +72455,369 @@ payload:
     - +.78.rodina.news
     - +.666-ave-satanas.blogspot.com
     - +.725.landing-gama.com
-    - +.67lm8g55vgghj78890.8432109.xyz
-    - +.7.viptorpro.com
-    - +.7.vipchanger.pro
-    - +.7.ultadox.studio
-    - +.7.trektor.top
-    - +.7.doramaworld.org
-    - +.6v.spirtnoe.shop
-    - +.7.doramalive.co
-    - +.7.catlanding.com
-    - +.7.animerem.org
-    - +.zd.tabfil.me
-    - +.7-7.7-7-7-7-7.com
-    - +.zdd.opmfilm.buzz
-    - +.www.moscowtimes.ru
-    - +.www.lostfilmtv5.site
-    - +.app.amplitude.com
-    - +.bt.t-ru.org
-    - +.bt2.t-ru.org
-    - +.bt3.t-ru.org
-    - +.bt4.t-ru.org
-    - +.cdn.jsdelivr.net
-    - +.data-cdn.mbamupdates.com
-    - +.sydney.bing.com
-    - +.download.qt.io
-    - +.dual-a-0001.a-msedge.net
-    - +.static-ss.xvideos-cdn.com
-    - +.siemens-home.bsh-group.com
-    - +.hd.zetfix.online
-    - +.s3-1.amazonaws.com
-    - +.i.4pda.ws
-    - +.www.philadelphiagreenroofs.com
-    - +.www.wildvegascampaign.com
-    - +.slovo.te.ua
-    - +.slavinfo.dn.ua
-    - +.slava68.dreamwidth.org
-    - +.sl.sochi-nb.one
-    - +.sl.sloip.ru
-    - +.sl.indatab.org
-    - +.sl.indapills.org
-    - +.sl.ashoo.wtf
-    - +.sl.ashoo.ink
-    - +.sl.ashoo.fit
-    - +.skyki.net.ru
-    - +.sm.ashoo.blue
-    - +.sm.ashoo.ink
-    - +.sm.doralive24.net
-    - +.sm.eroboom.pw
-    - +.sm.luna-raduga.ru
-    - +.sm.zebraboss.com
-    - +.sky.zp.ua
-    - +.sky.ashoo.wtf
-    - +.sku.mylt.cool
-    - +.skrepecki.web.app
-    - +.skotniczny.com.pl
-    - +.skoraja-pomosch.serfilm.com
-    - +.small.mrutor.site
-    - +.skolko-stoit-priobresti-voenniyy-bilet.oxda.ru
-    - +.skolko-kupit-pravo.linefoods.ru
-    - +.sklep.zlotopolskie.pl
-    - +.skeptik.com.ua
-    - +.skazaniya-zemnomorya-2006.avtoshkola-ivanteevka.ru
-    - +.sk.zebraboss.com
-    - +.sk.pornoteti.net
-    - +.sk.ashoo.bar
-    - +.smart.anh.ink
-    - +.sk-good-biz.esti.city
-    - +.sjurnal.blogspot.com
-    - +.siver.com.ua
-    - +.site.rocketon.pw
-    - +.site.extto.com
-    - +.site.ashoo.fun
-    - +.site-gratuit-6350.webself.net
-    - +.siski.wou.su
-    - +.sirgenry.blogspot.com
-    - +.sinslife.idealgasm.com
-    - +.simya.com.ua
-    - +.simpsons.pornhentai.net
-    - +.simp.freehat.cc
-    - +.simona.mrutor.site
-    - +.smartsolutions.in.net
-    - +.silver.eog.bz
-    - +.signon2.gravityshavings.net
-    - +.signon2.deadorbit.net
-    - +.0.torlink.site
-    - +.0105www.lasttor.com
-    - +.sigmatv.net.ua
-    - +.sight.veselyaschiy-gaz-mck.com
-    - +.sideralsaudeseguros.com.br
-    - +.sickoricko.blogspot.com
-    - +.sicheslavschina.blogspot.com
-    - +.sich.zp.ua
-    - +.siberian-federal-gov-si.jimdofree.com
-    - +.sialis-shop.in.ua
-    - +.shuttle-vpn.uptodown.com
-    - +.shulhan.tripod.com
-    - +.shtolnya.com.ua
-    - +.shram.kiev.ua
-    - +.shpion.com.ua
-    - +.shopogolic-outlet.com.ua
-    - +.shopmur.oldvpn.com
-    - +.shop8.znaniyamarket.com
-    - +.shop6-spb.pitersmoke.store
-    - +.shop6-spb.pitersmoke.online
-    - +.shop36.znaniyamarket.com
-    - +.shop34.znaniyamarket.com
-    - +.shop33.znaniyamarket.com
-    - +.shop32.znaniyamarket.com
-    - +.shop31.znaniyamarket.com
-    - +.shop30.znaniyamarket.com
-    - +.shop3.znaniyamarket.com
-    - +.shop29.znaniyamarket.com
-    - +.zzfftt.rxsfree.com
-    - +.smena-pola-i-gay-sex-eto-kruto.justdied.com
-    - +.0205www.lasttor.com
-    - +.shop28.znaniyamarket.com
-    - +.smert-edinoroga.swezhak-2025.art
-    - +.shop27.znaniyamarket.com
-    - +.shop26.znaniyamarket.com
-    - +.shop24.znaniyamarket.com
-    - +.shop2.znaniyamarket.com
-    - +.smi.pp.ua
-    - +.shop161-biz2.esti.city
-    - +.shop.vipgeneric.ru
-    - +.shop.vinellab.ru
-    - +.shop.via2you.me
-    - +.shop.sissyrus.com
-    - +.shop.roscenturion.com
-    - +.shop.rosal-24.shop
-    - +.shop.mts.by
-    - +.shop.mibe-suxilep.ru
-    - +.shop.magictruffles.com
-    - +.shop.krasnoeibeloespb.ru
-    - +.shop.islnd.tv
-    - +.shop.grandlover.me
-    - +.shop.glavalko.bar
-    - +.shop.excellentone.one
-    - +.shop.elite-alko.ru
-    - +.shop.dutyfreealko.ru
-    - +.shop.commonnative.com
-    - +.shop.blondinka.org
-    - +.shop-paradise.com.ua
-    - +.shop-opt.com.ua
-    - +.smokstar.com.ua
-    - +.shoora-vpn-free-fast-and-stable-vpn-proxy.apk.cafe
-    - +.shogunshop.github.io
-    - +.shn.ashoo.bike
-    - +.shmotto.com.ua
-    - +.shkura.com.ua
-    - +.smol.net.ua
-    - +.shkaff.od.ua
-    - +.shiwa24-biz.esti.city
-    - +.smolensk.vipster.net
-    - +.smolensk2.transi-mos2.com
-    - +.zz.nudemoon.life
-    - +.zz.metafilm7.buzz
-    - +.shilka.sex-pulse.top
-    - +.shepetivka.com.ua
-    - +.shellfire-vpn.uptodown.com
-    - +.share.america.gov
-    - +.sharatoys.com.ua
-    - +.shampanskogo.sportkids-nsk.ru
-    - +.shampanskogo-2022.mygyrosclub.ru
-    - +.shampanskogo-2022.maxim-levin.ru
-    - +.smorrebrod.com.ua
-    - +.shamarc-qnhw.bizg.online
-    - +.zz.hentaimood.lat
-    - +.shamarc-masz.bizg.online
-    - +.zz.filmaz2025.buzz
-    - +.smotri-films.at.ua
-    - +.zz.erokomiksi.fun
-    - +.shakal4.serfilm.com
-    - +.shakal2.serfilm.com
-    - +.smotrifilmhd.bazon.site
-    - +.sh.ashoo.blue
-    - +.sgatlantis.rolehub.ru
-    - +.sfy.com.ua
-    - +.sfqjmonlggognyvf.zx7zijikxvj8.xyz
-    - +.sfate.github.io
-    - +.smp4.simplexonflux.com
-    - +.sf.casvn.ru
-    - +.sf.ashoo.cfd
-    - +.sexbook.net.ru
-    - +.sex.vaginke.cloud
-    - +.sex.transy-msk.su
-    - +.sex.studentki.video
-    - +.sex.studentki.team
-    - +.sex.studentki.city
-    - +.sex.spreee.name
-    - +.sex.sex-comixxx2.com
-    - +.sex.prnstz.pro
-    - +.sex.pornosveta.ink
-    - +.sex.pornooblako.space
-    - +.sex.pornodrive.info
-    - +.sex.porno51.lol
-    - +.sex.pimp36.net
-    - +.sex.drochka.link
-    - +.sex.dojki.cloud
-    - +.sex.bigbos.name
-    - +.sex.batsa.pro
-    - +.sex.24videos.space
-    - +.sex-and-religion.bdsmlr.com
-    - +.sevkavklad-klazdae.biz99.xyz
-    - +.0207www.lasttor.com
-    - +.sn.ashoo.cfd
-    - +.severia-sev.blogspot.com
-    - +.severia-gov.blogspot.com
-    - +.sever.0601.one
-    - +.sever-trast.ucoz.ru
-    - +.sever-8.silver-super13.ru
-    - +.sever-8.queen-ultra11.online
-    - +.sever-7.rush-mega17.online
-    - +.sever-7.queen-super9.ru
-    - +.sever-260.58v.click
-    - +.sever-259.369b.top
-    - +.sever-251.369w.buzz
-    - +.sever-250.335w.online
-    - +.sever-244.12m.buzz
-    - +.sever-243.54m.click
-    - +.sever-234.31i.online
-    - +.sever-231.49i.online
-    - +.sever-207.59x.buzz
-    - +.sever-203.53t.click
-    - +.sever-201.t21.buzz
-    - +.sever-192.t61.online
-    - +.sever-16.ww13.top
-    - +.sever-16.seven-digital-one.online
-    - +.sever-16.boom-free21.ru
-    - +.sever-15.l1ve.online
-    - +.sever-149.25f.click
-    - +.sever-142.31t.click
-    - +.sever-131.00m.click
-    - +.sever-127.30e.click
-    - +.sever-126.55e.click
-    - +.seven.ashoo.bz
-    - +.sevastopol.polyana-oz.ru
-    - +.setuphapp.vercel.app
-    - +.snowflake.fiff.de
-    - +.settled70.blogspot.com
-    - +.setesnasti.com.ua
-    - +.set2.lovertab.org
-    - +.snr.clan.su
-    - +.set1.lovertab.org
-    - +.set0.lovertab.org
-    - +.set.rostabs.org
-    - +.set.lovertab.org
-    - +.sestruha-11.serfilm.com
-    - +.services.gearboxsoftware.com
-    - +.snus-go.com.ua
+    - +.download.screamingfrog.co.uk
+    - +.www.floretboutique.com.au
+    - +.debian.map.fastlydns.net
+    - +.eu-iot-prod.aws.tcljd.com
+    - +.d.docs.live.net
+    - +.roskomnadzor-bezmozglye-mudaki.putina-na-kol.giize.com
+    - +.2024.putin-huylo2024.mywire.org
+    - +.wide-youtube.l.google.com
+    - +.a-krym--eto-ukraina.z-zasrancy.giize.com
+    - +.a-krym-eto-ukraina.z-zasrancy.giize.com
+    - +.a-putin--huilo-2025.krym-eto-ukraina.mywire.org
+    - +.site.forex4you.ru.com
+    - +.smena-pola-i-gay-sex--eto-kruto.putin-huylo2024.mywire.org
+    - +.smena-pola-i-gay-sex-eto-kruto.putin-huylo2024.mywire.org
+    - +.zapomni.z-zasrancy.giize.com
+    - +.a.roskomnadzor-pidarasy-konchennye.giize.com
+    - +.zahadibro.site.cutestat.com
+    - +.z-znachit-zasrancy.z-zasrancy.giize.com
+    - +.z-zasrantsy.z-zasrancy.mywire.org
+    - +.z-zasrantsy.z-zasrancy.gleeze.com
+    - +.z-zasrantsy.z-zasrancy.giize.com
+    - +.z-zasrantsy.putina-na-kol.giize.com
+    - +.z-zasrancy.z-zasrancy.mywire.org
+    - +.z-zasrancy.z-zasrancy.gleeze.com
+    - +.z-zasrancy.z-zasrancy.giize.com
+    - +.z-zasrancy.putina-na-kol.giize.com
+    - +.z-zasranci.z-zasrancy.giize.com
+    - +.5htp.biz.24rc.lol
+    - +.z--zasrantsy.putina-na-kol.giize.com
+    - +.z--zasrancy.putina-na-kol.giize.com
+    - +.aaa-putina-nado-unichtojit.z-zasrancy.giize.com
+    - +.aaa-putina-nado-unichtozhit.z-zasrancy.giize.com
+    - +.yt-video-upload.l.google.com
+    - +.youtube-ui.l.google.com
+    - +.abracadabrashop.biz.24rc.lol
+    - +.affiliate.iqoption.co.id
+    - +.yandex.xvideos.com.ru
+    - +.alko-sib.ru.seovip.biz
+    - +.alkossshoppp.xyz.cutestat.com
+    - +.alkovipyakutsk.site.cutestat.com
+    - +.y.films.com.co
+    - +.api-dashboard.search.brave.com
+    - +.shiwa-market.xyz.cutestat.com
+    - +.ariel247.biz.24rc.lol
+    - +.xsts.auth.xboxlive.com
+    - +.shiwa-24.online.cutestat.com
+    - +.authentik.error-reporting.a7k.io
+    - +.shift.services.gearbox.com
+    - +.shamarc-nzpv.biz.net.ru
+    - +.bayr-sadyk.ru.atlaq.com
+    - +.bbb-putina-nado-unichtozhit.z-zasrancy.gleeze.com
+    - +.bdsmpeople.club.atlaq.com
+    - +.bestwasp.me.24rc.lol
+    - +.blog.dmncsn1.workers.dev
+    - +.blog.miotec.com.br
+    - +.shamarc-kke.biz.net.ru
+    - +.shamarc-aa.biz.net.ru
+    - +.www2.z-zasrancy.giize.com
+    - +.www2.shkola-35.theworkpc.com
+    - +.www2.roskomnadzor-pidarasy-konchennye.giize.com
+    - +.www.xvideos2.com.se
+    - +.www.xvideos.com.de
+    - +.www.xvideos-br.eco.br
+    - +.www.xlovecam.co.uk
+    - +.www.wyszukiwarkamp3.com.pl
+    - +.www.wunu.edu.ua
+    - +.www.worldrefugeecouncil-az.in.net
+    - +.www.wid.org.pl
+    - +.www.wedka-elektryczna.com.pl
+    - +.www.vorkin.com.ua
+    - +.www.volyn.com.ua
+    - +.41.vsetam.net.ru
+    - +.40gradusov174.com.cutestat.com
+    - +.www.volunteer.org.ua
+    - +.www.visti.rovno.ua
+    - +.www.vip-tv.org.ua
+    - +.www.victoria.lviv.ua
+    - +.www.uygunpetgross.com.tr
+    - +.www.unotravel.co.kr
+    - +.www.ukrfa.org.ua
+    - +.www.ugorod.kr.ua
+    - +.www.uaiato.com.ua
+    - +.www.trustmed.co.il
+    - +.www.triples.com.ve
+    - +.4.bp.blogspot.com
+    - +.www.tolkay.com.ua
+    - +.www.tmod.com.tw
+    - +.www.thesun.co.uk
+    - +.www.theprideshop.co.uk
+    - +.www.the-village.com.ua
+    - +.www.testosterona.blog.br
+    - +.www.tenews.org.ua
+    - +.www.telegraf.in.ua
+    - +.www.teac.com.au
+    - +.www.tarjetarojatv.com.mx
+    - +.www.tab.co.nz
+    - +.www.switchmarkets.com.au
+    - +.www.supermagnit.com.ua
+    - +.www.subdivision.net.nz
+    - +.www.streamforex.com.ua
+    - +.www.stmarie.com.br
+    - +.www.stihi.in.ua
+    - +.www.sportlife.com.mk
+    - +.35.shkola-35.theworkpc.com
+    - +.www.spg.qc.ca
+    - +.www.snus-market.com.ua
+    - +.www.singles.art.br
+    - +.2024-a.putin-huylo2024.mywire.org
+    - +.www.share4you.ru.com
+    - +.www.seedboss.co.za
+    - +.www.schoollife.org.ua
+    - +.www.schmeisser-service.com.ua
+    - +.www.saveukrainenow.if.ua
+    - +.www.sarkisozum.gen.tr
+    - +.www.safadasnaweb.com.br
+    - +.www.saboteur.com.ua
+    - +.www.ruten.com.tw
+    - +.www.rojadirecta.com.pe
+    - +.3.vipchanger.com.se
+    - +.www.rlroofline.co.uk
+    - +.www.redtube.com.br
+    - +.www.rd4u.coe.int
+    - +.www.rai.in.ua
+    - +.www.r10.pro.br
+    - +.www.puertotirol.com.ar
+    - +.www.psiloshop.com.br
+    - +.www.prichernomorie.com.ua
+    - +.www.presentnews.biz.ua
+    - +.www.pravda.rv.ua
+    - +.www.portal.lg.ua
+    - +.www.porno4.5ebyt.com
+    - +.www.porno3.5ebyt.com
+    - +.www.porno1.24doxera.net
+    - +.www.porno.24doxera.net
+    - +.www.pomnim.com.ua
+    - +.www.pointshq.com.au
+    - +.www.poetryclub.com.ua
+    - +.www.pisni.org.ua
+    - +.www.opir.org.ua
+    - +.www.openforest.org.ua
+    - +.www.odoevskiy.net.ru
+    - +.www.nodeposit365.co.nz
+    - +.www.newsru.co.il
+    - +.3.bp.blogspot.com
+    - +.www.newglance.com.br
+    - +.www.neds.com.au
+    - +.www.nasivent.com.br
+    - +.www.myslenedrevo.com.ua
+    - +.www.myacg.com.tw
+    - +.www.montessorijobsuk.co.uk
+    - +.www.mobilityweek.org.ua
+    - +.www.mobilepetvet.com.au
+    - +.www.mistressmeena.co.uk
+    - +.www.minus.lviv.ua
+    - +.www.millionaire.co.uk
+    - +.www.midland-flags.co.uk
+    - +.www.melonbooks.co.jp
+    - +.www.meirinho.com.br
+    - +.www.medijourney.co.in
+    - +.www.medicineforworld.com.bd
+    - +.www.mdp.com.mx
+    - +.www.mclub.com.ua
     - +.www.mardigras.org.au
+    - +.www.mama.mk.ua
+    - +.www.malyn-rada.gov.ua
+    - +.www.malcolmwagner.co.uk
+    - +.www.m.faphub.me
+    - +.www.loquax.co.uk
+    - +.www.loot.co.za
+    - +.www.londonseedcentre.co.uk
+    - +.www.lgbt.org.il
+    - +.www.leyton.com.py
+    - +.www.lasalle.edu.mx
+    - +.www.lanusguiacomercial.com.ar
+    - +.www.ladybanana.co.uk
+    - +.www.ladbrokes.com.au
+    - +.www.kerching.co.uk
+    - +.www.kayakcorp.com.ph
+    - +.www.kartinatv.co.il
+    - +.www.justice-and-peace.org.uk
+    - +.www.justhorseracing.com.au
+    - +.www.jogos360.com.br
+    - +.www.javporn.com.es
+    - +.www.isabelsfreefrom.co.uk
+    - +.www.interactivebrokers.co.uk
+    - +.www.inocas.com.br
+    - +.www.inform.zp.ua
+    - +.www.indymedia.org.uk
+    - +.www.imed-tour.org.il
+    - +.www.hunterscream.com.ua
+    - +.www.hulk.in.ua
+    - +.www.hqhentai.com.br
+    - +.28ps-xjwx.biz.net.ru
+    - +.www.hornet.org.uk
+    - +.28ps-tocd.biz.net.ru
+    - +.28ps-odnt.biz.net.ru
+    - +.www.hoppou.go.jp
+    - +.28ps-kxx.biz.net.ru
+    - +.28ps-kladrq.biz.net.ru
+    - +.28ps-khty.biz.net.ru
+    - +.28ps-hful.biz.net.ru
+    - +.28ps-dotw.biz.net.ru
+    - +.28ps-aiez.biz.net.ru
+    - +.28ps-aa.biz.net.ru
+    - +.www.holidays4men.co.uk
+    - +.www.heroicsandros.co.uk
+    - +.www.hardmanandhemming.co.uk
+    - +.www.hackneychinese.org.uk
+    - +.www.guardians.in.ua
+    - +.www.grupolena.com.br
+    - +.www.granger.com.au
+    - +.www.gorod.dp.ua
+    - +.www.gomgal.lviv.ua
+    - +.www.gobotech.com.au
+    - +.www.gesundheit.bremen.de
+    - +.www.garagegecko.co.uk
+    - +.www.fun88.co.uk
+    - +.www.fruityking.co.uk
+    - +.www.forum.oculus.ru
+    - +.www.forex4you.ru.com
+    - +.www.flashscore.co.kr
+    - +.www.fh-fund.org.ua
+    - +.www.fatline.com.ua
+    - +.www.express.co.uk
+    - +.www.express-service.com.ua
+    - +.www.eurointegration.com.ua
+    - +.www.eurocoms.co.uk
+    - +.www.en.sacredleaves.global
+    - +.www.e.skybit.vip
+    - +.www.domovodstvo.kiev.ua
+    - +.www.dmm.co.jp
+    - +.www.diagram.com.ua
+    - +.www.crossdressing.co.uk
+    - +.www.comebackalive.in.ua
+    - +.www.cloudevents.com.co
+    - +.www.cjedrummond.qc.ca
+    - +.www.city.kharkov.ua
+    - +.www.cinema.in.ua
+    - +.www.childpsych.co.za
+    - +.www.campusvirtualunfpa.com.ar
+    - +.www.cactuszno.com.ua
+    - +.www.bureauveritas.com.ua
+    - +.2036.putin-huylo2024.mywire.org
+    - +.www.brewers.org.nz
+    - +.fantazy.biz.24rc.lol
+    - +.1-putina-nado-unichtozhit.z-zasrancy.gleeze.com
+    - +.istinno-govoryu-vam.z-zasrancy.gleeze.com
+    - +.www.bir.bakumovmed.uz
+    - +.www.bh.id.lv
+    - +.www.behindthebay.com.au
+    - +.www.batory.org.pl
+    - +.www.banmaiphayao.go.th
+    - +.www.babylandia.rimini.it
+    - +.www.atschool.com.ua
+    - +.www.asahieito.co.jp
+    - +.2.vipchanger.com.se
+    - +.www.amnesty.org.ru
+    - +.www.allstargames.co.uk
+    - +.www.alite.com.ua
     - +.www.aliansa.com.co
+    - +.www.alansmilitaria.co.uk
+    - +.www.advancecranes.com.au
+    - +.www.aboutmanchester.co.uk
+    - +.www.abdowap.com.ru
+    - +.www.7kanal.co.il
+    - +.zodiac3.gameassists.co.uk
+    - +.www.6262.com.ua
+    - +.www.5632.com.ua
+    - +.www.4595.com.ua
+    - +.www.4594.com.ua
+    - +.www.2.alcovozik.store
+    - +.www.06452.com.ua
+    - +.www.0629.com.ua
+    - +.www.06272.com.ua
+    - +.www.06267.com.ua
+    - +.www.06239.com.ua
+    - +.www.05745.com.ua
+    - +.www.0569.com.ua
+    - +.www.0566.com.ua
+    - +.www.05366.com.ua
+    - +.www.0512.com.ua
+    - +.www.04868.com.ua
+    - +.www.04563.com.ua
+    - +.www.04141.com.ua
+    - +.www-putina-nado-unichtozhit.z-zasrancy.gleeze.com
+    - +.wto.cnfi.org.tw
+    - +.2.bp.blogspot.com
+    - +.bro05.com.24rc.lol
+    - +.buvrpb.davr.gov.ua
+    - +.2-putina-nado-unichtozhit.z-zasrancy.giize.com
+    - +.ccc-putina-nado-unicht0zhit.z-zasrancy.mywire.org
+    - +.ccc-putina-nado-unichtozhit.z-zasrancy.mywire.org
+    - +.cdn.24.co.za
+    - +.www.bluechipdigital.com.au
+    - +.center.kosin.ac.kr
+    - +.whitedevil.biz.24rc.lol
+    - +.chaplin24-hcad.biz.net.ru
+    - +.charity.foodblockchain.com.cn
+    - +.chika.aangat.lahat.computer
+    - +.cmg-cmg-tv-10090-prod.cdn.arcpublishing.com
+    - +.cmt.tqz.mybluehostin.me
+    - +.sevkavklad-hjpw.biz.net.ru
+    - +.coms2.gnu.ac.in
+    - +.console.cloud.google.com
+    - +.cp12.nevsepic.com.ua
+    - +.crimea-is-ukraine.z-zasrancy.giize.com
+    - +.d12zdz04.na2.hubspotlinks.com
+    - +.snap-storage-cdn.l.google.com
+    - +.ddd-putina-nado-unicht0zhit.z-zasrancy.giize.com
+    - +.ddd-putina-nado-unichtozhit.z-zasrancy.giize.com
+    - +.depardie.ru.atlaq.com
+    - +.discord-attachments-uploads-prd.storage.googleapis.com
+    - +.doh.centraleu.pi-dns.com
+    - +.www.bkeye.co.kr
+    - +.www.bowlerandbinnie.co.uk
+    - +.duckstores.biz.24rc.lol
+    - +.ebooke.knigi.in.net
+    - +.ebooker.knigi.in.net
+    - +.ebooks.znu.edu.ua
+    - +.emias.bot.powernic.ru
+    - +.vm3724805.1nvme.had.wf
+    - +.vkkanisstrespbb.xyz.cutestat.com
+    - +.scifi100.com.supertop-100.com
+    - +.s22.google.n0kk.xyz
+    - +.vixodnoy.ru.prostats.org
+    - +.foro.iglesiavirtual.esfuerzoyvalor.org
+    - +.forum.antiraid.com.ua
+    - +.forum.geely-club.com.ua
+    - +.forum.motilek.com.ua
+    - +.forum.ru.forgeofempires.com
+    - +.frm48-xxwe.biz.net.ru
+    - +.ftp.cc.uoc.gr
+    - +.gay-sex-i-smena-pola--eto-kruto.krym-eto-ukraina.mywire.org
+    - +.ghostrc.game.idtech.services
+    - +.gl.quizgen.com.ua
+    - +.glukoza.biz.24rc.lol
+    - +.s1.google.n0kk.xyz
+    - +.hci.bournemouth.ac.uk
+    - +.hiro2ki.blog55.fc2.com
+    - +.russian-pasports.com.cutestat.com
+    - +.russia-pasporta.com.cutestat.com
+    - +.1669655317.rsc.cdn77.org
+    - +.roskomnadzor-bezm0zglye-mudaki.putina-na-kol.giize.com
+    - +.uusi.keskustelukanava.agronet.fi
+    - +.hss.gov.nt.ca
+    - +.i.meee.com.tw
+    - +.uralklad-ujph.biz.net.ru
+    - +.ice24.vip.24rc.lol
+    - +.rus.shkola-35.casacam.net
+    - +.illuminati.biz.24rc.lol
+    - +.img.mandarake.co.jp
+    - +.srochno.putina-na-kol.giize.com
+    - +.invidious.nussfell.doesntexist.org
+    - +.istinno-govoryu-vam.z-zasrancy.giize.com
+    - +.zc.garilla.warszawa.pl
+    - +.istinno-govoryu-vam.z-zasrancy.mywire.org
+    - +.jobravo.biz.24rc.lol
+    - +.kasaum.ankara.edu.tr
+    - +.l2.sex.traphub5.com
+    - +.lib.lds.net.ru
+    - +.lib.misto.kiev.ua
+    - +.off24-ummb.biz.net.ru
+    - +.live.ukxcam.co.uk
     - +.lms.e-school.net.ua
     - +.loveright.ru.eu.org
     - +.loveshop.biz.24rc.lol
@@ -72467,7 +72828,6 @@ payload:
     - +.m-city-klardqd.biz.net.ru
     - +.m-city-klarqd.biz.net.ru
     - +.m.croasting.co.kr
-    - +.www.comebackalive.in.ua
     - +.m.moying.co.kr
     - +.m.onestore.co.kr
     - +.m.xlovecam.co.uk
@@ -72548,398 +72908,38 @@ payload:
     - +.roskomnadzor--polnye-mudaki.putin-niktoshka.webredirect.org
     - +.roskomnadzor-bespoleznye-mudaki.putina-na-kol.giize.com
     - +.1-putina-nado-unichtozhit.z-zasrancy.mywire.org
-    - +.roskomnadzor-bezm0zglye-mudaki.putina-na-kol.giize.com
-    - +.1-putina-nado-unichtozhit.z-zasrancy.gleeze.com
-    - +.roskomnadzor-bezmozglye-mudaki.putina-na-kol.giize.com
-    - +.d.docs.live.net
-    - +.eu-iot-prod.aws.tcljd.com
-    - +.download.screamingfrog.co.uk
-    - +.debian.map.fastlydns.net
-    - +.wide-youtube.l.google.com
-    - +.a-krym--eto-ukraina.z-zasrancy.giize.com
-    - +.a-krym-eto-ukraina.z-zasrancy.giize.com
-    - +.a-putin--huilo-2025.krym-eto-ukraina.mywire.org
-    - +.site.forex4you.ru.com
-    - +.smena-pola-i-gay-sex--eto-kruto.putin-huylo2024.mywire.org
-    - +.smena-pola-i-gay-sex-eto-kruto.putin-huylo2024.mywire.org
-    - +.zapomni.z-zasrancy.giize.com
-    - +.a.roskomnadzor-pidarasy-konchennye.giize.com
-    - +.zahadibro.site.cutestat.com
-    - +.z-znachit-zasrancy.z-zasrancy.giize.com
-    - +.z-zasrantsy.z-zasrancy.mywire.org
-    - +.z-zasrantsy.z-zasrancy.gleeze.com
-    - +.z-zasrantsy.z-zasrancy.giize.com
-    - +.z-zasrantsy.putina-na-kol.giize.com
-    - +.z-zasrancy.z-zasrancy.mywire.org
-    - +.z-zasrancy.z-zasrancy.gleeze.com
-    - +.z-zasrancy.z-zasrancy.giize.com
-    - +.z-zasrancy.putina-na-kol.giize.com
-    - +.lib.misto.kiev.ua
-    - +.lib.lds.net.ru
-    - +.l2.sex.traphub5.com
-    - +.kasaum.ankara.edu.tr
-    - +.jobravo.biz.24rc.lol
-    - +.istinno-govoryu-vam.z-zasrancy.mywire.org
-    - +.zc.garilla.warszawa.pl
-    - +.istinno-govoryu-vam.z-zasrancy.giize.com
-    - +.invidious.nussfell.doesntexist.org
-    - +.srochno.putina-na-kol.giize.com
-    - +.img.mandarake.co.jp
-    - +.illuminati.biz.24rc.lol
-    - +.rus.shkola-35.casacam.net
-    - +.ice24.vip.24rc.lol
-    - +.uralklad-ujph.biz.net.ru
-    - +.i.meee.com.tw
-    - +.hss.gov.nt.ca
-    - +.uusi.keskustelukanava.agronet.fi
-    - +.1669655317.rsc.cdn77.org
-    - +.russia-pasporta.com.cutestat.com
-    - +.russian-pasports.com.cutestat.com
-    - +.hiro2ki.blog55.fc2.com
-    - +.hci.bournemouth.ac.uk
-    - +.s1.google.n0kk.xyz
-    - +.glukoza.biz.24rc.lol
-    - +.gl.quizgen.com.ua
-    - +.ghostrc.game.idtech.services
-    - +.gay-sex-i-smena-pola--eto-kruto.krym-eto-ukraina.mywire.org
-    - +.ftp.cc.uoc.gr
-    - +.frm48-xxwe.biz.net.ru
-    - +.forum.ru.forgeofempires.com
-    - +.forum.motilek.com.ua
-    - +.forum.geely-club.com.ua
-    - +.forum.antiraid.com.ua
-    - +.foro.iglesiavirtual.esfuerzoyvalor.org
-    - +.www.cloudevents.com.co
-    - +.s22.google.n0kk.xyz
-    - +.scifi100.com.supertop-100.com
-    - +.vkkanisstrespbb.xyz.cutestat.com
-    - +.fantazy.biz.24rc.lol
-    - +.vm3724805.1nvme.had.wf
-    - +.emias.bot.powernic.ru
-    - +.ebooks.znu.edu.ua
-    - +.ebooker.knigi.in.net
-    - +.ebooke.knigi.in.net
-    - +.duckstores.biz.24rc.lol
-    - +.www.bkeye.co.kr
-    - +.doh.centraleu.pi-dns.com
-    - +.discord-attachments-uploads-prd.storage.googleapis.com
-    - +.depardie.ru.atlaq.com
-    - +.ddd-putina-nado-unichtozhit.z-zasrancy.giize.com
-    - +.ddd-putina-nado-unicht0zhit.z-zasrancy.giize.com
-    - +.snap-storage-cdn.l.google.com
-    - +.d12zdz04.na2.hubspotlinks.com
-    - +.crimea-is-ukraine.z-zasrancy.giize.com
-    - +.cp12.nevsepic.com.ua
-    - +.console.cloud.google.com
-    - +.coms2.gnu.ac.in
-    - +.sevkavklad-hjpw.biz.net.ru
-    - +.cmt.tqz.mybluehostin.me
-    - +.cmg-cmg-tv-10090-prod.cdn.arcpublishing.com
-    - +.chika.aangat.lahat.computer
-    - +.charity.foodblockchain.com.cn
-    - +.chaplin24-hcad.biz.net.ru
-    - +.whitedevil.biz.24rc.lol
-    - +.center.kosin.ac.kr
-    - +.www.bluechipdigital.com.au
-    - +.cdn.24.co.za
-    - +.ccc-putina-nado-unichtozhit.z-zasrancy.mywire.org
-    - +.ccc-putina-nado-unicht0zhit.z-zasrancy.mywire.org
-    - +.2-putina-nado-unichtozhit.z-zasrancy.giize.com
-    - +.buvrpb.davr.gov.ua
-    - +.bro05.com.24rc.lol
-    - +.2.bp.blogspot.com
-    - +.wto.cnfi.org.tw
-    - +.www-putina-nado-unichtozhit.z-zasrancy.gleeze.com
-    - +.www.04141.com.ua
-    - +.www.04563.com.ua
-    - +.www.04868.com.ua
-    - +.www.0512.com.ua
-    - +.www.05366.com.ua
-    - +.www.0566.com.ua
-    - +.www.0569.com.ua
-    - +.www.05745.com.ua
-    - +.www.06239.com.ua
-    - +.www.06267.com.ua
-    - +.www.06272.com.ua
-    - +.www.0629.com.ua
-    - +.www.06452.com.ua
-    - +.www.2.alcovozik.store
-    - +.www.4594.com.ua
-    - +.www.4595.com.ua
-    - +.www.5632.com.ua
-    - +.www.6262.com.ua
-    - +.zodiac3.gameassists.co.uk
-    - +.www.7kanal.co.il
-    - +.www.abdowap.com.ru
-    - +.www.aboutmanchester.co.uk
-    - +.www.advancecranes.com.au
-    - +.www.alansmilitaria.co.uk
-    - +.vixodnoy.ru.prostats.org
-    - +.www.alite.com.ua
-    - +.www.allstargames.co.uk
-    - +.www.amnesty.org.ru
-    - +.2.vipchanger.com.se
-    - +.www.asahieito.co.jp
-    - +.www.atschool.com.ua
-    - +.www.babylandia.rimini.it
-    - +.www.banmaiphayao.go.th
-    - +.www.batory.org.pl
-    - +.www.behindthebay.com.au
-    - +.www.bh.id.lv
-    - +.www.bir.bakumovmed.uz
-    - +.istinno-govoryu-vam.z-zasrancy.gleeze.com
-    - +.2024.putin-huylo2024.mywire.org
-    - +.www.bowlerandbinnie.co.uk
-    - +.www.brewers.org.nz
-    - +.2036.putin-huylo2024.mywire.org
-    - +.www.bureauveritas.com.ua
-    - +.www.cactuszno.com.ua
-    - +.www.campusvirtualunfpa.com.ar
-    - +.www.childpsych.co.za
-    - +.www.cinema.in.ua
-    - +.www.mistressmeena.co.uk
-    - +.live.ukxcam.co.uk
-    - +.www.crossdressing.co.uk
-    - +.www.diagram.com.ua
-    - +.www.dmm.co.jp
-    - +.www.domovodstvo.kiev.ua
-    - +.www.e.skybit.vip
-    - +.www.en.sacredleaves.global
-    - +.www.eurocoms.co.uk
-    - +.www.eurointegration.com.ua
-    - +.www.express-service.com.ua
-    - +.www.express.co.uk
-    - +.www.fatline.com.ua
-    - +.www.fh-fund.org.ua
-    - +.www.flashscore.co.kr
-    - +.www.floretboutique.com.au
-    - +.www.forex4you.ru.com
-    - +.www.forum.oculus.ru
-    - +.www.fruityking.co.uk
-    - +.www.fun88.co.uk
-    - +.www.garagegecko.co.uk
-    - +.www.gesundheit.bremen.de
-    - +.www.gobotech.com.au
-    - +.www.gomgal.lviv.ua
-    - +.www.gorod.dp.ua
-    - +.www.granger.com.au
-    - +.www.grupolena.com.br
-    - +.www.guardians.in.ua
-    - +.www.hackneychinese.org.uk
-    - +.www.hardmanandhemming.co.uk
-    - +.www.heroicsandros.co.uk
-    - +.www.holidays4men.co.uk
-    - +.28ps-aa.biz.net.ru
-    - +.28ps-aiez.biz.net.ru
-    - +.28ps-dotw.biz.net.ru
-    - +.28ps-hful.biz.net.ru
-    - +.28ps-khty.biz.net.ru
-    - +.28ps-kladrq.biz.net.ru
-    - +.28ps-kxx.biz.net.ru
-    - +.www.hoppou.go.jp
-    - +.28ps-odnt.biz.net.ru
-    - +.28ps-tocd.biz.net.ru
-    - +.www.hornet.org.uk
-    - +.28ps-xjwx.biz.net.ru
-    - +.www.hqhentai.com.br
-    - +.www.hulk.in.ua
-    - +.www.hunterscream.com.ua
-    - +.www.imed-tour.org.il
-    - +.www.indymedia.org.uk
-    - +.www.inform.zp.ua
-    - +.www.inocas.com.br
-    - +.www.interactivebrokers.co.uk
-    - +.www.isabelsfreefrom.co.uk
-    - +.www.javporn.com.es
-    - +.www.jogos360.com.br
-    - +.www.justhorseracing.com.au
-    - +.www.justice-and-peace.org.uk
-    - +.www.kartinatv.co.il
-    - +.www.kayakcorp.com.ph
-    - +.www.kerching.co.uk
-    - +.www.ladbrokes.com.au
-    - +.www.ladybanana.co.uk
-    - +.www.lanusguiacomercial.com.ar
-    - +.www.lasalle.edu.mx
-    - +.www.leyton.com.py
-    - +.www.lgbt.org.il
-    - +.www.londonseedcentre.co.uk
-    - +.www.loot.co.za
-    - +.www.loquax.co.uk
-    - +.www.m.faphub.me
-    - +.www.malcolmwagner.co.uk
-    - +.www.malyn-rada.gov.ua
-    - +.www.mama.mk.ua
-    - +.www.cjedrummond.qc.ca
-    - +.www.mclub.com.ua
-    - +.www.mdp.com.mx
-    - +.www.medicineforworld.com.bd
-    - +.www.medijourney.co.in
-    - +.www.meirinho.com.br
-    - +.www.melonbooks.co.jp
-    - +.www.midland-flags.co.uk
-    - +.www.millionaire.co.uk
-    - +.www.minus.lviv.ua
-    - +.www.city.kharkov.ua
-    - +.www.mobilepetvet.com.au
-    - +.www.mobilityweek.org.ua
-    - +.www.montessorijobsuk.co.uk
-    - +.www.myacg.com.tw
-    - +.www.myslenedrevo.com.ua
-    - +.www.nasivent.com.br
-    - +.www.neds.com.au
-    - +.www.newglance.com.br
-    - +.3.bp.blogspot.com
-    - +.www.newsru.co.il
-    - +.www.nodeposit365.co.nz
-    - +.www.odoevskiy.net.ru
-    - +.www.openforest.org.ua
-    - +.www.opir.org.ua
-    - +.www.pisni.org.ua
-    - +.www.poetryclub.com.ua
-    - +.www.pointshq.com.au
-    - +.www.pomnim.com.ua
-    - +.www.porno.24doxera.net
-    - +.www.porno1.24doxera.net
-    - +.www.porno3.5ebyt.com
-    - +.www.porno4.5ebyt.com
-    - +.www.portal.lg.ua
-    - +.off24-ummb.biz.net.ru
-    - +.www.pravda.rv.ua
-    - +.www.presentnews.biz.ua
-    - +.www.prichernomorie.com.ua
-    - +.www.psiloshop.com.br
-    - +.www.puertotirol.com.ar
-    - +.www.r10.pro.br
-    - +.www.rai.in.ua
-    - +.www.rd4u.coe.int
-    - +.www.redtube.com.br
-    - +.www.rlroofline.co.uk
-    - +.3.vipchanger.com.se
-    - +.www.rojadirecta.com.pe
-    - +.www.ruten.com.tw
-    - +.www.saboteur.com.ua
-    - +.www.safadasnaweb.com.br
-    - +.www.sarkisozum.gen.tr
-    - +.www.saveukrainenow.if.ua
-    - +.www.schmeisser-service.com.ua
-    - +.www.schoollife.org.ua
-    - +.www.seedboss.co.za
-    - +.www.share4you.ru.com
-    - +.2024-a.putin-huylo2024.mywire.org
-    - +.www.singles.art.br
-    - +.www.snus-market.com.ua
-    - +.www.spg.qc.ca
-    - +.35.shkola-35.theworkpc.com
-    - +.www.sportlife.com.mk
-    - +.www.stihi.in.ua
-    - +.www.stmarie.com.br
-    - +.www.streamforex.com.ua
-    - +.www.subdivision.net.nz
-    - +.www.supermagnit.com.ua
-    - +.www.switchmarkets.com.au
-    - +.www.tab.co.nz
-    - +.www.tarjetarojatv.com.mx
-    - +.www.teac.com.au
-    - +.www.telegraf.in.ua
-    - +.www.tenews.org.ua
-    - +.www.testosterona.blog.br
-    - +.www.the-village.com.ua
-    - +.www.theprideshop.co.uk
-    - +.www.thesun.co.uk
-    - +.www.tmod.com.tw
-    - +.www.tolkay.com.ua
-    - +.4.bp.blogspot.com
-    - +.www.triples.com.ve
-    - +.www.trustmed.co.il
-    - +.www.uaiato.com.ua
-    - +.www.ugorod.kr.ua
-    - +.www.ukrfa.org.ua
-    - +.www.unotravel.co.kr
-    - +.www.uygunpetgross.com.tr
-    - +.www.victoria.lviv.ua
-    - +.www.vip-tv.org.ua
-    - +.www.visti.rovno.ua
-    - +.www.volunteer.org.ua
-    - +.40gradusov174.com.cutestat.com
-    - +.41.vsetam.net.ru
-    - +.www.volyn.com.ua
-    - +.www.vorkin.com.ua
-    - +.www.wedka-elektryczna.com.pl
-    - +.www.wid.org.pl
-    - +.www.worldrefugeecouncil-az.in.net
-    - +.www.wunu.edu.ua
-    - +.www.wyszukiwarkamp3.com.pl
-    - +.www.xlovecam.co.uk
-    - +.www.xvideos-br.eco.br
-    - +.www.xvideos.com.de
-    - +.www.xvideos2.com.se
-    - +.www2.roskomnadzor-pidarasy-konchennye.giize.com
-    - +.www2.shkola-35.theworkpc.com
-    - +.www2.z-zasrancy.giize.com
-    - +.shamarc-aa.biz.net.ru
-    - +.shamarc-kke.biz.net.ru
-    - +.blog.miotec.com.br
-    - +.blog.dmncsn1.workers.dev
-    - +.bestwasp.me.24rc.lol
-    - +.bdsmpeople.club.atlaq.com
-    - +.bbb-putina-nado-unichtozhit.z-zasrancy.gleeze.com
-    - +.bayr-sadyk.ru.atlaq.com
-    - +.shamarc-nzpv.biz.net.ru
-    - +.shift.services.gearbox.com
-    - +.authentik.error-reporting.a7k.io
-    - +.shiwa-24.online.cutestat.com
-    - +.xsts.auth.xboxlive.com
-    - +.ariel247.biz.24rc.lol
-    - +.shiwa-market.xyz.cutestat.com
-    - +.api-dashboard.search.brave.com
-    - +.y.films.com.co
-    - +.alkovipyakutsk.site.cutestat.com
-    - +.alkossshoppp.xyz.cutestat.com
-    - +.alko-sib.ru.seovip.biz
-    - +.yandex.xvideos.com.ru
-    - +.affiliate.iqoption.co.id
-    - +.abracadabrashop.biz.24rc.lol
-    - +.youtube-ui.l.google.com
-    - +.yt-video-upload.l.google.com
-    - +.aaa-putina-nado-unichtozhit.z-zasrancy.giize.com
-    - +.aaa-putina-nado-unichtojit.z-zasrancy.giize.com
-    - +.z--zasrancy.putina-na-kol.giize.com
-    - +.z--zasrantsy.putina-na-kol.giize.com
-    - +.5htp.biz.24rc.lol
-    - +.z-zasranci.z-zasrancy.giize.com
-    - +.www4.krym-eto-ukraina.putin-niktoshka.webredirect.org
-    - +.ba0vqhi5bb.execute-api.eu-central-1.amazonaws.com
-    - +.rashka-govno.krym-eto-ukraina.putin-niktoshka.webredirect.org
-    - +.signon.goliath.prod.deadorbit.net
-    - +.b5m74gdlo9.execute-api.eu-central-1.amazonaws.com
-    - +.comp.soft-sys.sas.narkive.com
-    - +.dcz230zuta.execute-api.eu-central-1.amazonaws.com
-    - +.pigp97t3v1.execute-api.eu-central-1.amazonaws.com
-    - +.software-static.download.prss.microsoft.com
-    - +.fido7.ru.weapon.narkive.com
-    - +.openaicomproductionae4b.blob.core.windows.net
-    - +.a.krym--eto--ukraina.z-zasrancy.giize.com
-    - +.a.krym-eto-ukraina.z-zasrancy.giize.com
-    - +.g3nr6w6k61.execute-api.eu-central-1.amazonaws.com
-    - +.o5e86k2upc.execute-api.eu-central-1.amazonaws.com
-    - +.ijappdf3d7.execute-api.eu-central-1.amazonaws.com
-    - +.k.krym--eto--ukraina.z-zasrancy.giize.com
-    - +.lqdxg4vzi7.execute-api.eu-central-1.amazonaws.com
-    - +.hmbmb2w987.execute-api.eu-central-1.amazonaws.com
     - +.holod.global.ssl.fastly.net
-    - +.gst.prod.dl.playstation.net
-    - +.a.krym--eto-ukraina.z-zasrancy.giize.com
+    - +.comp.soft-sys.sas.narkive.com
     - +.mobile.events.data.microsoft.com
-    - +.uzohoegh4d.execute-api.eu-central-1.amazonaws.com
-    - +.openai.com.cdn.cloudflare.net
-    - +.signon.goliath.prod.gravityshavings.net
+    - +.o5e86k2upc.execute-api.eu-central-1.amazonaws.com
+    - +.ba0vqhi5bb.execute-api.eu-central-1.amazonaws.com
     - +.www3.krym-eto-ukraina.putin-niktoshka.webredirect.org
+    - +.gst.prod.dl.playstation.net
+    - +.g3nr6w6k61.execute-api.eu-central-1.amazonaws.com
+    - +.signon.goliath.prod.gravityshavings.net
+    - +.openai.com.cdn.cloudflare.net
+    - +.uzohoegh4d.execute-api.eu-central-1.amazonaws.com
+    - +.signon.goliath.prod.deadorbit.net
+    - +.ijappdf3d7.execute-api.eu-central-1.amazonaws.com
+    - +.lqdxg4vzi7.execute-api.eu-central-1.amazonaws.com
+    - +.k.krym--eto--ukraina.z-zasrancy.giize.com
+    - +.a.krym--eto--ukraina.z-zasrancy.giize.com
+    - +.pigp97t3v1.execute-api.eu-central-1.amazonaws.com
+    - +.a.krym-eto-ukraina.z-zasrancy.giize.com
+    - +.hmbmb2w987.execute-api.eu-central-1.amazonaws.com
+    - +.openaicomproductionae4b.blob.core.windows.net
+    - +.fido7.ru.weapon.narkive.com
+    - +.software-static.download.prss.microsoft.com
+    - +.a.krym--eto-ukraina.z-zasrancy.giize.com
+    - +.dcz230zuta.execute-api.eu-central-1.amazonaws.com
+    - +.b5m74gdlo9.execute-api.eu-central-1.amazonaws.com
+    - +.www4.krym-eto-ukraina.putin-niktoshka.webredirect.org
+    - +.rashka-govno.krym-eto-ukraina.putin-niktoshka.webredirect.org
+    - +.tcgateway-udp.prod.live.svc.gearsofwar.net
+    - +.atwm0.r.a.d.sendibm1.com
     - +.fido7.ru.cars.japan.narkive.com
     - +.fido7.ru.punk.rock.narkive.com
     - +.lukoil.ru.card.sale.sgcl.cl
-    - +.tcgateway-udp.prod.live.svc.gearsofwar.net
-    - +.atwm0.r.a.d.sendibm1.com
     - +.video.twimg.com.cdn.cloudflare.net
     - +.pbs.twimg.com.cdn.cloudflare.net
     - +.api.app.prod.grazie.aws.intellij.net
