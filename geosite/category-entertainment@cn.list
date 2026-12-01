@@ -1,9 +1,5 @@
-+.amazonprimevideo.cn
-+.amazonprimevideo.com.cn
-+.bluearchive-cn.com
-+.leagueoflegends.cn
-+.lpl.com.cn
-+.yostar.cn
++.shanghaidisneyresort.com
++.ggpht.cn
 +.legendofzelda.cn
 +.legendofzelda.com.cn
 +.miitomo.com.cn
@@ -17,6 +13,11 @@
 +.mariokart.com.cn
 +.supermariobros.com.cn
 +.xboxlive.cn
++.leagueoflegends.cn
++.lpl.com.cn
++.bluearchive-cn.com
+gog.qtlglb.com
++.yostar.cn
 +.csgo.com.cn
 +.csgo.wmsj.cn
 +.dota2.com.cn
@@ -34,7 +35,6 @@ lv.queniujq.cn
 xz.pphimalayanrt.com
 +.steamchina.com
 +.gstore.val.manlaxy.com
-gog.qtlglb.com
 amp-api-edge.music.apple.com
 amp-api.music.apple.com
 js-cdn.music.apple.com
@@ -42,9 +42,6 @@ music.apple.com
 musicstatus.music.apple.com
 play.music.apple.com
 speedysub.music.apple.com
-+.shanghaidisneyresort.com
-amp-api.podcasts.apple.com
-podcasts.apple.com
 +.apple-itunes.cn
 +.itunes-apple.cn
 +.itunesapple.cn
@@ -98,4 +95,7 @@ itunes-apple.com.akadns.net
 itunes.apple.com
 itunesconnect.apple.com
 osxapps.itunes.g.aaplimg.com
-+.ggpht.cn
++.amazonprimevideo.cn
++.amazonprimevideo.com.cn
+amp-api.podcasts.apple.com
+podcasts.apple.com

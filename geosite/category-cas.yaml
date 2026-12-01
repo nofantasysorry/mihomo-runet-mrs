@@ -1,16 +1,16 @@
 payload:
+    - publicca.googleapis.com
+    - preprod-publicca.googleapis.com
+    - clients1.google.com
+    - pki.google.com
     - crl.microsoft.com
     - mscrl.microsoft.com
     - ocsp.microsoft.com
     - oneocsp.microsoft.com
     - www.microsoft.com
-    - publicca.googleapis.com
-    - preprod-publicca.googleapis.com
-    - clients1.google.com
-    - pki.google.com
     - +.godaddy
-    - +.swisssign.ch
-    - +.secomtrust.net
+    - +.awstrust.com
+    - +.swissign.li
     - +.certsign.ro
     - +.d-trust.net
     - +.e-szigno.hu
@@ -25,8 +25,6 @@ payload:
     - +.trustcor.ca
     - +.trustcor.com
     - +.trustisfps.com
-    - +.certinomis.com
-    - +.certinomis.fr
     - +.entrust.cn
     - +.entrust.com
     - +.entrust.net
@@ -36,70 +34,40 @@ payload:
     - +.myatos.net
     - +.certificat2.com
     - +.trendmicro.com
-    - +.globalsign.es
-    - +.globalsign-media.com
-    - +.globalsign.ch
-    - +.globalsign.cloud
-    - +.globalsign.nl
-    - +.globalsign.net
-    - +.globalsign.be
-    - +.globalsign.fr
-    - +.globalsign.eu
-    - +.starfieldtech.com
-    - +.certum.pl
-    - +.ocsp-certum.com
-    - +.ocsp-responder.com
-    - +.swisssign.net
-    - +.symcd.com
+    - +.identrust.com
+    - +.identrust.net
+    - +.lencr.org
+    - +.letsencrypt.com
+    - +.letsencrypt.org
+    - +.telekom.com
+    - +.telekom.de
+    - +.telesec.de
+    - +.actalis.com
+    - +.actalis.it
     - +.godaddy.com
     - +.godaddy.net
     - +.wsimg.com
     - +.x.co
-    - +.enterprisessl.com
-    - +.hackerguardian.com
-    - +.instantssl.com
-    - +.optimumssl.com
-    - +.positivessl.com
-    - +.sectigo.com
-    - +.trust-provider.com
-    - +.usertrust.com
-    - +.aoc.cat
-    - +.catcert.cat
-    - +.incommon-rsa.org
-    - +.netsolssl.com
-    - +.comodoca.com
-    - +.comodoca2.com
-    - +.comodoca3.com
-    - +.comodoca4.com
-    - +.telekom.com
-    - +.telekom.de
-    - +.telesec.de
+    - +.buypass-ssl.com
+    - +.buypass.com
+    - +.buypass.no
+    - +.buypass.se
+    - +.minid.no
     - +.vodafone.com
+    - +.ssl.com
+    - +.msocsp.com
+    - +.digicert-validation.com
     - +.vodafone.de
     - +.vodafone.it
     - +.vodafone.nl
     - +.vodafoneziggo.nl
     - +.ziggo.nl
-    - +.symcb.com
-    - +.symauth.com
-    - +.omniroot.com
-    - +.public-trust.com
-    - +.quovadisglobal.com
-    - +.thawte.fr
-    - +.thawte.de
-    - +.thawte.com
-    - +.rapidssl.com
-    - +.geotrust.com
-    - +.freessl.com
-    - +.lencr.org
-    - +.letsencrypt.com
-    - +.letsencrypt.org
-    - +.swisssign.com
-    - +.actalis.com
-    - +.actalis.it
-    - +.identrust.com
-    - +.identrust.net
-    - +.digitalcertvalidation.com
+    - +.globalsign.eu
+    - +.globalsign.fr
+    - +.globalsign.be
+    - +.globalsign.net
+    - +.globalsign.nl
+    - +.globalsign.cloud
     - +.digital-id.ch
     - +.digitalid.ch
     - +.managed-pki.ch
@@ -112,21 +80,21 @@ payload:
     - +.ssl-certificate.ch
     - +.swissid.ch
     - +.swissign.com
-    - +.swissign.li
+    - +.digicert-cn.com
     - +.swisssign-group.ch
     - +.swisssign-group.com
     - +.swisssign-group.li
-    - +.accv.es
-    - +.ssl.com
-    - +.camerfirma.com
-    - +.digicert.eu
+    - +.swisssign.ch
+    - +.swisssign.com
+    - +.swisssign.li
+    - +.swisssign.net
     - +.swisssign.org
     - +.swisssigner.ch
     - +.swisssigner.com
     - +.swisssigngroup.ch
     - +.swisssigngroup.com
     - +.swissstick.com
-    - +.swisstsa.ch
+    - +.ss2.us
     - +.swisstsa.li
     - +.trustdoc.ch
     - +.trustsign.ch
@@ -135,62 +103,57 @@ payload:
     - +.wisecoin.com
     - +.wiseid.com
     - +.wisekey.com
+    - +.globalsign.ch
+    - +.certum.pl
+    - +.ocsp-certum.com
+    - +.ocsp-responder.com
+    - +.globalsign-media.com
+    - +.globalsign.es
+    - +.certinomis.fr
+    - +.certinomis.com
+    - +.comodoca4.com
+    - +.secomtrust.net
+    - +.comodoca3.com
+    - +.comodoca2.com
+    - +.amazontrust.com
+    - +.accv.es
+    - +.swisstsa.ch
+    - +.camerfirma.com
+    - +.comodoca.com
     - +.digicert.com
-    - +.buypass-ssl.com
-    - +.buypass.com
-    - +.buypass.no
-    - +.buypass.se
-    - +.minid.no
-    - +.digicert-validation.com
-    - +.digicert-cn.com
-    - +.swisssign.li
+    - +.digicert.eu
+    - +.digitalcertvalidation.com
+    - +.freessl.com
+    - +.geotrust.com
+    - +.rapidssl.com
+    - +.thawte.com
+    - +.thawte.de
+    - +.thawte.fr
+    - +.quovadisglobal.com
+    - +.public-trust.com
+    - +.omniroot.com
+    - +.symauth.com
+    - +.symcb.com
+    - +.symcd.com
+    - +.netsolssl.com
+    - +.incommon-rsa.org
+    - +.catcert.cat
+    - +.aoc.cat
+    - +.usertrust.com
+    - +.trust-provider.com
+    - +.sectigo.com
+    - +.positivessl.com
+    - +.optimumssl.com
+    - +.instantssl.com
+    - +.hackerguardian.com
+    - +.enterprisessl.com
     - +.pki.goog
     - +.gandi.net
-    - +.msocsp.com
-    - +.amazontrust.com
-    - +.awstrust.com
-    - +.ss2.us
-    - +.svrsecure-g2-crl.verisign.com
-    - +.eca-client-ocsp.verisign.com
-    - +.publicca.hinet.net
-    - +.secom.co.jp
-    - +.managedpki.ne.jp
-    - +.pki.hinet.net
-    - +.eca.hinet.net
-    - +.wisekey.com.hk
-    - +.svrsecure-t1-aia.verisign.com
-    - +.identrust.co.uk
-    - +.ecert.gov.hk
-    - +.hongkongpost.gov.hk
-    - +.vodafone.com.tr
-    - +.vodafone.com.au
-    - +.vodafone.co.uk
-    - +.myvodafone.com.ws
-    - +.myvodafone.com.au
-    - +.twca.com.tw
-    - +.globalsign.co.uk
-    - +.globalsign.com.au
-    - +.globalsign.com.hk
-    - +.globalsign.com.sg
-    - +.digicert.co.jp
-    - +.cybertrust.co.jp
-    - +.cybertrust.ne.jp
-    - +.evintl-crl.verisign.com
-    - +.certipath-aia.verisign.com
-    - +.certipath-crl.verisign.com
-    - +.eca-client-crl.verisign.com
-    - +.csc3-2004-aia.verisign.com
-    - +.csc3-2004-crl.verisign.com
-    - +.csc3-2009-2-aia.verisign.com
-    - +.csc3-2009-2-crl.verisign.com
+    - +.starfieldtech.com
     - +.evintl-aia.verisign.com
-    - +.csc3-2009-crl.verisign.com
-    - +.csc3-2010-aia.verisign.com
-    - +.csc3-2010-crl.verisign.com
-    - +.crl.verisign.com
-    - +.svrtrial-g2-aia.verisign.com
-    - +.tls.hinet.net
-    - +.adobe-crl.verisign.com
+    - +.ws.symantec.com
+    - +.eca-client-crl.verisign.com
+    - +.evintl-crl.verisign.com
     - +.evintl-ocsp.verisign.com
     - +.evintl-t1-crl.verisign.com
     - +.evsecure-aia.verisign.com
@@ -215,32 +178,56 @@ payload:
     - +.svrsecure-aia.verisign.com
     - +.svrsecure-crl.verisign.com
     - +.svrsecure-g2-aia.verisign.com
-    - +.csc3-2009-aia.verisign.com
+    - +.svrsecure-g2-crl.verisign.com
     - +.svrsecure-g3-aia.verisign.com
     - +.svrsecure-g3-crl.verisign.com
     - +.svrsecure-oracle-aia.verisign.com
     - +.svrsecure-oracle-crl.verisign.com
     - +.svrsecure-oracle-ocsp.verisign.com
-    - +.globalsign.com.br
+    - +.svrsecure-t1-aia.verisign.com
     - +.svrsecure-t1-crl.verisign.com
-    - +.ws.symantec.com
+    - +.svrtrial-g2-aia.verisign.com
     - +.svrtrial-g2-crl.verisign.com
     - +.pki.symantec.com
+    - +.eca-client-ocsp.verisign.com
+    - +.csc3-2010-crl.verisign.com
+    - +.csc3-2010-aia.verisign.com
+    - +.csc3-2009-crl.verisign.com
+    - +.csc3-2009-aia.verisign.com
+    - +.csc3-2009-2-crl.verisign.com
+    - +.csc3-2009-2-aia.verisign.com
+    - +.csc3-2004-crl.verisign.com
+    - +.csc3-2004-aia.verisign.com
+    - +.crl.verisign.com
+    - +.certipath-crl.verisign.com
+    - +.certipath-aia.verisign.com
+    - +.adobe-crl.verisign.com
+    - +.cybertrust.ne.jp
+    - +.cybertrust.co.jp
+    - +.digicert.co.jp
+    - +.globalsign.com.sg
+    - +.managedpki.ne.jp
+    - +.secom.co.jp
+    - +.identrust.co.uk
+    - +.tls.hinet.net
+    - +.publicca.hinet.net
+    - +.pki.hinet.net
+    - +.eca.hinet.net
+    - +.wisekey.com.hk
+    - +.vodafone.com.tr
+    - +.vodafone.com.au
+    - +.vodafone.co.uk
+    - +.myvodafone.com.ws
+    - +.myvodafone.com.au
+    - +.ecert.gov.hk
+    - +.globalsign.com.br
+    - +.hongkongpost.gov.hk
+    - +.globalsign.com.hk
+    - +.globalsign.com.au
+    - +.globalsign.co.uk
+    - +.twca.com.tw
     - +.gtlsca.nat.gov.tw
     - www.entrust.cn
-    - +.alphassl.com
-    - +.easy-signing.com
-    - +.globalsign.cn
-    - +.globalsign.com
-    - +.globalsigncdn.com
-    - cdn.globalsigncdn.com.cdn.cloudflare.net
-    - crl.globalsign.net
-    - +.oemssl.cn
-    - +.oemssl.cn.cdn.cloudflare.net
-    - +.sectigochina.com
-    - +.sectigochina.com.cdn.cloudflare.net
-    - +.trust-provider.cn
-    - +.sslcom.cn
     - certs-lb.apple.com.akadns.net
     - certs.apple.com
     - crl-lb.apple.com.akadns.net
@@ -249,6 +236,8 @@ payload:
     - ocsp2.apple.com
     - valid.apple.com
     - valid.origin-apple.com.akadns.net
+    - +.dcocsp.cn
+    - +.digicert.cn
     - pki-goog.l.google.com
     - c.pki.goog
     - i.pki.goog
@@ -256,5 +245,16 @@ payload:
     - crl.pki.goog
     - crls.pki.goog
     - ocsp.pki.goog
-    - +.dcocsp.cn
-    - +.digicert.cn
+    - +.oemssl.cn
+    - +.oemssl.cn.cdn.cloudflare.net
+    - +.sectigochina.com
+    - +.sectigochina.com.cdn.cloudflare.net
+    - +.trust-provider.cn
+    - +.alphassl.com
+    - +.easy-signing.com
+    - +.globalsign.cn
+    - +.globalsign.com
+    - +.globalsigncdn.com
+    - cdn.globalsigncdn.com.cdn.cloudflare.net
+    - crl.globalsign.net
+    - +.sslcom.cn

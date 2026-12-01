@@ -3,50 +3,50 @@ payload:
     - opencourse.pku.edu.cn
     - study.163.com
     - +.liulishuo.com
-    - +.biyehome.net
+    - +.cctalk.com
     - +.yushiyan.net
     - +.xuetangx.com
-    - +.zuowen.com
     - +.smartedu.cn
     - +.eduyun.cn
     - +.univs.cn
     - +.cedf.cn
-    - +.zhongkao.com
-    - +.youjiao.com
-    - +.xueersi.com
     - +.chesicc.cn
-    - +.llsapp.com
-    - +.xesimg.com
+    - +.chesicc.com
     - +.chesicc.net
-    - +.tal.com
-    - +.speiyou.com
-    - +.gaokao.com
     - +.chsi.cn
-    - +.eduuu.com
-    - +.eduu.com
+    - +.fenbilantian.com
+    - +.llsapp.com
+    - +.fenbilantian.cn
+    - +.fenbike.com
+    - +.fenbike.cn
+    - +.fenbi.com
+    - +.fbstatic.cn
+    - +.yuantiku.com
+    - +.yuansouti.com
+    - +.yuanfudao.com
     - +.gfbzb.cn
     - +.gfbzb.com
-    - +.aoshu.com
-    - +.100tal.com
+    - +.ybccode.com
+    - +.xiaoyuankousuan.com
     - +.gfbzb.net
     - +.ncss.cn
-    - +.shanbay.com
-    - +.baydn.com
-    - +.tongxuepie.com
+    - +.banmaaike.com
+    - +.koopass.com
+    - +.koolearn.com
     - +.qgzb.net
-    - +.schoopia.com
+    - +.koocdn.com
     - +.zbbm.net
     - +.neea.cn
-    - +.koopass.com
+    - +.mojidict.com
     - +.mypep.cn
     - +.edu.cn
-    - +.koolearn.com
+    - +.shareintelli.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.zuowenwang.net
-    - +.koocdn.com
+    - +.hugecore.net
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -91,7 +91,7 @@ payload:
     - +.huijiaoyun.com
     - +.ictbda.cn
     - +.ictbda.com
-    - +.yeshj.com
+    - +.17zuoye.net
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -100,9 +100,9 @@ payload:
     - +.jzagile.com
     - +.keboyunxiao.com
     - +.ketangpai.com
-    - +.hujiang.com
-    - +.chesicc.com
-    - +.yudou.cn
+    - +.17zuoye.com
+    - +.17zuoye.cn
+    - +.biyehome.net
     - +.llsserver.com
     - +.magedu.com
     - +.maimemo.com
@@ -117,7 +117,7 @@ payload:
     - +.qingtingai.net
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.hjfile.cn
+    - +.pmphmooc.com
     - +.saduck.top
     - +.szu.app
     - +.szu.moe
@@ -142,62 +142,62 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
+    - +.zuoyebang.cc
+    - +.zuoyebang.com
+    - +.zybang.com
+    - +.kuaiduizuoye.com
+    - +.rainclassroom.com
+    - +.yuketang.cn
+    - +.applysquare.com
+    - +.applysquare.net
+    - +.yudou.cn
+    - +.hjapi.com
+    - +.hjfile.cn
+    - +.hujiang.com
+    - +.yeshj.com
+    - +.schoopia.com
+    - +.tongxuepie.com
+    - +.baydn.com
+    - +.shanbay.com
+    - +.100tal.com
+    - +.aoshu.com
+    - +.eduu.com
+    - +.eduuu.com
+    - +.gaokao.com
+    - +.speiyou.com
+    - +.tal.com
+    - +.xesimg.com
+    - +.xueersi.com
+    - +.youjiao.com
+    - +.zhongkao.com
+    - +.zuowen.com
     - +.chinesemooc.org
     - +.cnmooc.org
     - +.icourse163.org
     - +.icourses.cn
     - +.mooc.cn
     - +.openlearning.com
-    - +.pmphmooc.com
-    - +.hjapi.com
-    - +.17zuoye.cn
-    - +.17zuoye.com
-    - +.17zuoye.net
-    - +.applysquare.com
-    - +.applysquare.net
-    - +.zuoyebang.cc
-    - +.zuoyebang.com
-    - +.zybang.com
-    - +.kuaiduizuoye.com
-    - +.banmaaike.com
-    - +.xiaoyuankousuan.com
-    - +.ybccode.com
-    - +.yuanfudao.com
-    - +.yuansouti.com
-    - +.yuantiku.com
-    - +.fbstatic.cn
-    - +.fenbi.com
-    - +.fenbike.cn
-    - +.fenbike.com
-    - +.fenbilantian.cn
-    - +.fenbilantian.com
-    - +.rainclassroom.com
-    - +.yuketang.cn
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
-    - +.cctalk.com
-    - +.chdi.com.cn
-    - +.qgzb.com.cn
-    - +.icve.com.cn
+    - +.chei.com.cn
+    - +.qgzb.gov.cn
+    - +.rudder.com.cn
+    - +.peeavp.com.cn
     - +.modex.com.cn
     - +.zww.com.cn
     - +.pep.com.cn
     - +.hep.com.cn
     - +.zbbm.gov.cn
-    - +.qgzb.gov.cn
-    - +.gfbzb.com.cn
-    - +.peeavp.com.cn
-    - +.rudder.com.cn
-    - +.cbern.com.cn
     - +.gfbzb.gov.cn
+    - +.cedf.org.cn
+    - +.icve.com.cn
+    - +.cbern.com.cn
+    - +.ncss.org.cn
+    - +.gatzs.com.cn
     - +.chsi.com.cn
     - +.chinayz.com.cn
     - +.chesicc.org.cn
     - +.chesicc.net.cn
     - +.chesicc.com.cn
-    - +.chei.com.cn
-    - +.ncss.org.cn
-    - +.cedf.org.cn
-    - +.gatzs.com.cn
+    - +.qgzb.com.cn
+    - +.chdi.com.cn
+    - +.gfbzb.com.cn
     - +.syh.zybang.com

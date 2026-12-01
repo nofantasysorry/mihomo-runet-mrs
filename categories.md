@@ -119,8 +119,6 @@ Generated automatically from the latest conversion output.
 - `anon-v.mrs`
 - `anthropic.mrs`
 - `anthropic@telemetry.mrs`
-- `antifilter-download-community.mrs`
-- `antifilter-download.mrs`
 - `ap.mrs`
 - `apa.mrs`
 - `aparat.mrs`
