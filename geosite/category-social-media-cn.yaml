@@ -1,6 +1,7 @@
 payload:
     - +.tieba.com
     - +.baihe.com
+    - +.vipbaihe.com
     - +.dandan818.com
     - +.dandanvoice.com
     - +.duoduo.link
@@ -14,6 +15,7 @@ payload:
     - +.xiaochuankeji.cn
     - +.zuiyou.tv
     - +.jiayuan.com
+    - +.jyimg.com
     - +.maimai.cn
     - +.taou.com
     - +.qianliaowang.com
@@ -29,9 +31,6 @@ payload:
     - +.coolapk.com
     - +.coolapkmarket.com
     - +.coolapkmarket.net
-    - +.ivwen.com
-    - +.meipian.cn
-    - +.meipian.me
     - +.douban.com
     - +.douban.fm
     - +.doubanio.com
@@ -40,11 +39,15 @@ payload:
     - +.hupu.com
     - +.hupucdn.com
     - +.shihuo.cn
+    - +.shihuocdn.cn
     - +.jike.city
     - +.jikecdn.com
     - +.okjike.com
     - +.okjk.co
     - +.ruguoapp.com
+    - +.ivwen.com
+    - +.meipian.cn
+    - +.meipian.me
     - +.zhihu.com
     - +.zhimg.com
     - +.laiyagushi.com

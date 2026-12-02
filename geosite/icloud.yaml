@@ -1,17 +1,16 @@
 payload:
-    - www-cdn.icloud.com.akadns.net
-    - +.applemx-icloud.com
-    - +.icloud-content.com
+    - +.icloudbox.net
+    - +.icloud.de
     - +.icloud-isupport.com
     - +.icloud-sandbox.com
     - +.icloud.ch
     - +.icloud.com
-    - +.icloud.de
+    - +.icloudbrowser.net
     - +.icloud.ee
     - +.icloud.fi
     - +.icloud.fr
     - +.icloud.hu
-    - +.icloud.ie
+    - +.icloude.com
     - +.icloud.is
     - +.icloud.jp
     - +.icloud.lv
@@ -20,13 +19,13 @@ payload:
     - +.icloud.pt
     - +.icloud.ro
     - +.icloud.se
-    - +.icloud.si
+    - +.applemx-icloud.com
     - +.icloud.sk
     - +.icloud.vn
     - +.icloudads.net
-    - +.icloudbox.net
-    - +.icloudbrowser.net
-    - +.icloude.com
+    - +.icloud.si
+    - +.icloud-content.com
+    - +.icloud.ie
     - +.icloudhome.com
     - +.icloudmail.net
     - +.icloudmusic.net
@@ -44,6 +43,8 @@ payload:
     - +.myicloud.net
     - +.mylcloud.net
     - +.wwwicloud.com
+    - +.icloud.com.akadns.net
+    - +.icloud.com.edgekey.net
     - +.apple-icloud.cn
     - +.appleicloud.cn
     - +.icloud-apple.cn
