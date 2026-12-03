@@ -22,23 +22,21 @@ payload:
     - +.ssrpass.pw
     - +.stc-server.com
     - +.hutao.cloud
-    - +.n3ro.lol
-    - +.n3ro.net
-    - +.n3ro.wtf
     - +.squirrelvpn.com
     - +.squirrelgroup.net
-    - +.surflite.co
-    - +.surflite.net
-    - +.boslife.biz
-    - +.boslife.net
-    - +.cylink.pro
-    - +.cylink0122.icu
-    - +.duyaoss.com
-    - +.duyaossr.com
+    - +.nexitally.com
+    - +.nexitallysafe.com
+    - +.nexitcore.com
     - +.paofu.cloud
     - +.paofuyun.me
     - +.shadowsocks.com
     - +.shadowsocks.nl
+    - +.boslife.biz
+    - +.boslife.net
+    - +.duyaoss.com
+    - +.duyaossr.com
+    - +.surflite.co
+    - +.surflite.net
     - +.vilavpn.com
     - +.vilavpn.xyz
     - +.vilavpn1.xyz
@@ -50,21 +48,23 @@ payload:
     - +.vilavpn7.xyz
     - +.928.plus
     - +.zind.cloud
-    - +.justmysocks.net
-    - +.justmysocks1.net
-    - +.justmysocks2.net
-    - +.justmysocks4.net
-    - +.nordcdn.com
-    - +.nordvpn.com
-    - +.hitun.io
-    - +.xn--90wwvt03e.com
-    - +.nexitally.com
-    - +.nexitallysafe.com
-    - +.nexitcore.com
     - +.dlercloud.com
     - +.dlercloud.org
     - +.dlercloud.me
     - +.dleris.best
+    - +.nordcdn.com
+    - +.nordvpn.com
+    - +.n3ro.lol
+    - +.n3ro.net
+    - +.n3ro.wtf
     - +.airport-gov-cn.com
     - +.cnix-gov-cn.com
     - +.xn--d4ty0ojsqzfd.com
+    - +.cylink.pro
+    - +.cylink0122.icu
+    - +.hitun.io
+    - +.xn--90wwvt03e.com
+    - +.justmysocks.net
+    - +.justmysocks1.net
+    - +.justmysocks2.net
+    - +.justmysocks4.net

@@ -2,16 +2,17 @@ payload:
     - fbcdn-a.akamaihd.net
     - developers.facebook.com
     - +.atmeta.com
-    - +.llama.com
-    - +.meta.ai
     - +.meta.com
-    - +.metaaiusercontent.com
-    - +.metaaivm.com
-    - +.muse.ai
     - +.fbmessenger.com
     - +.m.me
     - +.messenger.com
     - +.nbabot.net
+    - +.llama.com
+    - +.meta.ai
+    - +.metaaiusercontent.com
+    - +.metaaivm.com
+    - +.muse.ai
+    - +.vibes.ai
     - +.binoculus.com
     - +.buyoculus.com
     - +.ocul.us

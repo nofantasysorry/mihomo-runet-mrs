@@ -1,7 +1,6 @@
 payload:
     - +.ir
     - +.xn--mgba3a4f16a
-    - +.zarinpal.com
     - +.loxblog.com
     - +.niniweblog.com
     - +.rozblog.com
@@ -21,23 +20,39 @@ payload:
     - +.mahex.com
     - +.podro.com
     - +.tipaxco.com
-    - +.digi-kala.com
-    - +.janebi.com
-    - +.sheypoor.com
-    - +.torob.com
-    - +.digikala.com
-    - +.digikalabusiness.com
-    - +.digikalajet.com
-    - +.digistyle.com
-    - +.divar.cloud
-    - +.divarcdn.com
-    - +.bale.ai
-    - +.eitaa.com
-    - +.gap.im
-    - +.gaplication.com
-    - +.niniban.com
-    - +.ninisite.com
-    - +.virasty.com
+    - +.agrieng.org
+    - +.asriran.com
+    - +.eghtesadnews.com
+    - +.fararu.com
+    - +.hawzahnews.com
+    - +.iraneconomist.com
+    - +.mehrnews.com
+    - +.parsine.com
+    - +.qodsna.com
+    - +.saat24.com
+    - +.sobhanehonline.com
+    - +.tasnimnews.com
+    - +.tejaratnews.com
+    - +.7sobh.com
+    - +.abrarnews.com
+    - +.donya-e-eqtesad.com
+    - +.ebtekarnews.com
+    - +.ettelaat.com
+    - +.financialtribune.com
+    - +.blogfa.com
+    - +.khabarvarzeshi.com
+    - +.khorasannews.com
+    - +.resalat-news.com
+    - +.tehrantimes.com
+    - +.asanpardakht.com
+    - +.bitbarg.me
+    - +.zarinpal.com
+    - +.mydigipay.com
+    - +.behpardakht.com
+    - +.asanpardakht.net
+    - +.vandar.app
+    - +.vandar.io
+    - +.weswap.digital
     - +.abrha.net
     - +.afranet.com
     - +.arvancloud.com
@@ -62,60 +77,12 @@ payload:
     - +.softgozar.com
     - +.yasdl.com
     - +.zhaket.com
-    - +.adivery.com
-    - +.blogfa.com
-    - +.najva.com
-    - +.sabavision.com
-    - +.yektanet.com
-    - +.asriran.com
-    - +.eghtesadnews.com
-    - +.fararu.com
-    - +.hawzahnews.com
-    - +.iraneconomist.com
-    - +.mehrnews.com
-    - +.parsine.com
-    - +.qodsna.com
-    - +.saat24.com
-    - +.sobhanehonline.com
-    - +.tasnimnews.com
-    - +.tejaratnews.com
-    - +.7sobh.com
-    - +.abrarnews.com
-    - +.donya-e-eqtesad.com
-    - +.ebtekarnews.com
-    - +.ettelaat.com
-    - +.financialtribune.com
-    - +.iran-newspaper.com
-    - +.khabarvarzeshi.com
-    - +.khorasannews.com
-    - +.resalat-news.com
-    - +.tehrantimes.com
-    - +.asanpardakht.com
-    - +.bitbarg.me
-    - +.mydigipay.com
-    - +.behpardakht.com
-    - +.asanpardakht.net
-    - +.vandar.app
-    - +.vandar.io
-    - +.weswap.digital
-    - +.quera.org
-    - +.kaprila.com
-    - +.blogsky.com
-    - +.bmibourse.com
-    - +.agrieng.org
-    - +.bimeonline.com
-    - +.dana-insurance.com
-    - +.dayins.com
-    - +.bimehasia.com
-    - +.bimeh.com
-    - +.novininsurance.com
-    - +.mellatinsurance.com
-    - +.sinainsurance.com
-    - +.tapsi.cab
-    - +.tap33.me
     - +.cinematicket.org
     - +.melodify.app
     - +.melodify.pw
+    - +.iran-newspaper.com
+    - +.blogsky.com
+    - +.bt-broker.com
     - +.telewebion.net
     - +.aparat.com
     - +.aparatkids.com
@@ -125,7 +92,15 @@ payload:
     - +.sanjesh.org
     - +.sharif.edu
     - +.srttu.edu
-    - +.tap30.services
+    - +.bale.ai
+    - +.webinarplus.online
+    - +.iranlms.org
+    - +.eitaa.com
+    - +.gap.im
+    - +.gaplication.com
+    - +.niniban.com
+    - +.ninisite.com
+    - +.virasty.com
     - +.cdnsnapptrip.com
     - +.snapp-box.com
     - +.snapp.cab
@@ -140,6 +115,36 @@ payload:
     - +.snappfood.dev
     - +.snapproom.com
     - +.snapptrip.com
+    - +.adivery.com
+    - +.kaprila.com
+    - +.najva.com
+    - +.sabavision.com
+    - +.yektanet.com
+    - +.quera.org
+    - +.bimeonline.com
+    - +.dana-insurance.com
+    - +.dayins.com
+    - +.bimehasia.com
+    - +.bimeh.com
+    - +.novininsurance.com
+    - +.mellatinsurance.com
+    - +.sinainsurance.com
+    - +.melotar.com
+    - +.digi-kala.com
+    - +.janebi.com
+    - +.sheypoor.com
+    - +.torob.com
+    - +.digikala.com
+    - +.digikalabusiness.com
+    - +.digikalajet.com
+    - +.digistyle.com
+    - +.divar.cloud
+    - +.divarcdn.com
+    - +.flightio.com
+    - +.mrbilit.com
+    - +.tap30.services
+    - +.tap33.me
+    - +.tapsi.cab
     - +.agri-bank.com
     - +.ansarbank.com
     - +.blubank.com
@@ -152,13 +157,13 @@ payload:
     - +.abanbroker.com
     - +.bahmanbroker.com
     - +.bkisecurities.com
-    - +.bt-broker.com
     - +.danabroker.com
     - +.emofid.com
     - +.mofidonline.com
     - +.etminansahm.com
     - +.hafezbourse.com
     - +.irfarabi.com
+    - +.bmibourse.com
     - +.bourseiness.com
     - +.sdbhouse.com
     - +.novinbourse.com
@@ -180,12 +185,7 @@ payload:
     - +.ramzinex.com
     - +.tabdeal.org
     - +.tetherland.com
-    - +.mrbilit.com
+    - +.toplearn.com
     - +.faradars.org
     - +.maktabkhooneh.org
     - +.newdars.com
-    - +.toplearn.com
-    - +.melotar.com
-    - +.iranlms.org
-    - +.webinarplus.online
-    - +.flightio.com

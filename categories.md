@@ -1206,6 +1206,7 @@ Generated automatically from the latest conversion output.
 - `meituan.mrs`
 - `meizu.mrs`
 - `messenger.mrs`
+- `meta-ai.mrs`
 - `meta.mrs`
 - `meta@ads.mrs`
 - `metabrainz.mrs`

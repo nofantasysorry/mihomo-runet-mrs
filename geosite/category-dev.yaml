@@ -1,4 +1,7 @@
 payload:
+    - amp.akamaized.net
+    - android.googlesource.com
+    - homebrew.bintray.com
     - az764295.vo.msecnd.net
     - bingsettingssearch.trafficmanager.net
     - builds.dotnet.microsoft.com
@@ -17,10 +20,7 @@ payload:
     - vscode.blob.core.windows.net
     - vscode.search.windows.net
     - vsmarketplacebadge.apphb.com
-    - gitlab-assets.oss-cn-hongkong.aliyuncs.com
-    - developers.facebook.com
     - nix-community.github.io
-    - android.googlesource.com
     - firebase.googleapis.com
     - firebaseappcheck.googleapis.com
     - firebaseappdistribution.googleapis.com
@@ -32,14 +32,9 @@ payload:
     - firebaseinstallations.googleapis.com
     - firebaseperusertopics-pa.googleapis.com
     - firebaseremoteconfig.googleapis.com
-    - d29vzk4ow07wi7.cloudfront.net
-    - notary-submissions-prod.s3-accelerate.amazonaws.com
-    - notary-submissions-prod.s3.us-west-2.amazonaws.com
-    - appleworldwidedeveloper.hb-api.omtrdc.net
-    - appleworldwidedeveloper.sc.omtrdc.net
-    - p-events-delivery.akamaized.net
-    - homebrew.bintray.com
-    - amp.akamaized.net
+    - developers.facebook.com
+    - docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+    - docker-pinata-support.s3.amazonaws.com
     - github-api.arkoselabs.com
     - github-cloud.s3.amazonaws.com
     - github-production-release-asset-2e65be.s3.amazonaws.com
@@ -71,12 +66,18 @@ payload:
     - copilot-workspace.githubnext.com
     - production-copilot-host-westus.webpubsub.azure.com
     - copilotprodattachments.blob.core.windows.net
-    - docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
-    - docker-pinata-support.s3.amazonaws.com
-    - +.java
+    - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+    - d29vzk4ow07wi7.cloudfront.net
+    - notary-submissions-prod.s3-accelerate.amazonaws.com
+    - notary-submissions-prod.s3.us-west-2.amazonaws.com
+    - appleworldwidedeveloper.hb-api.omtrdc.net
+    - appleworldwidedeveloper.sc.omtrdc.net
+    - p-events-delivery.akamaized.net
     - +.android
-    - +.nixlang.com
-    - +.ubuntu.com
+    - +.java
+    - +.mathoverflow.net
+    - +.pypi.io
+    - +.alpinelinux.org
     - +.apache.org
     - +.artixlinux.org
     - +.badgen.net
@@ -171,8 +172,8 @@ payload:
     - +.system76.com
     - +.tampermonkey.net
     - +.termius.com
-    - +.topcoder.com
-    - +.cachix.org
+    - +.stackauth.com
+    - +.tortoisegit.org
     - +.unpkg.com
     - +.videojs.com
     - +.videolan.org
@@ -199,16 +200,50 @@ payload:
     - +.getsafety.com
     - +.pyup.io
     - +.safetycli.com
-    - +.consul.io
-    - +.hashicorp.com
-    - +.nomadproject.io
-    - +.packer.io
-    - +.terraform.io
-    - +.vagrantcloud.com
-    - +.vagrantup.com
-    - +.vaultproject.io
-    - +.java.com
-    - +.java.net
+    - +.readthedocs-hosted.com
+    - +.readthedocs.com
+    - +.readthedocs.io
+    - +.readthedocs.org
+    - +.termux.com
+    - +.termux.dev
+    - +.termux.org
+    - +.lfai.foundation
+    - +.linuxfoundation.org
+    - +.openjsf.org
+    - +.amp.dev
+    - +.ampproject.com
+    - +.ampproject.net
+    - +.ampproject.org
+    - +.electronjs.org
+    - +.jquery.com
+    - +.jquerymobile.com
+    - +.jqueryui.com
+    - +.mochajs.org
+    - +.nodejs.org
+    - +.kernel.org
+    - +.linux.org
+    - +.codeberg.org
+    - +.codeberg.page
+    - +.mongodb.com
+    - +.mongodb.org
+    - +.android.com
+    - +.androidify.com
+    - +.v8.dev
+    - +.v8project.org
+    - +.gitbook.com
+    - +.gitbook.io
+    - +.brew.sh
+    - +.sourcehut.org
+    - +.sr.ht
+    - +.tilda.cc
+    - +.tilda.ru
+    - +.tilda.ws
+    - +.tildaapi.com
+    - +.tildacdn.com
+    - +.tildacdn.net
+    - +.embed.ly
+    - +.embedly.com
+    - +.playerjs.io
     - +.adaptivecards.io
     - +.api-extractor.com
     - +.apisof.net
@@ -263,23 +298,134 @@ payload:
     - +.vscodeedu.app
     - +.vscodeedu.com
     - +.xamarin.com
-    - +.archlinux.de
-    - +.archlinux.org
-    - +.archlinux.page
-    - +.archlinuxarm.org
-    - +.pkgbuild.com
-    - +.archlinuxcn.org
-    - +.codebuff.com
-    - +.freebuff.com
-    - +.gitlab.com
-    - +.gitlab.io
-    - +.gitlab.net
-    - +.gitlab-static.net
-    - +.scala-lang.org
-    - +.scala-sbt.org
-    - +.mystrikingly.com
-    - +.strikingly.com
-    - +.strikinglycdn.com
+    - +.videopress.com
+    - +.w.org
+    - +.wordcamp.org
+    - +.wordpress.com
+    - +.wordpress.net
+    - +.wordpress.org
+    - +.wordpress.tv
+    - +.wp-themes.com
+    - +.wp.com
+    - +.wpvip.com
+    - +.kubernetes.io
+    - +.k8s.io
+    - +.nix.dev
+    - +.nix.store
+    - +.nixcon.org
+    - +.nixcon2017.org
+    - +.nixlang.com
+    - +.nixos.org
+    - +.nixpkgs.org
+    - +.builtwithnix.org
+    - +.cachix.org
+    - +.mynixos.com
+    - +.nix-community.org
+    - +.nixos.wiki
+    - +.polymer-project.org
+    - +.polymerproject.org
+    - +.fastlane.ci
+    - +.fastlane.tools
+    - +.fedoraforum.org
+    - +.fedorainfracloud.org
+    - +.fedoramagazine.org
+    - +.fedorapeople.org
+    - +.fedoraproject.org
+    - +.getfedora.org
+    - +.consul.io
+    - +.hashicorp.com
+    - +.nomadproject.io
+    - +.packer.io
+    - +.terraform.io
+    - +.vagrantcloud.com
+    - +.vagrantup.com
+    - +.vaultproject.io
+    - +.nginx.com
+    - +.nginx.org
+    - +.fontawesome.com
+    - +.fortawesome.com
+    - +.fury.blog
+    - +.fury.co
+    - +.fury.dev
+    - +.fury.help
+    - +.fury.io
+    - +.gemfury.com
+    - +.java.com
+    - +.java.net
+    - +.pycon.org
+    - +.pypa.io
+    - +.stackapps.com
+    - +.pypi.org
+    - +.python.org
+    - +.pythonhosted.org
+    - +.ruby-lang.org
+    - +.rubygems.org
+    - +.sstatic.net
+    - +.sentry.dev
+    - +.sentry.io
+    - +.sentry-cdn.com
+    - +.askubuntu.com
+    - +.blogoverflow.com
+    - +.codeforaliving.io
+    - +.adventofcode.com
+    - +.serverfault.com
+    - +.getsentry.com
+    - +.almalinux.org
+    - +.topcoder.com
+    - +.stackexchange.com
+    - +.stackmod.blog
+    - +.stackoverflow.blog
+    - +.stackoverflow.co
+    - +.stackoverflow.com
+    - +.stackoverflow.email
+    - +.stackoverflow.help
+    - +.stackoverflow.net
+    - +.stackoverflowbusiness.com
+    - +.stackoverflowcareers.com
+    - +.stackoverflowjobs.com
+    - +.stackoverflowsolutions.com
+    - +.stackoverflowteams.com
+    - +.stacksnippets.net
+    - +.superuser.com
+    - +.tex-talk.net
+    - +.thesffblog.com
+    - +.discourse-cdn.com
+    - +.discourse.group
+    - +.discourse.org
+    - +.flathub.org
+    - +.flatpak.org
+    - +.crashlytics.com
+    - +.firebase.com
+    - +.firebase.dev
+    - +.firebase.io
+    - +.firebaseapp.com
+    - +.firebaseio.com
+    - +.grafana.net
+    - +.grafana.com
+    - +.webkit.org
+    - +.redis.io
+    - +.redislabs.com
+    - +.editorx.com
+    - +.parastorage.com
+    - +.wix-code.com
+    - +.wix.com
+    - +.wixanswers.com
+    - +.wixapps.net
+    - +.wixmp.com
+    - +.wixsite.com
+    - +.wixstatic.com
+    - +.canonical.com
+    - +.ubuntu.com
+    - +.ubuntu.net
+    - +.ubuntuforums.org
+    - +.ubuntu-touch.io
+    - +.launchpad.net
+    - +.launchpadcontent.net
+    - +.launchpadlibrarian.com
+    - +.launchpadlibrarian.net
+    - +.launchpadlibrarian.org
+    - +.snapcraft.io
+    - +.snapstore.io
     - +.accountkit.com
     - +.atscaleconference.com
     - +.botorch.org
@@ -323,62 +469,6 @@ payload:
     - +.rocksdb.net
     - +.rocksdb.org
     - +.yogalayout.com
-    - +.flathub.org
-    - +.flatpak.org
-    - +.github1s.com
-    - +.sourcegraph.com
-    - +.tilda.cc
-    - +.tilda.ru
-    - +.tilda.ws
-    - +.tildaapi.com
-    - +.tildacdn.com
-    - +.tildacdn.net
-    - +.v8.dev
-    - +.v8project.org
-    - +.braventures.com
-    - +.braveux.com
-    - +.compass.is
-    - +.fightforux.com
-    - +.forthebadge.com
-    - +.stockagainstphotography.com
-    - +.polymer-project.org
-    - +.polymerproject.org
-    - +.getsentry.com
-    - +.sentry.dev
-    - +.sentry.io
-    - +.sentry-cdn.com
-    - +.webflow-ext.com
-    - +.webflow.com
-    - +.webflow.io
-    - +.website-files.com
-    - +.canonical.com
-    - +.snapcraft.io
-    - +.snapstore.io
-    - +.builtwithnix.org
-    - +.ubuntu.net
-    - +.ubuntuforums.org
-    - +.ubuntu-touch.io
-    - +.launchpad.net
-    - +.launchpadcontent.net
-    - +.nixpkgs.org
-    - +.launchpadlibrarian.net
-    - +.launchpadlibrarian.org
-    - +.nix.dev
-    - +.nix.store
-    - +.nixcon.org
-    - +.nixcon2017.org
-    - +.almalinux.org
-    - +.nixos.org
-    - +.launchpadlibrarian.com
-    - +.alpinelinux.org
-    - +.tortoisegit.org
-    - +.mynixos.com
-    - +.nix-community.org
-    - +.nixos.wiki
-    - +.openwrt.org
-    - +.lede-project.org
-    - +.redis.io
-    - +.redislabs.com
     - +.go-lang.com
     - +.go-lang.net
     - +.go-lang.org
@@ -387,235 +477,19 @@ payload:
     - +.golang.com
     - +.golang.net
     - +.golang.org
-    - +.datalore.io
-    - +.intellij.com
-    - +.intellij.net
-    - +.intellij.org
-    - +.jb.gg
-    - +.jetbrains.cloud
-    - +.jetbrains.com
-    - +.jetbrains.dev
-    - +.jetbrains.net
-    - +.jetbrains.org
-    - +.jetbrains.ru
-    - +.jetbrains.space
-    - +.jetbrains.team
-    - +.kotl.in
-    - +.kotlinconf.com
-    - +.kotlinlang.org
-    - +.ktor.io
-    - +.myjetbrains.com
-    - +.talkingkotlin.com
-    - +.youtrack.cloud
-    - +.grazie.ai
-    - +.jetbrains.ai
-    - +.anaconda.cloud
-    - +.qt-project.org
-    - +.qt.io
-    - +.anaconda.com
-    - +.anaconda.org
-    - +.conda.io
-    - +.adventofcode.com
-    - +.android.com
-    - +.androidify.com
-    - +.fedoraforum.org
-    - +.fedorainfracloud.org
-    - +.fedoramagazine.org
-    - +.fedorapeople.org
-    - +.fedoraproject.org
-    - +.getfedora.org
-    - +.haskell.org
-    - +.haskellstack.org
-    - +.stackage.org
-    - +.crashlytics.com
-    - +.firebase.com
-    - +.firebase.dev
-    - +.firebase.io
-    - +.firebaseapp.com
-    - +.firebaseio.com
-    - +.nginx.org
-    - +.jfrog.com
-    - +.jfrog.org
-    - +.bintray.com
-    - +.rust-lang.org
-    - +.rustup.rs
-    - +.crates.io
-    - +.docs.rs
-    - +.termux.com
-    - +.termux.dev
-    - +.termux.org
-    - +.gitbook.com
-    - +.gitbook.io
-    - +.grafana.com
-    - +.grafana.net
-    - +.01.org
-    - +.hyperscan.io
-    - +.intellinuxgraphics.com
-    - +.intellinuxgraphics.net
-    - +.oneapi.com
-    - +.oneapi.io
-    - +.opencas.io
-    - +.opendroneid.org
-    - +.openvino.ai
-    - +.openvinotoolkit.org
-    - +.renderingtoolkit.org
-    - +.snap-telemetry.io
-    - +.universalscalablefirmware.org
-    - +.acpica.com
-    - +.clearlinux.org
-    - +.ospray.net
-    - +.ospray.org
-    - +.readthedocs-hosted.com
-    - +.readthedocs.com
-    - +.readthedocs.io
-    - +.readthedocs.org
-    - +.macruby.com
-    - +.cups.org
-    - +.macruby.net
-    - +.swift.org
-    - +.appleswift.com
-    - +.webobjects.com
-    - +.wpewebkit.org
-    - +.calendarserver.org
-    - +.macruby.org
-    - +.macosforge.org
-    - +.servicetalk.io
-    - +.apple-cloudkit.com
-    - +.foundationdb.org
-    - +.apple-mapkit.com
-    - +.webkitgtk.org
-    - +.carekit.org
-    - +.researchandcare.org
-    - +.researchkit.hk
-    - +.researchkit.net
-    - +.researchkit.org
-    - +.researchkit.tv
-    - +.webkit.org
-    - +.nginx.com
-    - +.mongodb.org
-    - +.mongodb.com
-    - +.dockerstatic.com
-    - +.docker.io
-    - +.docker.com
-    - +.fontawesome.com
-    - +.fortawesome.com
-    - +.perl.org
-    - +.cpan.org
-    - +.metacpan.org
-    - +.modperl.pl
-    - +.compose-spec.io
-    - +.editorx.com
-    - +.parastorage.com
-    - +.wix-code.com
-    - +.wix.com
-    - +.wixanswers.com
-    - +.wixapps.net
-    - +.wixmp.com
-    - +.wixsite.com
-    - +.wixstatic.com
-    - +.bootstrapcdn.com
-    - +.getbootstrap.com
-    - +.dart.dev
-    - +.dartlang.org
-    - +.dartpad.dev
-    - +.kubernetes.io
-    - +.k8s.io
-    - +.pycon.org
-    - +.pypa.io
-    - +.pypi.io
-    - +.pypi.org
-    - +.python.org
-    - +.pythonhosted.org
-    - +.redhat.com
-    - +.redhat.org
-    - +.sourcehut.org
-    - +.sr.ht
-    - +.framer.com
-    - +.framer.website
-    - +.framercanvas.com
-    - +.framerstatic.com
-    - +.framerusercontent.com
-    - +.ruby-lang.org
-    - +.rubygems.org
-    - +.askubuntu.com
-    - +.blogoverflow.com
-    - +.codeforaliving.io
-    - +.mathoverflow.net
-    - +.serverfault.com
-    - +.sstatic.net
-    - +.stackapps.com
-    - +.stackauth.com
-    - +.stackexchange.com
-    - +.stackmod.blog
-    - +.stackoverflow.blog
-    - +.stackoverflow.co
-    - +.stackoverflow.com
-    - +.stackoverflow.email
-    - +.stackoverflow.help
-    - +.stackoverflow.net
-    - +.stackoverflowbusiness.com
-    - +.stackoverflowcareers.com
-    - +.stackoverflowjobs.com
-    - +.stackoverflowsolutions.com
-    - +.stackoverflowteams.com
-    - +.stacksnippets.net
-    - +.superuser.com
-    - +.tex-talk.net
-    - +.thesffblog.com
-    - +.unity.com
-    - +.unity3d.com
-    - +.vivox.com
-    - +.videopress.com
-    - +.w.org
-    - +.wordcamp.org
-    - +.wordpress.com
-    - +.wordpress.net
-    - +.wordpress.org
-    - +.wordpress.tv
-    - +.wp-themes.com
-    - +.wp.com
-    - +.wpvip.com
-    - +.fastlane.ci
-    - +.fastlane.tools
-    - +.fury.blog
-    - +.fury.co
-    - +.fury.dev
-    - +.fury.help
-    - +.fury.io
-    - +.gemfury.com
-    - +.brew.sh
-    - +.lfai.foundation
-    - +.linuxfoundation.org
-    - +.kernel.org
-    - +.linux.org
-    - +.openjsf.org
-    - +.amp.dev
-    - +.ampproject.com
-    - +.ampproject.net
-    - +.ampproject.org
-    - +.electronjs.org
-    - +.jquery.com
-    - +.jquerymobile.com
-    - +.jqueryui.com
-    - +.mochajs.org
-    - +.nodejs.org
-    - +.azurecr.io
-    - +.ecr.aws
-    - +.gcr.io
-    - +.ghcr.io
-    - +.quay.io
-    - +.discourse.org
-    - +.discourse.group
-    - +.discourse-cdn.com
-    - +.embed.ly
-    - +.embedly.com
-    - +.playerjs.io
     - +.flutter.dev
     - +.flutterapp.com
     - +.pub.dev
+    - +.github1s.com
+    - +.sourcegraph.com
+    - +.compose-spec.io
+    - +.docker.com
+    - +.docker.io
+    - +.dockerstatic.com
     - +.atom.io
     - +.dependabot.com
     - +.gh.io
+    - +.ghcr.io
     - +.ghe.com
     - +.git.io
     - +.github.ai
@@ -643,21 +517,148 @@ payload:
     - +.npm.community
     - +.npmjs.com
     - +.npmjs.org
-    - +.codeberg.org
-    - +.codeberg.page
+    - +.datalore.io
+    - +.intellij.com
+    - +.intellij.net
+    - +.intellij.org
+    - +.jb.gg
+    - +.jetbrains.cloud
+    - +.jetbrains.com
+    - +.jetbrains.dev
+    - +.jetbrains.net
+    - +.jetbrains.org
+    - +.jetbrains.ru
+    - +.jetbrains.space
+    - +.jetbrains.team
+    - +.kotl.in
+    - +.kotlinconf.com
+    - +.kotlinlang.org
+    - +.ktor.io
+    - +.myjetbrains.com
+    - +.talkingkotlin.com
+    - +.youtrack.cloud
+    - +.grazie.ai
+    - +.jetbrains.ai
+    - +.researchkit.tv
+    - +.mystrikingly.com
+    - +.strikingly.com
+    - +.strikinglycdn.com
+    - +.webflow-ext.com
+    - +.webflow.com
+    - +.webflow.io
+    - +.website-files.com
+    - +.archlinux.de
+    - +.archlinux.org
+    - +.archlinux.page
+    - +.archlinuxarm.org
+    - +.pkgbuild.com
+    - +.archlinuxcn.org
+    - +.bootstrapcdn.com
+    - +.getbootstrap.com
+    - +.codebuff.com
+    - +.freebuff.com
+    - +.gitlab.com
+    - +.gitlab.io
+    - +.gitlab.net
+    - +.gitlab-static.net
+    - +.haskell.org
+    - +.haskellstack.org
+    - +.stackage.org
+    - +.braventures.com
+    - +.braveux.com
+    - +.compass.is
+    - +.fightforux.com
+    - +.forthebadge.com
+    - +.stockagainstphotography.com
+    - +.dart.dev
+    - +.dartlang.org
+    - +.dartpad.dev
     - +.debian.org
     - +.dotdeb.org
-    - +.devstreaming-cdn.apple.com
-    - +.devimages-cdn.apple.com
-    - +.mcr.microsoft.com
-    - +.greenend.org.uk
-    - +.visualstudio.co.uk
-    - +.developer.apple.com
+    - +.researchkit.org
+    - +.framer.com
+    - +.framer.website
+    - +.framercanvas.com
+    - +.framerstatic.com
+    - +.framerusercontent.com
+    - +.jfrog.com
+    - +.jfrog.org
+    - +.bintray.com
+    - +.openwrt.org
+    - +.lede-project.org
+    - +.perl.org
+    - +.cpan.org
+    - +.metacpan.org
+    - +.modperl.pl
+    - +.researchkit.net
+    - +.redhat.com
+    - +.redhat.org
+    - +.anaconda.cloud
+    - +.anaconda.com
+    - +.anaconda.org
+    - +.conda.io
+    - +.azurecr.io
+    - +.ecr.aws
+    - +.gcr.io
+    - +.quay.io
+    - +.researchkit.hk
+    - +.researchandcare.org
+    - +.carekit.org
+    - +.unity.com
+    - +.unity3d.com
+    - +.vivox.com
+    - +.01.org
+    - +.hyperscan.io
+    - +.intellinuxgraphics.com
+    - +.intellinuxgraphics.net
+    - +.oneapi.com
+    - +.oneapi.io
+    - +.opencas.io
+    - +.opendroneid.org
+    - +.openvino.ai
+    - +.openvinotoolkit.org
+    - +.renderingtoolkit.org
+    - +.snap-telemetry.io
+    - +.universalscalablefirmware.org
+    - +.acpica.com
+    - +.clearlinux.org
+    - +.ospray.net
+    - +.ospray.org
+    - +.qt.io
+    - +.qt-project.org
+    - +.rust-lang.org
+    - +.rustup.rs
+    - +.crates.io
+    - +.docs.rs
+    - +.scala-lang.org
+    - +.scala-sbt.org
+    - +.macruby.com
+    - +.cups.org
+    - +.macruby.net
+    - +.swift.org
+    - +.appleswift.com
+    - +.webobjects.com
+    - +.wpewebkit.org
+    - +.calendarserver.org
+    - +.macruby.org
+    - +.macosforge.org
+    - +.servicetalk.io
+    - +.apple-cloudkit.com
+    - +.foundationdb.org
+    - +.apple-mapkit.com
+    - +.webkitgtk.org
     - +.developerservices2.apple.com
-    - +.playgrounds-cdn.apple.com
+    - +.devstreaming-cdn.apple.com
+    - +.mcr.microsoft.com
     - +.timestamp.apple.com
+    - +.greenend.org.uk
+    - +.playgrounds-cdn.apple.com
+    - +.visualstudio.co.uk
     - +.firebase.google.com
+    - +.devimages-cdn.apple.com
+    - +.developer.apple.com
     - +.debian.map.fastlydns.net
+    - cdn.ampproject.org
     - +.microsoftreactor.cn
     - +.microsoftreactor.com.cn
     - +.reactorms.com.cn
@@ -665,13 +666,25 @@ payload:
     - download.visualstudio.microsoft.com
     - rt.services.visualstudio.com
     - vscode.download.prss.microsoft.com
-    - +.jetbrains.com.cn
-    - +.cdn.jetbrains.com
     - crashlyticsreports-pa.googleapis.com
     - firebase-settings.crashlytics.com
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
     - update.crashlytics.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.jetbrains.com.cn
+    - +.cdn.jetbrains.com
+    - +.analytics.cloud.unity3d.com
+    - +.config.uca.cloud.unity3d.com
+    - +.cdp.cloud.unity3d.com
+    - +.prd-lender.cdp.internal.unity3d.com
+    - +.iads.unity3d.com
+    - +.perf.cloud.unity3d.com
+    - +.perf-events.cloud.unity3d.com
+    - +.unityads.unity3d.com
     - cdn.apple-mapkit.com
     - cdn1.apple-mapkit.com
     - cdn2.apple-mapkit.com
@@ -686,16 +699,3 @@ payload:
     - +.researchkit.com.cn
     - +.swiftui.cn
     - +.swiftui.com.cn
-    - +.analytics.cloud.unity3d.com
-    - +.config.uca.cloud.unity3d.com
-    - +.cdp.cloud.unity3d.com
-    - +.prd-lender.cdp.internal.unity3d.com
-    - +.iads.unity3d.com
-    - +.perf.cloud.unity3d.com
-    - +.perf-events.cloud.unity3d.com
-    - +.unityads.unity3d.com
-    - cdn.ampproject.org
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
