@@ -1,11 +1,12 @@
 payload:
     - DOMAIN,edu.tinkoff.ru
     - DOMAIN,education.tbank.ru
-    - DOMAIN-SUFFIX,novikom.ru
-    - DOMAIN-SUFFIX,etna.ai
+    - DOMAIN-SUFFIX,norvikbank.ru
+    - DOMAIN-SUFFIX,atomyze.ru
     - DOMAIN-SUFFIX,alfabank.st
     - DOMAIN-SUFFIX,alfadirect.ru
     - DOMAIN-SUFFIX,myapelsin.ru
+    - DOMAIN-SUFFIX,payzonaecom.com
     - DOMAIN-SUFFIX,bank131.com
     - DOMAIN-SUFFIX,bank131.ru
     - DOMAIN-SUFFIX,isnbank.ru
@@ -55,7 +56,7 @@ payload:
     - DOMAIN-SUFFIX,spbexchange.ru
     - DOMAIN-SUFFIX,spvb.ru
     - DOMAIN-SUFFIX,solid.ru
-    - DOMAIN-SUFFIX,solidbank.ru
+    - DOMAIN-SUFFIX,alfa.me
     - DOMAIN-SUFFIX,halvacard.ru
     - DOMAIN-SUFFIX,home.bank
     - DOMAIN-SUFFIX,homecredit.ru
@@ -88,7 +89,7 @@ payload:
     - DOMAIN-SUFFIX,credit-zenit.ru
     - DOMAIN-SUFFIX,zenit-card.ru
     - DOMAIN-SUFFIX,zenit.ru
-    - DOMAIN-SUFFIX,alfa.me
+    - DOMAIN-SUFFIX,asia-pay.ru
     - DOMAIN-SUFFIX,best2pay.net
     - DOMAIN-SUFFIX,koronapay.com
     - DOMAIN-SUFFIX,moneta.ru
@@ -151,8 +152,8 @@ payload:
     - DOMAIN-SUFFIX,finambank.ru
     - DOMAIN-SUFFIX,finstarbank.ru
     - DOMAIN-SUFFIX,forabank.ru
-    - DOMAIN-SUFFIX,spasibosberbank.ru
-    - DOMAIN-SUFFIX,ns-bank.ru
+    - DOMAIN-SUFFIX,tinkoff-edu.ru
+    - DOMAIN-SUFFIX,forshtadt.ru
     - DOMAIN-SUFFIX,gaztransbank.ru
     - DOMAIN-SUFFIX,gebank.ru
     - DOMAIN-SUFFIX,genbank.ru
@@ -176,10 +177,10 @@ payload:
     - DOMAIN-SUFFIX,nico-bank.ru
     - DOMAIN-SUFFIX,nipbank.ru
     - DOMAIN-SUFFIX,noosferabank.ru
-    - DOMAIN-SUFFIX,norvikbank.ru
-    - DOMAIN-SUFFIX,asia-pay.ru
+    - DOMAIN-SUFFIX,solidbank.ru
     - DOMAIN-SUFFIX,alfabank.ru
-    - DOMAIN-SUFFIX,forshtadt.ru
+    - DOMAIN-SUFFIX,t-cpa.ru
+    - DOMAIN-SUFFIX,ns-bank.ru
     - DOMAIN-SUFFIX,nskbl.ru
     - DOMAIN-SUFFIX,okbank.ru
     - DOMAIN-SUFFIX,orbank.ru
@@ -195,9 +196,9 @@ payload:
     - DOMAIN-SUFFIX,resocreditbank.ru
     - DOMAIN-SUFFIX,rsb.ru
     - DOMAIN-SUFFIX,rshb.ru
-    - DOMAIN-SUFFIX,spasibosb.ru
-    - DOMAIN-SUFFIX,spasibobonus.ru
-    - DOMAIN-SUFFIX,spasibo.market
+    - DOMAIN-SUFFIX,prodcontest.com
+    - DOMAIN-SUFFIX,cu.ru
+    - DOMAIN-SUFFIX,centraluniversity.ru
     - DOMAIN-SUFFIX,sbibankllc.ru
     - DOMAIN-SUFFIX,sdm.ru
     - DOMAIN-SUFFIX,seb.ru
@@ -210,7 +211,7 @@ payload:
     - DOMAIN-SUFFIX,smbcr-bank.ru
     - DOMAIN-SUFFIX,sngb.ru
     - DOMAIN-SUFFIX,socium-bank.ru
-    - DOMAIN-SUFFIX,spasibo.digital
+    - DOMAIN-SUFFIX,xn--h1ao.site
     - DOMAIN-SUFFIX,svoi.ru
     - DOMAIN-SUFFIX,tagbank.ru
     - DOMAIN-SUFFIX,tatsotsbank.ru
@@ -229,6 +230,21 @@ payload:
     - DOMAIN-SUFFIX,vlbb.ru
     - DOMAIN-SUFFIX,wb-bank.ru
     - DOMAIN-SUFFIX,ziraatbank.ru
+    - DOMAIN-SUFFIX,bps-sberbank.by
+    - DOMAIN-SUFFIX,sber-bank.by
+    - DOMAIN-SUFFIX,sber.ru
+    - DOMAIN-SUFFIX,sberbank.com
+    - DOMAIN-SUFFIX,sberbank.ru
+    - DOMAIN-SUFFIX,sbrf.ru
+    - DOMAIN-SUFFIX,yookassa.ru
+    - DOMAIN-SUFFIX,yoomoney.ru
+    - DOMAIN-SUFFIX,cplsb.ru
+    - DOMAIN-SUFFIX,sberspasibo.ru
+    - DOMAIN-SUFFIX,spasibo.digital
+    - DOMAIN-SUFFIX,spasibo.market
+    - DOMAIN-SUFFIX,spasibobonus.ru
+    - DOMAIN-SUFFIX,spasibosb.ru
+    - DOMAIN-SUFFIX,spasibosberbank.ru
     - DOMAIN-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - DOMAIN-SUFFIX,xn----8sbkfzespdwig.xn--p1ai
     - DOMAIN-SUFFIX,xn----8sbwjbxyd.xn--p1ai
@@ -236,7 +252,7 @@ payload:
     - DOMAIN-SUFFIX,2w.ru
     - DOMAIN-SUFFIX,4c.ru
     - DOMAIN-SUFFIX,4epenaxa.com
-    - DOMAIN-SUFFIX,atomyze.ru
+    - DOMAIN-SUFFIX,novikom.ru
     - DOMAIN-SUFFIX,atomyze.tech
     - DOMAIN-SUFFIX,babki.ru
     - DOMAIN-SUFFIX,bankline.ru
@@ -253,7 +269,7 @@ payload:
     - DOMAIN-SUFFIX,electronicsignature.ru
     - DOMAIN-SUFFIX,enterly.ru
     - DOMAIN-SUFFIX,era-invest.ru
-    - DOMAIN-SUFFIX,novobank.ru
+    - DOMAIN-SUFFIX,etna.ai
     - DOMAIN-SUFFIX,gainstech.ru
     - DOMAIN-SUFFIX,gosdolgi.ru
     - DOMAIN-SUFFIX,it-katok.ru
@@ -293,7 +309,7 @@ payload:
     - DOMAIN-SUFFIX,t-bank.by
     - DOMAIN-SUFFIX,t-calls.ru
     - DOMAIN-SUFFIX,t-capital-funds.ru
-    - DOMAIN-SUFFIX,t-cpa.ru
+    - DOMAIN-SUFFIX,novobank.ru
     - DOMAIN-SUFFIX,t-dengi.ru
     - DOMAIN-SUFFIX,t-finance.group
     - DOMAIN-SUFFIX,t-finance.ru
@@ -334,21 +350,6 @@ payload:
     - DOMAIN-SUFFIX,xn--90aifd0az.shop
     - DOMAIN-SUFFIX,xn--b1aechhj6bof8g5a.site
     - DOMAIN-SUFFIX,xn--d1abkf4ap.fun
-    - DOMAIN-SUFFIX,xn--h1ao.site
-    - DOMAIN-SUFFIX,centraluniversity.ru
-    - DOMAIN-SUFFIX,cu.ru
-    - DOMAIN-SUFFIX,prodcontest.com
-    - DOMAIN-SUFFIX,tinkoff-edu.ru
-    - DOMAIN-SUFFIX,bps-sberbank.by
-    - DOMAIN-SUFFIX,sber-bank.by
-    - DOMAIN-SUFFIX,sber.ru
-    - DOMAIN-SUFFIX,sberbank.com
-    - DOMAIN-SUFFIX,sberbank.ru
-    - DOMAIN-SUFFIX,sbrf.ru
-    - DOMAIN-SUFFIX,yookassa.ru
-    - DOMAIN-SUFFIX,yoomoney.ru
-    - DOMAIN-SUFFIX,cplsb.ru
-    - DOMAIN-SUFFIX,sberspasibo.ru
     - DOMAIN-SUFFIX,ssb.msk.ru
     - DOMAIN-SUFFIX,ru.ccb.com
     - DOMAIN-SUFFIX,finance.ozon.ru

@@ -8,8 +8,8 @@ payload:
     - p7-juejin.byteimg.com
     - p8-juejin.byteimg.com
     - p9-juejin.byteimg.com
-    - +.juejin.im
-    - +.oschina.net
+    - +.tencent-cloud.cn
+    - +.bisheng.cn
     - +.ejoy.com
     - +.unity3dcloud.cn
     - +.kaihong.com
@@ -22,11 +22,56 @@ payload:
     - +.zuidaima.com
     - +.aixcoder.com
     - +.nnthink.com
+    - +.apifox.cn
+    - +.apifox.com
+    - +.blogjava.net
+    - +.cnblogs.com
+    - +.cnblogs.vip
+    - +.cnitblog.com
+    - +.cnweblog.com
+    - +.cppblog.com
+    - +.phpweblog.net
+    - +.teachblog.net
     - +.goproxy.cn
     - +.goproxy.io
+    - +.asktug.com
+    - +.pingcap.cn
+    - +.pingcap.com
+    - +.tidb.ai
+    - +.tidb.net
+    - +.tidbcloud.com
+    - +.tikv.org
+    - +.apipost.cn
+    - +.apipost.net
+    - +.juejin.cn
+    - +.juejin.im
+    - +.xitu.io
+    - +.dengguobi.com
+    - +.houyicaiji.com
+    - +.jinglingbiaozhu.com
+    - +.mysxl.cn
+    - +.sxl.cn
+    - +.sxlcdn.cn
+    - +.sxlcdn.com
+    - +.iteye.com
+    - +.csto.com
+    - +.csdn.com
+    - +.csdn.net
+    - +.gitbook.cn
+    - +.csdnimg.cn
+    - +.codechina.net
+    - +.datasea.cn
+    - +.kaifayun.com
+    - +.gitchat.cn
+    - +.gitcode.com
+    - +.gitcode.net
+    - +.atomgit.com
+    - +.rubyconfchina.org
+    - +.cocos.com
+    - +.jinrishici.com
     - +.hiascend.com
     - +.teleows.com
-    - +.bisheng.cn
+    - +.unitychina.cn
     - +.gneec.com
     - +.hiclc.com
     - +.gneec3.com
@@ -44,45 +89,16 @@ payload:
     - +.owsgo.com
     - +.huaweiapaas.com
     - +.mindspore.cn
-    - +.unitychina.cn
     - +.unity.cn
     - +.u3d.cn
-    - +.blogjava.net
-    - +.cnblogs.com
-    - +.cnblogs.vip
-    - +.cnitblog.com
-    - +.cnweblog.com
-    - +.cppblog.com
-    - +.phpweblog.net
-    - +.teachblog.net
-    - +.iteye.com
-    - +.csto.com
-    - +.csdn.com
-    - +.csdn.net
-    - +.gitbook.cn
-    - +.csdnimg.cn
-    - +.codechina.net
-    - +.datasea.cn
-    - +.kaifayun.com
-    - +.gitchat.cn
-    - +.gitcode.com
     - +.sifou.com
-    - +.cocos.com
-    - +.jinrishici.com
-    - +.ubuntukylin.com
-    - +.openkylin.top
-    - +.atomgit.com
-    - +.gitee.com
-    - +.gitee.io
-    - +.giteeusercontent.com
-    - +.mysxl.cn
-    - +.sxl.cn
-    - +.sxlcdn.cn
-    - +.sxlcdn.com
+    - +.pgyer.com
+    - +.tracup.com
+    - +.frontjs.com
     - +.openmidas.com
     - +.qq.design
     - +.qqgamedesign.com
-    - +.tencent-cloud.cn
+    - +.aardio.com
     - +.tencent-cloud.com
     - +.tencent.design
     - +.tencentcloud.com
@@ -94,40 +110,24 @@ payload:
     - +.cnb.space
     - +.coding.me
     - +.coding.net
+    - +.openkylin.top
+    - +.ubuntukylin.com
     - +.baltamatica.cn
     - +.baltamatica.net
     - +.baltamatica.com
-    - +.gitcode.net
-    - +.juejin.cn
-    - +.aardio.com
-    - +.xitu.io
-    - +.dengguobi.com
-    - +.houyicaiji.com
-    - +.jinglingbiaozhu.com
-    - +.pgyer.com
-    - +.tracup.com
-    - +.frontjs.com
-    - +.apifox.cn
-    - +.apifox.com
-    - +.apipost.cn
-    - +.apipost.net
-    - +.asktug.com
-    - +.pingcap.cn
-    - +.pingcap.com
-    - +.tidb.ai
-    - +.tidb.net
-    - +.tidbcloud.com
-    - +.tikv.org
-    - +.ruby-china.org
-    - +.rubyconfchina.org
     - +.segmentfault.com
+    - +.oschina.net
+    - +.gitee.com
+    - +.gitee.io
+    - +.giteeusercontent.com
+    - +.ruby-china.org
+    - +.csdn.net.cn
     - +.baltamatica.org.cn
-    - +.programmer.net.cn
-    - +.programmer.com.cn
     - +.gneec.com.cn
     - +.hikunpeng.com.cn
     - +.hisilicon.com.cn
-    - +.csdn.net.cn
+    - +.programmer.com.cn
+    - +.programmer.net.cn
     - +.badjs.weixinbridge.com
     - +.ads.unitychina.cn
     - +.splash-ads.cdn.unity.cn

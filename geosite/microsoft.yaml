@@ -70,10 +70,10 @@ payload:
     - +.office
     - +.skype
     - +.windows
-    - +.microsoft
     - +.bing
+    - +.microsoft
     - +.azure
-    - +.bingvisualsearch.com
+    - +.trafficmanager.net
     - +.managedmeetingrooms.com
     - +.microsoft.ch
     - +.microsoft.cl
@@ -166,12 +166,12 @@ payload:
     - +.l-msedge.net
     - +.latampartneruniversity.com
     - +.live.com
-    - +.start.com
+    - +.msocsp.com
     - +.live.eu
     - +.live.net
     - +.livingyourambition.com
     - +.makecode.org
-    - +.onedrive.com
+    - +.microsoftnewsforkids.com
     - +.meetfasttrack.com
     - +.meetyourdevices.com
     - +.mepn.com
@@ -198,12 +198,12 @@ payload:
     - +.microsoftlinc.com
     - +.microsoftonline-p.com
     - +.microsoftonline.com
-    - +.onedrive.co
+    - +.microsoftnews.org
     - +.microsoftpersonalcontent.com
     - +.microsoftready.com
     - +.microsoftsiteselection.com
     - +.microsoftstore.com
-    - +.microsoftstart.com
+    - +.xamarin.com
     - +.microsoftstream.com
     - +.microsoftteams.com
     - +.microsofttradein.com
@@ -278,7 +278,7 @@ payload:
     - +.successwithteams.com
     - +.surface.com
     - +.svc.ms
-    - +.onedrive.eu
+    - +.microsoftnewsforkids.net
     - +.sway.com
     - +.sysinternals.com
     - +.t-msedge.net
@@ -308,19 +308,36 @@ payload:
     - +.winhec.com
     - +.winhec.net
     - +.yammer.com
-    - +.msnkids.com
-    - +.msnewskids.org
-    - +.1drv.com
-    - +.1drv.ms
-    - +.livefilestore.com
+    - +.vscodeedu.com
+    - +.vscodeedu.app
+    - +.microsoftnews.cc
+    - +.microsoftnews.com
+    - +.microsoftnews.net
     - +.microsoftpartnercommunity.com
     - +.microsoft.cat
     - +.sway-cdn.com
+    - +.microsoftnewsforkids.org
+    - +.microsoftnewskids.com
+    - +.microsoftnewskids.net
+    - +.microsoftnewskids.org
+    - +.msn.com
+    - +.msnewskids.com
+    - +.msnewskids.net
+    - +.msnewskids.org
+    - +.msnkids.com
+    - +.microsoftstart.com
+    - +.start.com
+    - +.1drv.com
+    - +.1drv.ms
+    - +.livefilestore.com
+    - +.onedrive.co
+    - +.onedrive.com
+    - +.onedrive.eu
     - +.onedrive.net
     - +.onedrive.org
-    - +.msnewskids.net
-    - +.msnewskids.com
-    - +.msn.com
+    - +.vscode.dev
+    - +.vscode-webview.net
+    - +.vscode-unpkg.net
     - +.microsoft.ca
     - +.gamepass.com
     - +.orithegame.com
@@ -345,12 +362,6 @@ payload:
     - +.xboxservices.com
     - +.xboxstudios.com
     - +.xbx.lv
-    - +.beth.games
-    - +.bethesda.net
-    - +.bethesdagamestudios.com
-    - +.bethsoft.com
-    - +.doom.com
-    - +.elderscrolls.com
     - +.forza.net
     - +.forzamotorsport.net
     - +.forzaracingchampionship.com
@@ -361,6 +372,12 @@ payload:
     - +.minecraftservices.com
     - +.minecraftshop.com
     - +.mojang.com
+    - +.beth.games
+    - +.bethesda.net
+    - +.bethesdagamestudios.com
+    - +.bethsoft.com
+    - +.doom.com
+    - +.elderscrolls.com
     - +.microsoft.by
     - +.aadrm.com
     - +.azure-api.net
@@ -414,14 +431,14 @@ payload:
     - +.playfab.com
     - +.playfabapi.com
     - +.serverlesslibrary.net
-    - +.trafficmanager.net
+    - +.microsoft.be
     - +.tryfunctions.com
     - +.windowsazure.com
     - +.azure-dns.com
     - +.azure-dns.info
     - +.azure-dns.net
     - +.azure-dns.org
-    - +.microsoft.be
+    - +.microsoft.az
     - +.flipwithsurface.com
     - +.bing123.com
     - +.microsoft-give.com
@@ -431,7 +448,7 @@ payload:
     - +.bingparachute.com
     - +.bingsandbox.com
     - +.bingstatic.com
-    - +.microsoft.az
+    - +.bingvisualsearch.com
     - +.bingworld.com
     - +.bluehatnights.com
     - +.dictate.ms
@@ -450,8 +467,8 @@ payload:
     - +.sprinklesapp.com
     - +.copilot-stg.com
     - +.copilot.com
-    - +.microsoftnewskids.org
-    - +.microsoftnewskids.net
+    - +.vscode-cdn.net
+    - +.vsassets.io
     - +.atom.io
     - +.dependabot.com
     - +.gh.io
@@ -528,28 +545,11 @@ payload:
     - +.visualstudio.com
     - +.visualstudio.eu
     - +.visualstudio.net
-    - +.vsassets.io
-    - +.vscode-cdn.net
-    - +.vscode-unpkg.net
-    - +.vscode-webview.net
-    - +.vscode.dev
-    - +.vscodeedu.app
-    - +.vscodeedu.com
-    - +.xamarin.com
-    - +.microsoftnewskids.com
-    - +.msocsp.com
-    - +.microsoftnews.cc
-    - +.microsoftnews.com
-    - +.microsoftnews.net
-    - +.microsoftnews.org
-    - +.microsoftnewsforkids.com
-    - +.microsoftnewsforkids.net
-    - +.microsoftnewsforkids.org
-    - +.visualstudio.co.uk
     - +.onedrive.co.uk
     - +.skypedata.akadns.net
     - +.skype-edf.akadns.net
     - +.microsoftstore.com.hk
+    - +.visualstudio.co.uk
     - +.live.com.au
     - +.applicationinsights.io
     - +.applicationinsights.net
@@ -644,6 +644,10 @@ payload:
     - volic.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
+    - +.microsoftnews.cn
+    - +.msn.cn
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
     - +.xboxlive.cn
     - +.21vbc.com
     - +.21vbluecloud.com
@@ -757,7 +761,3 @@ payload:
     - download.visualstudio.microsoft.com
     - rt.services.visualstudio.com
     - vscode.download.prss.microsoft.com
-    - +.microsoftnews.cn
-    - +.msn.cn
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com

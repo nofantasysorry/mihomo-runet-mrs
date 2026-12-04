@@ -1,11 +1,12 @@
 payload:
     - edu.tinkoff.ru
     - education.tbank.ru
-    - +.novikom.ru
-    - +.etna.ai
+    - +.norvikbank.ru
+    - +.atomyze.ru
     - +.alfabank.st
     - +.alfadirect.ru
     - +.myapelsin.ru
+    - +.payzonaecom.com
     - +.bank131.com
     - +.bank131.ru
     - +.isnbank.ru
@@ -55,7 +56,7 @@ payload:
     - +.spbexchange.ru
     - +.spvb.ru
     - +.solid.ru
-    - +.solidbank.ru
+    - +.alfa.me
     - +.halvacard.ru
     - +.home.bank
     - +.homecredit.ru
@@ -88,7 +89,7 @@ payload:
     - +.credit-zenit.ru
     - +.zenit-card.ru
     - +.zenit.ru
-    - +.alfa.me
+    - +.asia-pay.ru
     - +.best2pay.net
     - +.koronapay.com
     - +.moneta.ru
@@ -151,8 +152,8 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.spasibosberbank.ru
-    - +.ns-bank.ru
+    - +.tinkoff-edu.ru
+    - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
     - +.genbank.ru
@@ -176,10 +177,10 @@ payload:
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
-    - +.norvikbank.ru
-    - +.asia-pay.ru
+    - +.solidbank.ru
     - +.alfabank.ru
-    - +.forshtadt.ru
+    - +.t-cpa.ru
+    - +.ns-bank.ru
     - +.nskbl.ru
     - +.okbank.ru
     - +.orbank.ru
@@ -195,9 +196,9 @@ payload:
     - +.resocreditbank.ru
     - +.rsb.ru
     - +.rshb.ru
-    - +.spasibosb.ru
-    - +.spasibobonus.ru
-    - +.spasibo.market
+    - +.prodcontest.com
+    - +.cu.ru
+    - +.centraluniversity.ru
     - +.sbibankllc.ru
     - +.sdm.ru
     - +.seb.ru
@@ -210,7 +211,7 @@ payload:
     - +.smbcr-bank.ru
     - +.sngb.ru
     - +.socium-bank.ru
-    - +.spasibo.digital
+    - +.xn--h1ao.site
     - +.svoi.ru
     - +.tagbank.ru
     - +.tatsotsbank.ru
@@ -229,6 +230,21 @@ payload:
     - +.vlbb.ru
     - +.wb-bank.ru
     - +.ziraatbank.ru
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sber.ru
+    - +.sberbank.com
+    - +.sberbank.ru
+    - +.sbrf.ru
+    - +.yookassa.ru
+    - +.yoomoney.ru
+    - +.cplsb.ru
+    - +.sberspasibo.ru
+    - +.spasibo.digital
+    - +.spasibo.market
+    - +.spasibobonus.ru
+    - +.spasibosb.ru
+    - +.spasibosberbank.ru
     - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----8sbkfzespdwig.xn--p1ai
     - +.xn----8sbwjbxyd.xn--p1ai
@@ -236,7 +252,7 @@ payload:
     - +.2w.ru
     - +.4c.ru
     - +.4epenaxa.com
-    - +.atomyze.ru
+    - +.novikom.ru
     - +.atomyze.tech
     - +.babki.ru
     - +.bankline.ru
@@ -253,7 +269,7 @@ payload:
     - +.electronicsignature.ru
     - +.enterly.ru
     - +.era-invest.ru
-    - +.novobank.ru
+    - +.etna.ai
     - +.gainstech.ru
     - +.gosdolgi.ru
     - +.it-katok.ru
@@ -293,7 +309,7 @@ payload:
     - +.t-bank.by
     - +.t-calls.ru
     - +.t-capital-funds.ru
-    - +.t-cpa.ru
+    - +.novobank.ru
     - +.t-dengi.ru
     - +.t-finance.group
     - +.t-finance.ru
@@ -334,21 +350,6 @@ payload:
     - +.xn--90aifd0az.shop
     - +.xn--b1aechhj6bof8g5a.site
     - +.xn--d1abkf4ap.fun
-    - +.xn--h1ao.site
-    - +.centraluniversity.ru
-    - +.cu.ru
-    - +.prodcontest.com
-    - +.tinkoff-edu.ru
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sber.ru
-    - +.sberbank.com
-    - +.sberbank.ru
-    - +.sbrf.ru
-    - +.yookassa.ru
-    - +.yoomoney.ru
-    - +.cplsb.ru
-    - +.sberspasibo.ru
     - +.ssb.msk.ru
     - +.ru.ccb.com
     - +.finance.ozon.ru

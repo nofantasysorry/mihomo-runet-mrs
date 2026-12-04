@@ -1,13 +1,19 @@
 payload:
     - sentry.ppy.sh
-    - +.akstat.io
-    - +.cloudflareinsights.com
-    - +.paypalbeacon.com
-    - +.adobestats.io
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
+    - http-intake.logs.us5.datadoghq.com
+    - o1158394.ingest.us.sentry.io
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.paypalbeacon.com
+    - sentry.ppy.sh
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -22,16 +28,10 @@ payload:
     - copilot-telemetry.githubusercontent.com
     - dc.services.visualstudio.com
     - rt.services.visualstudio.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
+    - +.adobestats.io
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - http-intake.logs.us5.datadoghq.com
-    - o1158394.ingest.us.sentry.io
-    - sentry.ppy.sh
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
+    - +.akstat.io
+    - +.cloudflareinsights.com

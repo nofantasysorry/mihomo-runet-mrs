@@ -471,9 +471,6 @@ payload:
     - +.qznovelpic.com
     - +.qznovelstatic.com
     - +.qznovelvod.com
-    - +.juejin.cn
-    - +.juejin.im
-    - +.xitu.io
     - +.doudou.com
     - +.marscode.cn
     - +.mcbaas.work
@@ -484,11 +481,14 @@ payload:
     - +.trae.cn
     - +.trae.guru
     - +.yoma.cn
-    - +.baseopendev.com
+    - +.juejin.cn
     - +.dongchediapp.com
     - +.dongchedi.com
     - +.dcdapp.com
     - +.dcarvod.com
+    - +.juejin.im
+    - +.xitu.io
+    - +.baseopendev.com
     - +.bytecloud.com
     - +.byteoc.com
     - +.bytewebservice.com
