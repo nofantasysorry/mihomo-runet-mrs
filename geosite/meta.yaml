@@ -3,12 +3,6 @@ payload:
     - developers.facebook.com
     - +.atmeta.com
     - +.meta.com
-    - +.llama.com
-    - +.meta.ai
-    - +.metaaiusercontent.com
-    - +.metaaivm.com
-    - +.muse.ai
-    - +.vibes.ai
     - +.binoculus.com
     - +.buyoculus.com
     - +.ocul.us
@@ -551,6 +545,12 @@ payload:
     - +.m.me
     - +.messenger.com
     - +.nbabot.net
+    - +.llama.com
+    - +.meta.ai
+    - +.metaaiusercontent.com
+    - +.metaaivm.com
+    - +.muse.ai
+    - +.vibes.ai
     - +.analytics.facebook.com
     - +.facebookads.com
     - +.pixel.facebook.com

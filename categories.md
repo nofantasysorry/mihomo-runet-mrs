@@ -292,11 +292,13 @@ Generated automatically from the latest conversion output.
 - `category-acg.mrs`
 - `category-ads-all.mrs`
 - `category-ads-and-telemetry.mrs`
+- `category-ads-and-telemetry@!cn.mrs`
 - `category-ads-and-telemetry@ads.mrs`
 - `category-ads-and-telemetry@cn.mrs`
 - `category-ads-and-telemetry@telemetry.mrs`
 - `category-ads-ir.mrs`
 - `category-ads.mrs`
+- `category-ads@!cn.mrs`
 - `category-ads@ads.mrs`
 - `category-ads@telemetry.mrs`
 - `category-ai-!cn.mrs`
@@ -335,6 +337,8 @@ Generated automatically from the latest conversion output.
 - `category-cdn-cn@telemetry.mrs`
 - `category-cn-expat.mrs`
 - `category-cn-expat@!cn.mrs`
+- `category-cn-expat@ads.mrs`
+- `category-cn-expat@telemetry.mrs`
 - `category-collaborate-cn.mrs`
 - `category-communication.mrs`
 - `category-communication@ads.mrs`
@@ -493,6 +497,7 @@ Generated automatically from the latest conversion output.
 - `category-tech-media.mrs`
 - `category-tech-media@cn.mrs`
 - `category-telemetry.mrs`
+- `category-telemetry@!cn.mrs`
 - `category-telemetry@ads.mrs`
 - `category-telemetry@cn.mrs`
 - `category-telemetry@telemetry.mrs`
