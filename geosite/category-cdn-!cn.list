@@ -6,8 +6,8 @@
 +.gcdn.co
 +.gcore.com
 +.gcore.pro
-+.stackpath.com
-+.stackpath.dev
++.cdn77.com
++.cdn77.org
 +.argotunnel.com
 +.browser.run
 +.cfargotunnel.com
@@ -69,8 +69,8 @@
 +.jsdelivr.com
 +.jsdelivr.net
 +.quantil.com
-+.pagecdn.com
-+.pagecdn.io
++.stackpath.com
++.stackpath.dev
 +.vrcdn.cloud
 +.vrcdn.live
 +.vrcdn.video
@@ -142,8 +142,6 @@
 +.iamakamai.net
 +.soasta-dswb.com
 +.srtcdn.net
-+.cdn77.com
-+.cdn77.org
 +.fastly-edge.com
 +.fastly-insights.com
 +.fastly-terrarium.com
@@ -161,6 +159,8 @@
 +.llnw.net
 +.llnwd.net
 +.llnwi.net
++.pagecdn.com
++.pagecdn.io
 +.one.one.one
 +.akamai.co.kr
 +.cloudflareinsights.com

@@ -1,5 +1,5 @@
 Source repository: https://github.com/runetfreedom/russia-v2ray-rules-dat (branch release)
-Source snapshot:   cd910f3b5fa6b5919b1d431b64bb6e03bd903b3a
+Source snapshot:   7bed70757dd7c443f00278a277dc4b6ec2e3c009
 
 Converter repository: https://github.com/MetaCubeX/meta-rules-converter
 Converter commit:     7dea27841a3579a633189830c98c08a0434e8b79
@@ -9,4 +9,4 @@ GeoIP MRS files:   266
 Skipped empty MRS: 9
 
 geoip.dat SHA256:   ae1be1a697f6a87dab6aeb6360e277778a1d58fb57575b6c9425ac0cc2c8dac0
-geosite.dat SHA256: 6f8263d1375eff2191b44d6f94e3a5adbe4c18700b6c47dfad7d8f9a4e0b169a
+geosite.dat SHA256: 05fa09b05aa50446091231bd5ad45af48c39de8adb2b479443b894c45adf5b9b

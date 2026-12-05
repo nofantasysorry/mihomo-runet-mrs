@@ -7,8 +7,8 @@ payload:
     - DOMAIN-SUFFIX,gcdn.co
     - DOMAIN-SUFFIX,gcore.com
     - DOMAIN-SUFFIX,gcore.pro
-    - DOMAIN-SUFFIX,stackpath.com
-    - DOMAIN-SUFFIX,stackpath.dev
+    - DOMAIN-SUFFIX,cdn77.com
+    - DOMAIN-SUFFIX,cdn77.org
     - DOMAIN-SUFFIX,argotunnel.com
     - DOMAIN-SUFFIX,browser.run
     - DOMAIN-SUFFIX,cfargotunnel.com
@@ -70,8 +70,8 @@ payload:
     - DOMAIN-SUFFIX,jsdelivr.com
     - DOMAIN-SUFFIX,jsdelivr.net
     - DOMAIN-SUFFIX,quantil.com
-    - DOMAIN-SUFFIX,pagecdn.com
-    - DOMAIN-SUFFIX,pagecdn.io
+    - DOMAIN-SUFFIX,stackpath.com
+    - DOMAIN-SUFFIX,stackpath.dev
     - DOMAIN-SUFFIX,vrcdn.cloud
     - DOMAIN-SUFFIX,vrcdn.live
     - DOMAIN-SUFFIX,vrcdn.video
@@ -143,8 +143,6 @@ payload:
     - DOMAIN-SUFFIX,iamakamai.net
     - DOMAIN-SUFFIX,soasta-dswb.com
     - DOMAIN-SUFFIX,srtcdn.net
-    - DOMAIN-SUFFIX,cdn77.com
-    - DOMAIN-SUFFIX,cdn77.org
     - DOMAIN-SUFFIX,fastly-edge.com
     - DOMAIN-SUFFIX,fastly-insights.com
     - DOMAIN-SUFFIX,fastly-terrarium.com
@@ -162,6 +160,8 @@ payload:
     - DOMAIN-SUFFIX,llnw.net
     - DOMAIN-SUFFIX,llnwd.net
     - DOMAIN-SUFFIX,llnwi.net
+    - DOMAIN-SUFFIX,pagecdn.com
+    - DOMAIN-SUFFIX,pagecdn.io
     - DOMAIN-SUFFIX,one.one.one
     - DOMAIN-SUFFIX,akamai.co.kr
     - DOMAIN-SUFFIX,cloudflareinsights.com
