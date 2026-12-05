@@ -264,6 +264,7 @@ Generated automatically from the latest conversion output.
 - `buymeacoffee.mrs`
 - `buypass.mrs`
 - `bybit.mrs`
+- `bybit@telemetry.mrs`
 - `bytedance-ai-!cn.mrs`
 - `bytedance-ai-!cn@!cn.mrs`
 - `bytedance.mrs`
@@ -351,6 +352,7 @@ Generated automatically from the latest conversion output.
 - `category-container.mrs`
 - `category-cryptocurrency.mrs`
 - `category-cryptocurrency@cn.mrs`
+- `category-cryptocurrency@telemetry.mrs`
 - `category-ddns.mrs`
 - `category-dev-cn.mrs`
 - `category-dev-cn@ads.mrs`

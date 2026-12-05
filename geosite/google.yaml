@@ -12,6 +12,15 @@ payload:
     - firebaseinstallations.googleapis.com
     - firebaseperusertopics-pa.googleapis.com
     - firebaseremoteconfig.googleapis.com
+    - alt7-mtalk.google.com
+    - alt8-mtalk.google.com
+    - mtalk-dev.google.com
+    - mtalk-staging.google.com
+    - mtalk4.google.com
+    - publicca.googleapis.com
+    - preprod-publicca.googleapis.com
+    - clients1.google.com
+    - pki.google.com
     - ai.google.dev
     - alkalicore-pa.clients6.google.com
     - alkalimakersuite-pa.clients6.google.com
@@ -28,12 +37,6 @@ payload:
     - notebooklm.googleapis.com
     - antigravity-pa.googleapis.com
     - antigravity.googleapis.com
-    - alt7-mtalk.google.com
-    - alt8-mtalk.google.com
-    - mtalk-dev.google.com
-    - mtalk-staging.google.com
-    - mtalk4.google.com
-    - yt3.googleusercontent.com
     - scholar.google.ae
     - scholar.google.at
     - scholar.google.be
@@ -110,10 +113,7 @@ payload:
     - scholar.google.sk
     - scholar.googleusercontent.com
     - scholar.l.google.com
-    - publicca.googleapis.com
-    - preprod-publicca.googleapis.com
-    - clients1.google.com
-    - pki.google.com
+    - yt3.googleusercontent.com
     - +.chrome
     - +.dclk
     - +.gbiz
@@ -157,25 +157,6 @@ payload:
     - +.google.cz
     - +.google.de
     - +.google.dj
-    - +.kaggleusercontent.com
-    - +.kaggle.net
-    - +.kaggle.io
-    - +.kaggle.com
-    - +.xn--p8j9a0d9c9a.xn--q9jyb4c
-    - +.new.day
-    - +.iam.soy
-    - +.hey.boo
-    - +.get.rsvp
-    - +.get.page
-    - +.get.new
-    - +.get.how
-    - +.get.dev
-    - +.get.app
-    - +.crr.com
-    - +.charlestonroadregistry.com
-    - +.pub.dev
-    - +.flutterapp.com
-    - +.flutter.dev
     - +.youtube.dk
     - +.youtube.de
     - +.youtube.cz
@@ -232,6 +213,27 @@ payload:
     - +.youtube.si
     - +.youtube.com
     - +.ggpht.com
+    - +.youtube.sk
+    - +.youtube.rs
+    - +.youtube.soy
+    - +.youtube.sv
+    - +.youtube.tn
+    - +.youtube.tv
+    - +.youtube.ua
+    - +.youtube.ug
+    - +.youtube.uy
+    - +.youtube.vn
+    - +.youtubeeducation.com
+    - +.youtubefanfest.com
+    - +.youtubegaming.com
+    - +.youtubego.com
+    - +.youtubego.id
+    - +.youtubego.in
+    - +.youtubekids.com
+    - +.youtubemobilesupport.com
+    - +.youtube.co
+    - +.youtube.qa
+    - +.youtube.ch
     - +.google.dk
     - +.google.dm
     - +.google.dz
@@ -421,11 +423,11 @@ payload:
     - +.googlecert.net
     - +.googlecode.com
     - +.googlecommerce.com
-    - +.youtube.sk
-    - +.youtube.rs
-    - +.youtube.soy
-    - +.youtube.sv
-    - +.youtube.tn
+    - +.youtube.cat
+    - +.youtube.ca
+    - +.youtube.by
+    - +.youtube.bo
+    - +.youtube.bh
     - +.googledanmark.com
     - +.googledomains.com
     - +.googledrive.com
@@ -463,7 +465,7 @@ payload:
     - +.haplorrhini.com
     - +.hdrplusdata.org
     - +.hindiweb.com
-    - +.youtube.tv
+    - +.youtube.bg
     - +.html5rocks.com
     - +.hwgo.com
     - +.iamremarkable.org
@@ -547,7 +549,7 @@ payload:
     - +.tfhub.dev
     - +.thecleversense.com
     - +.thegooglestore.com
-    - +.youtube.ua
+    - +.youtube.be
     - +.thinkquarterly.com
     - +.thinkwithgoogle.com
     - +.tiltbrush.com
@@ -576,7 +578,7 @@ payload:
     - +.widevine.com
     - +.withgoogle.com
     - +.womenwill.com
-    - +.youtube.ug
+    - +.youtube.ba
     - +.womenwill.id
     - +.womenwill.in
     - +.womenwill.mx
@@ -590,6 +592,36 @@ payload:
     - +.xn--gogl-1nd42e.com
     - +.xplr.co
     - +.zukunftswerkstatt.de
+    - +.google.ae
+    - +.android.com
+    - +.androidify.com
+    - +.fastlane.ci
+    - +.fastlane.tools
+    - +.crashlytics.com
+    - +.firebase.com
+    - +.firebase.dev
+    - +.firebase.io
+    - +.firebaseapp.com
+    - +.firebaseio.com
+    - +.youtube.ro
+    - +.charlestonroadregistry.com
+    - +.crr.com
+    - +.get.app
+    - +.get.dev
+    - +.get.how
+    - +.get.new
+    - +.get.page
+    - +.get.rsvp
+    - +.hey.boo
+    - +.iam.soy
+    - +.new.day
+    - +.xn--p8j9a0d9c9a.xn--q9jyb4c
+    - +.kaggle.com
+    - +.kaggle.io
+    - +.kaggle.net
+    - +.kaggleusercontent.com
+    - +.polymer-project.org
+    - +.polymerproject.org
     - +.blogspot.nl
     - +.blogspot.mx
     - +.blogspot.ae
@@ -645,62 +677,11 @@ payload:
     - +.blogspot.lu
     - +.blogspot.md
     - +.blogspot.mk
-    - +.youtube.uy
-    - +.youtube.vn
-    - +.youtubeeducation.com
-    - +.youtubefanfest.com
-    - +.youtubegaming.com
-    - +.youtubego.com
-    - +.youtubego.id
-    - +.youtubego.in
-    - +.youtubekids.com
-    - +.youtubemobilesupport.com
-    - +.youtube.co
-    - +.youtube.qa
-    - +.youtube.ch
-    - +.youtube.cat
-    - +.youtube.ca
-    - +.youtube.by
-    - +.youtube.bo
-    - +.youtube.bh
-    - +.youtube.bg
-    - +.youtube.be
-    - +.youtube.ba
-    - +.dart.dev
-    - +.dartlang.org
-    - +.dartpad.dev
-    - +.fastlane.ci
-    - +.fastlane.tools
-    - +.google.ae
-    - +.android.com
-    - +.androidify.com
-    - +.go-lang.com
-    - +.go-lang.net
-    - +.go-lang.org
-    - +.go.dev
-    - +.godoc.org
-    - +.golang.com
-    - +.golang.net
-    - +.golang.org
-    - +.googleplay.com
-    - +.xn--ngstr-lra8j.com
-    - +.youtube.ro
     - +.youtube.at
     - +.youtube.am
     - +.youtube.al
     - +.youtube.ae
-    - +.polymer-project.org
-    - +.polymerproject.org
-    - +.crashlytics.com
-    - +.firebase.com
-    - +.firebase.dev
-    - +.firebase.io
-    - +.firebaseapp.com
-    - +.firebaseio.com
     - +.yt.be
-    - +.gemma.ai
-    - +.ai.studio
-    - +.deepmind.com
     - +.youtube-nocookie.com
     - +.youtu.be
     - +.withyoutube.com
@@ -710,13 +691,32 @@ payload:
     - +.google.ad
     - +.v8project.org
     - +.v8.dev
-    - +.opensourceinsights.dev
-    - +.opensourceinsight.dev
-    - +.deps.info
+    - +.golang.org
+    - +.golang.net
+    - +.golang.com
+    - +.godoc.org
+    - +.go.dev
+    - +.go-lang.org
+    - +.go-lang.net
+    - +.dart.dev
+    - +.dartlang.org
+    - +.dartpad.dev
+    - +.flutter.dev
+    - +.flutterapp.com
+    - +.pub.dev
     - +.deps.dev
-    - +.youtube.com.mx
-    - +.youtube.com.mk
-    - +.google.co.ao
+    - +.deps.info
+    - +.opensourceinsight.dev
+    - +.opensourceinsights.dev
+    - +.gemma.ai
+    - +.ai.studio
+    - +.deepmind.com
+    - +.go-lang.com
+    - +.xn--ngstr-lra8j.com
+    - +.googleplay.com
+    - +.youtube.com.uy
+    - +.youtube.com.tw
+    - +.youtube.co.ae
     - +.blogspot.com.by
     - +.blogspot.co.at
     - +.blogspot.co.id
@@ -732,8 +732,8 @@ payload:
     - +.blogspot.com.au
     - +.blogspot.com.ee
     - +.blogspot.com.eg
+    - +.blogspot.com.cy
     - +.google.com.ai
-    - +.blogspot.com.ar
     - +.blogspot.com.uy
     - +.blogspot.com.es
     - +.blogspot.com.tr
@@ -794,17 +794,37 @@ payload:
     - +.google.com.bh
     - +.google.com.bd
     - +.google.com.ec
-    - +.youtube.com.pk
+    - +.google.co.il
     - +.google.com.qa
     - +.google.com.af
     - +.google.co.zw
     - +.google.co.zm
     - +.google.co.za
+    - +.google.co.vi
+    - +.google.co.ve
+    - +.google.co.uz
+    - +.google.co.uk
+    - +.google.co.ug
+    - +.google.co.tz
+    - +.google.co.th
+    - +.google.co.nz
+    - +.google.co.mz
+    - +.google.co.ma
+    - +.google.co.ls
+    - +.google.co.kr
+    - +.google.co.ke
+    - +.google.co.jp
+    - +.google.co.in
+    - +.google.co.id
+    - +.google.co.cr
+    - +.google.co.ck
+    - +.google.co.bw
+    - +.google.co.ao
     - +.youtube.co.zw
     - +.youtube.com.ve
-    - +.youtube.com.uy
+    - +.google.com.ar
     - +.youtube.com.ua
-    - +.youtube.com.tw
+    - +.blogspot.com.ar
     - +.youtube.com.tr
     - +.youtube.com.tn
     - +.youtube.com.sv
@@ -814,6 +834,7 @@ payload:
     - +.youtube.com.qa
     - +.youtube.com.py
     - +.youtube.com.pt
+    - +.youtube.com.pk
     - +.youtube.com.ph
     - +.youtube.com.pe
     - +.youtube.com.pa
@@ -821,9 +842,9 @@ payload:
     - +.youtube.com.ni
     - +.youtube.com.ng
     - +.youtube.com.my
-    - +.google.com.ar
+    - +.youtube.com.mx
     - +.youtube.com.mt
-    - +.blogspot.com.cy
+    - +.youtube.com.mk
     - +.youtube.com.ly
     - +.youtube.com.lv
     - +.youtube.com.lb
@@ -870,27 +891,6 @@ payload:
     - +.youtube.co.hu
     - +.youtube.co.cr
     - +.youtube.co.at
-    - +.youtube.co.ae
-    - +.google.co.bw
-    - +.google.co.ck
-    - +.google.co.vi
-    - +.google.co.ve
-    - +.google.co.uz
-    - +.google.co.uk
-    - +.google.co.ug
-    - +.google.co.tz
-    - +.google.co.th
-    - +.google.co.nz
-    - +.google.co.mz
-    - +.google.co.ma
-    - +.google.co.ls
-    - +.google.co.kr
-    - +.google.co.ke
-    - +.google.co.jp
-    - +.google.co.in
-    - +.google.co.il
-    - +.google.co.id
-    - +.google.co.cr
     - +.google.cn
     - +.g.cn
     - +.gkecnapps.cn
@@ -1056,7 +1056,6 @@ payload:
     - www.destinationurl.com
     - www.gstatic.com
     - www.pxcc.com
-    - redirector.c.play.google.com
     - crashlyticsreports-pa.googleapis.com
     - firebase-settings.crashlytics.com
     - firebaselogging-pa.googleapis.com
@@ -1069,8 +1068,6 @@ payload:
     - alt5-mtalk.google.com
     - alt6-mtalk.google.com
     - mtalk.google.com
-    - +.ggpht.cn
-    - +.ads.youtube.com
     - pki-goog.l.google.com
     - c.pki.goog
     - i.pki.goog
@@ -1078,3 +1075,6 @@ payload:
     - crl.pki.goog
     - crls.pki.goog
     - ocsp.pki.goog
+    - redirector.c.play.google.com
+    - +.ggpht.cn
+    - +.ads.youtube.com

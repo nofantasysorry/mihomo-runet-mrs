@@ -7,12 +7,12 @@ payload:
     - +.rwkv.cn
     - +.rwkv.com
     - +.tapnow.top
-    - +.diandianlife.top
+    - +.api-building.fun
     - +.qianwen.com
     - +.qianwenai.com
     - +.qwen.ai
     - +.qwenlm.ai
-    - +.askdiandian.com
+    - +.pixeldance.com
     - +.tongyi.com
     - +.antafu.com
     - +.antaq.com
@@ -20,7 +20,7 @@ payload:
     - +.happyhorse.cn
     - +.happyshrimp.cn
     - +.sleeplesshorizon.cn
-    - +.xiaomimimo.com
+    - +.picpic-ai.cn
     - +.dumate.cn
     - +.miaoda.cn
     - +.mcpworld.com
@@ -32,19 +32,19 @@ payload:
     - +.zhipucn.com
     - +.kimi.com
     - +.moonshot.cn
-    - +.xiaoaiassist.com
+    - +.obricclouddw.com
     - +.hailuoai.com
     - +.minimaxi.com
     - +.xingyeai.com
     - +.chatterfly.cn
-    - +.miaibox.com
+    - +.obriccloud.com
     - +.chatterflycdn.com
     - +.codebuddy.cn
     - +.workbuddy.cn
     - +.workbuddy.host
-    - +.yoma.cn
-    - +.trae.guru
-    - +.trae.cn
+    - +.oceancloudapi.com
+    - +.myparallelstory.com
+    - +.maoxiangai.com
     - +.baichuan-ai.com
     - +.nia-teams.com
     - +.cueme.cn
@@ -80,6 +80,23 @@ payload:
     - +.favonis.com
     - +.favonis.space
     - +.ai-indeed.com
+    - +.doudou.com
+    - +.marscode.cn
+    - +.mcbaas.work
+    - +.mcdemo.show
+    - +.mchost.guru
+    - +.mcprev.cn
+    - +.tcwqqdy.guru
+    - +.trae.cn
+    - +.trae.guru
+    - +.yoma.cn
+    - +.hi-butterfly.cn
+    - +.doubaocdn.com
+    - +.miaibox.com
+    - +.xiaoaiassist.com
+    - +.xiaomimimo.com
+    - +.askdiandian.com
+    - +.diandianlife.top
     - +.deepseek.com
     - +.deepseeksvc.com
     - +.butterfly-static.cn
@@ -105,28 +122,11 @@ payload:
     - +.doubao-dev.com
     - +.doubao.com
     - +.doubaoapps.com
-    - +.doubaocdn.com
-    - +.hi-butterfly.cn
-    - +.maoxiangai.com
-    - +.myparallelstory.com
-    - +.oceancloudapi.com
-    - +.obriccloud.com
-    - +.obricclouddw.com
-    - +.picpic-ai.cn
-    - +.pixeldance.com
-    - +.api-building.fun
-    - +.doudou.com
-    - +.marscode.cn
-    - +.mcbaas.work
-    - +.mcdemo.show
-    - +.mchost.guru
-    - +.mcprev.cn
-    - +.tcwqqdy.guru
+    - +.trae.com.cn
+    - +.marscode.com.cn
     - +.yuanqi.tencent.com
     - +.yuanbao.tencent.com
     - +.hunyuan.tencent.com
-    - +.marscode.com.cn
-    - +.trae.com.cn
     - +.chatterfly.tencent.com
     - +.xinghuo.xfyun.cn
     - +.yiyan.baidu.com
