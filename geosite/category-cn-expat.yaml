@@ -1,5 +1,7 @@
 payload:
-    - +.iq.com
+    - community.oneplus.com
+    - +.vivoglobal.com
+    - +.htrace.wetvinfo.com
     - +.tencent.co.id
     - +.tencent.com.hk
     - +.wetv.vip
@@ -72,39 +74,29 @@ payload:
     - +.ger.file.myqcloud.com
     - +.rumt-sg.com
     - +.rumt-us.com
-    - +.htrace.wetvinfo.com
-    - +.airchina.ae
-    - +.airchina.at
-    - +.airchina.ca
-    - +.airchina.ch
-    - +.airchina.co.id
-    - +.airchina.co.in
-    - +.airchina.co.th
-    - +.airchina.co.uk
-    - +.airchina.com.au
-    - +.airchina.com.br
-    - +.airchina.com.my
-    - +.airchina.com.ph
-    - +.airchina.com.tw
-    - +.airchina.de
-    - +.airchina.dk
-    - +.airchina.es
-    - +.airchina.fr
-    - +.airchina.gr
-    - +.airchina.hk
-    - +.airchina.hu
-    - +.airchina.it
-    - +.airchina.jp
-    - +.airchina.kr
-    - +.airchina.nz
-    - +.airchina.se
-    - +.airchina.sg
-    - +.airchina.us
-    - +.airchina.vn
-    - +.bochk.com
-    - +.citics.com.hk
-    - +.cncbinternational.com
-    - +.csci.hk
+    - +.chinatelecomglobal.com
+    - +.chinatelecomhk.com
+    - +.ctexcel.ca
+    - +.ctexcel.com
+    - +.ctexcel.com.hk
+    - +.ctexcel.fr
+    - +.ctexcel.us
+    - +.ctrip.co.id
+    - +.ctrip.co.kr
+    - +.ctrip.co.th
+    - +.ctrip.com.hk
+    - +.ctrip.my
+    - +.ctrip.sg
+    - +.ctripbuy.hk
+    - +.hhtravel.com.tw
+    - +.trip.com
+    - +.ak-p.tripcdn.com
+    - +.ak-s-cw.tripcdn.com
+    - +.ak-s.tripcdn.com
+    - +.akatest.tripcdn.com
+    - +.aw-d.tripcdn.com
+    - +.aw-p.tripcdn.com
+    - +.aw-s.tripcdn.com
     - +.dbankcloud.ru
     - +.huaweicloud-dns.net
     - +.huaweicloud-dns.org
@@ -151,31 +143,26 @@ payload:
     - +.tr-west-1.myhuaweicloud.com
     - +.us-east-1.myhuaweicloud.com
     - +.dt.dbankcloud.ru
-    - +.myip.la
-    - +.ccbintl.com.hk
-    - +.ccbseoul.com
-    - +.ctrip.co.id
-    - +.ctrip.co.kr
-    - +.ctrip.co.th
-    - +.ctrip.com.hk
-    - +.ctrip.my
-    - +.ctrip.sg
-    - +.ctripbuy.hk
-    - +.hhtravel.com.tw
-    - +.trip.com
-    - +.ak-p.tripcdn.com
-    - +.ak-s-cw.tripcdn.com
-    - +.ak-s.tripcdn.com
-    - +.akatest.tripcdn.com
-    - +.aw-d.tripcdn.com
-    - +.aw-p.tripcdn.com
-    - +.aw-s.tripcdn.com
-    - +.deepin.io
-    - +.deepin.org
+    - +.easebar.com
+    - +.bilibili.tv
+    - +.biliintl.com
+    - +.dreamcast.hk
+    - upos-hz-mirrorakam.akamaized.net
+    - +.bochk.com
     - +.didi-food.com
     - +.didiaustralia.blog
     - +.didiglobal.com
     - +.didimobility.co.jp
+    - +.emsec.hk
+    - +.taptap.io
+    - +.speedtest.hk.chinamobile.com
+    - +.speedtestbb.hk.chinamobile.com
+    - +.chinaunicom.com.hk
+    - +.chinaunicomglobal.com
+    - +.cuguplus.com
+    - +.cuniq.com
+    - +.cuniq.sg
+    - +.thepoizon.ru
     - +.icbc-at.com
     - +.icbc-cz.com
     - +.icbc-ltd.com
@@ -221,49 +208,34 @@ payload:
     - +.icbcthai.com
     - +.icbkfs.com
     - +.icbkus.com
-    - +.chinaunicom.com.hk
-    - +.chinaunicomglobal.com
-    - +.cuguplus.com
-    - +.cuniq.com
-    - +.cuniq.sg
-    - +.gryphline.cn
-    - +.gryphline.com
-    - +.gryphline.com.cn
-    - +.gryphline.net
-    - +.hg-cdn.com
-    - +.skport.com
-    - +.kurogame-service.com
-    - +.kurogame.net
-    - +.kurogames.net
-    - +.aki-game.net
-    - +.aki-game2.net
-    - +.vivoglobal.com
-    - +.c.mi.com
-    - +.global.market.xiaomi.com
-    - +.speedtest.hk.chinamobile.com
-    - +.speedtestbb.hk.chinamobile.com
-    - +.chinatelecomglobal.com
-    - +.chinatelecomhk.com
-    - +.ctexcel.ca
-    - +.ctexcel.com
-    - +.ctexcel.com.hk
-    - +.ctexcel.fr
-    - +.ctexcel.us
-    - +.jd.co.th
-    - +.jd.hk
-    - +.jd.id
-    - +.jd.ru
-    - +.hk.weibo.com
-    - +.my.weibo.com
-    - +.overseas.weibo.com
-    - +.sg.weibo.com
-    - +.th.weibo.com
-    - +.tw.weibo.com
-    - +.us.weibo.com
-    - +.taptap.io
-    - +.rednote.com
-    - +.rednote.com.my
-    - +.rednotecdn.com
+    - +.airchina.ae
+    - +.airchina.at
+    - +.airchina.ca
+    - +.airchina.ch
+    - +.airchina.co.id
+    - +.airchina.co.in
+    - +.airchina.co.th
+    - +.airchina.co.uk
+    - +.airchina.com.au
+    - +.airchina.com.br
+    - +.airchina.com.my
+    - +.airchina.com.ph
+    - +.airchina.com.tw
+    - +.airchina.de
+    - +.airchina.dk
+    - +.airchina.es
+    - +.airchina.fr
+    - +.airchina.gr
+    - +.airchina.hk
+    - +.airchina.hu
+    - +.airchina.it
+    - +.airchina.jp
+    - +.airchina.kr
+    - +.airchina.nz
+    - +.airchina.se
+    - +.airchina.sg
+    - +.airchina.us
+    - +.airchina.vn
     - +.anker-in.com
     - +.anker.com
     - +.ankersolix.com
@@ -271,6 +243,19 @@ payload:
     - +.eufylife.com
     - +.eufymake.com
     - +.soundcore.com
+    - +.ccbintl.com.hk
+    - +.ccbseoul.com
+    - +.hk.weibo.com
+    - +.my.weibo.com
+    - +.overseas.weibo.com
+    - +.sg.weibo.com
+    - +.th.weibo.com
+    - +.tw.weibo.com
+    - +.us.weibo.com
+    - +.iq.com
+    - +.rednote.com
+    - +.rednote.com.my
+    - +.rednotecdn.com
     - +.byteglb.com
     - +.byteoversea.com
     - +.byteoversea.net
@@ -326,9 +311,16 @@ payload:
     - roovza.launches.appsflyersdk.com
     - roovza.skadsdk.appsflyersdk.com
     - +.analytics.tiktok.com
-    - +.thepoizon.ru
-    - +.easebar.com
-    - community.oneplus.com
+    - +.deepin.io
+    - +.deepin.org
+    - +.gryphline.cn
+    - +.gryphline.com
+    - +.gryphline.com.cn
+    - +.gryphline.net
+    - +.hg-cdn.com
+    - +.skport.com
+    - +.myip.la
+    - +.pingan.com.hk
     - +.alihealth.hk
     - +.ae-rus.net
     - +.aedns.ru
@@ -340,17 +332,6 @@ payload:
     - +.tmall.hk
     - +.tmall.ru
     - +.fliggy.hk
-    - +.alibabacloud.co.in
-    - +.alibabacloud.com
-    - +.alibabacloud.com.au
-    - +.alibabacloud.com.hk
-    - +.alibabacloud.com.my
-    - +.alibabacloud.com.sg
-    - +.alibabacloud.com.tw
-    - +.alibabacloudsso.com
-    - +.alicloud.com
-    - +.youku.tv
-    - +.youkuplay.com
     - +.ap-southeast-1.aliyuncs.com
     - +.cn-hongkong.aliyuncs.com
     - +.oss-ap-northeast-1.aliyuncs.com
@@ -368,7 +349,28 @@ payload:
     - +.oss-me-east-1.aliyuncs.com
     - +.oss-us-east-1.aliyuncs.com
     - +.oss-us-west-1.aliyuncs.com
-    - +.pingan.com.hk
+    - +.youku.tv
+    - +.youkuplay.com
+    - +.alibabacloud.co.in
+    - +.alibabacloud.com
+    - +.alibabacloud.com.au
+    - +.alibabacloud.com.hk
+    - +.alibabacloud.com.my
+    - +.alibabacloud.com.sg
+    - +.alibabacloud.com.tw
+    - +.alibabacloudsso.com
+    - +.alicloud.com
+    - +.cmbi.com.hk
+    - +.cmbwinglungbank.com
+    - +.jd.co.th
+    - +.jd.hk
+    - +.jd.id
+    - +.jd.ru
+    - +.kurogame-service.com
+    - +.kurogame.net
+    - +.kurogames.net
+    - +.aki-game.net
+    - +.aki-game2.net
     - +.aufit-air.com
     - +.aux-global.com
     - +.auxair.com
@@ -376,13 +378,11 @@ payload:
     - +.auxsmart.com
     - +.sanxingelectric.com
     - +.shinflow.com
-    - +.bilibili.tv
-    - +.biliintl.com
-    - +.dreamcast.hk
-    - upos-hz-mirrorakam.akamaized.net
-    - +.cmbi.com.hk
-    - +.cmbwinglungbank.com
-    - +.emsec.hk
+    - +.citics.com.hk
+    - +.cncbinternational.com
+    - +.csci.hk
     - +.esp32.com
     - +.esp8266.com
     - +.espressif.com
+    - +.c.mi.com
+    - +.global.market.xiaomi.com

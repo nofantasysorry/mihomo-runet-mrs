@@ -7,12 +7,12 @@ payload:
     - +.rwkv.cn
     - +.rwkv.com
     - +.tapnow.top
-    - +.api-building.fun
+    - +.yoma.cn
     - +.qianwen.com
     - +.qianwenai.com
     - +.qwen.ai
     - +.qwenlm.ai
-    - +.pixeldance.com
+    - +.trae.guru
     - +.tongyi.com
     - +.antafu.com
     - +.antaq.com
@@ -20,7 +20,7 @@ payload:
     - +.happyhorse.cn
     - +.happyshrimp.cn
     - +.sleeplesshorizon.cn
-    - +.picpic-ai.cn
+    - +.trae.cn
     - +.dumate.cn
     - +.miaoda.cn
     - +.mcpworld.com
@@ -32,19 +32,19 @@ payload:
     - +.zhipucn.com
     - +.kimi.com
     - +.moonshot.cn
-    - +.obricclouddw.com
+    - +.tcwqqdy.guru
     - +.hailuoai.com
     - +.minimaxi.com
     - +.xingyeai.com
     - +.chatterfly.cn
-    - +.obriccloud.com
+    - +.mcprev.cn
     - +.chatterflycdn.com
     - +.codebuddy.cn
     - +.workbuddy.cn
     - +.workbuddy.host
-    - +.oceancloudapi.com
-    - +.myparallelstory.com
-    - +.maoxiangai.com
+    - +.mchost.guru
+    - +.mcdemo.show
+    - +.mcbaas.work
     - +.baichuan-ai.com
     - +.nia-teams.com
     - +.cueme.cn
@@ -80,18 +80,6 @@ payload:
     - +.favonis.com
     - +.favonis.space
     - +.ai-indeed.com
-    - +.doudou.com
-    - +.marscode.cn
-    - +.mcbaas.work
-    - +.mcdemo.show
-    - +.mchost.guru
-    - +.mcprev.cn
-    - +.tcwqqdy.guru
-    - +.trae.cn
-    - +.trae.guru
-    - +.yoma.cn
-    - +.hi-butterfly.cn
-    - +.doubaocdn.com
     - +.miaibox.com
     - +.xiaoaiassist.com
     - +.xiaomimimo.com
@@ -122,8 +110,18 @@ payload:
     - +.doubao-dev.com
     - +.doubao.com
     - +.doubaoapps.com
-    - +.trae.com.cn
-    - +.marscode.com.cn
+    - +.doubaocdn.com
+    - +.hi-butterfly.cn
+    - +.maoxiangai.com
+    - +.myparallelstory.com
+    - +.oceancloudapi.com
+    - +.obriccloud.com
+    - +.obricclouddw.com
+    - +.picpic-ai.cn
+    - +.pixeldance.com
+    - +.api-building.fun
+    - +.doudou.com
+    - +.marscode.cn
     - +.yuanqi.tencent.com
     - +.yuanbao.tencent.com
     - +.hunyuan.tencent.com
@@ -132,3 +130,5 @@ payload:
     - +.yiyan.baidu.com
     - +.tongyi.aliyun.com
     - +.qianwen.aliyun.com
+    - +.marscode.com.cn
+    - +.trae.com.cn

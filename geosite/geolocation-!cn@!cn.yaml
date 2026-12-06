@@ -1,4 +1,7 @@
 payload:
+    - +.esp32.com
+    - +.esp8266.com
+    - +.espressif.com
     - +.coze.com
     - +.marscode.com
     - +.trae.ai
@@ -22,10 +25,6 @@ payload:
     - alt5-mtalk.google.com
     - alt6-mtalk.google.com
     - mtalk.google.com
-    - +.esp32.com
-    - +.esp8266.com
-    - +.espressif.com
-    - +.webnovel.com
     - +.bytedapm.com
     - +.muscdn.com
     - +.musical.ly
@@ -65,3 +64,4 @@ payload:
     - roovza.inapps.appsflyersdk.com
     - roovza.launches.appsflyersdk.com
     - roovza.skadsdk.appsflyersdk.com
+    - +.webnovel.com
