@@ -1,17 +1,17 @@
 payload:
-    - DOMAIN-SUFFIX,cloudflareinsights.com
     - DOMAIN-SUFFIX,akstat.io
-    - DOMAIN-SUFFIX,cafe.github.com
-    - DOMAIN-SUFFIX,collector.github.com
+    - DOMAIN-SUFFIX,cloudflareinsights.com
+    - DOMAIN,http-intake.logs.us5.datadoghq.com
+    - DOMAIN,o1158394.ingest.us.sentry.io
     - DOMAIN,copilot-telemetry-service.githubusercontent.com
     - DOMAIN,copilot-telemetry.githubusercontent.com
-    - DOMAIN,dc.services.visualstudio.com
-    - DOMAIN,rt.services.visualstudio.com
-    - DOMAIN,firebaselogging-pa.googleapis.com
-    - DOMAIN,firebaselogging.googleapis.com
+    - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+    - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
     - DOMAIN,sentry.ppy.sh
     - DOMAIN,firebaselogging-pa.googleapis.com
     - DOMAIN,firebaselogging.googleapis.com
+    - DOMAIN,incoming.telemetry.mozilla.org
+    - DOMAIN,incoming-telemetry.thunderbird.net
     - DOMAIN-SUFFIX,applicationinsights.io
     - DOMAIN-SUFFIX,applicationinsights.net
     - DOMAIN-SUFFIX,aria.ms
@@ -27,13 +27,13 @@ payload:
     - DOMAIN,dc.services.visualstudio.com
     - DOMAIN,rt.services.visualstudio.com
     - DOMAIN-SUFFIX,adobestats.io
-    - DOMAIN,incoming.telemetry.mozilla.org
-    - DOMAIN,incoming-telemetry.thunderbird.net
-    - DOMAIN-SUFFIX,paypalbeacon.com
-    - DOMAIN,sentry.ppy.sh
-    - DOMAIN,http-intake.logs.us5.datadoghq.com
-    - DOMAIN,o1158394.ingest.us.sentry.io
+    - DOMAIN,dc.services.visualstudio.com
+    - DOMAIN,rt.services.visualstudio.com
+    - DOMAIN-SUFFIX,cafe.github.com
+    - DOMAIN-SUFFIX,collector.github.com
     - DOMAIN,copilot-telemetry-service.githubusercontent.com
     - DOMAIN,copilot-telemetry.githubusercontent.com
-    - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
-    - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+    - DOMAIN,firebaselogging-pa.googleapis.com
+    - DOMAIN,firebaselogging.googleapis.com
+    - DOMAIN-SUFFIX,paypalbeacon.com
+    - DOMAIN,sentry.ppy.sh
