@@ -27,8 +27,7 @@
 +.logs.amap.com
 +.optimus-ads.amap.com
 +.v6-adashx.ut.amap.com
-+.ads.uc.cn
-+.adslot.uc.cn
++.v6-adashx.ut.cainiao.com
 +.ad.api.3g.youku.com
 +.ad.api.mobile.youku.com
 +.ad.mobile.youku.com
@@ -50,9 +49,6 @@
 +.v6-adashx.ut.youku.com
 +.yk-ssp.ad.youku.com
 +.ykad-data.youku.com
-+.adashx.ut.ele.me
-+.h-adashx.ut.ele.me
-+.v6-adashx.ut.ele.me
 +.acjs.aliyun.com
 +.adash-emas.cn-hangzhou.aliyuncs.com
 +.adash.man.aliyuncs.com
@@ -62,7 +58,11 @@
 +.baichuan-sdk.alicdn.com
 +.nbsdk-baichuan.alicdn.com
 +.tce.alicdn.com
-+.v6-adashx.ut.cainiao.com
++.adashx.ut.ele.me
++.h-adashx.ut.ele.me
++.v6-adashx.ut.ele.me
++.ads.uc.cn
++.adslot.uc.cn
 +.aaid.umeng.com
 +.alog.umeng.com
 +.alog.umengcloud.com

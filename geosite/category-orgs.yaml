@@ -23,9 +23,12 @@ payload:
     - +.who.int
     - +.wi-fi.org
     - +.wto.org
-    - +.nist.gov
-    - +.time.gov
-    - +.paskoocheh.com
+    - +.rolfoundation.org
+    - +.rolsociety.org
+    - +.emojipedia.org
+    - +.worldemojiawards.com
+    - +.worldemojiday.com
+    - +.xn--yt8h.la
     - +.f-dro1d.org
     - +.f-droid.com
     - +.f-droid.org
@@ -108,18 +111,15 @@ payload:
     - +.messybrainz.org
     - +.metabrainz.org
     - +.musicbrainz.org
+    - +.paskoocheh.com
     - +.ppy.sh
-    - +.rolfoundation.org
-    - +.rolsociety.org
     - +.ccstatic.org
     - +.creativecommons.org
     - +.creativecommons.engineering
     - +.licensebuttons.net
     - +.csis.org
-    - +.emojipedia.org
-    - +.worldemojiawards.com
-    - +.worldemojiday.com
-    - +.xn--yt8h.la
+    - +.nist.gov
+    - +.time.gov
     - +.openmaps.org
     - +.openstreetmap.com
     - +.openstreetmap.net
