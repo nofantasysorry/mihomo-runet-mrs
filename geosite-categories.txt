@@ -1480,6 +1480,7 @@ qihoo360@ads.mrs
 qimao.mrs
 qingcloud.mrs
 qingtingfm.mrs
+qingtingfm@ads.mrs
 qiniu.mrs
 qixin.mrs
 qnap.mrs

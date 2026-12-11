@@ -1486,6 +1486,7 @@ Generated automatically from the latest conversion output.
 - `qimao.mrs`
 - `qingcloud.mrs`
 - `qingtingfm.mrs`
+- `qingtingfm@ads.mrs`
 - `qiniu.mrs`
 - `qixin.mrs`
 - `qnap.mrs`

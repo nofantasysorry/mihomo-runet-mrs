@@ -1,7 +1,7 @@
 payload:
     - end-api.shallow.ink
     - end.shallow.ink
-    - +.4399sj.cn
+    - +.4399sj.com
     - +.123u.com
     - +.37wanimg.com
     - +.7k7k.com
@@ -22,7 +22,7 @@ payload:
     - +.happyelements.com
     - +.leyuansu.com
     - +.heavenlywind.cc
-    - +.4399sj.com
+    - +.4399swf.com
     - +.huanle.com
     - +.juwan.com
     - +.ku25.com
@@ -47,16 +47,16 @@ payload:
     - +.zjshulong.com
     - +.tanwan.com
     - +.twyx.cn
-    - +.4399swf.com
+    - +.4399wanju.com
     - +.zx.com
     - +.tgpro.top
     - +.tgprocs.net
     - +.wahlap.net
     - +.7road.com
     - +.wan.com
-    - +.zhuoyou.com
-    - +.yokaverse.com
-    - +.yokagames.com
+    - +.cdncl.net
+    - +.cowlevel.net
+    - +.juequling.com
     - +.winegame.net
     - +.wo1wan.com
     - +.ycgame.com
@@ -64,15 +64,14 @@ payload:
     - +.yysls.cn
     - +.zt-g.com
     - +.ztgame.com
-    - +.bilibiligame.cn
-    - +.bilibiligame.co
-    - +.bilibiligame.net
-    - +.biligame.co
-    - +.biligame.com
-    - +.biligame.net
-    - +.sl916.com
-    - +.cowlevel.net
-    - +.cdncl.net
+    - +.seasungames.cn
+    - +.seasungames.com
+    - +.seasunwbl.com
+    - +.xishanju.com
+    - +.xoyo.com
+    - +.xoyocdn.com
+    - +.cbjq.com
+    - +.testplus.cn
     - +.3304399.com
     - +.3304399.net
     - +.3839.com
@@ -97,10 +96,10 @@ payload:
     - +.4399inc.com
     - +.4399mail.com
     - +.4399pk.com
-    - +.buke999.com
+    - +.4399sj.cn
+    - +.bx1k.com
     - +.37wan.net
     - +.twyxh.com
-    - +.4399wanju.com
     - +.4399youpai.com
     - +.4399youxi.com
     - +.4399yyy.com
@@ -111,8 +110,8 @@ payload:
     - +.71acg.net
     - +.abdf002.com
     - +.appeeres.com
+    - +.buke999.com
     - +.37.com
-    - +.bx1k.com
     - +.edu4399.com
     - +.funnycore.com
     - +.guoping123.com
@@ -136,11 +135,47 @@ payload:
     - +.yxhapi.com
     - +.yxhhdl.com
     - +.yxhimg.com
+    - +.sl916.com
+    - +.17173.com
+    - +.17173cdn.com
+    - +.1y.com
+    - +.1ycdn.com
+    - +.changyou.com
+    - +.cy.com
+    - +.playcool.com
+    - +.yeyou.com
+    - +.yeyoucdn.com
     - +.hero.com
     - +.herogame.com
     - +.heroesports.com
     - +.shyxhy.com
     - +.yingxiong.com
+    - +.dobest.com
+    - +.langrenclub.com
+    - +.sanguosha.cn
+    - +.sanguosha.com
+    - +.xhlsgs.com
+    - +.xinwuji.com
+    - +.yokagames.com
+    - +.yokaverse.com
+    - +.zhuoyou.com
+    - +.bilibiligame.cn
+    - +.bilibiligame.co
+    - +.bilibiligame.net
+    - +.biligame.co
+    - +.biligame.com
+    - +.biligame.net
+    - +.tiancity.com
+    - +.tiancitycdn.com
+    - +.vrzwk.cn
+    - +.vrzwk.com
+    - +.vrzwk.net
+    - +.vrzwk.top
+    - +.9game.cn
+    - +.aligames.com
+    - +.jiaoyimao.cn
+    - +.jiaoyimao.com
+    - +.lingxigames.com
     - +.mhystatic.com
     - +.mhyurl.cn
     - +.mihayo.com
@@ -155,41 +190,6 @@ payload:
     - +.bhsr.com
     - +.themisweeps.com
     - +.yuanshen.com
-    - +.juequling.com
-    - +.9game.cn
-    - +.aligames.com
-    - +.jiaoyimao.cn
-    - +.jiaoyimao.com
-    - +.lingxigames.com
-    - +.seasungames.cn
-    - +.seasungames.com
-    - +.seasunwbl.com
-    - +.xishanju.com
-    - +.xoyo.com
-    - +.xoyocdn.com
-    - +.cbjq.com
-    - +.testplus.cn
-    - +.17173.com
-    - +.17173cdn.com
-    - +.1y.com
-    - +.1ycdn.com
-    - +.changyou.com
-    - +.cy.com
-    - +.playcool.com
-    - +.yeyou.com
-    - +.yeyoucdn.com
-    - +.tiancity.com
-    - +.tiancitycdn.com
-    - +.vrzwk.cn
-    - +.vrzwk.com
-    - +.vrzwk.net
-    - +.vrzwk.top
-    - +.dobest.com
-    - +.langrenclub.com
-    - +.sanguosha.cn
-    - +.sanguosha.com
-    - +.xhlsgs.com
-    - +.xinwuji.com
     - +.tgk-wcaime.wahlap.com
     - +.nikkigames.com.cn
     - +.37.com.cn

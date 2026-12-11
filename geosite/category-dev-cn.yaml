@@ -8,8 +8,8 @@ payload:
     - p7-juejin.byteimg.com
     - p8-juejin.byteimg.com
     - p9-juejin.byteimg.com
-    - +.saasops.tech
-    - +.owsgo.com
+    - +.segmentfault.com
+    - +.sxl.cn
     - +.ejoy.com
     - +.aardio.com
     - +.kaihong.com
@@ -20,6 +20,89 @@ payload:
     - +.tipdm.org
     - +.weboss.hk
     - +.zuidaima.com
+    - +.juejin.cn
+    - +.juejin.im
+    - +.xitu.io
+    - +.ruby-china.org
+    - +.rubyconfchina.org
+    - +.baltamatica.cn
+    - +.baltamatica.net
+    - +.baltamatica.com
+    - +.apipost.cn
+    - +.apipost.net
+    - +.u3d.cn
+    - +.unity.cn
+    - +.unitychina.cn
+    - +.unity3dcloud.cn
+    - +.aixcoder.com
+    - +.nnthink.com
+    - +.goproxy.cn
+    - +.goproxy.io
+    - +.hiascend.com
+    - +.teleows.com
+    - +.bisheng.cn
+    - +.gneec.com
+    - +.hiclc.com
+    - +.gneec3.com
+    - +.gneec4.com
+    - +.gneec7.com
+    - +.harmonyos.com
+    - +.hikunpeng.cn
+    - +.devui.design
+    - +.bishengcompiler.cn
+    - +.hiascend.cn
+    - +.hikunpeng.com
+    - +.saasops.tech
+    - +.hikunpeng.net
+    - +.hisilicon.com
+    - +.owsgo.com
+    - +.huaweiapaas.com
+    - +.mindspore.cn
+    - +.pgyer.com
+    - +.tracup.com
+    - +.frontjs.com
+    - +.asktug.com
+    - +.pingcap.cn
+    - +.pingcap.com
+    - +.tidb.ai
+    - +.tidb.net
+    - +.cnblogs.com
+    - +.cocos.com
+    - +.jinrishici.com
+    - +.sifou.com
+    - +.mysxl.cn
+    - +.tikv.org
+    - +.sxlcdn.cn
+    - +.sxlcdn.com
+    - +.apifox.cn
+    - +.apifox.com
+    - +.iteye.com
+    - +.csto.com
+    - +.csdn.com
+    - +.csdn.net
+    - +.gitbook.cn
+    - +.csdnimg.cn
+    - +.codechina.net
+    - +.datasea.cn
+    - +.kaifayun.com
+    - +.gitchat.cn
+    - +.gitcode.com
+    - +.gitcode.net
+    - +.atomgit.com
+    - +.teachblog.net
+    - +.phpweblog.net
+    - +.cppblog.com
+    - +.cnweblog.com
+    - +.cnitblog.com
+    - +.cnblogs.vip
+    - +.tidbcloud.com
+    - +.dengguobi.com
+    - +.houyicaiji.com
+    - +.jinglingbiaozhu.com
+    - +.oschina.net
+    - +.gitee.com
+    - +.gitee.io
+    - +.giteeusercontent.com
     - +.openmidas.com
     - +.qq.design
     - +.qqgamedesign.com
@@ -35,102 +118,19 @@ payload:
     - +.cnb.space
     - +.coding.me
     - +.coding.net
-    - +.u3d.cn
-    - +.unity.cn
-    - +.unitychina.cn
-    - +.unity3dcloud.cn
-    - +.aixcoder.com
-    - +.nnthink.com
-    - +.apifox.cn
-    - +.apifox.com
-    - +.apipost.cn
-    - +.apipost.net
-    - +.ruby-china.org
-    - +.rubyconfchina.org
-    - +.pgyer.com
-    - +.tracup.com
-    - +.frontjs.com
     - +.openkylin.top
     - +.ubuntukylin.com
-    - +.goproxy.cn
-    - +.goproxy.io
-    - +.hiascend.com
-    - +.teleows.com
-    - +.bisheng.cn
-    - +.gneec.com
-    - +.hiclc.com
-    - +.gneec3.com
-    - +.gneec4.com
-    - +.gneec7.com
-    - +.harmonyos.com
-    - +.hikunpeng.cn
-    - +.devui.design
-    - +.bishengcompiler.cn
-    - +.pingcap.com
-    - +.cocos.com
-    - +.jinrishici.com
-    - +.hikunpeng.net
-    - +.hisilicon.com
-    - +.hikunpeng.com
-    - +.huaweiapaas.com
-    - +.mindspore.cn
-    - +.oschina.net
-    - +.gitee.com
-    - +.gitee.io
-    - +.giteeusercontent.com
-    - +.baltamatica.cn
-    - +.baltamatica.net
-    - +.baltamatica.com
     - +.blogjava.net
-    - +.cnblogs.com
-    - +.sifou.com
-    - +.segmentfault.com
-    - +.cnblogs.vip
-    - +.cnitblog.com
-    - +.cnweblog.com
-    - +.cppblog.com
-    - +.phpweblog.net
-    - +.teachblog.net
-    - +.iteye.com
-    - +.csto.com
-    - +.csdn.com
-    - +.csdn.net
-    - +.gitbook.cn
-    - +.csdnimg.cn
-    - +.codechina.net
-    - +.datasea.cn
-    - +.kaifayun.com
-    - +.gitchat.cn
-    - +.gitcode.com
-    - +.gitcode.net
-    - +.atomgit.com
-    - +.tikv.org
-    - +.tidbcloud.com
-    - +.tidb.net
-    - +.tidb.ai
-    - +.hiascend.cn
-    - +.mysxl.cn
-    - +.sxl.cn
-    - +.sxlcdn.cn
-    - +.sxlcdn.com
-    - +.juejin.cn
-    - +.juejin.im
-    - +.xitu.io
-    - +.dengguobi.com
-    - +.houyicaiji.com
-    - +.jinglingbiaozhu.com
-    - +.asktug.com
-    - +.pingcap.cn
     - +.programmer.net.cn
     - +.programmer.com.cn
     - +.csdn.net.cn
-    - +.baltamatica.org.cn
     - +.gneec.com.cn
     - +.hikunpeng.com.cn
     - +.hisilicon.com.cn
-    - +.badjs.weixinbridge.com
+    - +.baltamatica.org.cn
     - +.ads.unitychina.cn
     - +.splash-ads.cdn.unity.cn
     - +.splash-ads.unitychina.cn
     - +.unityads.unity.cn
     - +.unityads.unitychina.cn
+    - +.badjs.weixinbridge.com
