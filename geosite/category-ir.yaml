@@ -1,8 +1,8 @@
 payload:
     - +.ir
     - +.xn--mgba3a4f16a
-    - +.sepahbourse.com
-    - +.abanbroker.com
+    - +.snapp-box.com
+    - +.ebtekarnews.com
     - +.loxblog.com
     - +.niniweblog.com
     - +.rozblog.com
@@ -22,6 +22,106 @@ payload:
     - +.mahex.com
     - +.podro.com
     - +.tipaxco.com
+    - +.quera.org
+    - +.bimeonline.com
+    - +.dana-insurance.com
+    - +.dayins.com
+    - +.bimehasia.com
+    - +.bimeh.com
+    - +.novininsurance.com
+    - +.mellatinsurance.com
+    - +.sinainsurance.com
+    - +.cinematicket.org
+    - +.melodify.app
+    - +.melodify.pw
+    - +.telewebion.net
+    - +.aparat.com
+    - +.aparatkids.com
+    - +.aparatsport.com
+    - +.filimo.com
+    - +.filimo.school
+    - +.mellatbroker.com
+    - +.ok-ex.io
+    - +.talarebourse.com
+    - +.abanbroker.com
+    - +.bahmanbroker.com
+    - +.bkisecurities.com
+    - +.bt-broker.com
+    - +.danabroker.com
+    - +.emofid.com
+    - +.mofidonline.com
+    - +.etminansahm.com
+    - +.hafezbourse.com
+    - +.irfarabi.com
+    - +.bmibourse.com
+    - +.bourseiness.com
+    - +.sdbhouse.com
+    - +.blogfa.com
+    - +.oibroker.com
+    - +.omidsahm.com
+    - +.saderatbourse.com
+    - +.sahandbroker.com
+    - +.samanbourse.com
+    - +.arman-ati.com
+    - +.sepahbourse.com
+    - +.tadbirgar.com
+    - +.abantether.com
+    - +.bit24.cash
+    - +.exir.io
+    - +.farhad-exchange.com
+    - +.jibitex.com
+    - +.maskanbourse.com
+    - +.ompfinex.com
+    - +.ramzinex.com
+    - +.tabdeal.org
+    - +.tetherland.com
+    - +.asriran.com
+    - +.eghtesadnews.com
+    - +.fararu.com
+    - +.hawzahnews.com
+    - +.iraneconomist.com
+    - +.mehrnews.com
+    - +.parsine.com
+    - +.qodsna.com
+    - +.saat24.com
+    - +.sobhanehonline.com
+    - +.tasnimnews.com
+    - +.tejaratnews.com
+    - +.7sobh.com
+    - +.abrarnews.com
+    - +.donya-e-eqtesad.com
+    - +.snapp.cab
+    - +.ettelaat.com
+    - +.financialtribune.com
+    - +.iran-newspaper.com
+    - +.khabarvarzeshi.com
+    - +.khorasannews.com
+    - +.resalat-news.com
+    - +.tehrantimes.com
+    - +.flightio.com
+    - +.divarcdn.com
+    - +.mrbilit.com
+    - +.tap30.services
+    - +.tap33.me
+    - +.tapsi.cab
+    - +.cdnsnapptrip.com
+    - +.novinbourse.com
+    - +.blogsky.com
+    - +.snapp.express
+    - +.snapp.ninja
+    - +.snapp.site
+    - +.snapp.supply
+    - +.snapp.taxi
+    - +.snapp.tech
+    - +.snappcloud.io
+    - +.snappfood.dev
+    - +.snapproom.com
+    - +.snapptrip.com
+    - +.adivery.com
+    - +.kaprila.com
+    - +.najva.com
+    - +.sabavision.com
+    - +.yektanet.com
     - +.agri-bank.com
     - +.ansarbank.com
     - +.blubank.com
@@ -35,20 +135,18 @@ payload:
     - +.melotar.com
     - +.iranlms.org
     - +.webinarplus.online
-    - +.quera.org
-    - +.cinematicket.org
-    - +.melodify.app
-    - +.melodify.pw
-    - +.telewebion.net
-    - +.aparat.com
-    - +.aparatkids.com
-    - +.aparatsport.com
-    - +.filimo.com
-    - +.filimo.school
-    - +.blogfa.com
     - +.sanjesh.org
     - +.sharif.edu
     - +.srttu.edu
+    - +.divar.cloud
+    - +.digistyle.com
+    - +.bale.ai
+    - +.eitaa.com
+    - +.gap.im
+    - +.gaplication.com
+    - +.niniban.com
+    - +.ninisite.com
+    - +.virasty.com
     - +.abrha.net
     - +.afranet.com
     - +.arvancloud.com
@@ -73,42 +171,9 @@ payload:
     - +.softgozar.com
     - +.yasdl.com
     - +.zhaket.com
-    - +.mellatbroker.com
-    - +.ok-ex.io
-    - +.talarebourse.com
-    - +.tadbirgar.com
-    - +.bahmanbroker.com
-    - +.bkisecurities.com
-    - +.bt-broker.com
-    - +.danabroker.com
-    - +.emofid.com
-    - +.mofidonline.com
-    - +.etminansahm.com
-    - +.hafezbourse.com
-    - +.irfarabi.com
-    - +.bmibourse.com
-    - +.bourseiness.com
-    - +.sdbhouse.com
-    - +.novinbourse.com
-    - +.oibroker.com
-    - +.omidsahm.com
-    - +.saderatbourse.com
-    - +.sahandbroker.com
-    - +.samanbourse.com
-    - +.arman-ati.com
-    - +.blogsky.com
-    - +.abrarnews.com
-    - +.bit24.cash
-    - +.exir.io
-    - +.farhad-exchange.com
-    - +.jibitex.com
-    - +.maskanbourse.com
-    - +.ompfinex.com
-    - +.ramzinex.com
-    - +.tabdeal.org
-    - +.tetherland.com
+    - +.snapp.doctor
     - +.agrieng.org
-    - +.snapptrip.com
+    - +.digikalajet.com
     - +.asanpardakht.com
     - +.bitbarg.me
     - +.zarinpal.com
@@ -118,74 +183,9 @@ payload:
     - +.vandar.app
     - +.vandar.io
     - +.weswap.digital
-    - +.snapproom.com
+    - +.digikalabusiness.com
     - +.digi-kala.com
     - +.janebi.com
     - +.sheypoor.com
     - +.torob.com
     - +.digikala.com
-    - +.digikalabusiness.com
-    - +.digikalajet.com
-    - +.digistyle.com
-    - +.divar.cloud
-    - +.divarcdn.com
-    - +.bale.ai
-    - +.eitaa.com
-    - +.gap.im
-    - +.gaplication.com
-    - +.niniban.com
-    - +.ninisite.com
-    - +.virasty.com
-    - +.adivery.com
-    - +.kaprila.com
-    - +.najva.com
-    - +.sabavision.com
-    - +.yektanet.com
-    - +.bimeonline.com
-    - +.dana-insurance.com
-    - +.dayins.com
-    - +.bimehasia.com
-    - +.bimeh.com
-    - +.novininsurance.com
-    - +.mellatinsurance.com
-    - +.sinainsurance.com
-    - +.asriran.com
-    - +.eghtesadnews.com
-    - +.fararu.com
-    - +.hawzahnews.com
-    - +.iraneconomist.com
-    - +.mehrnews.com
-    - +.parsine.com
-    - +.qodsna.com
-    - +.saat24.com
-    - +.sobhanehonline.com
-    - +.tasnimnews.com
-    - +.tejaratnews.com
-    - +.7sobh.com
-    - +.abantether.com
-    - +.donya-e-eqtesad.com
-    - +.ebtekarnews.com
-    - +.ettelaat.com
-    - +.financialtribune.com
-    - +.iran-newspaper.com
-    - +.khabarvarzeshi.com
-    - +.khorasannews.com
-    - +.resalat-news.com
-    - +.tehrantimes.com
-    - +.flightio.com
-    - +.mrbilit.com
-    - +.tap30.services
-    - +.tap33.me
-    - +.tapsi.cab
-    - +.cdnsnapptrip.com
-    - +.snapp-box.com
-    - +.snapp.cab
-    - +.snapp.doctor
-    - +.snapp.express
-    - +.snapp.ninja
-    - +.snapp.site
-    - +.snapp.supply
-    - +.snapp.taxi
-    - +.snapp.tech
-    - +.snappcloud.io
-    - +.snappfood.dev

@@ -1,6 +1,6 @@
 payload:
     - +.kik.com
-    - +.slacker.com
+    - +.facebook.hu
     - +.zzcloud.me
     - +.1000giri.net
     - +.10beasts.net
@@ -98,8 +98,8 @@ payload:
     - +.acast.com
     - +.accountboy.com
     - +.accountkit.com
-    - +.acevpn.com
-    - +.killwall.com
+    - +.kichiku-doujinko.com
+    - +.acg.mn
     - +.acg.rip
     - +.acg18.me
     - +.acgbox.org
@@ -609,6 +609,7 @@ payload:
     - +.businessinsider.com
     - +.yobit.net
     - +.busu.org
+    - +.buygpt.pro
     - +.buzzorange.com
     - +.buzzsprout.com
     - +.bvpn.com
@@ -829,7 +830,7 @@ payload:
     - +.xsden.info
     - +.cmoney.tw
     - +.cms.gov
-    - +.kichiku-doujinko.com
+    - +.cmule.com
     - +.cmx.im
     - +.cn-proxy.com
     - +.xpud.org
@@ -851,6 +852,7 @@ payload:
     - +.codeskulptor.org
     - +.cofacts.tw
     - +.coffeemanga.to
+    - +.cohere.com
     - +.coinbase.com
     - +.coinbene.com
     - +.coinex.com
@@ -893,7 +895,7 @@ payload:
     - +.cpj.org
     - +.cpu-monkey.com
     - +.cq99.us
-    - +.crackle.com
+    - +.khatrimaza.org
     - +.crashlytics.com
     - +.crazypool.org
     - +.crazyshit.com
@@ -1213,7 +1215,7 @@ payload:
     - +.facebook.com
     - +.facebook.de
     - +.facebook.design
-    - +.facebook.hu
+    - +.writesonic.com
     - +.facebook.in
     - +.facebook.nl
     - +.facebook.se
@@ -1250,7 +1252,7 @@ payload:
     - +.fanswong.com
     - +.fantv.hk
     - +.fast.com
-    - +.writesonic.com
+    - +.write.as
     - +.fastestvpn.com
     - +.fastpic.ru
     - +.fastssh.com
@@ -1269,7 +1271,7 @@ payload:
     - +.feedburner.com
     - +.feeder.co
     - +.feedly.com
-    - +.write.as
+    - +.wpoforum.com
     - +.feedx.net
     - +.feelssh.com
     - +.feitianacademy.org
@@ -1279,10 +1281,10 @@ payload:
     - +.fengzhenghu.net
     - +.ff.im
     - +.fhreports.net
-    - +.wpoforum.com
+    - +.wplace.live
     - +.figprayer.com
     - +.fileflyer.com
-    - +.wplace.live
+    - +.wp.com
     - +.filesor.com
     - +.financetwitter.com
     - +.financialexpress.com
@@ -1314,7 +1316,7 @@ payload:
     - +.flyzy2005.com
     - +.fnac.be
     - +.fnac.com
-    - +.wp.com
+    - +.woyaolian.org
     - +.fochk.org
     - +.focustaiwan.tw
     - +.fofg.org
@@ -1325,7 +1327,7 @@ payload:
     - +.foreignpolicy.com
     - +.form.new
     - +.forms.new
-    - +.woyaolian.org
+    - +.wowporn.com
     - +.fountmedia.io
     - +.fourthinternational.org
     - +.foxgay.com
@@ -1338,13 +1340,13 @@ payload:
     - +.freakshare.com
     - +.free-ss.site
     - +.free.bg
-    - +.wowporn.com
+    - +.wowhead.com
     - +.freebeacon.com
     - +.freebrowser.org
     - +.freechinaweibo.com
     - +.freedom.gov
     - +.freedomhouse.org
-    - +.wowhead.com
+    - +.wowgirls.com
     - +.freedomsherald.org
     - +.freegao.com
     - +.freegpt.es
@@ -1359,7 +1361,7 @@ payload:
     - +.freeterabox.com
     - +.freetibet.org
     - +.freetibetanheroes.org
-    - +.wowgirls.com
+    - +.worldvpn.net
     - +.freetribe.me
     - +.freevpn.me
     - +.freewallpaper4.me
@@ -1379,8 +1381,8 @@ payload:
     - +.fscked.org
     - +.ft.com
     - +.ftchinese.com
-    - +.worldvpn.net
     - +.worldjournal.com
+    - +.workers.dev
     - +.ftx.com
     - +.fuchsia.dev
     - +.fuckccp.com
@@ -1432,13 +1434,13 @@ payload:
     - +.g.co
     - +.g0v.social
     - +.g6hentai.com
-    - +.workers.dev
+    - +.workerempowerment.org
     - +.gab.com
     - +.gabocorp.com
     - +.gagaoolala.com
     - +.galenwu.com
-    - +.workerempowerment.org
     - +.workatruna.com
+    - +.work2icu.org
     - +.gamma.app
     - +.ganjing.com
     - +.ganjingworld.com
@@ -1453,7 +1455,7 @@ payload:
     - +.gaymap.cc
     - +.gaywatch.com
     - +.gazotube.com
-    - +.work2icu.org
+    - +.wordpress.com
     - +.gclubs.com
     - +.gcmasia.com
     - +.gcpnews.com
@@ -1467,7 +1469,7 @@ payload:
     - +.genius.com
     - +.geph.io
     - +.get.app
-    - +.wordpress.com
+    - +.woopie.tv
     - +.get.dev
     - +.get.how
     - +.get.page
@@ -1518,8 +1520,8 @@ payload:
     - +.gjczz.com
     - +.glarity.app
     - +.glass8.eu
-    - +.woopie.tv
     - +.woopie.jp
+    - +.woolyss.com
     - +.globaljihad.net
     - +.globalrescue.net
     - +.globalvoices.org
@@ -1532,7 +1534,7 @@ payload:
     - +.gmgn.ai
     - +.gmodules.com
     - +.gmp4.com
-    - +.woolyss.com
+    - +.wombo.ai
     - +.gnews.org
     - +.go-to-zlibrary.se
     - +.go141.com
@@ -1542,8 +1544,8 @@ payload:
     - +.godfootsteps.org
     - +.godoc.org
     - +.gofundme.com
-    - +.wombo.ai
     - +.womany.net
+    - +.wolfax.com
     - +.golang.org
     - +.goldbetsports.com
     - +.golden-ages.org
@@ -1552,7 +1554,7 @@ payload:
     - +.goldwave.com
     - +.gongm.in
     - +.goo.gl
-    - +.wolfax.com
+    - +.wokar.org
     - +.gooday.xyz
     - +.goodhope.school
     - +.goodnewsnetwork.org
@@ -1588,7 +1590,6 @@ payload:
     - +.google.cl
     - +.google.cm
     - +.google.cn
-    - +.wokar.org
     - +.woeser.com
     - +.wo.tc
     - +.wnacg.org
@@ -1612,8 +1613,8 @@ payload:
     - +.wingamestore.com
     - +.windy.com
     - +.windscribe.com
-    - +.google.com
     - +.wilsoncenter.org
+    - +.google.com
     - +.willw.net
     - +.wiktionary.org
     - +.wikiwand.com
@@ -1671,6 +1672,7 @@ payload:
     - +.website.new
     - +.webshare.io
     - +.websdr.org
+    - +.webrtc.org
     - +.google.cv
     - +.google.cz
     - +.google.de
@@ -1703,7 +1705,7 @@ payload:
     - +.google.iq
     - +.google.is
     - +.google.it
-    - +.webrtc.org
+    - +.webpkgcache.com
     - +.google.je
     - +.google.jo
     - +.google.kg
@@ -1804,12 +1806,12 @@ payload:
     - +.gov.tw
     - +.grammaly.com
     - +.graph.org
-    - +.webpkgcache.com
+    - +.webmproject.org
     - +.graphql.org
     - +.gravatar.com
     - +.greasyfork.org
     - +.greatfire.org
-    - +.webmproject.org
+    - +.web2project.net
     - +.greatfirevpn.com
     - +.greatfirewallofchina.org
     - +.greenbean.media
@@ -1820,20 +1822,20 @@ payload:
     - +.grokipedia.com
     - +.ground.news
     - +.gsearch.media
-    - +.web2project.net
+    - +.web.dev
     - +.gstatic.com
     - +.gtricks.com
     - +.gtv.org
     - +.gtv1.org
     - +.gu-chu-sum.org
     - +.guaguass.com
-    - +.web.dev
+    - +.wearn.com
     - +.guishan.org
     - +.gumroad.com
     - +.gunsamerica.com
     - +.gutteruncensored.com
     - +.gvlib.com
-    - +.wearn.com
+    - +.wd.bible
     - +.gvt1.com
     - +.gvt3.com
     - +.gwins.org
@@ -1845,8 +1847,8 @@ payload:
     - +.hackthatphone.net
     - +.haijiao.com
     - +.haiwaikan.com
-    - +.wd.bible
     - +.wbrks.com
+    - +.waymo.com
     - +.hanime.tv
     - +.hanime1.com
     - +.hanime1.me
@@ -1863,12 +1865,12 @@ payload:
     - +.hec.su
     - +.hecaitou.net
     - +.hechaji.com
-    - +.waymo.com
+    - +.waybig.com
     - +.hegre-art.com
     - +.helixstudios.net
     - +.helloandroid.com
     - +.helloqueer.com
-    - +.waybig.com
+    - +.waveprotocol.org
     - +.helpeachpeople.com
     - +.helpster.de
     - +.hembed.com
@@ -1905,17 +1907,17 @@ payload:
     - +.hive.blog
     - +.hiveon.net
     - +.hk-pub.com
-    - +.waveprotocol.org
     - +.wav.tv
-    - +.hk01.com
     - +.wattpad.com
+    - +.hk01.com
     - +.watchout.tw
+    - +.watchmygf.net
     - +.hkbookcity.com
     - +.hkchronicles.com
     - +.hkcitycreation.com
     - +.hkcnews.com
     - +.hkcoc.com
-    - +.watchmygf.net
+    - +.watchinese.com
     - +.hkcourtnews.com
     - +.hkdc.us
     - +.hkej.com
@@ -1925,7 +1927,7 @@ payload:
     - +.hkgalden.com
     - +.hkgolden.com
     - +.hkgpao.com
-    - +.watchinese.com
+    - +.washingtontimes.com
     - +.hkmap.live
     - +.hkong.hk
     - +.hkopentv.com
@@ -1935,10 +1937,10 @@ payload:
     - +.hmvdigital.ca
     - +.hmvdigital.com
     - +.hnjhj.com
-    - +.washingtontimes.com
+    - +.washingtonpost.com
     - +.hola.com
     - +.hola.org
-    - +.washingtonpost.com
+    - +.waselpro.com
     - +.holyspiritspeaks.org
     - +.home.saxo
     - +.homedepot.com
@@ -1963,15 +1965,15 @@ payload:
     - +.hpjav.com
     - +.hqcdp.org
     - +.hqjapanesesex.com
-    - +.waselpro.com
     - +.warroom.org
+    - +.wanz-factory.com
     - +.hrichina.org
     - +.hrntt.org
     - +.hrw.org
     - +.hsex.men
     - +.hsjp.net
     - +.hsselite.com
-    - +.wanz-factory.com
+    - +.want-daily.com
     - +.ht.ly
     - +.htkou.net
     - +.htl.li
@@ -1982,7 +1984,7 @@ payload:
     - +.huaren.us
     - +.huashangnews.com
     - +.huayuworld.org
-    - +.want-daily.com
+    - +.wango.org
     - +.hudson.org
     - +.huffingtonpost.com
     - +.huffpost.com
@@ -2007,36 +2009,36 @@ payload:
     - +.huping.net
     - +.hustlercash.com
     - +.hutianyi.net
-    - +.wango.org
+    - +.wangjinbo.org
     - +.hxwk.org
     - +.hybrid-analysis.com
     - +.hyperbeam.com
     - +.hyperrate.com
     - +.hypothes.is
     - +.i-scmp.com
-    - +.wangjinbo.org
     - +.wangafu.net
+    - +.wanderinghorse.net
     - +.i2p2.de
     - +.i818hk.com
     - +.iam.soy
     - +.iask.ca
     - +.iavian.net
     - +.ibvpn.com
-    - +.wanderinghorse.net
+    - +.waltermartin.org
     - +.icedrive.net
     - +.icij.org
     - +.icl-fi.org
     - +.icoco.com
     - +.iconpaper.org
     - +.icu-project.org
-    - +.waltermartin.org
+    - +.waltermartin.com
     - +.idcflare.com
     - +.identi.ca
     - +.idiomconnection.com
     - +.idope.se
-    - +.waltermartin.com
-    - +.ifcss.org
     - +.wallzhihu.com
+    - +.ifcss.org
+    - +.wallsttv.com
     - +.ifreewares.com
     - +.ift.tt
     - +.igcd.net
@@ -2044,10 +2046,10 @@ payload:
     - +.igoogle.com
     - +.igvita.com
     - +.iicns.com
-    - +.wallsttv.com
+    - +.wallpapercasa.com
     - +.ilbe.com
     - +.ilhamtohtiinstitute.org
-    - +.wallpapercasa.com
+    - +.wallmama.com
     - +.illusionfactory.com
     - +.ilove80.be
     - +.ilovelongtoes.com
@@ -2056,15 +2058,15 @@ payload:
     - +.imageflea.com
     - +.imageglass.org
     - +.images-gaytube.com
-    - +.wallmama.com
+    - +.wallhaven.cc
     - +.imageshack.us
     - +.imagevenue.com
     - +.imagezilla.net
     - +.imago-images.com
     - +.imb.org
-    - +.wallhaven.cc
-    - +.img.ly
     - +.walletconnect.org
+    - +.img.ly
+    - +.walletconnect.com
     - +.imgasd.com
     - +.imgchili.net
     - +.imgur.com
@@ -2073,15 +2075,15 @@ payload:
     - +.improd.works
     - +.incloak.com
     - +.incredibox.fr
-    - +.walletconnect.com
+    - +.wainao.me
     - +.india.com
     - +.indiablooms.com
     - +.indianarrative.com
     - +.indiandefensenews.in
     - +.indiatoday.in
     - +.indiemerch.com
-    - +.wainao.me
     - +.waifulabs.com
+    - +.waffle1999.com
     - +.info-graf.fr
     - +.infosec.exchange
     - +.infura.io
@@ -2093,7 +2095,7 @@ payload:
     - +.inoreader.com
     - +.inote.tw
     - +.insecam.org
-    - +.waffle1999.com
+    - +.w3s.link
     - +.insidevoa.com
     - +.instagram.com
     - +.institut-tibetain.org
@@ -2103,14 +2105,14 @@ payload:
     - +.internetpopculture.com
     - +.interseclab.org
     - +.inthenameofconfuciusmovie.com
-    - +.w3s.link
+    - +.w-pool.com
     - +.investing.com
     - +.invidio.us
     - +.inxian.com
     - +.ipac.global
     - +.ipdefenseforum.com
     - +.ipfire.org
-    - +.w-pool.com
+    - +.vultryhw.com
     - +.ipfs.io
     - +.iphone4hongkong.com
     - +.iphonetaiwan.org
@@ -2128,15 +2130,15 @@ payload:
     - +.ironpython.net
     - +.ironsocket.com
     - +.isaacmao.com
-    - +.vultryhw.com
+    - +.vtunnel.com
     - +.isgreat.org
     - +.ishr.ch
-    - +.vtunnel.com
+    - +.vrsmash.com
     - +.islamhouse.com
     - +.ismaelan.com
     - +.ismprofessional.net
     - +.israbox.com
-    - +.vrsmash.com
+    - +.vrporn.com
     - +.issuu.com
     - +.isupportuyghurs.org
     - +.italiatibet.org
@@ -2162,7 +2164,7 @@ payload:
     - +.jan.ai
     - +.japan-whores.com
     - +.japanhdv.com
-    - +.vrporn.com
+    - +.vrchat.com
     - +.jav321.com
     - +.javakiba.org
     - +.javbus.com
@@ -2193,16 +2195,16 @@ payload:
     - +.jitouch.com
     - +.jkb.cc
     - +.jkforum.net
-    - +.vrchat.com
     - +.vpsxb.net
+    - +.vporn.com
     - +.jmscult.com
     - +.joachims.org
-    - +.vporn.com
+    - +.vpnvip.com
     - +.joinclubhouse.com
     - +.joinmastodon.org
-    - +.vpnvip.com
-    - +.journalofdemocracy.org
     - +.vpnunlimitedapp.com
+    - +.journalofdemocracy.org
+    - +.vpnuk.info
     - +.jsdelivr.net
     - +.jtvnw.net
     - +.jukujo-club.com
@@ -2216,12 +2218,12 @@ payload:
     - +.justmysockscn.com
     - +.juziyue.com
     - +.ka-wai.com
-    - +.vpnuk.info
     - +.vpntunnel.com
-    - +.kagyuoffice.org
     - +.vpnshieldapp.com
-    - +.kakao.com
+    - +.kagyuoffice.org
     - +.vpnshazam.com
+    - +.kakao.com
+    - +.vpnsecure.me
     - +.kannewyork.com
     - +.kanshifang.com
     - +.kantie.org
@@ -2231,19 +2233,19 @@ payload:
     - +.kathmandupost.com
     - +.kawaiikawaii.jp
     - +.kawase.com
-    - +.vpnsecure.me
+    - +.vpnreviewz.com
     - +.kebrum.com
     - +.kendatire.com
     - +.kenengba.com
     - +.kepard.com
     - +.kex.com
-    - +.000webhost.com
-    - +.kfor.com
-    - +.khatrimaza.org
-    - +.vpnreviewz.com
-    - +.cmule.com
     - +.keycdn.com
-    - +.acg.mn
+    - +.kfor.com
+    - +.crackle.com
+    - +.0rz.tw
+    - +.acevpn.com
+    - +.000webhost.com
+    - +.killwall.com
     - +.kimootoko.net
     - +.kindle4rss.com
     - +.kindleren.com
@@ -3363,7 +3365,7 @@ payload:
     - +.skybet.com
     - +.skyvegas.com
     - +.skyxvpn.com
-    - +.0rz.tw
+    - +.slacker.com
     - +.slashine.onl
     - +.sleazyfork.org
     - +.slheng.com
@@ -3869,7 +3871,7 @@ payload:
     - +.twimg.com
     - +.twip.me
     - +.crossfire.co.kr
-    - +.google.co.jp
+    - +.google.co.in
     - +.tw.jiepang.com
     - +.twister.net.co
     - +.1-apple.com.tw
@@ -3979,7 +3981,7 @@ payload:
     - +.pinterest.com.mx
     - +.pinterest.com.au
     - +.pinterest.co.uk
-    - +.google.com.et
+    - +.google.com.eg
     - +.phosphation13.rssing.com
     - +.penguin.com.au
     - +.pemulihan.or.id
@@ -4071,7 +4073,6 @@ payload:
     - +.kinmen.org.tw
     - +.kingstone.com.tw
     - +.kingkong.com.tw
-    - +.khc.edu.tw
     - +.kb.monitorware.com
     - +.kanald.com.tr
     - +.kagyuoffice.org.tw
@@ -4083,8 +4084,8 @@ payload:
     - +.jma.go.jp
     - +.japantimes.co.jp
     - +.issues.chromium.org
-    - +.vscc.org.tw
     - +.islam.org.hk
+    - +.vscc.org.tw
     - +.isc.sans.edu
     - +.ipfs.4everland.io
     - +.inside.com.tw
@@ -4114,8 +4115,8 @@ payload:
     - +.heeact.edu.tw
     - +.halktv.com.tr
     - +.hakkatv.org.tw
-    - +.wealth.com.tw
     - +.gvm.com.tw
+    - +.wealth.com.tw
     - +.guangming.com.my
     - +.gsp.target.com
     - +.amazon.co.jp
@@ -4128,8 +4129,8 @@ payload:
     - +.google.com.tw
     - +.google.com.tr
     - +.google.com.tj
-    - +.wego.here.com
     - +.google.com.sv
+    - +.wego.here.com
     - +.google.com.sl
     - +.google.com.sg
     - +.google.com.sb
@@ -4152,27 +4153,27 @@ payload:
     - +.google.com.mx
     - +.google.com.mt
     - +.google.com.mm
+    - +.google.com.ly
     - +.twimg.edgesuite.net
-    - +.google.com.lb
     - +.google.com.kw
     - +.google.com.kh
     - +.google.com.jm
+    - +.google.com.hk
     - +.wiki.gamerp.jp
     - +.wiki.jqueryui.com
     - +.wiki.metacubex.one
     - +.wiki.oauth.net
     - +.wiki.phonegap.com
-    - +.google.com.hk
     - +.google.com.gt
-    - +.google.com.ai
-    - +.google.com.ly
+    - +.google.com.gi
+    - +.google.com.ag
+    - +.google.com.lb
     - +.twfhcsec.com.tw
     - +.uygur.fc2web.com
-    - +.google.com.eg
     - +.google.com.ec
     - +.google.com.do
-    - +.wikiless.funami.tech
     - +.google.com.cy
+    - +.wikiless.funami.tech
     - +.google.com.cu
     - +.google.com.co
     - +.google.com.bz
@@ -4183,8 +4184,8 @@ payload:
     - +.google.com.bd
     - +.google.com.au
     - +.google.com.ar
-    - +.google.com.gi
-    - +.google.com.ag
+    - +.google.com.ai
+    - +.google.com.gh
     - +.google.com.af
     - +.google.co.zw
     - +.google.co.zm
@@ -4202,8 +4203,8 @@ payload:
     - +.google.co.ls
     - +.google.co.kr
     - +.google.co.ke
+    - +.google.co.jp
     - +.blog.pathtosharepoint.com
-    - +.google.co.in
     - +.google.co.il
     - +.google.co.id
     - +.google.co.cr
@@ -4231,6 +4232,7 @@ payload:
     - +.fiddle.jshell.net
     - +.feeds.fileforum.com
     - +.fast.wistia.com
+    - +.khc.edu.tw
     - +.experience.arcgis.com
     - +.eximbank.com.tw
     - +.evchk.wikia.com
@@ -4301,7 +4303,7 @@ payload:
     - +.css.pixnet.in
     - +.xinmiao.com.hk
     - +.csc.com.tw
-    - +.google.com.gh
+    - +.google.com.fj
     - +.cpc.com.tw
     - +.covenantswatch.org.tw
     - +.copilot.microsoft.com
@@ -4390,7 +4392,7 @@ payload:
     - +.blog.reimu.net
     - +.blog.ranxiang.com
     - +.blog.pentalogic.net
-    - +.google.com.fj
+    - +.google.com.et
     - +.blog.martinoei.com
     - +.ytn.co.kr
     - +.blog.jackjia.com

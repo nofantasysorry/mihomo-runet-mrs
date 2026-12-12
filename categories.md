@@ -2087,6 +2087,7 @@ Generated automatically from the latest conversion output.
 - `cloudflare.mrs`
 - `cloudfront.mrs`
 - `cm.mrs`
+- `cn-without-bgp.mrs`
 - `cn.mrs`
 - `co.mrs`
 - `cr.mrs`

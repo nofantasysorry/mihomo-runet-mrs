@@ -1,14 +1,14 @@
 payload:
-    - d3r7nsslvs6aaf.cloudfront.net
-    - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-    - deribit.cdn.prismic.io
-    - onekey.zendesk.com
     - zftksc.cdn-settings.appsflyersdk.com
     - zftksc.launches.appsflyersdk.com
     - bybit-exchange.github.io
     - bybit.ada.support
-    - +.okex.com
-    - +.okx-dns2.com
+    - onekey.zendesk.com
+    - deribit.cdn.prismic.io
+    - d3r7nsslvs6aaf.cloudfront.net
+    - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+    - +.binance.net
+    - +.binancecnt.com
     - +.base.org
     - +.bingx.com
     - +.bitbank.cc
@@ -26,7 +26,6 @@ payload:
     - +.blockchair.com
     - +.blockchair.net
     - +.blockfrost.io
-    - +.safepal.com
     - +.cex.io
     - +.chainid.network
     - +.clearpool.finance
@@ -43,8 +42,8 @@ payload:
     - +.cryptocompare.com
     - +.cryptoid.info
     - +.cryptomus.com
-    - +.isafepal.com
-    - +.cyberx.com
+    - +.curve.fi
+    - +.1inch.io
     - +.debank.com
     - +.debot.ai
     - +.delets.cash
@@ -77,8 +76,8 @@ payload:
     - +.mytokenapi.com
     - +.nodereal.io
     - +.oasis.io
-    - +.coinonecore.com
-    - +.onfinality.io
+    - +.onemoment.cc
+    - +.binance.info
     - +.opensea.io
     - +.osl.com
     - +.paxful.com
@@ -104,68 +103,33 @@ payload:
     - +.web3modal.org
     - +.wintermute.com
     - +.zapper.fi
-    - +.straitsx.com
-    - +.wisecoin.com
-    - +.wiseid.com
-    - +.wisekey.com
-    - +.redotpay.com
-    - +.deribit.com
-    - +.gate.com
-    - +.gate.io
-    - +.gate.tv
-    - +.gateapi.io
-    - +.gatedata.org
-    - +.gateimg.com
-    - +.gateio.live
-    - +.gateio.services
-    - +.nexo.com
-    - +.nexo.io
-    - +.onekey-asset.com
-    - +.onekey.so
-    - +.onekeycn.com
-    - +.onemoment.cc
-    - +.aave.com
-    - +.curve.fi
-    - +.1inch.io
-    - +.okx-dns.com
-    - +.okx-dns1.com
-    - +.coinonecorp.com
-    - +.okx.ac
-    - +.okx.cab
-    - +.okx.com
-    - +.xlayer.tech
-    - +.zb.live
-    - +.kraken.com
-    - +.kraken.onl
-    - +.localbitcoins.com
-    - +.localbitcoinschain.com
     - +.bisq.io
     - +.bisq.network
     - +.bitsquare.io
+    - +.lighter.exchange
+    - +.lighter.xyz
+    - +.localbitcoins.com
+    - +.localbitcoinschain.com
+    - +.isafepal.com
+    - +.safepal.com
+    - +.wisecoin.com
+    - +.wiseid.com
+    - +.wisekey.com
     - +.wyndlabs.ai
     - +.wynd.network
-    - +.htx.com
-    - +.hbabit.com
-    - +.hbfile.net
-    - +.huobi.com
-    - +.huobi.me
-    - +.huobi.pro
-    - +.huobi.sc
-    - +.huobiasia.vip
-    - +.huobigroup.com
     - +.huobitoken.com
     - +.binance.cc
     - +.binance.charity
     - +.binance.cloud
     - +.binance.co
     - +.binance.com
-    - +.binance.info
-    - +.binance.me
-    - +.binance.net
+    - +.onfinality.io
+    - +.aave.com
+    - +.cyberx.com
     - +.binance.org
     - +.binance.us
     - +.binance.vision
-    - +.binancecnt.com
+    - +.binance.me
     - +.binancezh.be
     - +.binancezh.biz
     - +.binancezh.cc
@@ -197,6 +161,7 @@ payload:
     - +.saasexch.com
     - +.saasexch.info
     - +.saasexch.io
+    - +.trustwallet.com
     - +.byabcde.com
     - +.byapis.com
     - +.byapps.net
@@ -215,34 +180,69 @@ payload:
     - +.bymj.io
     - +.bytick.com
     - +.wsot2022.com
+    - +.kucoin.com
+    - +.kucoin.plus
+    - +.okex.com
+    - +.okx-dns.com
+    - +.okx-dns1.com
+    - +.okx-dns2.com
+    - +.okx.ac
+    - +.okx.cab
+    - +.okx.com
+    - +.xlayer.tech
+    - +.huobigroup.com
+    - +.huobiasia.vip
+    - +.huobi.sc
+    - +.onekey-asset.com
+    - +.onekey.so
+    - +.onekeycn.com
+    - +.bitflyer.com
+    - +.bitflyer.jp
+    - +.deribit.com
     - +.devcon.org
     - +.ethereum.foundation
     - +.ethereum.org
     - +.etherscan.io
-    - +.bitflyer.com
-    - +.bitflyer.jp
-    - +.kucoin.com
-    - +.kucoin.plus
-    - +.lighter.exchange
-    - +.lighter.xyz
+    - +.nexo.com
+    - +.nexo.io
+    - +.redotpay.com
+    - +.huobi.pro
+    - +.huobi.me
+    - +.huobi.com
+    - +.hbfile.net
+    - +.zb.app
+    - +.zb.com
     - +.zb.io
-    - +.asproex.com
-    - +.asproexapi.com
+    - +.zb.live
     - +.bestchange.com
     - +.bestchange.net
     - +.bestchange.ru
-    - +.trustwallet.com
-    - +.zb.app
-    - +.zb.com
-    - +.zklighter.elliot.ai
-    - +.wisekey.com.hk
-    - +.redotpay.zendesk.com
-    - +.pod-15-sunco-ws.zendesk.com
-    - +.xhpjc6-cdn-settings.appsflyersdk.com
+    - +.gate.com
+    - +.gate.io
+    - +.gate.tv
+    - +.gateapi.io
+    - +.gatedata.org
+    - +.gateimg.com
+    - +.gateio.live
+    - +.gateio.services
+    - +.kraken.com
+    - +.kraken.onl
+    - +.straitsx.com
+    - +.coinonecore.com
+    - +.coinonecorp.com
+    - +.hbabit.com
+    - +.asproex.com
+    - +.asproexapi.com
+    - +.htx.com
     - +.coinone.co.kr
+    - +.xhpjc6-cdn-settings.appsflyersdk.com
+    - +.pod-15-sunco-ws.zendesk.com
+    - +.redotpay.zendesk.com
+    - +.wisekey.com.hk
+    - +.zklighter.elliot.ai
     - +.btcbox.co.jp
-    - +.okx.com.cdn.cloudflare.net
     - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
-    - +.oklink.com
+    - +.okx.com.cdn.cloudflare.net
     - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
     - +.ffe390afd658c19dcbf707e0597b846d.de
+    - +.oklink.com

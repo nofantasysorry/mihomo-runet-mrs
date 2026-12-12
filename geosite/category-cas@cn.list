@@ -1,4 +1,7 @@
++.dcocsp.cn
++.digicert.cn
 www.entrust.cn
++.sslcom.cn
 +.alphassl.com
 +.easy-signing.com
 +.globalsign.cn
@@ -6,7 +9,6 @@ www.entrust.cn
 +.globalsigncdn.com
 cdn.globalsigncdn.com.cdn.cloudflare.net
 crl.globalsign.net
-+.sslcom.cn
 +.oemssl.cn
 +.oemssl.cn.cdn.cloudflare.net
 +.sectigochina.com
@@ -20,8 +22,6 @@ ocsp.apple.com
 ocsp2.apple.com
 valid.apple.com
 valid.origin-apple.com.akadns.net
-+.dcocsp.cn
-+.digicert.cn
 pki-goog.l.google.com
 c.pki.goog
 i.pki.goog

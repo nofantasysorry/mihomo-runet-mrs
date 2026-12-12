@@ -1,5 +1,14 @@
 payload:
-    - DOMAIN,sentry.hetzner.company
+    - DOMAIN,incoming.telemetry.mozilla.org
+    - DOMAIN,incoming-telemetry.thunderbird.net
+    - DOMAIN-SUFFIX,adobestats.io
+    - DOMAIN,sentry.mindbox.ru
+    - DOMAIN,sentry.popmechanic.ru
+    - DOMAIN,crashlyticsreports-pa.googleapis.com
+    - DOMAIN,firebase-settings.crashlytics.com
+    - DOMAIN,firebaselogging-pa.googleapis.com
+    - DOMAIN,firebaselogging.googleapis.com
+    - DOMAIN,update.crashlytics.com
     - DOMAIN-SUFFIX,appmetrica.yandex.com
     - DOMAIN-SUFFIX,appmetrica.yandex.net
     - DOMAIN-SUFFIX,appmetrica.yandex.ru
@@ -18,15 +27,6 @@ payload:
     - DOMAIN,mc.yandex.com
     - DOMAIN,mc.yandex.net
     - DOMAIN,mc.yango.com
-    - DOMAIN,sentry.iptv.rt.ru
-    - DOMAIN,crashlyticsreports-pa.googleapis.com
-    - DOMAIN,firebase-settings.crashlytics.com
-    - DOMAIN,firebaselogging-pa.googleapis.com
-    - DOMAIN,firebaselogging.googleapis.com
-    - DOMAIN,update.crashlytics.com
-    - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
-    - DOMAIN-SUFFIX,metrics.duolingo.com
-    - DOMAIN-SUFFIX,adobestats.io
     - DOMAIN-SUFFIX,apptracer.ru
     - DOMAIN-SUFFIX,metrics.viqeo.tv
     - DOMAIN,sentry-ng.g.smailru.net
@@ -41,6 +41,7 @@ payload:
     - DOMAIN,stats.telega.info
     - DOMAIN-SUFFIX,log.dzen.ru
     - DOMAIN,stats.vk-portal.net
+    - DOMAIN,sentry.hetzner.company
     - DOMAIN-SUFFIX,applicationinsights.io
     - DOMAIN-SUFFIX,applicationinsights.net
     - DOMAIN-SUFFIX,aria.ms
@@ -58,7 +59,6 @@ payload:
     - DOMAIN-SUFFIX,in.applicationinsights.azure.com
     - DOMAIN,dc.applicationinsights.azure.com
     - DOMAIN,live.applicationinsights.azure.com
-    - DOMAIN,sentry.mindbox.ru
-    - DOMAIN,sentry.popmechanic.ru
-    - DOMAIN,incoming.telemetry.mozilla.org
-    - DOMAIN,incoming-telemetry.thunderbird.net
+    - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+    - DOMAIN-SUFFIX,metrics.duolingo.com
+    - DOMAIN,sentry.iptv.rt.ru
