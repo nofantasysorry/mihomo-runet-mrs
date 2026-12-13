@@ -1,14 +1,14 @@
 payload:
     - zftksc.cdn-settings.appsflyersdk.com
     - zftksc.launches.appsflyersdk.com
-    - bybit-exchange.github.io
-    - bybit.ada.support
-    - onekey.zendesk.com
     - deribit.cdn.prismic.io
     - d3r7nsslvs6aaf.cloudfront.net
     - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-    - +.binance.net
-    - +.binancecnt.com
+    - bybit-exchange.github.io
+    - bybit.ada.support
+    - onekey.zendesk.com
+    - +.binancezh.cc
+    - +.binancezh.ink
     - +.base.org
     - +.bingx.com
     - +.bitbank.cc
@@ -77,7 +77,7 @@ payload:
     - +.nodereal.io
     - +.oasis.io
     - +.onemoment.cc
-    - +.binance.info
+    - +.binancezh.be
     - +.opensea.io
     - +.osl.com
     - +.paxful.com
@@ -106,37 +106,30 @@ payload:
     - +.bisq.io
     - +.bisq.network
     - +.bitsquare.io
-    - +.lighter.exchange
-    - +.lighter.xyz
-    - +.localbitcoins.com
-    - +.localbitcoinschain.com
     - +.isafepal.com
     - +.safepal.com
     - +.wisecoin.com
     - +.wiseid.com
     - +.wisekey.com
-    - +.wyndlabs.ai
-    - +.wynd.network
-    - +.huobitoken.com
     - +.binance.cc
     - +.binance.charity
     - +.binance.cloud
     - +.binance.co
     - +.binance.com
-    - +.onfinality.io
-    - +.aave.com
-    - +.cyberx.com
+    - +.binance.info
+    - +.binance.me
+    - +.binance.net
     - +.binance.org
     - +.binance.us
     - +.binance.vision
-    - +.binance.me
-    - +.binancezh.be
-    - +.binancezh.biz
-    - +.binancezh.cc
+    - +.binancecnt.com
+    - +.onfinality.io
+    - +.aave.com
+    - +.cyberx.com
     - +.binancezh.co
     - +.binancezh.com
     - +.binancezh.info
-    - +.binancezh.ink
+    - +.binancezh.biz
     - +.binancezh.kim
     - +.binancezh.link
     - +.binancezh.live
@@ -161,7 +154,33 @@ payload:
     - +.saasexch.com
     - +.saasexch.info
     - +.saasexch.io
+    - +.kraken.com
+    - +.kraken.onl
     - +.trustwallet.com
+    - +.coinonecore.com
+    - +.coinonecorp.com
+    - +.deribit.com
+    - +.kucoin.com
+    - +.zb.live
+    - +.kucoin.plus
+    - +.devcon.org
+    - +.ethereum.foundation
+    - +.ethereum.org
+    - +.etherscan.io
+    - +.redotpay.com
+    - +.zb.io
+    - +.zb.com
+    - +.zb.app
+    - +.xlayer.tech
+    - +.okx.com
+    - +.okx.cab
+    - +.localbitcoins.com
+    - +.localbitcoinschain.com
+    - +.straitsx.com
+    - +.asproex.com
+    - +.asproexapi.com
+    - +.bitflyer.com
+    - +.bitflyer.jp
     - +.byabcde.com
     - +.byapis.com
     - +.byapps.net
@@ -180,43 +199,27 @@ payload:
     - +.bymj.io
     - +.bytick.com
     - +.wsot2022.com
-    - +.kucoin.com
-    - +.kucoin.plus
-    - +.okex.com
-    - +.okx-dns.com
-    - +.okx-dns1.com
-    - +.okx-dns2.com
-    - +.okx.ac
-    - +.okx.cab
-    - +.okx.com
-    - +.xlayer.tech
-    - +.huobigroup.com
-    - +.huobiasia.vip
-    - +.huobi.sc
-    - +.onekey-asset.com
-    - +.onekey.so
-    - +.onekeycn.com
-    - +.bitflyer.com
-    - +.bitflyer.jp
-    - +.deribit.com
-    - +.devcon.org
-    - +.ethereum.foundation
-    - +.ethereum.org
-    - +.etherscan.io
-    - +.nexo.com
-    - +.nexo.io
-    - +.redotpay.com
-    - +.huobi.pro
-    - +.huobi.me
-    - +.huobi.com
-    - +.hbfile.net
-    - +.zb.app
-    - +.zb.com
-    - +.zb.io
-    - +.zb.live
+    - +.wyndlabs.ai
+    - +.wynd.network
     - +.bestchange.com
     - +.bestchange.net
     - +.bestchange.ru
+    - +.htx.com
+    - +.hbabit.com
+    - +.hbfile.net
+    - +.huobi.com
+    - +.huobi.me
+    - +.huobi.pro
+    - +.huobi.sc
+    - +.huobiasia.vip
+    - +.huobigroup.com
+    - +.huobitoken.com
+    - +.lighter.exchange
+    - +.lighter.xyz
+    - +.okx.ac
+    - +.onekey-asset.com
+    - +.onekey.so
+    - +.onekeycn.com
     - +.gate.com
     - +.gate.io
     - +.gate.tv
@@ -225,21 +228,18 @@ payload:
     - +.gateimg.com
     - +.gateio.live
     - +.gateio.services
-    - +.kraken.com
-    - +.kraken.onl
-    - +.straitsx.com
-    - +.coinonecore.com
-    - +.coinonecorp.com
-    - +.hbabit.com
-    - +.asproex.com
-    - +.asproexapi.com
-    - +.htx.com
-    - +.coinone.co.kr
+    - +.nexo.com
+    - +.nexo.io
+    - +.okex.com
+    - +.okx-dns.com
+    - +.okx-dns1.com
+    - +.okx-dns2.com
+    - +.zklighter.elliot.ai
     - +.xhpjc6-cdn-settings.appsflyersdk.com
     - +.pod-15-sunco-ws.zendesk.com
     - +.redotpay.zendesk.com
+    - +.coinone.co.kr
     - +.wisekey.com.hk
-    - +.zklighter.elliot.ai
     - +.btcbox.co.jp
     - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
     - +.okx.com.cdn.cloudflare.net

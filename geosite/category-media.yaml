@@ -1,13 +1,8 @@
 payload:
     - zeenews-fonts.s3.amazonaws.com
-    - himalaya-exchange.zendesk.com
-    - asahishimbun.sc.omtrdc.net
     - deutschewelle.h-cdn.com
     - foxnewsplayer-a.akamaihd.net
-    - cbsi.live.ott.irdeto.com
-    - cbsplaylistserver.aws.syncbak.com
-    - cbsservice.aws.syncbak.com
-    - link.theplatform.com
+    - asahishimbun.sc.omtrdc.net
     - aod-pod-uk-live.akamaized.net
     - as-dash-uk-live.akamaized.net
     - as-hls-uk-live.akamaized.net
@@ -23,20 +18,25 @@ payload:
     - vs-cmaf-pushb-ww-live.akamaized.net
     - vs-hls-push-uk-live.akamaized.net
     - vs-hls-pushb-uk-live.akamaized.net
-    - +.bloomberg
-    - +.bbc
+    - cbsi.live.ott.irdeto.com
+    - cbsplaylistserver.aws.syncbak.com
+    - cbsservice.aws.syncbak.com
+    - link.theplatform.com
+    - himalaya-exchange.zendesk.com
     - +.sky
-    - +.fox
+    - +.bbc
     - +.nhk
-    - +.tubi.tv
-    - +.foxbusiness.tv
-    - +.businessfocus.io
-    - +.mytvsuper.com
-    - +.tvbweekly.com
-    - +.caijinglengyan.com
+    - +.fox
+    - +.bloomberg
+    - +.bloombergstatus.com
+    - +.kanzlerdaddy.ru
     - +.chinadecoding.com
+    - +.waa.tw
+    - +.watchout.tw
     - +.chinadigitaltimes.net
     - +.chinaeconomicreview.com
+    - +.mytvsuper.com
+    - +.tvbweekly.com
     - +.tvbusa.com
     - +.tvb.com
     - +.cnyes.com
@@ -63,19 +63,19 @@ payload:
     - +.infoq.com
     - +.inmediahk.net
     - +.inquirer.net
-    - +.thomsonreuters.es
-    - +.thomsonreuters.in
+    - +.theguardiandns.com
+    - +.theguardian.com
     - +.jfengtime.com
     - +.landofhope.tv
     - +.limedia.tw
     - +.localpresshk.com
-    - +.corepublishingsolutions.com
+    - +.guardianapis.com
     - +.macaodaily.com
     - +.maidonanews.jp
     - +.mdnkids.com
-    - +.reutersmedia.net
+    - +.gu-web.net
     - +.mirrormedia.mg
-    - +.thomsonreuters.com
+    - +.dev-theguardian.com
     - +.my-formosa.com
     - +.newtalk.tw
     - +.newyorker.com
@@ -93,12 +93,12 @@ payload:
     - +.rsf.org
     - +.rtings.com
     - +.shuziyimin.org
-    - +.aranzadi.es
+    - +.dev-guardianapis.com
     - +.sinoinsider.com
     - +.socrec.org
     - +.storm.mg
     - +.taipeitimes.com
-    - +.thomsonreutersmexico.com
+    - +.realclearworld.com
     - +.theaffairs.com
     - +.theatlantic.com
     - +.thegatewaypundit.com
@@ -106,25 +106,170 @@ payload:
     - +.thenewslens.com
     - +.thestandnews.com
     - +.tnntoday.com
-    - +.tmsnrt.rs
-    - +.tr.com
+    - +.realclearscience.com
+    - +.realclearreligion.org
     - +.twgreatnews.com
     - +.twreporter.org
     - +.unwire.hk
     - +.upmedia.mg
-    - +.thomsonreuters.cn
+    - +.realclearpublicaffairs.com
     - +.warroom.org
     - +.washingtonpost.com
-    - +.thomsonreuters.ca
-    - +.reut.rs
+    - +.realclearpolitics.com
+    - +.realclearpolicy.com
     - +.weiyuksj.com
     - +.wenzhao.ca
     - +.wired.com
-    - +.reutersagency.cn
+    - +.realclearmarkets.com
     - +.yibaochina.com
     - +.youlucky.com
     - +.zerohedge.com
     - +.zoomingin.tv
+    - +.4gtv.tv
+    - +.realclearlife.com
+    - +.realclearinvestigations.com
+    - +.47gyosei.jp
+    - +.47news.jp
+    - +.kyodo-d.info
+    - +.kyodo-d.jp
+    - +.kyodoimages.jp
+    - +.kyodonews.jp
+    - +.kyodonews.net
+    - +.newsmart.jp
+    - +.nna.jp
+    - +.nyt.com
+    - +.nyt.net
+    - +.nytchina.com
+    - +.nytcn.me
+    - +.nytco.com
+    - +.nyti.ms
+    - +.nytimes.com
+    - +.nytstyle.com
+    - +.timestalks.com
+    - +.rferl.org
+    - +.azadiradio.com
+    - +.azadliq.org
+    - +.azathabar.com
+    - +.azatliq.org
+    - +.azattyk.org
+    - +.azattyq.org
+    - +.azatutyun.am
+    - +.currenttime.tv
+    - +.ekhokavkaza.com
+    - +.europalibera.org
+    - +.evropaelire.org
+    - +.factograph.info
+    - +.idelreal.org
+    - +.kavkazr.com
+    - +.krymr.com
+    - +.mashaalradio.com
+    - +.ozodi.org
+    - +.ozodlik.org
+    - +.radiofarda.com
+    - +.radiomarsho.com
+    - +.radiosvoboda.org
+    - +.radiotavisupleba.ge
+    - +.severreal.org
+    - +.sibreal.org
+    - +.slobodnaevropa.mk
+    - +.svaboda.org
+    - +.svoboda.org
+    - +.svobodnaevropa.bg
+    - +.szabadeuropa.hu
+    - +.hkheadline.com
+    - +.singtao.com
+    - +.singtaonewscorp.com
+    - +.my-magazine.me
+    - +.singtaola.com
+    - +.singtaousa.com
+    - +.stheadline.com
+    - +.singtaoopo.com
+    - +.headlinejobs.hk
+    - +.sing68.com
+    - +.singtaobooks.com
+    - +.eduplus.hk
+    - +.bastillepost.com
+    - +.realclearhistory.com
+    - +.realclearhealth.com
+    - +.realclearfoundation.org
+    - +.realclearenergy.org
+    - +.realcleareducation.com
+    - +.zdnet.com
+    - +.engadget.com
+    - +.androidauthority.com
+    - +.digitaltrends.com
+    - +.typeisbeautiful.com
+    - +.macrumors.com
+    - +.slashdot.org
+    - +.startupschool.org
+    - +.techradar.com
+    - +.techspot.com
+    - +.theverge.com
+    - +.tomsguide.com
+    - +.appleinsider.com
+    - +.androidpolice.com
+    - +.technews.tw
+    - +.ycombinator.com
+    - +.9to5google.com
+    - +.9to5mac.com
+    - +.9to5terminal.com
+    - +.9to5toys.com
+    - +.dronedj.com
+    - +.electrek.co
+    - +.spaceexplored.com
+    - +.thetype.com
+    - +.realcleardefense.com
+    - +.privilege.tw
+    - +.atnext.com
+    - +.tomonews.net
+    - +.appledaily.hk
+    - +.appledaily.com
+    - +.sharpdaily.tw
+    - +.twnextdigital.com
+    - +.bestmallawards.com
+    - +.applefruity.com
+    - +.privilege.hk
+    - +.next.hk
+    - +.omoplanet.com
+    - +.nextwork.tw
+    - +.nextwork.hk
+    - +.nextmgz.com
+    - +.nextmedia.com
+    - +.realclearbooks.com
+    - +.realclear.com
+    - +.myradio.hk
+    - +.mol.im
+    - +.mailonline.com
+    - +.dailymailonline.com
+    - +.dailymail.dk
+    - +.thismon.ee
+    - +.dailymail.com
+    - +.mailhealth.com
+    - +.dailym.ai
+    - +.mailonsunday.ie
+    - +.ruptly.video
+    - +.ruptly.tv
+    - +.ruptly.agency
+    - +.rt-school.online
+    - +.scmp.com
+    - +.i-scmp.com
+    - +.cstatic.net
+    - +.curbed.com
+    - +.eater.com
+    - +.funnyordie.com
+    - +.meridian.net
+    - +.polygon.com
+    - +.racked.com
+    - +.recode.net
+    - +.sbnation.com
+    - +.vox-cdn.com
+    - +.vox.com
+    - +.voxcreative.com
+    - +.voxfieldguide.com
+    - +.voxmedia.com
+    - +.voxops.net
+    - +.ap.org
+    - +.apnews.com
     - +.machigoto.jp
     - +.mainichi-athletepartners.jp
     - +.mainichi.jp
@@ -134,119 +279,182 @@ payload:
     - +.mottainai.info
     - +.newsgawakaru.com
     - +.weekly-economist.com
-    - +.reuters.tv
-    - +.wantblogger.com
-    - +.chinatimes.com
-    - +.loveparents.org
-    - +.want-media.com
-    - +.ctwant.com
-    - +.lecoin.cc
-    - +.benliton.com
-    - +.zwtvusa.com
-    - +.legaltracker.com
-    - +.elite.com
-    - +.reuters.com
-    - +.thomsonreuters.ru
-    - +.nikkan-gendai.com
-    - +.gendai.net
-    - +.bbcpersian.com
-    - +.bbgevent.com
-    - +.bbhub.io
-    - +.bbthat.com
-    - +.bgov.com
-    - +.bloomberg.cn
-    - +.bloomberg.com
-    - +.bloomberg.fm
-    - +.bloomberg.tv
-    - +.bloombergapps.com
-    - +.bloombergarcade.com
-    - +.bloombergbeta.com
-    - +.bloombergbna.com
-    - +.bloombergbreakaway.com
-    - +.bloombergbriefs.com
-    - +.bloombergchina.com
-    - +.bloombergenvironment.com
-    - +.bloombergforeducation.com
-    - +.bloomberggovernment.com
-    - +.bloombergindices.com
-    - +.bloombergindustry.com
-    - +.bloomberglabs.com
-    - +.bloomberglaw.com
-    - +.bloomberglive.com
-    - +.bloomberglp.com
-    - +.bloombergmedia.com
-    - +.bloombergnext.com
-    - +.bloombergpolarlake.com
-    - +.bloombergprep.com
-    - +.bloombergquint.com
-    - +.bloombergradio.com
-    - +.bloombergsef.com
-    - +.bloombergspace.com
-    - +.bloombergstatus.com
-    - +.bloombergsurvey.com
-    - +.bloombergtax.com
-    - +.bloombergtax1.com
-    - +.bloombergtaxtech.com
-    - +.bloombergtradingchallenge.com
-    - +.bloombergtv.mn
-    - +.bloombergvault.com
-    - +.bloombergview.com
-    - +.blpcareers.com
-    - +.blpevents.com
-    - +.blpprofessional.com
-    - +.bmia.org
-    - +.bnef.com
-    - +.businessweek.com
-    - +.businessweekmag.com
-    - +.bwbx.io
-    - +.citylab.com
-    - +.gotraffic.net
-    - +.londonmithraeum.com
-    - +.neweconomyforum.com
-    - +.newenergyfinance.com
-    - +.quicktake.video
-    - +.techatbloomberg.com
-    - +.tictoc.video
-    - +.bbc.in
-    - +.bbc.com
-    - +.bbcverticals.com
-    - +.huffingtonpost.jp
-    - +.huffingtonpost.es
-    - +.huffingtonpost.gr
-    - +.huffingtonpost.in
-    - +.huffingtonpost.fr
-    - +.huffpostbrasil.com
-    - +.huffingtonpost.de
-    - +.huffpost.com
-    - +.huffpostmaghreb.com
-    - +.huffpostarabi.com
-    - +.huffingtonpost.com
-    - +.huffingtonpost.it
-    - +.huffingtonpost.ca
-    - +.huffingtonpost.kr
-    - +.bbc-reporting-api.app
-    - +.setn.com
-    - +.now-ashare.com
+    - +.rtfestival.ru
+    - +.mingpaomonthly.com
+    - +.mingpaocanada.com
+    - +.mediachinese.com
+    - +.mingpaovan.com
+    - +.mingpaotor.com
+    - +.enanyang.my
+    - +.mysinchew.com
+    - +.mings-fashion.com
+    - +.mingpao.com
+    - +.yzzk.com
+    - +.mings.hk
+    - +.omghk.com
+    - +.sinchew.my
+    - +.mingshengbao.com
+    - +.mingwatch.com
+    - +.mpfinance.com
+    - +.mpweekly.com
+    - +.rtdocumentary.online
+    - +.rtdoc.tv
+    - +.arteldoc.tv
+    - +.arteldoc.com
+    - +.ajplus.net
+    - +.aljazeera.com
+    - +.aljazeera.net
+    - +.palestineremix.com
+    - +.sarajevopodopsadom.com
+    - +.srebrenica360.com
+    - +.syhacked.com
+    - +.boxun.com
+    - +.bowenpress.com
+    - +.cnbc.com
+    - +.cnbccouncils.com
+    - +.cnbcfm.com
+    - +.cnn.com
+    - +.cnn.io
+    - +.cnn.it
+    - +.cnnarabic.com
+    - +.cnnlabs.com
+    - +.cnnmoney.ch
+    - +.cnnmoney.com
+    - +.cnnmoneystream.com
+    - +.cnnpolitics.com
+    - +.gisplanning.com
+    - +.exec-appointments.com
+    - +.globalriskregulator.com
+    - +.fdiintelligence.com
+    - +.financialadvisoriq.com
+    - +.ft.com
+    - +.ftadviser.com
+    - +.ftchinese.com
+    - +.ignites.com
+    - +.fundfire.com
+    - +.thenextweb.com
+    - +.excedo.com
+    - +.ftiecla.com
+    - +.ignitesasia.com
+    - +.igniteseurope.com
+    - +.agendaweek.com
+    - +.mandatewire.com
+    - +.pensions-expert.com
+    - +.pwmnet.com
+    - +.thebanker.com
+    - +.thebankerdatabase.com
+    - +.artel.watch
+    - +.freedomplatform.tv
+    - +.londonreal.tv
+    - +.now.com
+    - +.nowe.com
+    - +.nowe.hk
     - +.now-tv.com
-    - +.realclear.com
-    - +.realclearbooks.com
-    - +.realcleardefense.com
-    - +.realcleareducation.com
-    - +.realclearenergy.org
-    - +.realclearfoundation.org
-    - +.realclearhealth.com
-    - +.realclearhistory.com
-    - +.realclearinvestigations.com
-    - +.realclearlife.com
-    - +.realclearmarkets.com
-    - +.realclearpolicy.com
-    - +.realclearpolitics.com
-    - +.realclearpublicaffairs.com
-    - +.realclearreligion.org
-    - +.realclearscience.com
-    - +.realclearworld.com
-    - +.etvonline.hk
-    - +.rthk.hk
+    - +.now-ashare.com
+    - +.slavicstar.com
+    - +.thomsonreuters.ru
+    - +.reuters.com
+    - +.elite.com
+    - +.legaltracker.com
+    - +.reuters.tv
+    - +.reutersagency.cn
+    - +.reut.rs
+    - +.thomsonreuters.ca
+    - +.thomsonreuters.cn
+    - +.tr.com
+    - +.tmsnrt.rs
+    - +.thomsonreutersmexico.com
+    - +.aranzadi.es
+    - +.thomsonreuters.com
+    - +.reutersmedia.net
+    - +.corepublishingsolutions.com
+    - +.thomsonreuters.in
+    - +.thomsonreuters.es
+    - +.russiaislove.com
+    - +.russiabeyond.com
+    - +.rbth.com
+    - +.oknovrossiu.ru
+    - +.gw2ru.com
+    - +.gatewaytorussia.ru
+    - +.baranky.com
+    - +.worldcuprussia.com
+    - +.romanovs100.com
+    - +.premiumlive.site
+    - +.pobeda.page
+    - +.khangar.net
+    - +.bloombergtax.com
+    - +.drobbox.pro
+    - +.chuokoron.jp
+    - +.fujinkoron.jp
+    - +.hochi.news
+    - +.yomilogi.com
+    - +.the-japan-news.com
+    - +.book1917.live
+    - +.book-catalog.ru
+    - +.ahilesva.info
+    - +.1917live.red
+    - +.shop-rt.com
+    - +.ktech.team
+    - +.rteam.tech
+    - +.rteam.dev
+    - +.pegn.com
+    - +.globoplay.com
+    - +.valorinveste.com
+    - +.umsoplaneta.com
+    - +.techtudo.com
+    - +.revistapegn.com
+    - +.revistaepoca.com
+    - +.autoesporte.com
+    - +.globo.com
+    - +.gshow.com
+    - +.rttv.ru
+    - +.rttv.com
+    - +.green-box-tv.com
+    - +.esrt.website
+    - +.esrt.site
+    - +.b37mrtl.ru
+    - +.sn-esp.site
+    - +.rtespanol.com
+    - +.notimundo.press
+    - +.noticias-rt.com
+    - +.esrt.tech
+    - +.esrt.space
+    - +.esrt.press
+    - +.esrt.online
+    - +.es-rt.com
+    - +.actualidad-rt.com
+    - +.rt.rs
+    - +.russiatoday.ru
+    - +.rtbrasil.info
+    - +.rtbrasil.com
+    - +.rtnewsde.tech
+    - +.rtnewsde.site
+    - +.rtnewsde.pro
+    - +.rtnewsde.online
+    - +.rtnewsde.com
+    - +.rtdefree.tech
+    - +.rtdefree.online
+    - +.rtdefree.me
+    - +.rtdefree.info
+    - +.rtde.xyz
+    - +.nikkei.com
+    - +.nikkei.jp
+    - +.nikkei4946.com
+    - +.rtde.world
+    - +.rtde.website
+    - +.rtde.tech
+    - +.businessfocus.io
+    - +.sky.com
+    - +.skyassets.com
+    - +.skymansion.net
+    - +.skyoceanrescue.com
+    - +.skyoceanrescue.de
+    - +.skyoceanrescue.it
+    - +.skysports.com
+    - +.skysports.fr
+    - +.skysports.ie
+    - +.skysportsonline.com
+    - +.skysportsracing.com
     - +.amerikaninsesi.com
     - +.amerikaninsesi.org
     - +.amerikaovozi.com
@@ -295,99 +503,20 @@ payload:
     - +.voatour.com
     - +.voazimbabwe.com
     - +.zeriamerikes.com
-    - +.businessinsider.jp
-    - +.businessinsider.my
-    - +.insiderintelligence.com
-    - +.insider.com
-    - +.insider-intelligence.com
-    - +.businessinsider.es
-    - +.businessinsider.com
-    - +.businessinsider.fr
-    - +.businessinsider.de
-    - +.businessinsider.mx
-    - +.businessinsider.in
-    - +.businessinsider.nl
-    - +.businessinsider.sg
-    - +.nowe.hk
-    - +.nowe.com
-    - +.now.com
-    - +.myradio.hk
-    - +.neowin.net
-    - +.hkheadline.com
-    - +.singtao.com
-    - +.singtaonewscorp.com
-    - +.my-magazine.me
-    - +.singtaola.com
-    - +.singtaousa.com
-    - +.stheadline.com
-    - +.neow.in
-    - +.headlinejobs.hk
-    - +.sing68.com
-    - +.singtaobooks.com
-    - +.eduplus.hk
-    - +.bastillepost.com
-    - +.manototv.com
-    - +.manoto1.tv
-    - +.startupschool.org
-    - +.typeisbeautiful.com
-    - +.thetype.com
-    - +.chuokoron.jp
-    - +.fujinkoron.jp
-    - +.hochi.news
-    - +.yomilogi.com
-    - +.the-japan-news.com
-    - +.spaceexplored.com
-    - +.electrek.co
-    - +.dronedj.com
-    - +.9to5toys.com
-    - +.9to5terminal.com
-    - +.9to5mac.com
-    - +.technews.tw
-    - +.androidpolice.com
-    - +.zaobao.com
-    - +.zaobao.sg
-    - +.appleinsider.com
-    - +.c-span.org
-    - +.c-spanvideo.org
-    - +.47gyosei.jp
-    - +.47news.jp
-    - +.kyodo-d.info
-    - +.kyodo-d.jp
-    - +.kyodoimages.jp
-    - +.kyodonews.jp
-    - +.kyodonews.net
-    - +.newsmart.jp
-    - +.nna.jp
-    - +.tomsguide.com
-    - +.theverge.com
-    - +.nikkei.com
-    - +.nikkei.jp
-    - +.nikkei4946.com
-    - +.techspot.com
-    - +.techradar.com
-    - +.9to5google.com
-    - +.scmp.com
-    - +.i-scmp.com
-    - +.1prime.ru
-    - +.rossiyasegodnya.com
-    - +.ria.ru
-    - +.jinrieluosi.cn
-    - +.arctic.ru
-    - +.baltnews.com
-    - +.baltnews.lt
-    - +.inosmi.ru
-    - +.ukraina.ru
-    - +.pressria.ru
-    - +.xn--c1acbl2abdlkab1og.xn--p1ai
-    - +.radiosputnik.ru
-    - +.sputnikglobe.com
-    - +.sputnikimages.com
-    - +.sputnikmediabank.com
-    - +.sputniknews.com
-    - +.tok.media
-    - +.slashdot.org
-    - +.watchout.tw
-    - +.waa.tw
+    - +.wantblogger.com
+    - +.chinatimes.com
+    - +.loveparents.org
+    - +.want-media.com
+    - +.ctwant.com
+    - +.lecoin.cc
+    - +.benliton.com
+    - +.zwtvusa.com
+    - +.rtde.team
+    - +.rtde.site
+    - +.rtde.press
+    - +.rtde.org
+    - +.rtde.online
+    - +.rtde.media
     - +.bgr.in
     - +.bollywoodlife.com
     - +.careerfundas.com
@@ -409,92 +538,158 @@ payload:
     - +.zeebiz.com
     - +.zeeentertainment.com
     - +.zeenews.com
-    - +.forbes.com
-    - +.forbesimg.com
-    - +.gisplanning.com
-    - +.exec-appointments.com
-    - +.globalriskregulator.com
-    - +.fdiintelligence.com
-    - +.financialadvisoriq.com
-    - +.ft.com
-    - +.ftadviser.com
-    - +.ftchinese.com
-    - +.ignites.com
-    - +.fundfire.com
-    - +.thenextweb.com
-    - +.excedo.com
-    - +.ftiecla.com
-    - +.ignitesasia.com
-    - +.igniteseurope.com
-    - +.agendaweek.com
-    - +.mandatewire.com
-    - +.pensions-expert.com
-    - +.pwmnet.com
-    - +.thebanker.com
-    - +.thebankerdatabase.com
-    - +.macrumors.com
+    - +.c-span.org
+    - +.c-spanvideo.org
     - +.gannett-cdn.com
     - +.gannett.com
     - +.gannettdigital.com
     - +.usatoday.com
     - +.usatodaynetworkservice.com
-    - +.g-tvapp.com
-    - +.gclubs.com
-    - +.gettr.com
-    - +.gfashion.com
-    - +.gnews.org
-    - +.gtv.org
-    - +.gtv1.org
-    - +.gtvmediagroupfairfund.com
-    - +.guo.media
-    - +.gwiki.net
-    - +.gwins.org
-    - +.himalaya.exchange
-    - +.hpayshop.com
-    - +.nfsc.global
-    - +.nfscdict.com
-    - +.nfscofficial.com
-    - +.rexcha.com
-    - +.yiqiedoushiganggangkaishi.org
-    - +.rolfoundation.org
-    - +.rolsociety.org
-    - +.banned.video
-    - +.infowars.com
-    - +.infowarsmedia.com
-    - +.privilege.tw
-    - +.atnext.com
-    - +.tomonews.net
-    - +.appledaily.hk
-    - +.appledaily.com
-    - +.sharpdaily.tw
-    - +.twnextdigital.com
-    - +.bestmallawards.com
-    - +.applefruity.com
-    - +.privilege.hk
-    - +.next.hk
-    - +.omoplanet.com
-    - +.nextwork.tw
-    - +.nextwork.hk
-    - +.nextmgz.com
-    - +.nextmedia.com
-    - +.ycombinator.com
-    - +.digitaltrends.com
-    - +.androidauthority.com
-    - +.engadget.com
-    - +.zdnet.com
-    - +.skysportsracing.com
-    - +.skysportsonline.com
-    - +.skysports.ie
-    - +.skysports.fr
-    - +.skysports.com
-    - +.skyoceanrescue.it
-    - +.skyoceanrescue.de
-    - +.skyoceanrescue.com
-    - +.skymansion.net
-    - +.skyassets.com
-    - +.sky.com
-    - +.aboluowang.com
-    - +.bannedbook.net
+    - +.medium.com
+    - +.medium.systems
+    - +.1prime.ru
+    - +.rossiyasegodnya.com
+    - +.ria.ru
+    - +.jinrieluosi.cn
+    - +.arctic.ru
+    - +.baltnews.com
+    - +.baltnews.lt
+    - +.inosmi.ru
+    - +.ukraina.ru
+    - +.pressria.ru
+    - +.xn--c1acbl2abdlkab1og.xn--p1ai
+    - +.radiosputnik.ru
+    - +.sputnikglobe.com
+    - +.sputnikimages.com
+    - +.sputnikmediabank.com
+    - +.sputniknews.com
+    - +.tok.media
+    - +.rtde.me
+    - +.tospo-keiba.jp
+    - +.rtde.live
+    - +.dw.com
+    - +.andysparis.com
+    - +.newsmax.com
+    - +.newsmax.in
+    - +.newsmaxtv.com
+    - +.zaobao.com
+    - +.zaobao.sg
+    - +.rtde.life
+    - +.etvonline.hk
+    - +.rthk.hk
+    - +.sankei-ad-info.com
+    - +.innovations-i.com
+    - +.sankei-ad.net
+    - +.ironna.jp
+    - +.tvnaviweb.jp
+    - +.japan-forward.com
+    - +.keiba.net
+    - +.business-i.jp
+    - +.seiron-sankei.com
+    - +.mostly.jp
+    - +.sankei.com
+    - +.ign.jp
+    - +.metropolitana.tokyo
+    - +.sankei-call.jp
+    - +.seasidestory.tokyo
+    - +.sanspo.com
+    - +.sankeishop.jp
+    - +.sankei-kurashi.com
+    - +.sankei-shougakukai.jp
+    - +.sankei-tours.com
+    - +.sankeibiz.jp
+    - +.sankei.jp
+    - +.rtde.info
+    - +.rtde.express
+    - +.rtde.expert
+    - +.rtde.agency
+    - +.freedert.online
+    - +.freede.tech
+    - +.freeassange.tech
+    - +.dert.tech
+    - +.businessinsider.jp
+    - +.businessinsider.my
+    - +.insiderintelligence.com
+    - +.insider.com
+    - +.insider-intelligence.com
+    - +.businessinsider.es
+    - +.businessinsider.com
+    - +.businessinsider.fr
+    - +.businessinsider.de
+    - +.businessinsider.mx
+    - +.businessinsider.in
+    - +.businessinsider.nl
+    - +.businessinsider.sg
+    - +.dert.site
+    - +.dert.online
+    - +.de-rtnews.net
+    - +.neow.in
+    - +.neowin.net
+    - +.theinitium.com
+    - +.init.shop
+    - +.breitbart.com
+    - +.bbgevent.com
+    - +.bbhub.io
+    - +.bbthat.com
+    - +.bgov.com
+    - +.bloomberg.cn
+    - +.bloomberg.com
+    - +.bloomberg.fm
+    - +.bloomberg.tv
+    - +.bloombergapps.com
+    - +.bloombergarcade.com
+    - +.bloombergbeta.com
+    - +.bloombergbna.com
+    - +.bloombergbreakaway.com
+    - +.bloombergbriefs.com
+    - +.bloombergchina.com
+    - +.bloombergenvironment.com
+    - +.bloombergforeducation.com
+    - +.bloomberggovernment.com
+    - +.bloombergindices.com
+    - +.bloombergindustry.com
+    - +.bloomberglabs.com
+    - +.bloomberglaw.com
+    - +.bloomberglive.com
+    - +.bloomberglp.com
+    - +.bloombergmedia.com
+    - +.bloombergnext.com
+    - +.bloombergpolarlake.com
+    - +.bloombergprep.com
+    - +.bloombergquint.com
+    - +.bloombergradio.com
+    - +.bloombergsef.com
+    - +.bloombergspace.com
+    - +.mtvnservices.com
+    - +.teenchoice.com
+    - +.caijinglengyan.com
+    - +.nikkansports.com
+    - +.bloombergtaxtech.com
+    - +.bloombergtradingchallenge.com
+    - +.bloombergtv.mn
+    - +.bloombergvault.com
+    - +.bloombergview.com
+    - +.blpcareers.com
+    - +.blpevents.com
+    - +.blpprofessional.com
+    - +.bmia.org
+    - +.bnef.com
+    - +.businessweek.com
+    - +.businessweekmag.com
+    - +.bwbx.io
+    - +.citylab.com
+    - +.gotraffic.net
+    - +.londonmithraeum.com
+    - +.neweconomyforum.com
+    - +.newenergyfinance.com
+    - +.quicktake.video
+    - +.techatbloomberg.com
+    - +.tictoc.video
+    - +.de-rtnews.com
+    - +.de-rt.org
+    - +.de-rt.com
+    - +.dajiyuan.eu
+    - +.upholdjustice.org
     - +.bannedbook.org
     - +.broadpressinc.com
     - +.chinaaffairs.org
@@ -518,7 +713,7 @@ payload:
     - +.tiandixing.org
     - +.tiantibooks.org
     - +.tuidang.org
-    - +.upholdjustice.org
+    - +.epochtimes.ru
     - +.wujieliulan.com
     - +.xinsheng.net
     - +.yuanming.net
@@ -530,30 +725,6 @@ payload:
     - +.shenyun.org
     - +.shenyuncreations.com
     - +.shenyunperformingarts.org
-    - +.es-visiontimes.com
-    - +.kannewyork.com
-    - +.kanzhongguo.com
-    - +.kanzhongguo.eu
-    - +.secretchina.com
-    - +.trithucvn.net
-    - +.trithucvn.org
-    - +.americasvoice.news
-    - +.visiontimes.com
-    - +.visiontimes.de
-    - +.visiontimes.fr
-    - +.visiontimes.it
-    - +.visiontimes.net
-    - +.visiontimesjp.com
-    - +.vtvan.com
-    - +.watchinese.com
-    - +.bayvoice.net
-    - +.ozvoice.org
-    - +.sohcradio.com
-    - +.sohfrance.org
-    - +.soundofhope.eu
-    - +.soundofhope.kr
-    - +.soundofhope.org
-    - +.wanokokorosoh.com
     - +.epochtimes.eu
     - +.ntdtv.ru
     - +.edninfo.com
@@ -576,21 +747,21 @@ payload:
     - +.theepochtimes.com
     - +.epochtimes.com
     - +.renminbao.com
-    - +.persianepochtimes.com
+    - +.epochtimes.fr
     - +.ntdvn.com
     - +.ntdvideo.tw
     - +.ntdtvla.com
     - +.ntdtv.org
-    - +.dajiyuan.eu
-    - +.epochtimes.ru
-    - +.epochtimes.fr
+    - +.epochtimeshk.org
+    - +.bannedbook.net
+    - +.persianepochtimes.com
     - +.epochtimes.it
     - +.epochtimes.jp
     - +.epochtimes.nl
     - +.epochtimes.pl
     - +.ntdtv.kr
     - +.epochtimes.se
-    - +.epochtimeshk.org
+    - +.aboluowang.com
     - +.epochtimestr.com
     - +.epochweek.com
     - +.epochweekly.com
@@ -610,460 +781,45 @@ payload:
     - +.epochtimes.cz
     - +.ntdtv.fr
     - +.ntdtv.jp
-    - +.tospo-keiba.jp
-    - +.theguardiandns.com
-    - +.theguardian.com
-    - +.guardianapis.com
-    - +.gu-web.net
-    - +.dev-theguardian.com
-    - +.dev-guardianapis.com
-    - +.timestalks.com
-    - +.nytstyle.com
-    - +.nytimes.com
-    - +.nyti.ms
-    - +.nytco.com
-    - +.nytcn.me
-    - +.nytchina.com
-    - +.rferl.org
-    - +.azadiradio.com
-    - +.azadliq.org
-    - +.azathabar.com
-    - +.azatliq.org
-    - +.azattyk.org
-    - +.azattyq.org
-    - +.azatutyun.am
-    - +.currenttime.tv
-    - +.ekhokavkaza.com
-    - +.europalibera.org
-    - +.evropaelire.org
-    - +.factograph.info
-    - +.idelreal.org
-    - +.kavkazr.com
-    - +.krymr.com
-    - +.mashaalradio.com
-    - +.ozodi.org
-    - +.ozodlik.org
-    - +.radiofarda.com
-    - +.radiomarsho.com
-    - +.radiosvoboda.org
-    - +.radiotavisupleba.ge
-    - +.severreal.org
-    - +.sibreal.org
-    - +.slobodnaevropa.mk
-    - +.svaboda.org
-    - +.svoboda.org
-    - +.svobodnaevropa.bg
-    - +.szabadeuropa.hu
-    - +.bbgwatch.com
-    - +.nhk.jp
-    - +.nhkworld.jp
-    - +.nyt.net
-    - +.cnbc.com
-    - +.cnbccouncils.com
-    - +.cnbcfm.com
-    - +.freedomplatform.tv
-    - +.londonreal.tv
-    - +.matters.news
-    - +.matters.one
-    - +.matters.town
-    - +.mattersprotocol.io
-    - +.wsj.com
-    - +.realestatejournal.com
-    - +.adhelpnews.com
-    - +.api.news
-    - +.nypostreprints.com
-    - +.bigcharts.com
-    - +.nypost.help
-    - +.nypost.com
-    - +.harpercollinsadvantage.com
-    - +.harpercollinschristian.com
-    - +.harpercollins.ca
-    - +.harpercollinsspeakersbureau.com
-    - +.shelfstuff.com
-    - +.bookclubgirl.com
-    - +.fnlondon.com
-    - +.harperapps.com
-    - +.harperacademic.com
-    - +.epicreads.com
-    - +.huanyuju.com
-    - +.hcpdts.com
-    - +.collins.in
-    - +.mansionglobal.com
-    - +.marketwatch.com
-    - +.librarylovefest.com
-    - +.harpercollins.com
-    - +.dowjoneson.com
-    - +.dowjones.io
-    - +.dowjones.com
-    - +.djreprints.com
-    - +.newsamerica.com
-    - +.wsjbarrons.com
-    - +.barrons.com
-    - +.barrons-conferences.com
-    - +.barrons-advisor.com
-    - +.wsjwine.com
-    - +.newscorp.com
-    - +.newscorpaustralia.com
-    - +.wsjshop.com
-    - +.wsjplus.com
-    - +.wsjmediakit.com
-    - +.newssyndication.com
-    - +.newsukadops.com
-    - +.wsj.net
-    - +.nlm.io
-    - +.wsj.jobs
-    - +.startupjournal.com
-    - +.opinionjournal.com
-    - +.storyful.com
-    - +.getwsj.com
-    - +.collegejournal.com
-    - +.careerjournal.com
-    - +.timesmembership.com
-    - +.thetimes.ie
-    - +.thinkofliving.com
-    - +.rea.tech
-    - +.talksport.com
-    - +.page3.com
-    - +.dreamteamfc.com
-    - +.wireless.radio
-    - +.rea.global
-    - +.realtor.com
-    - +.reastatic.net
-    - +.ippstatic.com
-    - +.housing.com
-    - +.housingcdn.com
-    - +.smartexpos.com
-    - +.rea-asia.com
-    - +.iproperty.com
-    - +.rumah123.com
-    - +.rea.io
-    - +.makaan.com
-    - +.move.com
-    - +.moveaws.com
-    - +.myfun.com
-    - +.thesun.ie
-    - +.rea.design
-    - +.proptiger.com
-    - +.rea-group.com
-    - +.nyt.com
-    - +.medium.systems
-    - +.medium.com
-    - +.globalvoicesonline.org
-    - +.globalvoices.org
-    - +.universalpictures.com
-    - +.universalpicturesathome.com
-    - +.nbcumv.com
-    - +.illumination.com
-    - +.focusfeatures.com
-    - +.dreamworks.com
-    - +.telemundo.com
-    - +.s-nbcnews.com
-    - +.nbcnews.com
-    - +.peacocktv.com
-    - +.nbcsports.com
-    - +.universalpicturesinternational.com
-    - +.nbcuni.com
-    - +.nbcuniversal.com
-    - +.hayu.com
-    - +.bravotv.com
-    - +.nbcolympics.com
-    - +.uphe.com
-    - +.universalstudioshollywood.com
-    - +.universalproductsexperiences.com
-    - +.universalorlando.com
-    - +.universalkidsresort.com
-    - +.nbc.com
-    - +.universalbeijingresort.com
-    - +.udxfpp.com
-    - +.nbcuniversalprivacy.com
-    - +.nbcudigitaladops.com
-    - +.nbcunicareers.com
-    - +.universalhorrorunleashed.com
-    - +.nbc.co
-    - +.gshow.com
-    - +.globo.com
-    - +.autoesporte.com
-    - +.revistaepoca.com
-    - +.revistapegn.com
-    - +.techtudo.com
-    - +.umsoplaneta.com
-    - +.valorinveste.com
-    - +.globoplay.com
-    - +.pegn.com
-    - +.eiu.com
-    - +.economistgroupcareers.com
-    - +.economistgroup.com
-    - +.economist.com
-    - +.sankei.jp
-    - +.sankeibiz.jp
-    - +.sankei-tours.com
-    - +.sankei-shougakukai.jp
-    - +.sankei-kurashi.com
-    - +.sankeishop.jp
-    - +.sanspo.com
-    - +.seasidestory.tokyo
-    - +.sankei-call.jp
-    - +.metropolitana.tokyo
-    - +.ign.jp
-    - +.sankei.com
-    - +.mostly.jp
-    - +.seiron-sankei.com
-    - +.business-i.jp
-    - +.keiba.net
+    - +.es-visiontimes.com
+    - +.kannewyork.com
+    - +.wanokokorosoh.com
+    - +.soundofhope.org
+    - +.soundofhope.kr
+    - +.soundofhope.eu
+    - +.sohfrance.org
+    - +.sohcradio.com
+    - +.ozvoice.org
+    - +.bayvoice.net
+    - +.watchinese.com
+    - +.vtvan.com
+    - +.visiontimesjp.com
+    - +.visiontimes.net
+    - +.kanzhongguo.com
+    - +.kanzhongguo.eu
+    - +.secretchina.com
+    - +.trithucvn.net
+    - +.trithucvn.org
     - +.vct.news
-    - +.breitbart.com
-    - +.singtaoopo.com
-    - +.japan-forward.com
-    - +.tvnaviweb.jp
-    - +.ironna.jp
-    - +.sankei-ad.net
-    - +.innovations-i.com
-    - +.sankei-ad-info.com
-    - +.andysparis.com
-    - +.newsmax.com
-    - +.newsmax.in
-    - +.newsmaxtv.com
-    - +.udn.com
-    - +.udndata.com
-    - +.udnfunlife.com
-    - +.4gtv.tv
-    - +.afp.com
-    - +.afpforum.com
-    - +.mailonsunday.ie
-    - +.dailym.ai
-    - +.mailhealth.com
-    - +.dailymail.com
-    - +.thismon.ee
-    - +.dailymail.dk
-    - +.dailymailonline.com
-    - +.mailonline.com
-    - +.mol.im
-    - +.pplusstatic.com
-    - +.paramountplus.com
-    - +.mtvnservices.com
-    - +.cbsaavideo.com
-    - +.amlg.io
-    - +.paramount.com
-    - +.viacomcbspressexpress.com
-    - +.viacomcbs.com
-    - +.malayalamanorama.com
-    - +.manorama.com
-    - +.manoramanews.com
-    - +.manoramaonline.com
-    - +.manoramayearbook.in
-    - +.onmanorama.com
-    - +.radiomango.fm
-    - +.theman.in
-    - +.theweek.in
-    - +.vanitaonline.com
-    - +.vanitha.in
-    - +.vanithaveedu.com
-    - +.mingpaomonthly.com
-    - +.mingpaocanada.com
-    - +.mediachinese.com
-    - +.mingpaovan.com
-    - +.mingpaotor.com
-    - +.enanyang.my
-    - +.mysinchew.com
-    - +.mings-fashion.com
-    - +.mingpao.com
-    - +.yzzk.com
-    - +.mings.hk
-    - +.omghk.com
-    - +.sinchew.my
-    - +.mingshengbao.com
-    - +.mingwatch.com
-    - +.mpfinance.com
-    - +.mpweekly.com
-    - +.viacom.com
-    - +.viacbs.com
-    - +.cbssvideo.com
-    - +.cbsstatic.com
-    - +.theinitium.com
-    - +.init.shop
-    - +.cstatic.net
-    - +.curbed.com
-    - +.eater.com
-    - +.funnyordie.com
-    - +.meridian.net
-    - +.polygon.com
-    - +.racked.com
-    - +.recode.net
-    - +.sbnation.com
-    - +.vox-cdn.com
-    - +.vox.com
-    - +.voxcreative.com
-    - +.voxfieldguide.com
-    - +.voxmedia.com
-    - +.voxops.net
-    - +.6park.com
-    - +.6parkbbs.com
-    - +.6parknews.com
-    - +.cool18.com
-    - +.popo8.com
-    - +.parkvv.com
-    - +.xwbo.com
-    - +.ap.org
-    - +.apnews.com
-    - +.cnbeta.com
-    - +.cnbetacdn.com
-    - +.cbssports.com
-    - +.cnn.com
-    - +.cnn.io
-    - +.cnn.it
-    - +.cnnarabic.com
-    - +.cnnlabs.com
-    - +.cnnmoney.ch
-    - +.cnnmoney.com
-    - +.cnnmoneystream.com
-    - +.cnnpolitics.com
-    - +.i-cablecomm.com
-    - +.fantv.hk
-    - +.hkopentv.com
-    - +.hoy.tv
-    - +.i-cable.com
-    - +.cbspressexpress.com
-    - +.boxun.com
-    - +.bowenpress.com
-    - +.asiangooglenetwork.com
-    - +.rt.com
-    - +.rtnewsru.com
-    - +.rtrunews.com
-    - +.rtxv.ru
-    - +.runewsrt.com
-    - +.rurtnews.com
-    - +.russiatoday.com
-    - +.russiatoday.net
-    - +.russiatoday.tv
-    - +.swentr.site
-    - +.watchingthehawks.com
-    - +.arabicrt.ru
-    - +.rtarabic.com
-    - +.rtarabic.net
-    - +.rtarabic.org
-    - +.rtarabic.ru
-    - +.rtenafrique.tv
-    - +.rtenfrancais.tv
-    - +.rtenfrance.tv
-    - +.rtfrance.tv
+    - +.visiontimes.com
+    - +.visiontimes.de
+    - +.visiontimes.fr
+    - +.visiontimes.it
     - +.russieactuelle.fr
-    - +.de-rt.com
-    - +.de-rt.org
-    - +.de-rtnews.com
-    - +.de-rtnews.net
-    - +.dert.online
-    - +.dert.site
-    - +.dert.tech
-    - +.freeassange.tech
-    - +.freede.tech
-    - +.freedert.online
-    - +.rtde.agency
-    - +.rtde.expert
-    - +.rtde.express
-    - +.rtde.info
-    - +.rtde.life
-    - +.rtde.live
-    - +.rtde.me
-    - +.rtde.media
-    - +.rtde.online
-    - +.rtde.org
-    - +.rtde.press
-    - +.rtde.site
-    - +.rtde.team
-    - +.rtde.tech
-    - +.rtde.website
-    - +.rtde.world
-    - +.rtde.xyz
-    - +.rtdefree.info
-    - +.rtdefree.me
-    - +.rtdefree.online
-    - +.rtdefree.tech
-    - +.rtnewsde.com
-    - +.rtnewsde.online
-    - +.rtnewsde.pro
-    - +.rtnewsde.site
-    - +.rtnewsde.tech
-    - +.rtbrasil.com
-    - +.rtbrasil.info
-    - +.russiatoday.ru
-    - +.rt.rs
-    - +.actualidad-rt.com
-    - +.es-rt.com
-    - +.esrt.online
-    - +.esrt.press
-    - +.esrt.space
-    - +.esrt.tech
-    - +.noticias-rt.com
-    - +.notimundo.press
-    - +.rtespanol.com
-    - +.sn-esp.site
-    - +.b37mrtl.ru
-    - +.esrt.site
-    - +.esrt.website
-    - +.green-box-tv.com
-    - +.rttv.com
-    - +.rttv.ru
-    - +.rteam.dev
-    - +.rteam.tech
-    - +.ktech.team
-    - +.shop-rt.com
-    - +.1917live.red
-    - +.ahilesva.info
-    - +.book-catalog.ru
-    - +.book1917.live
-    - +.drobbox.pro
-    - +.kanzlerdaddy.ru
-    - +.khangar.net
-    - +.pobeda.page
-    - +.premiumlive.site
-    - +.romanovs100.com
-    - +.worldcuprussia.com
-    - +.baranky.com
-    - +.gatewaytorussia.ru
-    - +.gw2ru.com
-    - +.oknovrossiu.ru
-    - +.rbth.com
-    - +.russiabeyond.com
-    - +.russiaislove.com
-    - +.slavicstar.com
-    - +.artel.watch
-    - +.arteldoc.com
-    - +.arteldoc.tv
-    - +.rtdoc.tv
-    - +.rtdocumentary.online
-    - +.rtfestival.ru
-    - +.rt-school.online
-    - +.ruptly.agency
-    - +.ruptly.tv
-    - +.ruptly.video
-    - +.cbsnews.com
-    - +.aweencore.com
-    - +.awetv.com
-    - +.herringnetwork.com
-    - +.oanencore.com
-    - +.oann.com
-    - +.9cdn.net
-    - +.mi9cdn.com
-    - +.cbsivideo.com
-    - +.cbsistatic.com
-    - +.cbsinteractive.com
-    - +.cbsimg.net
-    - +.cbsig.net
-    - +.cbsiam.com
-    - +.cbsi.video
-    - +.cbsi.com
-    - +.cbscorporation.com
-    - +.cbs.com
-    - +.syhacked.com
-    - +.srebrenica360.com
-    - +.aiasahi.jp
-    - +.asagaku.com
-    - +.asahi.com
-    - +.asahicom.jp
-    - +.nikkansports.com
-    - +.sarajevopodopsadom.com
-    - +.dw.com
-    - +.axios.com
+    - +.881903.com
+    - +.rtfrance.tv
+    - +.rtenfrance.tv
+    - +.rtenfrancais.tv
+    - +.rtenafrique.tv
+    - +.rtarabic.ru
+    - +.rtarabic.org
+    - +.rtarabic.net
+    - +.rtarabic.com
+    - +.arabicrt.ru
+    - +.watchingthehawks.com
+    - +.swentr.site
+    - +.russiatoday.tv
+    - +.bbgwatch.com
     - +.foxsoccershop.com
     - +.fox7.com
     - +.fox.com
@@ -1108,7 +864,7 @@ payload:
     - +.foxandfriends.com
     - +.foxbet.com
     - +.foxbusiness.com
-    - +.palestineremix.com
+    - +.foxbusiness.tv
     - +.foxbusinessgo.com
     - +.foxcanvasroom.com
     - +.foxcareers.com
@@ -1198,7 +954,7 @@ payload:
     - +.foxsports.pe
     - +.tubitv.com
     - +.tubi.video
-    - +.881903.com
+    - +.tubi.tv
     - +.tubi.io
     - +.wogx.com
     - +.woflthenewsstation.com
@@ -1224,7 +980,7 @@ payload:
     - +.foxsuper6.com
     - +.foxtel.com
     - +.testonfox.com
-    - +.teenchoice.com
+    - +.bloombergsurvey.com
     - +.foxtelevisionstations.com
     - +.foxtv.com
     - +.foxtvdvd.com
@@ -1293,35 +1049,269 @@ payload:
     - +.speedfantasybid.com
     - +.speedracegear.com
     - +.speedxtra.com
-    - +.aljazeera.net
-    - +.aljazeera.com
-    - +.ajplus.net
+    - +.russiatoday.net
+    - +.russiatoday.com
+    - +.rurtnews.com
+    - +.runewsrt.com
+    - +.rtxv.ru
+    - +.rtrunews.com
+    - +.rtnewsru.com
+    - +.rt.com
+    - +.asiangooglenetwork.com
+    - +.mattersprotocol.io
+    - +.matters.town
+    - +.matters.one
+    - +.matters.news
     - +.hketgroup.com
+    - +.malayalamanorama.com
+    - +.manorama.com
+    - +.manoramanews.com
+    - +.manoramaonline.com
+    - +.manoramayearbook.in
+    - +.onmanorama.com
+    - +.radiomango.fm
+    - +.theman.in
+    - +.theweek.in
+    - +.vanitaonline.com
+    - +.vanitha.in
+    - +.vanithaveedu.com
+    - +.move.com
+    - +.dowjones.io
+    - +.adhelpnews.com
+    - +.api.news
+    - +.wsjshop.com
+    - +.bigcharts.com
+    - +.wsjplus.com
+    - +.wsjmediakit.com
+    - +.wsj.net
+    - +.wsj.jobs
+    - +.wsj.com
+    - +.startupjournal.com
+    - +.realestatejournal.com
+    - +.opinionjournal.com
+    - +.fnlondon.com
+    - +.getwsj.com
+    - +.collegejournal.com
+    - +.careerjournal.com
+    - +.huanyuju.com
+    - +.timesmembership.com
+    - +.thetimes.ie
+    - +.mansionglobal.com
+    - +.marketwatch.com
+    - +.thesun.ie
+    - +.talksport.com
+    - +.page3.com
+    - +.dreamteamfc.com
+    - +.rea.global
+    - +.rea.design
+    - +.harpercollins.ca
+    - +.rea-group.com
+    - +.ippstatic.com
+    - +.rea.tech
+    - +.thinkofliving.com
+    - +.newssyndication.com
+    - +.newscorp.com
+    - +.newscorpaustralia.com
+    - +.moveaws.com
+    - +.newsamerica.com
+    - +.wsjwine.com
+    - +.myfun.com
+    - +.newsukadops.com
+    - +.rea.io
+    - +.nlm.io
+    - +.rumah123.com
+    - +.iproperty.com
+    - +.rea-asia.com
+    - +.storyful.com
+    - +.smartexpos.com
+    - +.housingcdn.com
+    - +.housing.com
+    - +.proptiger.com
+    - +.reastatic.net
+    - +.realtor.com
+    - +.nypostreprints.com
+    - +.nypost.help
+    - +.nypost.com
+    - +.harpercollinsadvantage.com
+    - +.wireless.radio
+    - +.harpercollinschristian.com
+    - +.barrons-advisor.com
+    - +.barrons-conferences.com
+    - +.barrons.com
+    - +.wsjbarrons.com
+    - +.djreprints.com
+    - +.dowjones.com
+    - +.makaan.com
+    - +.dowjoneson.com
+    - +.harpercollins.com
+    - +.librarylovefest.com
+    - +.collins.in
+    - +.hcpdts.com
+    - +.epicreads.com
+    - +.harperacademic.com
+    - +.harperapps.com
+    - +.bookclubgirl.com
+    - +.shelfstuff.com
+    - +.harpercollinsspeakersbureau.com
     - +.hket.com
     - +.etwealth.com
-    - +.driving.co.uk
-    - +.themessengeradelaide.com.au
-    - +.foxsports.com.br
-    - +.foxsports.com.co
-    - +.foxsports.com.ec
-    - +.foxsports.com.bo
-    - +.foxsports.com.ar
-    - +.foxsports.co.ve
-    - +.foxtel.com.au
-    - +.foxsports.com.py
-    - +.foxsports.com.uy
-    - +.apexprint.com.hk
-    - +.eprc.com.hk
-    - +.etbc.com.hk
-    - +.etnet.com.hk
-    - +.etpress.com.hk
-    - +.ettrade.com.hk
-    - +.ulifestyle.com.hk
-    - +.umagazine.com.hk
-    - +.foxsports.com.ve
-    - +.foxsports.com.mx
-    - +.foxsports.com.gt
-    - +.collins.co.uk
+    - +.rolsociety.org
+    - +.rolfoundation.org
+    - +.yiqiedoushiganggangkaishi.org
+    - +.rexcha.com
+    - +.nfscofficial.com
+    - +.nfscdict.com
+    - +.nfsc.global
+    - +.hpayshop.com
+    - +.himalaya.exchange
+    - +.gwins.org
+    - +.gwiki.net
+    - +.guo.media
+    - +.gtvmediagroupfairfund.com
+    - +.gtv1.org
+    - +.gtv.org
+    - +.gnews.org
+    - +.gfashion.com
+    - +.gettr.com
+    - +.gclubs.com
+    - +.g-tvapp.com
+    - +.xwbo.com
+    - +.parkvv.com
+    - +.popo8.com
+    - +.cool18.com
+    - +.6parknews.com
+    - +.6parkbbs.com
+    - +.6park.com
+    - +.nhkworld.jp
+    - +.nhk.jp
+    - +.axios.com
+    - +.universalpictures.com
+    - +.universalpicturesathome.com
+    - +.nbcumv.com
+    - +.illumination.com
+    - +.focusfeatures.com
+    - +.dreamworks.com
+    - +.telemundo.com
+    - +.s-nbcnews.com
+    - +.nbcnews.com
+    - +.peacocktv.com
+    - +.nbcsports.com
+    - +.universalpicturesinternational.com
+    - +.nbcuni.com
+    - +.nbcuniversal.com
+    - +.hayu.com
+    - +.bravotv.com
+    - +.nbcolympics.com
+    - +.uphe.com
+    - +.universalstudioshollywood.com
+    - +.universalproductsexperiences.com
+    - +.universalorlando.com
+    - +.universalkidsresort.com
+    - +.nbc.com
+    - +.universalbeijingresort.com
+    - +.udxfpp.com
+    - +.nbcuniversalprivacy.com
+    - +.nbcudigitaladops.com
+    - +.nbcunicareers.com
+    - +.universalhorrorunleashed.com
+    - +.nbc.co
+    - +.infowarsmedia.com
+    - +.infowars.com
+    - +.banned.video
+    - +.huffingtonpost.kr
+    - +.huffingtonpost.ca
+    - +.huffingtonpost.it
+    - +.huffingtonpost.com
+    - +.huffpostarabi.com
+    - +.huffpostmaghreb.com
+    - +.huffpost.com
+    - +.huffingtonpost.de
+    - +.huffpostbrasil.com
+    - +.9cdn.net
+    - +.mi9cdn.com
+    - +.huffingtonpost.fr
+    - +.huffingtonpost.in
+    - +.huffingtonpost.gr
+    - +.huffingtonpost.es
+    - +.huffingtonpost.jp
+    - +.globalvoicesonline.org
+    - +.globalvoices.org
+    - +.oann.com
+    - +.oanencore.com
+    - +.herringnetwork.com
+    - +.awetv.com
+    - +.aweencore.com
+    - +.aiasahi.jp
+    - +.asagaku.com
+    - +.asahi.com
+    - +.asahicom.jp
+    - +.bloombergtax1.com
+    - +.nikkan-gendai.com
+    - +.cnbeta.com
+    - +.cnbetacdn.com
+    - +.gendai.net
+    - +.i-cablecomm.com
+    - +.fantv.hk
+    - +.hkopentv.com
+    - +.hoy.tv
+    - +.i-cable.com
+    - +.manototv.com
+    - +.setn.com
+    - +.manoto1.tv
+    - +.udn.com
+    - +.udndata.com
+    - +.udnfunlife.com
+    - +.forbesimg.com
+    - +.afp.com
+    - +.afpforum.com
+    - +.americasvoice.news
+    - +.bbc-reporting-api.app
+    - +.bbcverticals.com
+    - +.bbc.com
+    - +.bbc.in
+    - +.bbcpersian.com
+    - +.forbes.com
+    - +.eiu.com
+    - +.economistgroupcareers.com
+    - +.economistgroup.com
+    - +.economist.com
+    - +.pplusstatic.com
+    - +.paramountplus.com
+    - +.cbs.com
+    - +.cbscorporation.com
+    - +.cbsi.com
+    - +.cbsi.video
+    - +.cbsiam.com
+    - +.cbsig.net
+    - +.cbsimg.net
+    - +.cbsinteractive.com
+    - +.cbsistatic.com
+    - +.cbsivideo.com
+    - +.cbsnews.com
+    - +.cbspressexpress.com
+    - +.cbssports.com
+    - +.cbsstatic.com
+    - +.cbssvideo.com
+    - +.viacbs.com
+    - +.viacom.com
+    - +.viacomcbs.com
+    - +.viacomcbspressexpress.com
+    - +.paramount.com
+    - +.amlg.io
+    - +.cbsaavideo.com
+    - +.ntdtv.co.il
+    - +.bidi.net.uk
+    - +.bbc.co.uk
+    - +.bbc.mp-pxcdn.com
+    - +.bbcmedia.co.uk
+    - +.bbci.co.uk
+    - +.bbc.net.uk
+    - +.udn.com.tw
+    - +.ltn.com.tw
+    - +.yes123.com.tw
+    - +.settv.com.tw
+    - +.cabletv.com.hk
+    - +.cnbeta.com.tw
     - +.asakonet.co.jp
     - +.yourtv.com.au
     - +.static9.net.au
@@ -1335,119 +1325,39 @@ payload:
     - +.freeviewplus.net.au
     - +.9news.com.au
     - +.9now.com.au
-    - +.gazetarussa.com.br
-    - +.cabletv.com.hk
-    - +.cnbeta.com.tw
-    - +.guangming.com.my
-    - +.sinchew.com.my
-    - +.soccerfanz.com.my
-    - +.chinapress.com.my
-    - +.mailonline.co.uk
-    - +.thisismoney.co.uk
-    - +.dailymail.co.uk
-    - +.metro.co.uk
-    - +.anm.co.uk
-    - +.whereilive.com.au
-    - +.dmgmediaprivacy.co.uk
-    - +.dailymail.com.au
-    - +.udn.com.tw
-    - +.ftv.com.tw
-    - +.ftvnews.com.tw
+    - +.adelaidenow.com.au
     - +.bestrecipes.com.au
     - +.bodyandsoul.com.au
     - +.bridge-studio.co.uk
-    - +.townsvillebulletin.com.au
-    - +.natgeokidsbooks.co.uk
-    - +.harpercollins.co.uk
-    - +.harpercollinschildrensbooks.co.uk
     - +.cairnspost.com.au
     - +.cnivogue.com.au
     - +.couriermail.com.au
     - +.dailytelegraph.com.au
     - +.delicious.com.au
+    - +.huffingtonpost.com.mx
+    - +.huffingtonpost.co.za
+    - +.huffingtonpost.co.uk
+    - +.huffingtonpost.com.au
     - +.escape.com.au
     - +.geelongadvertiser.com.au
     - +.goldcoastbulletin.com.au
     - +.heraldsun.com.au
-    - +.newsxtend.com.au
-    - +.kidspot.com.au
-    - +.nativeincolour.com.au
-    - +.newcastlenewslocal.com.au
-    - +.news.co.uk
-    - +.news.com.au
-    - +.knowswho.co.jp
-    - +.sankei.co.jp
-    - +.sankei-kaihatsu.co.jp
-    - +.sankei-eiga.co.jp
-    - +.sankei-digital.co.jp
-    - +.sankei-books.co.jp
-    - +.iza.ne.jp
-    - +.zakzak.co.jp
-    - +.ntnews.com.au
-    - +.newsadds.com.au
-    - +.newsapi.com.au
-    - +.newscareers.co.uk
-    - +.newscdn.com.au
-    - +.newscommercial.co.uk
-    - +.newsconcierge.com.au
-    - +.placemyad.com.au
-    - +.newsprestigenetwork.com.au
-    - +.newsprinters.co.uk
-    - +.intheknow.com.au
-    - +.wirelessgroup.co.uk
-    - +.news.net.au
-    - +.whimn.com.au
-    - +.umsoplaneta.com.br
-    - +.revistagalileu.com.br
-    - +.globoradio.com.br
-    - +.globoreporter.com.br
-    - +.globorural.com.br
-    - +.globo.com.br
-    - +.gshow.com.br
-    - +.g1.com.br
-    - +.epocanegocios.com.br
-    - +.autoesporte.com.br
-    - +.infoglobo.com.br
-    - +.pegn.com.br
-    - +.radioglobo.com.br
-    - +.oghost.com.br
-    - +.revistaepoca.com.br
-    - +.globoplay.com.br
-    - +.epoca.com.br
-    - +.revistapegn.com.br
-    - +.revistaquem.com.br
-    - +.revistavalor.com.br
-    - +.sgr.com.br
-    - +.cbn.com.br
-    - +.techtudo.com.br
-    - +.cartola.com.br
-    - +.oglobo.com.br
-    - +.valor.com.br
-    - +.valoreconomico.com.br
-    - +.bhfm.com.br
-    - +.valorinveste.com.br
-    - +.xuxaverso.com.br
-    - +.adelaidenow.com.au
-    - +.savvyshopper.net.au
-    - +.supercoach.com.au
-    - +.taste.com.au
-    - +.theaustralian.com.au
     - +.thetimes.co.uk
     - +.thesundaytimes.co.uk
     - +.the-tls.co.uk
     - +.sportswomenoftheyear.co.uk
     - +.sportswomanoftheyear.co.uk
     - +.mytimesplus.co.uk
-    - +.weeklytimesnow.com.au
-    - +.thechronicle.com.au
-    - +.themercury.com.au
-    - +.mailonsunday.co.uk
+    - +.driving.co.uk
+    - +.intheknow.com.au
+    - +.kidspot.com.au
+    - +.thesun.co.uk
     - +.thescottishsun.co.uk
     - +.sunbingo.co.uk
-    - +.thesun.co.uk
-    - +.yuming.qxbbs.org
-    - +.foxsports.com.pe
-    - +.newslicensing.co.uk
+    - +.nativeincolour.com.au
+    - +.newcastlenewslocal.com.au
+    - +.news.co.uk
+    - +.news.com.au
     - +.property.com.au
     - +.squarefoot.com.hk
     - +.hometrack.com.au
@@ -1457,38 +1367,170 @@ payload:
     - +.iproperty.com.sg
     - +.flatmates.com.au
     - +.realestate.com.au
-    - +.universalpictures.co.uk
-    - +.usj.co.jp
-    - +.universalukproject.co.uk
     - +.realcommercial.com.au
     - +.hackday.com.au
     - +.spacely.com.au
-    - +.1degree.com.au
-    - +.harpercollins.co.in
+    - +.news.net.au
+    - +.universalpictures.co.uk
+    - +.usj.co.jp
+    - +.universalukproject.co.uk
+    - +.newsadds.com.au
+    - +.newsapi.com.au
+    - +.newscareers.co.uk
     - +.nhk.or.jp
+    - +.newscdn.com.au
+    - +.newscommercial.co.uk
+    - +.newsconcierge.com.au
+    - +.newslicensing.co.uk
+    - +.1degree.com.au
+    - +.newsprinters.co.uk
+    - +.newsxtend.com.au
+    - +.ntnews.com.au
+    - +.placemyad.com.au
+    - +.savvyshopper.net.au
+    - +.supercoach.com.au
+    - +.taste.com.au
+    - +.theaustralian.com.au
+    - +.thechronicle.com.au
+    - +.themercury.com.au
+    - +.themessengeradelaide.com.au
+    - +.townsvillebulletin.com.au
+    - +.weeklytimesnow.com.au
+    - +.whereilive.com.au
+    - +.harpercollins.co.in
+    - +.natgeokidsbooks.co.uk
+    - +.harpercollins.co.uk
+    - +.egmontbooks.co.uk
+    - +.collins.co.uk
+    - +.harpercollins.com.au
+    - +.harpercollinschildrensbooks.co.uk
+    - +.whimn.com.au
+    - +.wirelessgroup.co.uk
+    - +.newsprestigenetwork.com.au
+    - +.foxsports.co.ve
+    - +.apexprint.com.hk
+    - +.eprc.com.hk
+    - +.etbc.com.hk
+    - +.etnet.com.hk
+    - +.etpress.com.hk
+    - +.ettrade.com.hk
+    - +.ulifestyle.com.hk
+    - +.umagazine.com.hk
+    - +.foxsports.com.ar
+    - +.foxsports.com.bo
+    - +.foxsports.com.ec
+    - +.foxsports.com.co
+    - +.foxsports.com.br
+    - +.foxsports.com.pe
+    - +.foxsports.net.br
+    - +.foxtel.com.au
+    - +.foxsports.com.py
+    - +.foxsports.com.uy
+    - +.foxsports.com.ve
+    - +.foxsports.com.mx
+    - +.foxsports.com.gt
     - +.epoch.org.il
     - +.epochtimes.co.kr
-    - +.epochtimes.co.uk
-    - +.epochtimes.com.au
-    - +.epochtimes.com.br
-    - +.epochtimes.com.sg
-    - +.epochtimes.com.tw
-    - +.epochtimes.com.ua
-    - +.ntdtv.co.il
-    - +.ntdtv.co.kr
+    - +.falundafa.org.tw
     - +.ntdtv.com.tw
     - +.epochtimes.co.il
-    - +.foxsports.net.br
-    - +.guardianapps.co.uk
-    - +.guim.co.uk
-    - +.guimcode.co.uk
-    - +.falundafa.org.tw
+    - +.yuming.qxbbs.org
+    - +.epochtimes.com.ua
+    - +.epochtimes.com.au
+    - +.epochtimes.co.uk
+    - +.epochtimes.com.tw
+    - +.epochtimes.com.sg
+    - +.epochtimes.com.br
+    - +.ntdtv.co.kr
+    - +.bloomberg.com.br
+    - +.bloomberg.co.kr
+    - +.bloomberg.co.jp
+    - +.businessinsider.com.au
+    - +.businessinsider.com.pl
+    - +.businessinsider.co.za
+    - +.zakzak.co.jp
+    - +.iza.ne.jp
+    - +.sankei-books.co.jp
+    - +.sankei-digital.co.jp
+    - +.sankei-eiga.co.jp
+    - +.sankei-kaihatsu.co.jp
+    - +.sankei.co.jp
+    - +.knowswho.co.jp
+    - +.zaobao.com.sg
     - +.tokyo-sports.co.jp
-    - +.harpercollins.com.au
+    - +.superstation.com.tw
+    - +.chinatimes.com.tw
+    - +.ctee.com.tw
+    - +.ctv.com.tw
+    - +.ctitv.com.tw
+    - +.infotimes.com.tw
+    - +.nikkeibp.co.jp
+    - +.nikkei.co.jp
+    - +.nikkei-cnbc.co.jp
+    - +.xuxaverso.com.br
+    - +.valorinveste.com.br
+    - +.bhfm.com.br
+    - +.valoreconomico.com.br
+    - +.valor.com.br
+    - +.oglobo.com.br
+    - +.cartola.com.br
+    - +.techtudo.com.br
+    - +.cbn.com.br
+    - +.sgr.com.br
+    - +.revistavalor.com.br
+    - +.revistaquem.com.br
+    - +.revistapegn.com.br
+    - +.epoca.com.br
+    - +.globoplay.com.br
+    - +.revistaepoca.com.br
+    - +.oghost.com.br
+    - +.radioglobo.com.br
+    - +.pegn.com.br
+    - +.infoglobo.com.br
+    - +.autoesporte.com.br
+    - +.epocanegocios.com.br
+    - +.g1.com.br
+    - +.gshow.com.br
+    - +.globo.com.br
+    - +.globorural.com.br
+    - +.globoreporter.com.br
+    - +.globoradio.com.br
+    - +.revistagalileu.com.br
+    - +.umsoplaneta.com.br
+    - +.yomiuri.co.jp
+    - +.yomiuri-systec.co.jp
+    - +.yomiuri-shimbun.pressreader.com
+    - +.yomiuri-ryokou.co.jp
+    - +.yomiuri-johkai.co.jp
+    - +.ryokoyomiuri.co.jp
+    - +.ync.ne.jp
+    - +.yomikyo.or.jp
+    - +.thomsonreuters.com.ar
+    - +.livrariart.com.br
+    - +.thomsonreuters.com.au
+    - +.thomsonreuters.co.kr
+    - +.thomsonreuters.co.jp
+    - +.thomsonreuters.com.br
+    - +.sweetandmaxwell.co.uk
+    - +.thomsonreuters.com.pe
+    - +.thomsonreuters.com.my
+    - +.thomsonreuters.com.hk
+    - +.thomsonreuters.com.tr
+    - +.thomsonreuters.com.sg
+    - +.thomsonreuters.co.uk
+    - +.thomsonreuters.co.nz
+    - +.now.com.hk
+    - +.investorschronicle.co.uk
+    - +.guangming.com.my
+    - +.sinchew.com.my
+    - +.soccerfanz.com.my
+    - +.chinapress.com.my
+    - +.sponichi.co.jp
     - +.appledaily.com.hk
     - +.appledaily.com.tw
     - +.applehealth.com.hk
     - +.deluxe.com.hk
+    - +.gazetarussa.com.br
     - +.eracom.com.tw
     - +.nextdigital.com.hk
     - +.nxtdig.com.tw
@@ -1498,63 +1540,28 @@ payload:
     - +.nextwork.com.tw
     - +.nextwork.com.hk
     - +.nexttv.com.tw
+    - +.dailymail.com.au
+    - +.dmgmediaprivacy.co.uk
+    - +.mailonsunday.co.uk
+    - +.anm.co.uk
+    - +.metro.co.uk
+    - +.dailymail.co.uk
+    - +.thisismoney.co.uk
+    - +.mailonline.co.uk
     - +.nextplus.com.hk
+    - +.myradio.com.hk
     - +.nextmag.com.tw
     - +.nextmedia.com.tw
-    - +.investorschronicle.co.uk
-    - +.nikkeibp.co.jp
-    - +.nikkei.co.jp
-    - +.nikkei-cnbc.co.jp
-    - +.yes123.com.tw
-    - +.ltn.com.tw
-    - +.zaobao.com.sg
-    - +.yomiuri.co.jp
-    - +.yomiuri-systec.co.jp
-    - +.yomiuri-shimbun.pressreader.com
-    - +.yomiuri-ryokou.co.jp
-    - +.yomiuri-johkai.co.jp
-    - +.ryokoyomiuri.co.jp
-    - +.ync.ne.jp
-    - +.yomikyo.or.jp
+    - +.zdnet.redvideo.io
     - +.thestandard.com.hk
     - +.eastweek.com.hk
     - +.jobmarket.com.hk
-    - +.zdnet.redvideo.io
     - +.pcmarket.com.hk
     - +.easttouch.com.hk
-    - +.egmontbooks.co.uk
-    - +.myradio.com.hk
-    - +.businessinsider.com.au
-    - +.businessinsider.com.pl
-    - +.businessinsider.co.za
-    - +.huffingtonpost.com.au
-    - +.huffingtonpost.co.uk
-    - +.now.com.hk
-    - +.huffingtonpost.co.za
-    - +.settv.com.tw
-    - +.am730.com.hk
-    - +.huffingtonpost.com.mx
-    - +.bloomberg.com.br
-    - +.bloomberg.co.kr
-    - +.bloomberg.co.jp
-    - +.bnext.com.tw
-    - +.bbc.net.uk
-    - +.bbci.co.uk
-    - +.bbcmedia.co.uk
-    - +.bbc.mp-pxcdn.com
-    - +.bbc.co.uk
-    - +.bidi.net.uk
-    - +.tvmedia.net.au
-    - +.superstation.com.tw
-    - +.chinatimes.com.tw
-    - +.ctee.com.tw
-    - +.ctv.com.tw
-    - +.ctitv.com.tw
-    - +.infotimes.com.tw
-    - +.sponichi.co.jp
+    - +.ftvnews.com.tw
+    - +.ftv.com.tw
     - +.ydn.com.tw
     - +.wealth.com.tw
-    - +.tvbeventpower.com.hk
     - +.vjmedia.com.hk
     - +.tvmost.com.hk
     - +.tvbs.com.tw
@@ -1565,20 +1572,9 @@ payload:
     - +.ltsports.com.tw
     - +.itmedia.co.jp
     - +.inside.com.tw
-    - +.thomsonreuters.co.nz
-    - +.thomsonreuters.co.uk
-    - +.thomsonreuters.com.sg
-    - +.thomsonreuters.com.tr
-    - +.thomsonreuters.com.hk
-    - +.thomsonreuters.com.my
-    - +.thomsonreuters.com.pe
-    - +.sweetandmaxwell.co.uk
-    - +.thomsonreuters.com.br
-    - +.thomsonreuters.co.jp
-    - +.thomsonreuters.co.kr
-    - +.thomsonreuters.com.au
-    - +.livrariart.com.br
-    - +.thomsonreuters.com.ar
+    - +.guardianapps.co.uk
+    - +.guim.co.uk
+    - +.guimcode.co.uk
     - +.ebc.net.tw
     - +.cw.com.tw
     - +.cup.com.hk
@@ -1590,10 +1586,14 @@ payload:
     - +.tvb.com.au
     - +.bigbigchannel.com.hk
     - +.tvbanywhere.com.sg
-    - +.watch.impress.co.jp
+    - +.tvbeventpower.com.hk
+    - +.tvmedia.net.au
+    - +.bnext.com.tw
+    - +.am730.com.hk
     - +.bbcfmt.s.llnwi.net
+    - +.watch.impress.co.jp
+    - +.thetype.cloud
+    - +.cn-cdn1.skymansion.net
     - +.etnet.com.cn
     - +.etnetchina.com.cn
-    - +.cn-cdn1.skymansion.net
-    - +.thetype.cloud
     - +.tvbc.com.cn
