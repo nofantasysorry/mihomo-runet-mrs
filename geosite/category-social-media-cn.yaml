@@ -28,6 +28,9 @@ payload:
     - +.zastatic.com
     - +.zhenai.com
     - +.zsxq.com
+    - +.douban.com
+    - +.douban.fm
+    - +.doubanio.com
     - +.zhihu.com
     - +.zhimg.com
     - +.laiyagushi.com
@@ -35,15 +38,12 @@ payload:
     - +.coolapk.com
     - +.coolapkmarket.com
     - +.coolapkmarket.net
-    - +.douban.com
-    - +.douban.fm
-    - +.doubanio.com
+    - +.gracg.com
+    - +.procg.cn
     - +.hupu.com
     - +.hupucdn.com
     - +.shihuo.cn
     - +.shihuocdn.cn
-    - +.gracg.com
-    - +.procg.cn
     - +.ivwen.com
     - +.meipian.cn
     - +.meipian.me
