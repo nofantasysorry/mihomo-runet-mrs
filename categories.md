@@ -1359,6 +1359,7 @@ Generated automatically from the latest conversion output.
 - `ogury@ads.mrs`
 - `ok.mrs`
 - `okaapps.mrs`
+- `okaapps@cn.mrs`
 - `okjike.mrs`
 - `okko.mrs`
 - `okx.mrs`

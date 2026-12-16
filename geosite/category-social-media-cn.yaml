@@ -31,6 +31,14 @@ payload:
     - +.douban.com
     - +.douban.fm
     - +.doubanio.com
+    - +.ivwen.com
+    - +.meipian.cn
+    - +.meipian.me
+    - +.jike.city
+    - +.jikecdn.com
+    - +.okjike.com
+    - +.okjk.co
+    - +.ruguoapp.com
     - +.zhihu.com
     - +.zhimg.com
     - +.laiyagushi.com
@@ -44,14 +52,6 @@ payload:
     - +.hupucdn.com
     - +.shihuo.cn
     - +.shihuocdn.cn
-    - +.ivwen.com
-    - +.meipian.cn
-    - +.meipian.me
-    - +.jike.city
-    - +.jikecdn.com
-    - +.okjike.com
-    - +.okjk.co
-    - +.ruguoapp.com
     - +.tieba.baidu.com
     - +.hoopchina.com.cn
     - +.crash2.zhihu.com

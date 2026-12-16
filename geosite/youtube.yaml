@@ -1,18 +1,19 @@
 payload:
     - yt3.googleusercontent.com
     - +.youtube
-    - +.youtube.ru
-    - +.youtube.az
+    - +.youtube.sa
+    - +.youtube.at
     - +.ytimg.com
     - +.withyoutube.com
     - +.youtu.be
+    - +.youtube-3rd-party.com
     - +.youtube-nocookie.com
     - +.yt.be
-    - +.youtube.ae
+    - +.youtube.ru
     - +.youtube.al
     - +.youtube.am
-    - +.youtube.at
-    - +.youtube.ro
+    - +.youtube.rs
+    - +.youtube.az
     - +.youtube.ba
     - +.youtube.be
     - +.youtube.bg
@@ -22,7 +23,7 @@ payload:
     - +.youtube.ca
     - +.youtube.cat
     - +.youtube.ch
-    - +.youtube.qa
+    - +.youtube.cl
     - +.youtube.co
     - +.youtubemobilesupport.com
     - +.youtubekids.com
@@ -40,18 +41,18 @@ payload:
     - +.youtube.tn
     - +.youtube.sv
     - +.youtube.soy
-    - +.youtube.rs
+    - +.youtube.sn
     - +.youtube.sk
     - +.ggpht.com
     - +.youtube.com
     - +.youtube.si
     - +.youtube.sg
     - +.youtube.se
-    - +.youtube.sa
     - +.youtube.ee
-    - +.youtube.sn
+    - +.youtube.ae
     - +.googlevideo.com
-    - +.youtube.cl
+    - +.youtube.ro
+    - +.youtube.qa
     - +.youtube.pt
     - +.youtube.pr
     - +.youtube.pl
