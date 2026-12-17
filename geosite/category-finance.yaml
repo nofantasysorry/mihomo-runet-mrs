@@ -4,69 +4,62 @@ payload:
     - standchartbank.sc.omtrdc.net
     - standchartbank.tt.omtrdc.net
     - +.hsbc
-    - +.maritimebank.com
-    - +.interactivebrokers.eu
+    - +.lockobank.ru
+    - +.enbank.ir
     - +.mql5.com
     - +.tradingview.com
+    - +.aboutschwab.com
+    - +.schwab.com
+    - +.schwabassetmanagement.com
+    - +.schwabcdn.com
+    - +.schwabplan.com
+    - +.thinkorswim.com
+    - +.agri-bank.com
+    - +.ansarbank.com
+    - +.bank-maskan.ir
+    - +.bankmellat.ir
+    - +.banksepah.ir
+    - +.bim.ir
+    - +.blubank.com
+    - +.bmi.ir
+    - +.bpi.ir
+    - +.bsi.ir
+    - +.cbi.ir
+    - +.day24.ir
+    - +.edbi.ir
+    - +.mfk-bank.ru
+    - +.ghbi.ir
+    - +.hibank24.com
+    - +.izbank.ir
+    - +.karafarinbank.ir
+    - +.mebank.ir
+    - +.mresalat.ir
+    - +.parsian-bank.com
+    - +.postbank.ir
+    - +.qmb.ir
+    - +.rb24.ir
+    - +.refah-bank.ir
+    - +.rqbank.ir
+    - +.sb24.com
+    - +.sbank.ir
+    - +.shahr-bank.ir
+    - +.shaparak.ir
+    - +.sinabank.ir
+    - +.tejaratbank.ir
     - +.a-bank.jp
     - +.smtb.jp
     - +.sonybank.jp
-    - +.interactivebrokers.com
-    - +.ibkr.com
-    - +.ibllc.com
-    - +.interactivebrokers.ie
-    - +.interactivebrokers.ca
-    - +.wise.com
-    - +.transferwise.com
-    - +.tech26.de
-    - +.number26.de
-    - +.n26.com
-    - +.moomootrustee.com
-    - +.moomooequity.com
-    - +.moomoo.com
-    - +.fututrade.com
-    - +.futustatic.com
-    - +.futusg.com
-    - +.modulbank.ru
-    - +.futuoa.com
-    - +.futunn.com
-    - +.futuniuniu.com
-    - +.futuholdings.com
-    - +.futuhn.com
-    - +.futuhkapp.com
-    - +.futuhk2.com
-    - +.futuhk1.com
-    - +.futuhk.com
-    - +.futufin.com
-    - +.futuesop.com
-    - +.futuau.com
-    - +.futu5.com
-    - +.futu.link
-    - +.futu.cn
-    - +.mobmyanmar.com
-    - +.mdbankpublic.com
-    - +.mwdbank.com
-    - +.mabbank.com
-    - +.kbzpay.com
-    - +.kbzbank.com
-    - +.mmtourismbank.com
-    - +.shwebank.com
-    - +.ablmm.com
-    - +.yomabank.com
-    - +.ysx-mm.com
-    - +.ayabank.com
-    - +.agdbank.com
-    - +.nptsibinbank.com
     - +.tuncommercialbank.com
-    - +.xiaohu8.com
-    - +.tigerbbs.com
-    - +.tigerbbs.cn
-    - +.skytigris.cn
-    - +.laohu8.com
-    - +.itigerup.com
-    - +.itigergrowtha.com
-    - +.itigergrowth.com
-    - +.itiger.com
+    - +.nptsibinbank.com
+    - +.standardchartered.com
+    - +.sc.com
+    - +.ifasttv.com
+    - +.ifastnetwork.com
+    - +.fsmone.com
+    - +.ifastgb.com
+    - +.ifastcorp.com
+    - +.fundsupermart.com
+    - +.ifastgp.com
     - +.vv1865.com
     - +.hsbc-transactionservices.de
     - +.hsbc.uk
@@ -86,17 +79,7 @@ payload:
     - +.hsbcinnovationbanking.com
     - +.hsbcnet.com
     - +.fxcorporate.com
-    - +.myfin.bg
-    - +.meawallet.app
-    - +.fibank.bg
-    - +.standardchartered.com
-    - +.sc.com
     - +.wbrks.com
-    - +.mfk-bank.ru
-    - +.ibkr.ca
-    - +.ibkr.eu
-    - +.ibkr.ie
-    - +.ibkrguides.com
     - +.lbkrs.com
     - +.lbctrl.com
     - +.longportapp.com
@@ -108,62 +91,80 @@ payload:
     - +.longbridge.com
     - +.longbridge.cn
     - +.longbridge.cloud
-    - +.ifasttv.com
-    - +.ifastnetwork.com
-    - +.fsmone.com
-    - +.ifastgb.com
-    - +.ifastcorp.com
-    - +.aboutschwab.com
-    - +.schwab.com
-    - +.schwabassetmanagement.com
-    - +.schwabcdn.com
-    - +.schwabplan.com
-    - +.thinkorswim.com
-    - +.fundsupermart.com
-    - +.ifastgp.com
-    - +.xn--d1abkf4ap.fun
-    - +.link.com
-    - +.stripe-terminal-local-reader.net
-    - +.stripe.com
-    - +.stripe.dev
-    - +.stripe.events
-    - +.stripe.global
-    - +.stripe.network
+    - +.wise.com
+    - +.mcbank.ru
+    - +.transferwise.com
     - +.stripecdn.com
-    - +.agri-bank.com
-    - +.ansarbank.com
-    - +.bank-maskan.ir
-    - +.bankmellat.ir
-    - +.banksepah.ir
-    - +.bim.ir
-    - +.blubank.com
-    - +.bmi.ir
-    - +.bpi.ir
-    - +.bsi.ir
-    - +.cbi.ir
-    - +.day24.ir
-    - +.edbi.ir
-    - +.enbank.ir
-    - +.ghbi.ir
-    - +.hibank24.com
-    - +.izbank.ir
-    - +.karafarinbank.ir
-    - +.mebank.ir
-    - +.mresalat.ir
-    - +.parsian-bank.com
-    - +.postbank.ir
-    - +.qmb.ir
-    - +.rb24.ir
-    - +.refah-bank.ir
-    - +.rqbank.ir
-    - +.sb24.com
-    - +.sbank.ir
-    - +.shahr-bank.ir
-    - +.shaparak.ir
-    - +.sinabank.ir
-    - +.tejaratbank.ir
+    - +.stripe.network
+    - +.stripe.global
+    - +.stripe.events
+    - +.stripe.dev
+    - +.stripe.com
+    - +.stripe-terminal-local-reader.net
+    - +.link.com
+    - +.tech26.de
+    - +.number26.de
+    - +.n26.com
+    - +.moomootrustee.com
+    - +.moomooequity.com
+    - +.moomoo.com
+    - +.fututrade.com
+    - +.futustatic.com
+    - +.futusg.com
+    - +.futuoa.com
+    - +.futunn.com
+    - +.futuniuniu.com
+    - +.futuholdings.com
+    - +.futuhn.com
+    - +.futuhkapp.com
+    - +.futuhk2.com
+    - +.futuhk1.com
+    - +.futuhk.com
+    - +.futufin.com
+    - +.futuesop.com
+    - +.futuau.com
+    - +.futu5.com
+    - +.futu.link
+    - +.futu.cn
+    - +.myfin.bg
+    - +.meawallet.app
+    - +.fibank.bg
+    - +.xiaohu8.com
+    - +.tigerbbs.com
+    - +.tigerbbs.cn
+    - +.skytigris.cn
+    - +.agdbank.com
+    - +.ayabank.com
+    - +.ysx-mm.com
+    - +.yomabank.com
+    - +.ablmm.com
+    - +.shwebank.com
+    - +.mmtourismbank.com
+    - +.kbzbank.com
+    - +.kbzpay.com
+    - +.mabbank.com
+    - +.mwdbank.com
+    - +.mdbankpublic.com
+    - +.mobmyanmar.com
+    - +.laohu8.com
+    - +.itigerup.com
+    - +.itigergrowtha.com
+    - +.itigergrowth.com
+    - +.itiger.com
+    - +.ibkrguides.com
+    - +.ibkr.ie
+    - +.ibkr.eu
+    - +.ibkr.ca
+    - +.interactivebrokers.eu
+    - +.interactivebrokers.ca
+    - +.interactivebrokers.ie
+    - +.ibllc.com
+    - +.ibkr.com
+    - +.interactivebrokers.com
+    - +.sberspasibo.ru
+    - +.cplsb.ru
     - +.novikom.ru
-    - +.booking-tec.ru
+    - +.gosdolgi.ru
     - +.alfabank.sale
     - +.alfabank.st
     - +.alfadirect.ru
@@ -314,7 +315,7 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.tinkoff-edu.ru
+    - +.spasibosberbank.ru
     - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
@@ -330,17 +331,17 @@ payload:
     - +.kubankredit.ru
     - +.kuzbank.ru
     - +.lanta.ru
-    - +.lockobank.ru
     - +.firstrade.com
-    - +.malotogo.ru
+    - +.rosbank.ru
+    - +.yoomoney.ru
     - +.jivara.global
-    - +.xn--b1aechhj6bof8g5a.site
+    - +.modulbank.ru
     - +.mvs-bank.ru
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
     - +.norvikbank.ru
-    - +.t-calls.ru
+    - +.t-tech.ru
     - +.alfabank.ru
     - +.vlbb.ru
     - +.nskbl.ru
@@ -358,9 +359,9 @@ payload:
     - +.resocreditbank.ru
     - +.rsb.ru
     - +.rshb.ru
-    - +.prodcontest.com
-    - +.cu.ru
-    - +.centraluniversity.ru
+    - +.spasibosb.ru
+    - +.spasibobonus.ru
+    - +.spasibo.market
     - +.sbibankllc.ru
     - +.sdm.ru
     - +.seb.ru
@@ -373,7 +374,7 @@ payload:
     - +.smbcr-bank.ru
     - +.sngb.ru
     - +.socium-bank.ru
-    - +.xn--h1ao.site
+    - +.spasibo.digital
     - +.svoi.ru
     - +.tagbank.ru
     - +.tatsotsbank.ru
@@ -392,21 +393,6 @@ payload:
     - +.ns-bank.ru
     - +.wb-bank.ru
     - +.ziraatbank.ru
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sber.ru
-    - +.sberbank.com
-    - +.sberbank.ru
-    - +.sbrf.ru
-    - +.yookassa.ru
-    - +.yoomoney.ru
-    - +.cplsb.ru
-    - +.sberspasibo.ru
-    - +.spasibo.digital
-    - +.spasibo.market
-    - +.spasibobonus.ru
-    - +.spasibosb.ru
-    - +.spasibosberbank.ru
     - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----8sbkfzespdwig.xn--p1ai
     - +.xn----8sbwjbxyd.xn--p1ai
@@ -418,7 +404,7 @@ payload:
     - +.atomyze.tech
     - +.babki.ru
     - +.bankline.ru
-    - +.novobank.ru
+    - +.booking-tec.ru
     - +.capitalt.ru
     - +.cardsmobile.ru
     - +.cdn-tinkoff.ru
@@ -433,7 +419,7 @@ payload:
     - +.era-invest.ru
     - +.etna.ai
     - +.gainstech.ru
-    - +.gosdolgi.ru
+    - +.novobank.ru
     - +.it-katok.ru
     - +.it-picnic.ru
     - +.it-piknik.ru
@@ -445,7 +431,7 @@ payload:
     - +.karta-banka-rf.ru
     - +.koshelek.app
     - +.lifestyle-tec.ru
-    - +.mcbank.ru
+    - +.malotogo.ru
     - +.max-tcs.ru
     - +.mfk-t-finance.ru
     - +.my-tbank.ru
@@ -459,7 +445,7 @@ payload:
     - +.rosbank-credit.com
     - +.rosbank-dom.ru
     - +.rosbank-leasing.ru
-    - +.rosbank.ru
+    - +.maritimebank.com
     - +.rusfinance.ru
     - +.rusfinancebank.ru
     - +.safeliner.tech
@@ -469,7 +455,7 @@ payload:
     - +.t-bank-app.ru
     - +.t-bank-app.su
     - +.t-bank.by
-    - +.alfa.me
+    - +.t-calls.ru
     - +.t-capital-funds.ru
     - +.t-cpa.ru
     - +.t-dengi.ru
@@ -484,7 +470,7 @@ payload:
     - +.t-static.ru
     - +.t-stekovka.ru
     - +.t-tech.dev
-    - +.t-tech.ru
+    - +.alfa.me
     - +.t-tech.team
     - +.t-technologies.ru
     - +.t-tolk.ru
@@ -512,42 +498,62 @@ payload:
     - +.travel-tec.ru
     - +.unidraw.io
     - +.xn--90aifd0az.shop
-    - +.rakuten-bank.co.jp
-    - +.hsbc.com.br
+    - +.xn--b1aechhj6bof8g5a.site
+    - +.xn--d1abkf4ap.fun
+    - +.xn--h1ao.site
+    - +.centraluniversity.ru
+    - +.cu.ru
+    - +.prodcontest.com
+    - +.tinkoff-edu.ru
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sber.ru
+    - +.sberbank.com
+    - +.sberbank.ru
+    - +.sbrf.ru
+    - +.yookassa.ru
+    - +.sbishinseibank.co.jp
+    - +.sagabank.co.jp
+    - +.cbm.com.mm
     - +.ssb.msk.ru
     - +.ru.ccb.com
     - +.finance.ozon.ru
     - +.bank.yandex.ru
     - +.vtb-grants.fut.ru
-    - +.schwab.com.hk
-    - +.schwab.co.uk
-    - +.interactivebrokers.co.in
-    - +.ibkr.com.hk
-    - +.interactivebrokers.com.sg
-    - +.interactivebrokers.com.hk
-    - +.interactivebrokers.com.au
-    - +.fsmone.com.hk
-    - +.fsmone.com.my
-    - +.ifastcapital.com.my
-    - +.ifastfinancial.com.hk
-    - +.ifastfinancial.co.in
-    - +.ifastgp.com.hk
-    - +.ibkr.com.sg
-    - +.interactivebrokers.co.uk
-    - +.interactivebrokers.co.jp
-    - +.ibkr.co.uk
-    - +.ibkr.co.in
+    - +.waveomoney.com.mm
+    - +.uab.com.mm
+    - +.chid.com.mm
+    - +.smedevelopmentbank.com.mm
+    - +.abank.com.mm
+    - +.gbank.com.mm
+    - +.mcb.com.mm
+    - +.meb.gov.mm
+    - +.micb.gov.mm
+    - +.mminsurance.gov.mm
     - +.ibkr.com.au
+    - +.ibkr.co.in
+    - +.ibkr.co.uk
+    - +.interactivebrokers.co.jp
+    - +.interactivebrokers.co.uk
+    - +.ibkr.com.sg
+    - +.interactivebrokers.com.au
+    - +.interactivebrokers.com.hk
+    - +.interactivebrokers.com.sg
+    - +.ibkr.com.hk
+    - +.interactivebrokers.co.in
+    - +.kyotobank.co.jp
+    - +.mmbbank.com.mm
+    - +.firstprivatebank.com.mm
     - +.yokohamabank.co.jp
     - +.yamanashibank.co.jp
     - +.yamaguchibank.co.jp
-    - +.chikubank.co.jp
+    - +.kinki.co.jp
     - +.tsukubabank.co.jp
     - +.toyobank.co.jp
     - +.tottoribank.co.jp
     - +.tomibank.co.jp
     - +.tohoku-bank.co.jp
-    - +.hsbc.co.th
+    - +.tohobank.co.jp
     - +.tochigibank.co.jp
     - +.tajimabank.co.jp
     - +.surugabank.co.jp
@@ -561,16 +567,60 @@ payload:
     - +.shikokubank.co.jp
     - +.shigagin.co.jp
     - +.sevenbank.co.jp
-    - +.sbishinseibank.co.jp
+    - +.kiyobank.co.jp
     - +.saninbank.co.jp
     - +.saitama-resona.co.jp
-    - +.sagabank.co.jp
+    - +.citibank.co.jp
     - +.ryukyubank.co.jp
     - +.resonabank.co.jp
-    - +.hsbc.com.ar
+    - +.rakuten-bank.co.jp
+    - +.paypay-bank.co.jp
+    - +.okinawabank.co.jp
+    - +.oitabank.co.jp
+    - +.ogakikyoritsu.co.jp
+    - +.nochubank.or.jp
+    - +.nishinipponbank.co.jp
+    - +.nantobank.co.jp
+    - +.musashinobank.co.jp
+    - +.mizuhobank.co.jp
+    - +.miyazakibank.co.jp
+    - +.mie.co.jp
+    - +.hsbc.co.nz
+    - +.mmftb.gov.mm
+    - +.cbbank.com.mm
+    - +.yamagatabank.co.jp
+    - +.kagobank.co.jp
+    - +.juroku.co.jp
+    - +.juhachibank.co.jp
+    - +.jp-bank.japanpost.jp
+    - +.joyobank.co.jp
+    - +.jibunbank.co.jp
+    - +.jfc.go.jp
+    - +.iyobank.co.jp
+    - +.iwatebank.co.jp
+    - +.ikedashinsen.co.jp
+    - +.hyakugo.co.jp
+    - +.hokuyobank.co.jp
+    - +.hokutobank.co.jp
+    - +.hokuetsubank.co.jp
+    - +.hokkoku.co.jp
+    - +.hiroshimabank.co.jp
+    - +.higobank.co.jp
+    - +.gunmabank.co.jp
+    - +.fukuokabank.co.jp
+    - +.fukuibank.co.jp
+    - +.daiichibank.co.jp
+    - +.kitakyushubank.co.jp
+    - +.chugokubank.co.jp
+    - +.chikubank.co.jp
+    - +.chibakogyo-bank.co.jp
+    - +.chibabank.co.jp
+    - +.boj.or.jp
+    - +.bk.mufg.jp
+    - +.awabank.co.jp
     - +.hsbc.co.mu
     - +.hsbc.com.vn
-    - +.kiyobank.co.jp
+    - +.hsbc.com.br
     - +.hsbc.com.eg
     - +.hsbc.com.hk
     - +.hsbc.com.mo
@@ -585,11 +635,11 @@ payload:
     - +.hsbc.com.uy
     - +.hsbc.com.bh
     - +.hsbc.com.bd
-    - +.hokuyobank.co.jp
-    - +.yamagatabank.co.jp
-    - +.schwab.com.sg
-    - +.tohobank.co.jp
-    - +.hsbc.co.nz
+    - +.hsbc.com.au
+    - +.hsbc.com.ar
+    - +.hsbc.co.uk
+    - +.hsbc.co.th
+    - +.michinokubank.co.jp
     - +.hsbc.co.jp
     - +.hsbc.co.kr
     - +.hsbc.co.in
@@ -597,71 +647,21 @@ payload:
     - +.hsbc.com.cn
     - +.hsbcqh.com.cn
     - +.hsbcinsurance.com.cn
-    - +.paypay-bank.co.jp
-    - +.okinawabank.co.jp
-    - +.oitabank.co.jp
-    - +.ogakikyoritsu.co.jp
-    - +.nochubank.or.jp
-    - +.nishinipponbank.co.jp
-    - +.nantobank.co.jp
-    - +.musashinobank.co.jp
-    - +.mizuhobank.co.jp
-    - +.miyazakibank.co.jp
-    - +.mie.co.jp
-    - +.michinokubank.co.jp
-    - +.kyotobank.co.jp
-    - +.hsbc.co.uk
-    - +.kitakyushubank.co.jp
-    - +.kinki.co.jp
-    - +.kagobank.co.jp
-    - +.juroku.co.jp
-    - +.juhachibank.co.jp
-    - +.jp-bank.japanpost.jp
-    - +.joyobank.co.jp
-    - +.jibunbank.co.jp
-    - +.jfc.go.jp
-    - +.iyobank.co.jp
-    - +.firstprivatebank.com.mm
-    - +.mmbbank.com.mm
-    - +.mmftb.gov.mm
-    - +.mminsurance.gov.mm
-    - +.micb.gov.mm
-    - +.meb.gov.mm
-    - +.mcb.com.mm
-    - +.gbank.com.mm
-    - +.abank.com.mm
-    - +.smedevelopmentbank.com.mm
-    - +.chid.com.mm
-    - +.uab.com.mm
-    - +.waveomoney.com.mm
-    - +.cbm.com.mm
-    - +.cbbank.com.mm
-    - +.iwatebank.co.jp
-    - +.ikedashinsen.co.jp
-    - +.hyakugo.co.jp
-    - +.hsbc.com.au
-    - +.hokutobank.co.jp
-    - +.hokuetsubank.co.jp
-    - +.hokkoku.co.jp
-    - +.hiroshimabank.co.jp
-    - +.higobank.co.jp
-    - +.gunmabank.co.jp
-    - +.fukuokabank.co.jp
-    - +.fukuibank.co.jp
-    - +.daiichibank.co.jp
-    - +.citibank.co.jp
-    - +.chugokubank.co.jp
-    - +.chibakogyo-bank.co.jp
-    - +.chibabank.co.jp
-    - +.boj.or.jp
-    - +.bk.mufg.jp
-    - +.awabank.co.jp
     - +.ashikagabank.co.jp
     - +.aozorabank.co.jp
     - +.akita-bank.co.jp
     - +.82bank.co.jp
     - +.77bank.co.jp
     - +.114bank.co.jp
+    - +.schwab.com.sg
+    - +.fsmone.com.hk
+    - +.fsmone.com.my
+    - +.ifastcapital.com.my
+    - +.ifastfinancial.com.hk
+    - +.ifastfinancial.co.in
+    - +.ifastgp.com.hk
+    - +.schwab.com.hk
+    - +.schwab.co.uk
     - +.ads.sber.ru
     - +.clickstream.sberbank.ru
     - visor.sberbank.ru
