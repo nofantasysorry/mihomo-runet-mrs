@@ -14,7 +14,7 @@ payload:
     - beatselectronicsllc.tt.omtrdc.net
     - +.apple
     - +.beatsua.com
-    - +.highbolt.net
+    - +.cheapmonsterbeatsusa.us
     - +.apple.be
     - +.apple.bg
     - +.apple.bs
@@ -687,6 +687,15 @@ payload:
     - +.monsterbeatsheadphones.net
     - +.monsterbeatsheadphone.com
     - +.monsterbeatsforsale.com
+    - +.applemusic.berlin
+    - +.applemusic.co
+    - +.applemusic.com
+    - +.applemusic.hamburg
+    - +.applemusic.wang
+    - +.applemusicconnect.com
+    - +.applemusicfestival.com
+    - +.musickit.net
+    - +.wwwapplemusic.com
     - +.monsterbeatsfinland.com
     - +.monsterbeatsfactory.net
     - +.monsterbeatsdrdrecheap.com
@@ -696,6 +705,8 @@ payload:
     - +.monsterbeatsbydres.com
     - +.monsterbeatsbydrenew.com
     - +.monsterbeatsbydrefactory.com
+    - +.highbolt.net
+    - +.apple.at
     - +.monsterbeatsbydrebilligde.com
     - +.monsterbeatsbydreaustraliacheap.com
     - +.monsterbeatsbydre2015.com
@@ -704,16 +715,17 @@ payload:
     - +.monsterbeatsbydrdrestudio.com
     - +.monsterbeatsbydrdrecanada.com
     - +.monsterbeatsbydrdre-usa.com
-    - +.itunesu.net
-    - +.apple.at
-    - +.cheapmonsterbeatsusa.us
     - +.monsterbeatsbydrdre-nz.com
+    - +.monsterbeatsau.com
+    - +.monsterbeatssalg.com
+    - +.monsterbeatsalestore.com
+    - +.monsterbeatsale.com
     - +.itunes.hk
     - +.itunesu.com
     - +.12diasderegalosdeitunes.co
     - +.wwwitunes.com
     - +.iutunes.com
-    - +.monsterbeatsau.com
+    - +.itunesu.net
     - +.12diasderegalosdeitunes.com
     - +.itunes.com
     - +.itunesstore.co
@@ -746,9 +758,6 @@ payload:
     - +.itunesmatch.com
     - +.itunesparty.com
     - +.itunesradio.com
-    - +.monsterbeatssalg.com
-    - +.monsterbeatsalestore.com
-    - +.monsterbeatsale.com
     - +.monsterbeats8beatsbydre.com
     - +.monsterbeats365buy.com
     - +.monsterbeats-solo.net
@@ -756,19 +765,10 @@ payload:
     - +.monsterbeats-onsale.com
     - +.monsterbeats-headphone.com
     - +.monsterbeats-cheap.com
-    - +.applemusic.berlin
-    - +.applemusic.co
-    - +.applemusic.com
-    - +.applemusic.hamburg
-    - +.applemusic.wang
-    - +.applemusicconnect.com
-    - +.applemusicfestival.com
-    - +.musickit.net
-    - +.wwwapplemusic.com
     - +.monster-beats-headphones.com
     - +.monster-beats-by-dr-dre.com
-    - +.applepodcasts.com
     - +.monbeats2013.com
+    - +.applepodcasts.com
     - +.mmonsterheadphones.net
     - +.100beatscheap.com
     - +.1monsterbeatsbydreus.com
@@ -1234,15 +1234,16 @@ payload:
     - +.lovemarca.com
     - +.applestore.co.hu
     - +.applepay.com.tw
-    - +.applemusic.com.au
     - +.12diasderegalosdeitunes.co.cr
     - +.12diasderegalosdeitunes.co.ni
     - +.12diasderegalosdeitunes.co.ve
     - +.12diasderegalosdeitunes.com.co
     - +.12diasderegalosdeitunes.com.hn
-    - +.iphoneacessorios.com.br
+    - +.12diasderegalosdeitunes.com.ni
     - +.12diasderegalosdeitunes.com.ve
     - +.itunes.co.th
+    - +.iphoneacessorios.com.br
+    - +.applemusic.com.au
     - +.apple.co.cr
     - +.apple.co.hu
     - +.appleshop.co.uk
@@ -1281,7 +1282,6 @@ payload:
     - +.macbookair.co.uk
     - +.macbookair.co.kr
     - +.iphoneclaro.com.br
-    - +.12diasderegalosdeitunes.com.ni
     - +.apple.co.mz
     - +.iphone4.com.br
     - +.apple.com.tr
@@ -1588,6 +1588,13 @@ payload:
     - +.researchkit.com.cn
     - +.swiftui.cn
     - +.swiftui.com.cn
+    - amp-api-edge.music.apple.com
+    - amp-api.music.apple.com
+    - js-cdn.music.apple.com
+    - music.apple.com
+    - musicstatus.music.apple.com
+    - play.music.apple.com
+    - speedysub.music.apple.com
     - certs-lb.apple.com.akadns.net
     - certs.apple.com
     - crl-lb.apple.com.akadns.net
@@ -1649,13 +1656,6 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
-    - amp-api-edge.music.apple.com
-    - amp-api.music.apple.com
-    - js-cdn.music.apple.com
-    - music.apple.com
-    - musicstatus.music.apple.com
-    - play.music.apple.com
-    - speedysub.music.apple.com
     - amp-api.podcasts.apple.com
     - podcasts.apple.com
     - +.beats1.cn
