@@ -882,6 +882,7 @@ google@telemetry.mrs
 googlefcm.mrs
 googlefcm@!cn.mrs
 goproxy.mrs
+goqsystem.mrs
 gracg.mrs
 grafanalabs.mrs
 grapheneos.mrs

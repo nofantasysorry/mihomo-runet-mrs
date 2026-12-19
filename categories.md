@@ -888,6 +888,7 @@ Generated automatically from the latest conversion output.
 - `googlefcm.mrs`
 - `googlefcm@!cn.mrs`
 - `goproxy.mrs`
+- `goqsystem.mrs`
 - `gracg.mrs`
 - `grafanalabs.mrs`
 - `grapheneos.mrs`

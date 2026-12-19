@@ -14,39 +14,39 @@ payload:
     - +.chesicc.com
     - +.chesicc.net
     - +.chsi.cn
-    - +.shanbay.com
-    - +.baydn.com
-    - +.koopass.com
-    - +.koolearn.com
-    - +.koocdn.com
     - +.applysquare.net
     - +.applysquare.com
+    - +.17zuoye.net
+    - +.17zuoye.com
+    - +.17zuoye.cn
     - +.pmphmooc.com
     - +.openlearning.com
     - +.mooc.cn
-    - +.gfbzb.cn
-    - +.gfbzb.com
     - +.icourses.cn
     - +.icourse163.org
-    - +.gfbzb.net
-    - +.ncss.cn
+    - +.gfbzb.cn
+    - +.gfbzb.com
     - +.cnmooc.org
     - +.chinesemooc.org
-    - +.yuketang.cn
+    - +.gfbzb.net
+    - +.ncss.cn
+    - +.fenbilantian.com
+    - +.fenbilantian.cn
+    - +.fenbike.com
     - +.qgzb.net
-    - +.rainclassroom.com
+    - +.fenbike.cn
     - +.zbbm.net
     - +.neea.cn
-    - +.xmcimg.com
+    - +.fenbi.com
     - +.mypep.cn
-    - +.muchong.com
-    - +.zuowen.com
+    - +.fbstatic.cn
+    - +.yuantiku.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.llscdn.com
-    - +.zhongkao.com
+    - +.yuansouti.com
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -97,7 +97,7 @@ payload:
     - +.huijiaoyun.com
     - +.edu.cn
     - +.ictbda.com
-    - +.youjiao.com
+    - +.yuanfudao.com
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -125,7 +125,7 @@ payload:
     - +.53zaixian.com
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.xueersi.com
+    - +.ybccode.com
     - +.saduck.top
     - +.sparke.cn
     - +.szu.app
@@ -151,25 +151,12 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
-    - +.banmaaike.com
-    - +.xiaoyuankousuan.com
-    - +.ybccode.com
-    - +.yuanfudao.com
-    - +.yuansouti.com
-    - +.yuantiku.com
-    - +.fbstatic.cn
-    - +.fenbi.com
-    - +.fenbike.cn
-    - +.fenbike.com
-    - +.fenbilantian.cn
-    - +.fenbilantian.com
     - +.zuoyebang.cc
     - +.zuoyebang.com
     - +.zybang.com
     - +.kuaiduizuoye.com
-    - +.17zuoye.cn
-    - +.17zuoye.com
-    - +.17zuoye.net
+    - +.rainclassroom.com
+    - +.yuketang.cn
     - +.hugecore.net
     - +.shareintelli.com
     - +.mojidict.com
@@ -180,6 +167,11 @@ payload:
     - +.yeshj.com
     - +.schoopia.com
     - +.tongxuepie.com
+    - +.koocdn.com
+    - +.koolearn.com
+    - +.koopass.com
+    - +.baydn.com
+    - +.shanbay.com
     - +.100tal.com
     - +.aoshu.com
     - +.eduu.com
@@ -189,6 +181,14 @@ payload:
     - +.speiyou.com
     - +.tal.com
     - +.xesimg.com
+    - +.xueersi.com
+    - +.youjiao.com
+    - +.zhongkao.com
+    - +.zuowen.com
+    - +.muchong.com
+    - +.xmcimg.com
+    - +.banmaaike.com
+    - +.xiaoyuankousuan.com
     - +.chdi.com.cn
     - +.ncss.org.cn
     - +.rudder.com.cn
@@ -204,9 +204,9 @@ payload:
     - +.cbern.com.cn
     - +.gfbzb.com.cn
     - +.chinayz.com.cn
-    - +.icve.com.cn
     - +.chesicc.org.cn
     - +.chesicc.net.cn
+    - +.icve.com.cn
     - +.chesicc.com.cn
     - +.chei.com.cn
     - +.gfbzb.gov.cn

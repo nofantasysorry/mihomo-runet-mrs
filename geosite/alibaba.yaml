@@ -104,7 +104,7 @@ payload:
     - +.rexpos.cn
     - +.shejijia.com
     - +.shenjing.com
-    - +.sqreader.com
+    - +.youkuhonor.com
     - +.sparenode.com
     - +.supet.com
     - +.tanx.com
@@ -168,9 +168,9 @@ payload:
     - +.xiami.fm
     - +.xiami.net
     - +.koubei.com
-    - +.aliyun.com
+    - +.cnzz.com
     - +.88cha.com
-    - +.aligames.com
+    - +.newstjk.com
     - +.zhisheng.com
     - +.npmmirror.com
     - +.goofish.com
@@ -178,13 +178,74 @@ payload:
     - +.kaolacdn.com
     - +.lydaas.cn
     - +.lydaas.com
-    - +.shuqireader.com
-    - +.shuqiread.com
-    - +.shuqiapi.com
+    - +.youku.com
+    - +.ykimg.com
+    - +.tudou.com
     - +.lydaas.net
     - +.lydass.cn
-    - +.shuqi.com
+    - +.soku.com
     - +.lydass.net
+    - +.ddurl.to
+    - +.dingding.xin
+    - +.dingstore.cn
+    - +.dingtalk.cn
+    - +.dingtalk.com
+    - +.dingtalk.net
+    - +.dingtalkapps.com
+    - +.dingtalkcloud.com
+    - +.laiwang.com
+    - +.lwurl.to
+    - +.ztna-dingtalk.com
+    - +.56che.com
+    - +.mobmore.com
+    - +.puata.info
+    - +.shujupie.com
+    - +.umeng.com
+    - +.umengcloud.com
+    - +.umsns.com
+    - +.umtrack.com
+    - +.uyunad.com
+    - +.whalecloud.com
+    - +.alipan.com
+    - +.aliyundrive.cloud
+    - +.aliyundrive.com
+    - +.aliyundrive.net
+    - +.kumiao.com
+    - +.a-map.cn
+    - +.a-map.co
+    - +.a-map.link
+    - +.a-map.vip
+    - +.acloudrender.com
+    - +.amap.com
+    - +.amap.net
+    - +.amapauto.com
+    - +.anav.com
+    - +.autonavi.com
+    - +.gaode.com
+    - +.56xiniao.com
+    - +.cainiao-inc.com
+    - +.cainiao.com
+    - +.cainiaoyizhan.com
+    - +.danniao.com
+    - +.dianwoda.cn
+    - +.dianwoda.com
+    - +.guoguo-app.com
+    - +.9xsecndns.cn
+    - +.9game.cn
+    - +.aligames.com
+    - +.jiaoyimao.cn
+    - +.jiaoyimao.com
+    - +.lingxigames.com
+    - +.teambition.com
+    - +.teambition.net
+    - +.teambitionapis.com
+    - +.open-uc.cn
+    - +.uc-engine.cn
+    - +.uc.cn
+    - +.uc123.com
+    - +.ucfly.com
+    - +.ucweb.com
+    - +.uczzd.cn
     - +.alibabadns.com
     - +.alicdn.com
     - +.alicloudapi.com
@@ -196,7 +257,7 @@ payload:
     - +.alikunlun.net
     - +.aliyun-inc.com
     - +.aliyun-iot-share.com
-    - +.56che.com
+    - +.aliyun.com
     - +.aliyuncdn.com
     - +.aliyuncdn.net
     - +.aliyunfile.com
@@ -228,15 +289,15 @@ payload:
     - +.kunlunwe.com
     - +.mxhichina.com
     - +.myalicdn.com
-    - +.newstjk.com
+    - +.sqreader.com
+    - +.shuqireader.com
+    - +.shuqiread.com
+    - +.shuqiapi.com
+    - +.shuqi.com
+    - +.25pp.com
     - +.ishuqi.com
     - +.aliwx.net
     - +.11222.cn
-    - +.lingxigames.com
-    - +.jiaoyimao.com
-    - +.jiaoyimao.cn
-    - +.25pp.com
-    - +.9game.cn
     - +.fengniaojipei.net
     - +.elenet.me
     - +.elemecdn.com
@@ -246,95 +307,34 @@ payload:
     - +.ele.to
     - +.ele.me
     - +.doservice.com
-    - +.guoguo-app.com
-    - +.dianwoda.com
-    - +.dianwoda.cn
-    - +.ddurl.to
-    - +.dingding.xin
-    - +.dingstore.cn
-    - +.dingtalk.cn
-    - +.dingtalk.com
-    - +.dingtalk.net
-    - +.dingtalkapps.com
-    - +.dingtalkcloud.com
-    - +.laiwang.com
-    - +.lwurl.to
-    - +.ztna-dingtalk.com
-    - +.teambition.com
-    - +.teambition.net
-    - +.teambitionapis.com
-    - +.open-uc.cn
-    - +.uc-engine.cn
-    - +.uc.cn
-    - +.uc123.com
-    - +.ucfly.com
-    - +.ucweb.com
-    - +.uczzd.cn
-    - +.cnzz.com
-    - +.mobmore.com
-    - +.puata.info
-    - +.shujupie.com
-    - +.umeng.com
-    - +.umengcloud.com
-    - +.umsns.com
-    - +.umtrack.com
-    - +.uyunad.com
-    - +.whalecloud.com
-    - +.9xsecndns.cn
-    - +.kumiao.com
-    - +.soku.com
-    - +.tudou.com
-    - +.ykimg.com
-    - +.youku.com
-    - +.youkuhonor.com
-    - +.alipan.com
-    - +.aliyundrive.cloud
-    - +.aliyundrive.com
-    - +.aliyundrive.net
-    - +.danniao.com
-    - +.a-map.cn
-    - +.a-map.co
-    - +.a-map.link
-    - +.a-map.vip
-    - +.acloudrender.com
-    - +.amap.com
-    - +.amap.net
-    - +.amapauto.com
-    - +.anav.com
-    - +.autonavi.com
-    - +.gaode.com
-    - +.56xiniao.com
-    - +.cainiao-inc.com
-    - +.cainiao.com
-    - +.cainiaoyizhan.com
-    - +.registry.aliyuncs.com
-    - +.cainiao.com.cn
-    - +.oss-cn-zhangjiakou.aliyuncs.com
-    - +.oss-cn-beijing.aliyuncs.com
-    - +.oss-cn-wulanchabu.aliyuncs.com
+    - +.oss-enet.aliyuncs.com
     - +.oss-cn-shenzhen.aliyuncs.com
+    - +.oss-cn-zhangjiakou.aliyuncs.com
+    - +.oss-cn-wulanchabu.aliyuncs.com
+    - +.hotfix-api.aliyuncs.com
     - +.oss-cn-shanghai.aliyuncs.com
     - +.oss-cn-qingdao.aliyuncs.com
     - +.oss-cn-nanjing.aliyuncs.com
     - +.oss-cn-huhehaote.aliyuncs.com
-    - +.log-global.aliyuncs.com
-    - +.oss-cn-hangzhou.aliyuncs.com
-    - +.aliwx.com.cn
-    - +.oss-enet.aliyuncs.com
-    - +.oss-cn-chengdu.aliyuncs.com
     - +.oss-cn-heyuan.aliyuncs.com
-    - +.hotfix-api.aliyuncs.com
+    - +.oss-cn-hangzhou.aliyuncs.com
     - +.cn-shanghai.aliyuncs.com
+    - +.oss-cn-chengdu.aliyuncs.com
+    - +.alihealth.com.cn
+    - +.registry.aliyuncs.com
+    - +.log-global.aliyuncs.com
+    - +.oss-cn-guangzhou.aliyuncs.com
     - +.cn-hangzhou.aliyuncs.com
     - +.cn-guangzhou.aliyuncs.com
     - +.cn-chengdu.aliyuncs.com
     - +.cn-beijing.aliyuncs.com
+    - +.aliwx.com.cn
+    - +.cainiao.com.cn
     - +.lydass.com.cn
     - +.lydaas.com.cn
     - +.saee.org.cn
     - +.alipay.com.cn
-    - +.alihealth.com.cn
-    - +.oss-cn-guangzhou.aliyuncs.com
+    - +.oss-cn-beijing.aliyuncs.com
     - +.alihealth.hk
     - +.mmstat.com
     - +.ae-rus.net
@@ -371,6 +371,49 @@ payload:
     - +.tns.simba.taobao.com
     - +.track.lc.quark.cn
     - +.v6-adashx.ut.taobao.com
+    - +.aaid.umeng.com
+    - +.alog.umeng.com
+    - +.alog.umengcloud.com
+    - +.alogs.umeng.com
+    - +.alogus.umeng.com
+    - +.ar.umeng.com
+    - +.aspect-upush.umeng.com
+    - +.audid.umeng.com
+    - +.ccs.umeng.com
+    - +.cnlogs.umeng.com
+    - +.cnlogs.umengcloud.com
+    - +.log.umtrack.com
+    - +.new-aaid.umeng.com
+    - +.new-aaid.umeng.com.gds.alibabadns.com
+    - +.oc.umeng.com
+    - +.plbslog.umeng.com
+    - +.resolve.umeng.com
+    - +.ulogs.umeng.com
+    - +.ulogs.umengcloud.com
+    - +.utoken.umeng.com
+    - +.w.cnzz.com
+    - +.z.gds.cnzz.com
+    - +.alibabacloud.co.in
+    - +.alibabacloud.com
+    - +.alibabacloud.com.au
+    - +.alibabacloud.com.hk
+    - +.alibabacloud.com.my
+    - +.alibabacloud.com.sg
+    - +.alibabacloud.com.tw
+    - +.alibabacloudsso.com
+    - +.alicloud.com
+    - account-cn.alibabacloud.com
+    - api.alibabacloud.com
+    - cn.alibabacloud.com
+    - status.alibabacloud.com
+    - +.adashx.ut.amap.com
+    - +.dualstack-logs.amap.com
+    - +.logs.amap.com
+    - +.optimus-ads.amap.com
+    - +.v6-adashx.ut.amap.com
+    - +.v6-adashx.ut.cainiao.com
+    - +.ads.uc.cn
+    - +.adslot.uc.cn
     - +.ap-southeast-1.aliyuncs.com
     - +.cn-hongkong.aliyuncs.com
     - +.oss-ap-northeast-1.aliyuncs.com
@@ -397,30 +440,10 @@ payload:
     - +.baichuan-sdk.alicdn.com
     - +.nbsdk-baichuan.alicdn.com
     - +.tce.alicdn.com
-    - +.ads.uc.cn
-    - +.adslot.uc.cn
-    - +.aaid.umeng.com
-    - +.alog.umeng.com
-    - +.alog.umengcloud.com
-    - +.alogs.umeng.com
-    - +.alogus.umeng.com
-    - +.ar.umeng.com
-    - +.aspect-upush.umeng.com
-    - +.audid.umeng.com
-    - +.ccs.umeng.com
-    - +.cnlogs.umeng.com
-    - +.cnlogs.umengcloud.com
-    - +.log.umtrack.com
-    - +.new-aaid.umeng.com
-    - +.new-aaid.umeng.com.gds.alibabadns.com
-    - +.oc.umeng.com
-    - +.plbslog.umeng.com
-    - +.resolve.umeng.com
-    - +.ulogs.umeng.com
-    - +.ulogs.umengcloud.com
-    - +.utoken.umeng.com
-    - +.w.cnzz.com
-    - +.z.gds.cnzz.com
+    - +.adashx.ut.ele.me
+    - +.h-adashx.ut.ele.me
+    - +.v6-adashx.ut.ele.me
+    - +.shuqistat.com
     - +.youku.tv
     - +.youkuplay.com
     - +.ad.api.3g.youku.com
@@ -444,26 +467,3 @@ payload:
     - +.v6-adashx.ut.youku.com
     - +.yk-ssp.ad.youku.com
     - +.ykad-data.youku.com
-    - +.alibabacloud.co.in
-    - +.alibabacloud.com
-    - +.alibabacloud.com.au
-    - +.alibabacloud.com.hk
-    - +.alibabacloud.com.my
-    - +.alibabacloud.com.sg
-    - +.alibabacloud.com.tw
-    - +.alibabacloudsso.com
-    - +.alicloud.com
-    - account-cn.alibabacloud.com
-    - api.alibabacloud.com
-    - cn.alibabacloud.com
-    - status.alibabacloud.com
-    - +.adashx.ut.amap.com
-    - +.dualstack-logs.amap.com
-    - +.logs.amap.com
-    - +.optimus-ads.amap.com
-    - +.v6-adashx.ut.amap.com
-    - +.v6-adashx.ut.cainiao.com
-    - +.adashx.ut.ele.me
-    - +.h-adashx.ut.ele.me
-    - +.v6-adashx.ut.ele.me
-    - +.shuqistat.com

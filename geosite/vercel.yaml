@@ -1,28 +1,33 @@
 payload:
-    - +.vercel.blog
+    - +.vercel.com
     - +.zeitworld.com
-    - +.ai-sdk.dev
+    - +.hyper.is
     - +.nextjs.org
     - +.now.sh
     - +.skills.sh
-    - +.static.fun
+    - +.ai-sdk.dev
     - +.title.sh
+    - +.turborepo.dev
     - +.turborepo.org
     - +.vercel-dns.com
+    - +.vercel-insights.com
     - +.vercel-status.com
-    - +.vercel.app
-    - +.hyper.is
+    - +.vercel-storage.com
+    - +.v0.com
     - +.err.sh
-    - +.zeit-world.com
+    - +.static.fun
+    - +.vercel.dev
     - +.vercel.events
     - +.vercel.live
     - +.vercel.pub
     - +.vercel.sh
     - +.vercel.store
-    - +.vercel.com
-    - +.vercel.dev
+    - +.vercel.app
+    - +.zeit-world.com
     - +.zeit-world.net
     - +.zeit-world.org
     - +.zeit.co
     - +.zeit.sh
+    - +.vercel.blog
+    - +.v0.app
     - +.zeit-world.co.uk

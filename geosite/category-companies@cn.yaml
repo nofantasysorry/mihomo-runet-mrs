@@ -1,16 +1,5 @@
 payload:
     - +.fussengroup.com
-    - +.yandex-ad.cn
-    - +.gpsonextra.net
-    - +.izatcloud.net
-    - +.qceventscenter.com.cn
-    - +.qualcomm.cn
-    - +.qualcomm.cn.cdn.cloudflare.net
-    - +.xtracloud.cn
-    - account-cn.alibabacloud.com
-    - api.alibabacloud.com
-    - cn.alibabacloud.com
-    - status.alibabacloud.com
     - +.aboutamazon.cn
     - +.alexafund.cn
     - +.alexafund.com.cn
@@ -35,11 +24,6 @@ payload:
     - +.z.cn
     - images-cn.ssl-images-amazon.com
     - images-cn-8.ssl-images-amazon.com
-    - +.kindle.cn
-    - +.kindleoasis.cn
-    - +.kindleoasis.com.cn
-    - +.amazonprimevideo.cn
-    - +.amazonprimevideo.com.cn
     - +.a2z.org.cn
     - +.amazonaws.cn
     - +.amazonaws.com.cn
@@ -66,9 +50,16 @@ payload:
     - +.amzndns-cn.cn
     - +.amzndns-cn.com
     - +.amzndns-cn.net
-    - +.heptio.cn
-    - +.aoruszone.cn
-    - +.gigabyte.cn
+    - +.kindle.cn
+    - +.kindleoasis.cn
+    - +.kindleoasis.com.cn
+    - +.amazonprimevideo.cn
+    - +.amazonprimevideo.com.cn
+    - +.yandex-ad.cn
+    - +.teamviewer.cn
+    - +.adobedc.cn
+    - +.att.cn
+    - +.attcorp.cn
     - +.alphassl.com
     - +.easy-signing.com
     - +.globalsign.cn
@@ -76,13 +67,159 @@ payload:
     - +.globalsigncdn.com
     - cdn.globalsigncdn.com.cdn.cloudflare.net
     - crl.globalsign.net
+    - +.google.cn
+    - +.g.cn
+    - +.gkecnapps.cn
+    - +.googlecnapps.cn
+    - +.gstatic.cn
+    - +.gstaticcnapps.cn
+    - +.265.com
+    - +.gvt1-cn.com
+    - +.gvt2-cn.com
+    - recaptcha-cn.net
+    - recaptcha.net
+    - www.recaptcha-cn.net
+    - www.recaptcha.net
+    - 2mdn-cn.net
+    - 2mdn.net
+    - admob-cn.com
+    - adservice.google.com
+    - app-analytics-services.com
+    - app-measurement-cn.com
+    - app-measurement.com
+    - apps5.oingo.com
+    - avail.googleflights.net
+    - beacons.gcp.gvt2.com
+    - beacons.gvt2.com
+    - beacons2.gvt2.com
+    - beacons3.gvt2.com
+    - c.admob.com
+    - c.android.clients.google.com
+    - cache-management-prod.google.com
+    - cache.pack.google.com
+    - checkin.gstatic.com
+    - clickserve.cc-dt.com
+    - clickserve.dartsearch.net
+    - clickserver.googleads.com
+    - clientservices.googleapis.com
+    - cn.widevine.com
+    - connectivitycheck.gstatic.com
+    - csi.gstatic.com
+    - dartsearch-cn.net
+    - dg-meta.video.google.com
+    - dl.google.com
+    - dl.l.google.com
+    - doubleclick-cn.net
+    - doubleclick.net
+    - download.mlcc.google.com
+    - download.tensorflow.google.com
+    - fontfiles.googleapis.com
+    - fonts.googleapis.com
+    - fonts.gstatic.com
+    - g0.gstatic.com
+    - g1.gstatic.com
+    - g2.gstatic.com
+    - g3.gstatic.com
+    - gonglchuangl.net
+    - gongyichuangyi.net
+    - google-analytics-cn.com
+    - google-analytics.com
+    - googleadservices-cn.com
+    - googleadservices.com
+    - googleanalytics.com
+    - googleapis-cn.com
+    - googleapps-cn.com
+    - googleflights-cn.net
+    - googleoptimize-cn.com
+    - googleoptimize.com
+    - googlesyndication-cn.com
+    - googlesyndication.com
+    - googletagmanager-cn.com
+    - googletagmanager.com
+    - googletagservices-cn.com
+    - googletagservices.com
+    - googletraveladservices-cn.com
+    - googletraveladservices.com
+    - googlevads-cn.com
+    - gstatic-cn.com
+    - gstaticadssl.l.google.com
+    - gtm.oasisfeng.com
+    - imasdk.googleapis.com
+    - pagead-googlehosted.l.google.com
+    - performanceparameters.googleapis.com
+    - prod-controlbe.floonet.goog
+    - prod-databe.floonet.goog
+    - prod.databe.floonet.goog
+    - qiao-cn.com
+    - qpx.googleflights.net
+    - redirector.bdn.dev
+    - redirector.c.chat.google.com
+    - redirector.c.mail.google.com
+    - redirector.c.pack.google.com
+    - redirector.c.youtubeeducation.com
+    - redirector.gcpcdn.gvt1.com
+    - redirector.gvt1.com
+    - redirector.offline-maps.gvt1.com
+    - redirector.snap.gvt1.com
+    - redirector.xn--ngstr-lra8j.com
+    - safebrowsing-cache.google.com
+    - safebrowsing.googleapis.com
+    - service.urchin.com
+    - ssl-google-analytics.l.google.com
+    - ssl.gstatic.com
+    - staging-controlbe.floonet.goog
+    - staging-databe.floonet.goog
+    - staging.databe.floonet.goog
+    - tac.googleapis.com
+    - tools.google.com
+    - update.googleapis.com
+    - wear.googleapis.com
+    - www-google-analytics.l.google.com
+    - www-googletagmanager.l.google.com
+    - www.destinationurl.com
+    - www.gstatic.com
+    - www.pxcc.com
+    - redirector.c.play.google.com
+    - pki-goog.l.google.com
+    - c.pki.goog
+    - i.pki.goog
+    - o.pki.goog
+    - crl.pki.goog
+    - crls.pki.goog
+    - ocsp.pki.goog
+    - +.ggpht.cn
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - update.crashlytics.com
+    - +.canon.cn
+    - +.canon.com.cn
+    - +.geforce.cn
+    - +.gputechconf.cn
+    - +.nvidia.cn
+    - cn.download.nvidia.com
+    - +.louisvuitton.cn
+    - +.lvcampaign.com
+    - +.razerapi.com
+    - +.razersynapse.com
+    - +.razerzone.com
     - +.panasonic.cn
     - +.samsung.com.cn
     - +.samsungcloudcn.com
     - +.samsungeshop.com.cn
     - +.samsunghealthcn.com
-    - +.yahoo.cn
-    - +.yahoo.com.cn
+    - +.duolingo.cn
+    - +.cisco.cn
+    - +.cisco.com.cn
+    - +.network-auth.cn
+    - +.webex.com.cn
+    - +.intel.cn
+    - +.amplifi.com.cn
+    - +.frontrow.com.cn
+    - +.ubnt.com
+    - +.ubnt.com.cn
+    - +.ui.com.cn
+    - +.uum.com.cn
+    - +.uwn.com
     - drivers.amd.com
     - +.apple.cn
     - +.apple.com.cn
@@ -310,6 +447,13 @@ payload:
     - musicstatus.music.apple.com
     - play.music.apple.com
     - speedysub.music.apple.com
+    - +.apple-icloud.cn
+    - +.appleicloud.cn
+    - +.icloud-apple.cn
+    - +.icloud-content.com.cn
+    - +.icloud.com.cn
+    - +.icloud.net.cn
+    - +.icloudapple.cn
     - certs-lb.apple.com.akadns.net
     - certs.apple.com
     - crl-lb.apple.com.akadns.net
@@ -318,13 +462,6 @@ payload:
     - ocsp2.apple.com
     - valid.apple.com
     - valid.origin-apple.com.akadns.net
-    - +.apple-icloud.cn
-    - +.appleicloud.cn
-    - +.icloud-apple.cn
-    - +.icloud-content.com.cn
-    - +.icloud.com.cn
-    - +.icloud.net.cn
-    - +.icloudapple.cn
     - amp-api.podcasts.apple.com
     - podcasts.apple.com
     - +.beats1.cn
@@ -388,130 +525,19 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
-    - +.google.cn
-    - +.g.cn
-    - +.gkecnapps.cn
-    - +.googlecnapps.cn
-    - +.gstatic.cn
-    - +.gstaticcnapps.cn
-    - +.265.com
-    - +.gvt1-cn.com
-    - +.gvt2-cn.com
-    - recaptcha-cn.net
-    - recaptcha.net
-    - www.recaptcha-cn.net
-    - www.recaptcha.net
-    - 2mdn-cn.net
-    - 2mdn.net
-    - admob-cn.com
-    - adservice.google.com
-    - app-analytics-services.com
-    - app-measurement-cn.com
-    - app-measurement.com
-    - apps5.oingo.com
-    - avail.googleflights.net
-    - beacons.gcp.gvt2.com
-    - beacons.gvt2.com
-    - beacons2.gvt2.com
-    - beacons3.gvt2.com
-    - c.admob.com
-    - c.android.clients.google.com
-    - cache-management-prod.google.com
-    - cache.pack.google.com
-    - checkin.gstatic.com
-    - clickserve.cc-dt.com
-    - clickserve.dartsearch.net
-    - clickserver.googleads.com
-    - clientservices.googleapis.com
-    - cn.widevine.com
-    - connectivitycheck.gstatic.com
-    - csi.gstatic.com
-    - dartsearch-cn.net
-    - dg-meta.video.google.com
-    - dl.google.com
-    - dl.l.google.com
-    - doubleclick-cn.net
-    - doubleclick.net
-    - download.mlcc.google.com
-    - download.tensorflow.google.com
-    - fontfiles.googleapis.com
-    - fonts.googleapis.com
-    - fonts.gstatic.com
-    - g0.gstatic.com
-    - g1.gstatic.com
-    - g2.gstatic.com
-    - g3.gstatic.com
-    - gonglchuangl.net
-    - gongyichuangyi.net
-    - google-analytics-cn.com
-    - google-analytics.com
-    - googleadservices-cn.com
-    - googleadservices.com
-    - googleanalytics.com
-    - googleapis-cn.com
-    - googleapps-cn.com
-    - googleflights-cn.net
-    - googleoptimize-cn.com
-    - googleoptimize.com
-    - googlesyndication-cn.com
-    - googlesyndication.com
-    - googletagmanager-cn.com
-    - googletagmanager.com
-    - googletagservices-cn.com
-    - googletagservices.com
-    - googletraveladservices-cn.com
-    - googletraveladservices.com
-    - googlevads-cn.com
-    - gstatic-cn.com
-    - gstaticadssl.l.google.com
-    - gtm.oasisfeng.com
-    - imasdk.googleapis.com
-    - pagead-googlehosted.l.google.com
-    - performanceparameters.googleapis.com
-    - prod-controlbe.floonet.goog
-    - prod-databe.floonet.goog
-    - prod.databe.floonet.goog
-    - qiao-cn.com
-    - qpx.googleflights.net
-    - redirector.bdn.dev
-    - redirector.c.chat.google.com
-    - redirector.c.mail.google.com
-    - redirector.c.pack.google.com
-    - redirector.c.youtubeeducation.com
-    - redirector.gcpcdn.gvt1.com
-    - redirector.gvt1.com
-    - redirector.offline-maps.gvt1.com
-    - redirector.snap.gvt1.com
-    - redirector.xn--ngstr-lra8j.com
-    - safebrowsing-cache.google.com
-    - safebrowsing.googleapis.com
-    - service.urchin.com
-    - ssl-google-analytics.l.google.com
-    - ssl.gstatic.com
-    - staging-controlbe.floonet.goog
-    - staging-databe.floonet.goog
-    - staging.databe.floonet.goog
-    - tac.googleapis.com
-    - tools.google.com
-    - update.googleapis.com
-    - wear.googleapis.com
-    - www-google-analytics.l.google.com
-    - www-googletagmanager.l.google.com
-    - www.destinationurl.com
-    - www.gstatic.com
-    - www.pxcc.com
-    - +.ggpht.cn
-    - redirector.c.play.google.com
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - update.crashlytics.com
-    - pki-goog.l.google.com
-    - c.pki.goog
-    - i.pki.goog
-    - o.pki.goog
-    - crl.pki.goog
-    - crls.pki.goog
-    - ocsp.pki.goog
+    - +.quickconnect.cn
+    - +.synology.cn
+    - +.hpstore.cn
+    - +.acer.com.cn
+    - +.dell-brand.com
+    - +.dell.com.cn
+    - +.dell-alw.com
+    - +.dellemc.com.cn
+    - +.dellmobile.cn
+    - +.delltechnologies.com.cn
+    - +.platform.dell.com
+    - +.heptio.cn
+    - +.sandisk.cn
     - +.dynamics.cn
     - +.engkoo.com
     - +.lync.cn
@@ -701,47 +727,26 @@ payload:
     - +.r.bing.com
     - +.th.bing.com
     - bj1.api.bing.com
-    - +.intel.cn
-    - +.acer.com.cn
-    - +.asus.com.cn
-    - +.geforce.cn
-    - +.gputechconf.cn
-    - +.nvidia.cn
-    - cn.download.nvidia.com
-    - +.cisco.cn
-    - +.cisco.com.cn
-    - +.network-auth.cn
-    - +.webex.com.cn
-    - +.hpstore.cn
-    - +.canon.cn
-    - +.canon.com.cn
     - +.mycloudnas.com
     - +.myqnapcloud.cn
     - +.qlinkto.cn
     - +.qnap.com.cn
-    - +.duolingo.cn
-    - +.adobedc.cn
+    - +.aoruszone.cn
+    - +.gigabyte.cn
+    - +.yahoo.cn
+    - +.yahoo.com.cn
+    - account-cn.alibabacloud.com
+    - api.alibabacloud.com
+    - cn.alibabacloud.com
+    - status.alibabacloud.com
+    - +.asus.com.cn
     - +.stmicroelectronics.com.cn
-    - +.teamviewer.cn
-    - +.amplifi.com.cn
-    - +.frontrow.com.cn
-    - +.ubnt.com
-    - +.ubnt.com.cn
-    - +.ui.com.cn
-    - +.uum.com.cn
-    - +.uwn.com
-    - +.razerapi.com
-    - +.razersynapse.com
-    - +.razerzone.com
-    - +.dell-brand.com
-    - +.dell.com.cn
-    - +.dell-alw.com
-    - +.dellemc.com.cn
-    - +.dellmobile.cn
-    - +.delltechnologies.com.cn
-    - +.platform.dell.com
-    - +.att.cn
-    - +.attcorp.cn
+    - +.gpsonextra.net
+    - +.izatcloud.net
+    - +.qceventscenter.com.cn
+    - +.qualcomm.cn
+    - +.qualcomm.cn.cdn.cloudflare.net
+    - +.xtracloud.cn
     - +.kaspersky.com.cn
     - activation-v2.kaspersky.com
     - activation-v2.geo.kaspersky.com
@@ -839,8 +844,3 @@ payload:
     - s17.upd.kaspersky.com
     - s18.upd.kaspersky.com
     - s19.upd.kaspersky.com
-    - +.louisvuitton.cn
-    - +.lvcampaign.com
-    - +.quickconnect.cn
-    - +.synology.cn
-    - +.sandisk.cn

@@ -1,39 +1,39 @@
 payload:
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
+    - sentry.ppy.sh
+    - +.paypalbeacon.com
+    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
+    - +.ffe390afd658c19dcbf707e0597b846d.de
+    - +.adobestats.io
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
     - +.data.microsoft.com
     - +.telemetry.microsoft.com
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
     - dc.services.visualstudio.com
     - rt.services.visualstudio.com
     - +.in.applicationinsights.azure.com
     - dc.applicationinsights.azure.com
     - live.applicationinsights.azure.com
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - +.adobestats.io
-    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
-    - +.ffe390afd658c19dcbf707e0597b846d.de
-    - +.paypalbeacon.com
-    - +.akstat.io
-    - +.cloudflareinsights.com
-    - sentry.ppy.sh
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
     - http-intake.logs.us5.datadoghq.com
     - o1158394.ingest.us.sentry.io
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.akstat.io
+    - +.cloudflareinsights.com
     - sentry.ppy.sh
