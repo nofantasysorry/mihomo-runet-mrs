@@ -6,6 +6,8 @@
 +.gcdn.co
 +.gcore.com
 +.gcore.pro
++.stackpath.com
++.stackpath.dev
 +.ak1.net
 +.aka-ai.com
 +.aka-ai.net
@@ -84,6 +86,9 @@
 +.fastlylabs.com
 +.fastlylb.net
 +.quantil.com
++.esm.run
++.jsdelivr.com
++.jsdelivr.net
 +.delvenetworks.com
 +.limelight.com
 +.lldns.net
@@ -94,8 +99,6 @@
 +.llnwi.net
 +.pagecdn.com
 +.pagecdn.io
-+.stackpath.com
-+.stackpath.dev
 +.vrcdn.cloud
 +.vrcdn.live
 +.vrcdn.video
@@ -158,9 +161,6 @@
 +.cloudflare-ipfs.com
 +.imgix.com
 +.imgix.net
-+.esm.run
-+.jsdelivr.com
-+.jsdelivr.net
 +.akamai.co.kr
 +.one.one.one
 +.accdn.com.cn

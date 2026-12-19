@@ -12,10 +12,6 @@ payload:
     - +.mariokart.com.cn
     - +.supermariobros.com.cn
     - +.yostar.cn
-    - +.xboxlive.cn
-    - gog.qtlglb.com
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
     - +.csgo.com.cn
     - +.csgo.wmsj.cn
     - +.dota2.com.cn
@@ -33,4 +29,8 @@ payload:
     - xz.pphimalayanrt.com
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
     - +.bluearchive-cn.com
+    - +.xboxlive.cn
+    - gog.qtlglb.com

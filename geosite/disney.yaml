@@ -1,32 +1,32 @@
 payload:
     - disneyplus.com.ssl.sc.omtrdc.net
+    - hulu.playback.edge.bamgrid.com
     - espn.api.edge.bamgrid.com
     - espn.hb.omtrdc.net
     - espndotcom.tt.omtrdc.net
-    - hulu.playback.edge.bamgrid.com
-    - +.espncdn.com
-    - +.marvelspotlightplays.com
+    - +.huluqa.com
+    - +.hoolu.tv
     - +.disney.bg
     - +.disneyworld-go.com
     - +.disney.ch
-    - +.wwwhuluplus.com
-    - +.thehulubraintrust.com
-    - +.registerhulu.com
-    - +.payhulu.com
-    - +.originalhulu.com
-    - +.myhulu.com
+    - +.hotstarext.com
+    - +.hotstar-labs.com
+    - +.hotstar-cdn.net
+    - +.hotstar.com
+    - +.watchespn.com
+    - +.espnqa.com
     - +.disney.com
-    - +.mushymush.tv
-    - +.joinmaidez.com
-    - +.huluusa.com
-    - +.hulutv.com
+    - +.espncdn.com
+    - +.espn.net
+    - +.espn.com
+    - +.dtci.technology
     - +.disney.cz
     - +.disney.de
     - +.disney.dk
     - +.disney.es
     - +.disney.fi
     - +.disney.fr
-    - +.huluteam.com
+    - +.dtci.co
     - +.disney.hu
     - +.disney.id
     - +.disney.in
@@ -54,19 +54,19 @@ payload:
     - +.hongkongdisneyland.com
     - +.tokyodisneyresort.jp
     - +.20thcenturystudios.com
-    - +.hulustream.com
-    - +.hulusports.com
+    - +.dmed.technology
+    - +.bamtech.net
     - +.20thcenturystudios.jp
     - +.adventuresbydisney.com
     - +.babble.com
     - +.babyzone.com
-    - +.huluspain.com
+    - +.bamgrid.com
     - +.detpress.com
     - +.dilcdn.com
     - +.disney-asia.com
     - +.disney-discount.com
     - +.disney-plus.net
-    - +.hulurussia.com
+    - +.edgedatg.com
     - +.disney-studio.com
     - +.disney-studio.net
     - +.disneyaccount.com
@@ -86,13 +86,13 @@ payload:
     - +.disneyjunior.com
     - +.disneyjuniortreataday.com
     - +.disneylatino.com
-    - +.huluqa.com
-    - +.hulupurchase.com
-    - +.hulupremium.com
+    - +.abcnews.com
+    - +.abc.com
+    - +.abc-studios.com
     - +.disneymagicmoments.de
     - +.disneymagicmoments.es
     - +.disneymagicmoments.fr
-    - +.huluplus.com
+    - +.starplus.com
     - +.disneymagicmoments.gr
     - +.disneymagicmoments.it
     - +.disneymagicmoments.pl
@@ -104,7 +104,7 @@ payload:
     - +.disneynewseries.com
     - +.disneynow.com
     - +.disneypeoplesurveys.com
-    - +.hulunetwork.com
+    - +.starott.com
     - +.disneyplus.com
     - +.disneyprivacycenter.com
     - +.disneyredirects.com
@@ -113,7 +113,7 @@ payload:
     - +.disneystreaming.com
     - +.disneysubscription.com
     - +.disneytermsofuse.com
-    - +.hulunet.com
+    - +.ngeo.com
     - +.disney.gr
     - +.disney.be
     - +.disney.ca
@@ -138,53 +138,13 @@ payload:
     - +.thestationbymaker.com
     - +.thisispolaris.com
     - +.watchdisneyfe.com
-    - +.marvel.com
-    - +.marvel10thanniversary.com
-    - +.marveldimensionofheroes.com
-    - +.marvelparty.net
-    - +.marvelpinball.com
-    - +.marvelsdoubleagent.com
-    - +.disneytvajobs.com
-    - +.marvelsuperheroseptember.com
-    - +.marvelsuperwar.com
-    - +.themarvelexperiencetour.com
-    - +.natgeomaps.com
-    - +.nationalgeographic.com
-    - +.nationalgeographicpartners.com
-    - +.ngeo.com
-    - +.starott.com
-    - +.starplus.com
-    - +.huluitaly.com
-    - +.huluinstantmessenger.com
-    - +.huluim.com
-    - +.hulugo.com
-    - +.abc-studios.com
-    - +.abc.com
-    - +.abcnews.com
-    - +.edgedatg.com
-    - +.bamgrid.com
-    - +.bamtech.net
-    - +.dmed.technology
-    - +.dtci.co
-    - +.dtci.technology
-    - +.espn.com
-    - +.espn.net
-    - +.disney.asia
-    - +.espnqa.com
-    - +.watchespn.com
-    - +.hulugermany.com
-    - +.hotstar.com
-    - +.hotstar-cdn.net
-    - +.hotstar-labs.com
-    - +.hotstarext.com
-    - +.hulugans.com
     - +.112263.com
     - +.callhulu.com
     - +.findyourlimits.com
     - +.freehulu.com
     - +.hooloo.tv
     - +.hoolu.com
-    - +.hoolu.tv
+    - +.disneytvajobs.com
     - +.hu1u.com
     - +.huloo.cc
     - +.huloo.tv
@@ -198,28 +158,68 @@ payload:
     - +.huluasks.com
     - +.hulucall.com
     - +.hulufree.com
-    - +.disney.co.kr
-    - +.disneymagicmoments.co.il
-    - +.hsprepack.akamaized.net
-    - +.disney.com.tw
+    - +.hulugans.com
+    - +.hulugermany.com
+    - +.hulugo.com
+    - +.huluim.com
+    - +.huluinstantmessenger.com
+    - +.huluitaly.com
+    - +.hulunet.com
+    - +.hulunetwork.com
+    - +.huluplus.com
+    - +.hulupremium.com
+    - +.hulupurchase.com
+    - +.disney.asia
+    - +.hulurussia.com
+    - +.huluspain.com
+    - +.hulusports.com
+    - +.hulustream.com
+    - +.huluteam.com
+    - +.hulutv.com
+    - +.huluusa.com
+    - +.joinmaidez.com
+    - +.mushymush.tv
+    - +.myhulu.com
+    - +.originalhulu.com
+    - +.payhulu.com
+    - +.registerhulu.com
+    - +.thehulubraintrust.com
+    - +.wwwhuluplus.com
+    - +.marvel.com
+    - +.marvel10thanniversary.com
+    - +.marveldimensionofheroes.com
+    - +.marvelparty.net
+    - +.marvelpinball.com
+    - +.marvelsdoubleagent.com
+    - +.marvelspotlightplays.com
+    - +.marvelsuperheroseptember.com
+    - +.marvelsuperwar.com
+    - +.themarvelexperiencetour.com
+    - +.natgeomaps.com
+    - +.nationalgeographic.com
+    - +.nationalgeographicpartners.com
+    - +.disney.com.au
+    - +.beautyandthebeastmusical.co.uk
     - +.disney.co.jp
-    - +.disney.co.th
-    - +.disneytickets.co.uk
-    - +.disneyplus.bn5x.net
-    - +.disneymagicmoments.gen.tr
+    - +.disney.com.br
+    - +.disney.co.il
+    - +.20thcenturystudios.com.br
+    - +.disney.co.kr
     - +.disneymagicmoments.co.za
     - +.disneymagicmoments.co.uk
-    - +.disney.co.il
-    - +.disney.co.uk
+    - +.disneymagicmoments.co.il
+    - +.disney.co.th
+    - +.hsprepack.akamaized.net
+    - +.disneymagicmoments.gen.tr
+    - +.disneyplus.bn5x.net
     - +.espn.co.uk
-    - +.disney.co.za
-    - +.20thcenturystudios.com.au
-    - +.disneyturkiye.com.tr
-    - +.beautyandthebeastmusical.co.uk
+    - +.disney.com.tw
     - +.disney.com.hk
-    - +.disney.com.br
-    - +.disney.com.au
-    - +.20thcenturystudios.com.br
+    - +.20thcenturystudios.com.au
+    - +.disneytickets.co.uk
+    - +.disney.co.za
+    - +.disney.co.uk
+    - +.disneyturkiye.com.tr
     - +.disney-portal.my.onetrust.com
     - +.shanghaidisneyresort.com
     - disney.my.sentry.io
