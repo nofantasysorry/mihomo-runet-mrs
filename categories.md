@@ -1273,6 +1273,7 @@ Generated automatically from the latest conversion output.
 - `mozilla.mrs`
 - `mozilla@ads.mrs`
 - `mozilla@telemetry.mrs`
+- `mrbeast.mrs`
 - `msi.mrs`
 - `msn.mrs`
 - `msn@ads.mrs`

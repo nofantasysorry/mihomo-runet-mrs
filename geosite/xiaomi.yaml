@@ -1,9 +1,9 @@
 payload:
     - +.xiaomiprint.com
-    - +.mi-idc.com
-    - +.mi-fds.com
+    - +.xiaoaiassist.com
     - +.mgslb.com
-    - +.xiaominr.com
+    - +.mi-idc.com
+    - +.mi-img.com
     - +.mi.com
     - +.mieco.net
     - +.mifile.cn
@@ -24,10 +24,10 @@ payload:
     - +.xiaomiinc.com
     - +.xiaomiinc.net
     - +.xiaomimobile.com
-    - +.mi-img.com
+    - +.xiaominr.com
+    - +.mi-fds.com
+    - +.miot-spec.org
     - +.mi-dun.com
-    - +.xiaomisa.cn
-    - +.xiaomisa.com
     - +.xiaomisa.net
     - +.xiaomisa.org
     - +.xiaomiwear.com
@@ -42,12 +42,12 @@ payload:
     - +.youpin.cn
     - +.zmifi.com
     - +.miaibox.com
-    - +.miot-spec.org
-    - +.xiaoaiassist.com
+    - +.xiaomisa.cn
+    - +.xiaomisa.com
     - +.xiaomimimo.com
-    - +.xiaomidns.com.cn
     - +.xiaomiinc.com.cn
     - +.youpin.com.cn
+    - +.xiaomidns.com.cn
     - +.c.mi.com
     - +.global.market.xiaomi.com
     - +.a.market.xiaomi.com
