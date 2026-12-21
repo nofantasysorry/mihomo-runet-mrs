@@ -1,4 +1,6 @@
 payload:
+    - p3-novel.byteimg.com
+    - p6-novel.byteimg.com
     - p1-juejin.byteimg.com
     - p2-juejin.byteimg.com
     - p3-juejin.byteimg.com
@@ -8,10 +10,8 @@ payload:
     - p7-juejin.byteimg.com
     - p8-juejin.byteimg.com
     - p9-juejin.byteimg.com
-    - p3-novel.byteimg.com
-    - p6-novel.byteimg.com
-    - +.szacq.cn
-    - +.volcmcdn4.com
+    - +.volcanoarkshare.com
+    - +.vestack.cloud
     - +.activity-dy.com
     - +.activity01.com
     - +.activity02.com
@@ -339,9 +339,105 @@ payload:
     - +.ulikecam.com
     - +.rsproxy.cn
     - +.oceanengine.com
-    - +.volcanoarkshare.com
-    - +.commonpcs.com
+    - +.baseopendev.com
+    - +.bytecloud.com
+    - +.byteoc.com
+    - +.bytewebservice.com
+    - +.bytexns.cn
+    - +.bytexns.com
+    - +.bytexns.net
+    - +.bytexopen.com
+    - +.meegobeta.com
+    - +.okr.cn
+    - +.okr.com
+    - +.vscenevideo.com
+    - +.anycross.com
+    - +.blmpb.com
+    - +.bytedancehermestest.com
+    - +.falconsending.com
+    - +.fei-shu.cn
+    - +.feishu-3rd-party-services.com
+    - +.feishu-boe.net
+    - +.feishu-customer.cn
+    - +.feishu-pre.cn
+    - +.feishu-pre.net
+    - +.feishu-psc.cn
+    - +.feishu-staging.cn
+    - +.feishu.cn
+    - +.feishu.net
+    - +.feishuapp-cdn.net
+    - +.feishuapp.cn
+    - +.feishuapp.com
+    - +.feishucdn.com
+    - +.feishudoc.cn
+    - +.feishudoc.com
+    - +.feishuhuiyi.cn
+    - +.feishuhuiyi.com
+    - +.feishuimg-boe.com
+    - +.feishuimg-pre.com
+    - +.feishuimg.com
+    - +.feishukacdn.com
+    - +.feishumeetings.cn
+    - +.feishumeetings.com
+    - +.feishuoffice.cn
+    - +.feishuoffice.com
+    - +.feishuopenplatformrecord.com
+    - +.feishupkg.com
+    - +.feishustatus.cn
+    - +.feishuvc.cn
+    - +.feishuvc.com
+    - +.getfeishu.cn
+    - +.getfeishu.com
+    - +.getsays.cn
+    - +.getsays.com
+    - +.lackvc.cn
+    - +.securityfeishu.cn
+    - +.securityfs.cn
+    - +.statusfeishu.cn
+    - +.larkofficecdn.com
+    - +.thelarkcloud.com
+    - +.larkofficeimg.com
+    - +.larkcloud.com
+    - +.larkcloud.net
+    - +.larkfn.com
+    - +.larkmeetings.cn
+    - +.larkmeetings.com
+    - +.larkoffice.com
+    - +.statuslarkoffice.com
+    - +.larkofficeapp-boe.com
+    - +.larkofficeapp-pre.com
+    - +.larkofficeapp.com
+    - +.larkofficeboe.com
+    - +.lark.cn
+    - +.larkofficepkg.com
+    - +.lark-passport-qa-sg.net
+    - +.larkofficepre.com
+    - +.larkrooms.cn
+    - +.larkrooms.com
+    - +.larksuite-pre.com
+    - +.larksuite.com
+    - +.larkvc.com
+    - +.larksuiteimg.com
+    - +.larksuitecdn.com
+    - +.larksuiteimg-boe.com
+    - +.larksuiteimg-pre.com
+    - +.doudou.com
     - +.aigc-cloud.com
+    - +.mcbaas.work
+    - +.mcdemo.show
+    - +.dongchediapp.com
+    - +.dongchedi.com
+    - +.mchost.guru
+    - +.mcprev.cn
+    - +.tcwqqdy.guru
+    - +.trae.cn
+    - +.trae.guru
+    - +.yoma.cn
+    - +.dcdapp.com
+    - +.dcarvod.com
+    - +.qznovel.com
+    - +.99uri.com
+    - +.marscode.cn
     - +.aka815.net
     - +.ark-doc-resources.cn
     - +.auto-validation.com
@@ -423,7 +519,7 @@ payload:
     - +.livesaascdn.com
     - +.livesaasvolccdn.com
     - +.mediaainet.com
-    - +.toutiaopanapi.com
+    - +.multilingual-volc.com
     - +.omini-shield.com
     - +.openviking.net
     - +.qingfuwu.cn
@@ -436,9 +532,9 @@ payload:
     - +.sms18.com
     - +.speedifyvolcai.com
     - +.speedifyvolcaiv2.com
-    - +.fanqiesdkvod.com
-    - +.99uri.com
-    - +.multilingual-volc.com
+    - +.szacq.cn
+    - +.toutiaopan.com
+    - +.toutiaopanapi.com
     - +.ttgslb.com
     - +.ttgtm.com
     - +.v2ig.cn
@@ -466,7 +562,7 @@ payload:
     - +.vemarsstatic.com
     - +.vemarsweb.com
     - +.vertciot.com
-    - +.vestack.cloud
+    - +.commonpcs.com
     - +.vol1.cn
     - +.vol6.cn
     - +.volc-dns.com
@@ -563,7 +659,7 @@ payload:
     - +.volcmcdn1.com
     - +.volcmcdn2.com
     - +.volcmcdn3.com
-    - +.toutiaopan.com
+    - +.volcmcdn4.com
     - +.volcmcdnalias.com
     - +.volcmcdnalias1.com
     - +.volcmcdnalias2.com
@@ -609,15 +705,18 @@ payload:
     - +.writingo.net
     - +.xck31.cn
     - +.xflowedge.com
+    - +.dcarstatic.com
+    - +.dcarlive.com
+    - +.dcarimg.com
+    - +.dcarapi.com
+    - +.xitu.io
+    - +.juejin.im
+    - +.juejin.cn
+    - +.qznovelvod.com
     - +.butterfly-static.cn
     - +.butterflyai.cn
     - +.coze-dns-01.com
     - +.coze.cn
-    - +.qznovelvod.com
-    - +.qznovelstatic.com
-    - +.qznovelpic.com
-    - +.qznovel.com
-    - +.novelfmvod.com
     - +.coze.email
     - +.coze.site
     - +.cozeapp.net
@@ -716,122 +815,8 @@ payload:
     - +.ulpay.com
     - +.lifexue.com
     - +.open-douyin.com
-    - +.novelfmstatic.com
-    - +.novelfmpic.com
-    - +.novelfm.com
-    - +.muyewx.com
-    - +.ihaohaoxuexi.com
-    - +.fqopenplatform.com
-    - +.juejin.cn
-    - +.juejin.im
-    - +.xitu.io
-    - +.baseopendev.com
-    - +.bytecloud.com
-    - +.byteoc.com
-    - +.bytewebservice.com
-    - +.bytexns.cn
-    - +.bytexns.com
-    - +.bytexns.net
-    - +.bytexopen.com
-    - +.meegobeta.com
-    - +.okr.cn
-    - +.okr.com
-    - +.vscenevideo.com
-    - +.anycross.com
-    - +.blmpb.com
-    - +.bytedancehermestest.com
-    - +.falconsending.com
-    - +.fei-shu.cn
-    - +.feishu-3rd-party-services.com
-    - +.feishu-boe.net
-    - +.feishu-customer.cn
-    - +.feishu-pre.cn
-    - +.feishu-pre.net
-    - +.feishu-psc.cn
-    - +.feishu-staging.cn
-    - +.feishu.cn
-    - +.feishu.net
-    - +.feishuapp-cdn.net
-    - +.feishuapp.cn
-    - +.feishuapp.com
-    - +.feishucdn.com
-    - +.feishudoc.cn
-    - +.feishudoc.com
-    - +.feishuhuiyi.cn
-    - +.feishuhuiyi.com
-    - +.feishuimg-boe.com
-    - +.feishuimg-pre.com
-    - +.feishuimg.com
-    - +.feishukacdn.com
-    - +.feishumeetings.cn
-    - +.feishumeetings.com
-    - +.feishuoffice.cn
-    - +.feishuoffice.com
-    - +.feishuopenplatformrecord.com
-    - +.feishupkg.com
-    - +.feishustatus.cn
-    - +.feishuvc.cn
-    - +.feishuvc.com
-    - +.getfeishu.cn
-    - +.getfeishu.com
-    - +.getsays.cn
-    - +.getsays.com
-    - +.lackvc.cn
-    - +.securityfeishu.cn
-    - +.securityfs.cn
-    - +.statusfeishu.cn
-    - +.larkofficecdn.com
-    - +.thelarkcloud.com
-    - +.larkofficeimg.com
-    - +.larkcloud.com
-    - +.larkcloud.net
-    - +.larkfn.com
-    - +.larkmeetings.cn
-    - +.larkmeetings.com
-    - +.larkoffice.com
-    - +.statuslarkoffice.com
-    - +.larkofficeapp-boe.com
-    - +.larkofficeapp-pre.com
-    - +.larkofficeapp.com
-    - +.larkofficeboe.com
-    - +.lark.cn
-    - +.larkofficepkg.com
-    - +.lark-passport-qa-sg.net
-    - +.larkofficepre.com
-    - +.larkrooms.cn
-    - +.larkrooms.com
-    - +.larksuite-pre.com
-    - +.larksuite.com
-    - +.larkvc.com
-    - +.larksuiteimg.com
-    - +.larksuitecdn.com
-    - +.larksuiteimg-boe.com
-    - +.larksuiteimg-pre.com
-    - +.fqnovelvod.com
-    - +.fqnovelstatic.com
-    - +.fqnovelpic.com
-    - +.fqnovelop.com
-    - +.fqnovelim.com
-    - +.doudou.com
-    - +.marscode.cn
-    - +.mcbaas.work
-    - +.mcdemo.show
-    - +.mchost.guru
-    - +.mcprev.cn
-    - +.tcwqqdy.guru
-    - +.trae.cn
-    - +.trae.guru
-    - +.yoma.cn
-    - +.fqnovel.com
-    - +.fqnovel-op.com
-    - +.dcarapi.com
-    - +.dcarimg.com
-    - +.dcarlive.com
-    - +.dcarstatic.com
-    - +.dcarvod.com
-    - +.dcdapp.com
-    - +.dongchedi.com
-    - +.dongchediapp.com
+    - +.qznovelstatic.com
+    - +.qznovelpic.com
     - +.activity-zhendingtech.com
     - +.changdunovel.com
     - +.fanqiecopyright.com
@@ -843,21 +828,36 @@ payload:
     - +.fanqiesdk.com
     - +.fanqiesdkpic.com
     - +.fanqiesdkstatic.com
+    - +.fanqiesdkvod.com
+    - +.fqnovel-op.com
+    - +.fqnovel.com
+    - +.fqnovelim.com
+    - +.fqnovelop.com
+    - +.fqnovelpic.com
+    - +.fqnovelstatic.com
+    - +.fqnovelvod.com
+    - +.fqopenplatform.com
+    - +.ihaohaoxuexi.com
+    - +.muyewx.com
+    - +.novelfm.com
+    - +.novelfmpic.com
+    - +.novelfmstatic.com
+    - +.novelfmvod.com
     - +.99uri.cn
-    - +.byteplusapi-test.com.cn
-    - +.marscode.com.cn
-    - +.byteplus-api-test.com.cn
-    - +.ai-guardrail.com.cn
-    - +.gogokid.com.cn
-    - +.qishuimusic.com.cn
     - +.okr.com.cn
-    - +.bytepluses.com.cn
-    - +.qishui.com.cn
-    - +.ve-omnishield.com.cn
-    - +.ibytepluses.com.cn
-    - +.byteplus-api.com.cn
+    - +.ai-guardrail.com.cn
     - +.trae.com.cn
+    - +.ve-omnishield.com.cn
+    - +.byteplus-api.com.cn
+    - +.byteplusapi-test.com.cn
     - +.byteplusapi.com.cn
+    - +.qishui.com.cn
+    - +.ibytepluses.com.cn
+    - +.bytepluses.com.cn
+    - +.byteplus-api-test.com.cn
+    - +.marscode.com.cn
+    - +.qishuimusic.com.cn
+    - +.gogokid.com.cn
     - +.larksuite.com.ttdns2.com
     - +.larksuite.com.ttdns1.com
     - +.applogcdn.com
@@ -897,14 +897,6 @@ payload:
     - +.pglstatp-toutiao.com
     - +.sf3-ttcdn-tos.pstatp.com
     - +.shoppingads.cn
-    - +.volceapplog.com
-    - +.coze.com
-    - +.marscode.com
-    - +.trae.ai
-    - +.cici.com
-    - +.ciciai.com
-    - +.ciciaicdn.com
-    - +.dola.com
     - +.bytedapm.com
     - +.muscdn.com
     - +.musical.ly
@@ -945,6 +937,14 @@ payload:
     - roovza.launches.appsflyersdk.com
     - roovza.skadsdk.appsflyersdk.com
     - +.analytics.tiktok.com
+    - +.volceapplog.com
+    - +.coze.com
+    - +.marscode.com
+    - +.trae.ai
+    - +.cici.com
+    - +.ciciai.com
+    - +.ciciaicdn.com
+    - +.dola.com
     - ads3-normal-hl.zijieapi.com
     - ads3-normal.zijieapi.com
     - ads5-normal-hl.zijieapi.com

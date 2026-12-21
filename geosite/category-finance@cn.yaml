@@ -1,19 +1,4 @@
 payload:
-    - +.visa.cn
-    - +.visa.com.cn
-    - +.financialsoccer.com.cn
-    - +.practicalmoneyskills.cn
-    - +.practicalmoneyskills.com.cn
-    - +.visainfinite.cn
-    - +.visapay.cn
-    - +.visaplatinum.cn
-    - +.visaplatinum.com.cn
-    - +.mastercard.cn
-    - +.mastercard.com.cn
-    - +.priceless.com.cn
-    - +.pricelessbeijing.cn
-    - +.pricelessbeijing.com.cn
-    - +.travelex.com.cn
     - +.anfutong.cn
     - +.anfutong.com.cn
     - +.beibao.cn
@@ -26,4 +11,19 @@ payload:
     - +.paypalhere.com.cn
     - +.xn--bnq297cix3a.cn
     - +.xoom.net.cn
+    - +.visa.cn
+    - +.visa.com.cn
+    - +.financialsoccer.com.cn
+    - +.practicalmoneyskills.cn
+    - +.practicalmoneyskills.com.cn
+    - +.visainfinite.cn
+    - +.visapay.cn
+    - +.visaplatinum.cn
+    - +.visaplatinum.com.cn
     - +.ifastps.com.cn
+    - +.mastercard.cn
+    - +.mastercard.com.cn
+    - +.priceless.com.cn
+    - +.pricelessbeijing.cn
+    - +.pricelessbeijing.com.cn
+    - +.travelex.com.cn

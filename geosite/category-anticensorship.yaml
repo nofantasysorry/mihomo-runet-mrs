@@ -67,25 +67,8 @@ payload:
     - +.whonix.org
     - +.zeronet.io
     - +.ahmia.fi
-    - +.softether-download.com
+    - +.pwnedpasswords.com
     - +.2dust.link
-    - +.epicbrowser.com
-    - +.applecensorship.com
-    - +.freebrowser.org
-    - +.freewechat.com
-    - +.freeweibo.com
-    - +.freezhihu.org
-    - +.googlecensorship.org
-    - +.googleplaycensorship.com
-    - +.greatfire.org
-    - +.greatfirevpn.com
-    - +.manyvoices.news
-    - +.pao-pao.net
-    - +.wikiunblocked.org
-    - +.getlantern.org
-    - +.lantern.io
-    - +.softether.org
-    - +.wiresock.net
     - +.ipns.co
     - +.ipfs.tech
     - +.cloudflare-ipfs.com
@@ -101,23 +84,40 @@ payload:
     - +.dweb.link
     - +.citizenlab.ca
     - +.citizenlab.org
-    - +.docs.rw
-    - +.log.rw
-    - +.v2fly.org
-    - +.v2ray.cool
-    - +.v2ray.com
-    - +.pwnedpasswords.com
     - +.haveibeenpwned.com
-    - +.remna.dev
-    - +.remna.st
+    - +.wiresock.net
     - +.try.rw
+    - +.remna.st
+    - +.remna.dev
+    - +.log.rw
+    - +.docs.rw
+    - +.getlantern.org
+    - +.lantern.io
+    - +.ceno.app
+    - +.censorship.no
+    - +.epicbrowser.com
     - +.paskoocheh.com
-    - +.torproject.org
+    - +.softether.org
+    - +.softether-download.com
     - +.opengw.net
     - +.vpngate.jp
     - +.vpngate.net
-    - +.ceno.app
-    - +.censorship.no
+    - +.applecensorship.com
+    - +.freebrowser.org
+    - +.freewechat.com
+    - +.freeweibo.com
+    - +.freezhihu.org
+    - +.googlecensorship.org
+    - +.googleplaycensorship.com
+    - +.greatfire.org
+    - +.greatfirevpn.com
+    - +.manyvoices.news
+    - +.pao-pao.net
+    - +.wikiunblocked.org
+    - +.torproject.org
+    - +.v2ray.com
+    - +.v2ray.cool
+    - +.v2fly.org
     - +.ipfs.eternum.io
     - +.gateway.pinata.cloud
     - +.ipfs.runfission.com
