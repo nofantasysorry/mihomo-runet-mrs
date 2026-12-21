@@ -1,43 +1,9 @@
 payload:
-    - +.ggpht.cn
+    - +.amazonprimevideo.cn
+    - +.amazonprimevideo.com.cn
     - amp-api.podcasts.apple.com
     - podcasts.apple.com
-    - +.shanghaidisneyresort.com
-    - gog.qtlglb.com
-    - +.legendofzelda.cn
-    - +.legendofzelda.com.cn
-    - +.miitomo.com.cn
-    - +.nintendolabo.cn
-    - +.nintendoswitch.cn
-    - +.nintendoswitch.com.cn
-    - +.supersmashbros.cn
-    - +.supersmashbros.com.cn
-    - +.xn--mts47c3w9b1qr.cn
-    - +.mariokart.cn
-    - +.mariokart.com.cn
-    - +.supermariobros.com.cn
-    - +.xboxlive.cn
-    - +.bluearchive-cn.com
-    - +.yostar.cn
-    - +.csgo.com.cn
-    - +.csgo.wmsj.cn
-    - +.dota2.com.cn
-    - +.dota2.wmsj.cn
-    - +.wmsjsteam.com
-    - +.client-update.queniuqe.com
-    - +.dl.steam.clngaa.com
-    - +.st.dl.bscstorage.net
-    - +.st.dl.eccdnx.com
-    - +.st.dl.pinyuncloud.com
-    - +.steampowered.com.8686c.com
-    - +.steamstatic.com.8686c.com
-    - alibaba.cdn.steampipe.steamcontent.com
-    - lv.queniujq.cn
-    - xz.pphimalayanrt.com
-    - +.steamchina.com
-    - +.gstore.val.manlaxy.com
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
+    - +.ggpht.cn
     - +.apple-itunes.cn
     - +.itunes-apple.cn
     - +.itunesapple.cn
@@ -92,6 +58,42 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
+    - gog.qtlglb.com
+    - +.csgo.com.cn
+    - +.csgo.wmsj.cn
+    - +.dota2.com.cn
+    - +.dota2.wmsj.cn
+    - +.wmsjsteam.com
+    - +.client-update.queniuqe.com
+    - +.dl.steam.clngaa.com
+    - +.st.dl.bscstorage.net
+    - +.st.dl.eccdnx.com
+    - +.st.dl.pinyuncloud.com
+    - +.steampowered.com.8686c.com
+    - +.steamstatic.com.8686c.com
+    - alibaba.cdn.steampipe.steamcontent.com
+    - lv.queniujq.cn
+    - xz.pphimalayanrt.com
+    - +.steamchina.com
+    - +.gstore.val.manlaxy.com
+    - +.yostar.cn
+    - +.xboxlive.cn
+    - +.bluearchive-cn.com
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
+    - +.legendofzelda.cn
+    - +.legendofzelda.com.cn
+    - +.miitomo.com.cn
+    - +.nintendolabo.cn
+    - +.nintendoswitch.cn
+    - +.nintendoswitch.com.cn
+    - +.supersmashbros.cn
+    - +.supersmashbros.com.cn
+    - +.xn--mts47c3w9b1qr.cn
+    - +.mariokart.cn
+    - +.mariokart.com.cn
+    - +.supermariobros.com.cn
+    - +.shanghaidisneyresort.com
     - amp-api-edge.media.apple.com
     - amp-api-edge.music.apple.com
     - amp-api.music.apple.com
@@ -100,5 +102,3 @@ payload:
     - musicstatus.music.apple.com
     - play.music.apple.com
     - speedysub.music.apple.com
-    - +.amazonprimevideo.cn
-    - +.amazonprimevideo.com.cn

@@ -1,9 +1,9 @@
 payload:
     - nurofensk-prod-env.eu-west-1.elasticbeanstalk.com
-    - +.cepacol.com
-    - +.strepsils.pl
+    - +.finishdishwashing.ca
+    - +.shopdurex.com
     - +.rb.com
-    - +.strepsils.ro
+    - +.rb.net
     - +.rbbusinessshop.com
     - +.rbdigitalab.com
     - +.rbdigitallab.com
@@ -15,11 +15,153 @@ payload:
     - +.rbplc.com
     - +.rbrandlibrary.com
     - +.rbspeakup.com
-    - +.calgon.nl
+    - +.reckitt.net
     - +.reckittbenckiser.com
     - +.reckittbenckiser.net
     - +.reckittbenckiser.tv
     - +.reckittprofessional.com
+    - +.clearasil.us
+    - +.lysol.ca
+    - +.lysol.cl
+    - +.lysol.com
+    - +.lysol.net
+    - +.strepsils.ru
+    - +.strepsils.es
+    - +.dobendan.de
+    - +.strepsilsarabia.com
+    - +.repsils.no
+    - +.strepsils.at
+    - +.strepsils.ch
+    - +.strepsils.hr
+    - +.strepsils.fr
+    - +.cepacol.com
+    - +.cepacol.ca
+    - +.strepsils.ro
+    - +.strepsils.pt
+    - +.strepsils.pl
+    - +.strepsils.net
+    - +.strepsils.ie
+    - +.strepsils.hu
+    - +.strepsils.si
+    - +.strepsils.fi
+    - +.strepsils.us
+    - +.vanish.se
+    - +.vanish.es
+    - +.veet.de
+    - +.veet.es
+    - +.veet.fi
+    - +.veet.fr
+    - +.veet.hu
+    - +.veet.jp
+    - +.veet.nl
+    - +.finish.bg
+    - +.veet.pt
+    - +.veet.ro
+    - +.veetbangladesh.com
+    - +.veet.be
+    - +.powerofresolve.com
+    - +.spraynwash.com
+    - +.vanish.at
+    - +.vanish.be
+    - +.vanish.ch
+    - +.vanish.cl
+    - +.vanishstains.com
+    - +.vanishinfo.cz
+    - +.vanishcentroamerica.com
+    - +.vanisharabia.com
+    - +.vanish.fr
+    - +.powerofresolve.ca
+    - +.vanish.pl
+    - +.vanish.ru
+    - +.vanish.ro
+    - +.vanish.pt
+    - +.vanish.hu
+    - +.vanish.no
+    - +.vanish.nl
+    - +.vanish.it
+    - +.vanish.ie
+    - +.vanish.de
+    - +.vanish.dk
+    - +.vanish.si
+    - +.vanish.fi
+    - +.vanish.sk
+    - +.veet.ca
+    - +.veet.com
+    - +.veet.at
+    - +.veet.us
+    - +.veetarabia.com
+    - +.veet.ru
+    - +.veetcentroamerica.com
+    - +.veetclub.it
+    - +.veet.se
+    - +.veet.ch
+    - +.veet.dk
+    - +.veet.cl
+    - +.veet.tv
+    - +.digital-rb.com
+    - +.nurofen.net
+    - +.nurofen.it
+    - +.nurofen.ie
+    - +.nurofen.bg
+    - +.nurofen.pt
+    - +.nurofen.ro
+    - +.woolite.ca
+    - +.woolite.com
+    - +.woolite.pl
+    - +.woolite.us
+    - +.woolitecarpet.com
+    - +.calgon.fr
+    - +.calgon.ru
+    - +.calgon.ie
+    - +.calgon.it
+    - +.calgon.com
+    - +.calgon.at
+    - +.calgon.de
+    - +.calgon.es
+    - +.calgonit.com
+    - +.calgon.ch
+    - +.calgoncarbon.com
+    - +.calgon.nl
+    - +.calgon.pt
+    - +.calgon.be
+    - +.calgon.tv
+    - +.calgoncarbon-china.com
+    - +.nurofen.es
+    - +.nurofen.de
+    - +.dettol-prize.com
+    - +.dettol.fr
+    - +.dettol.cz
+    - +.dettol.ch
+    - +.dettol.cl
+    - +.dettolthailand.com
+    - +.dettolcleannaija.com
+    - +.dettolarabia.com
+    - +.dettol.be
+    - +.dettol.at
+    - +.dettol.pt
+    - +.dettol.com
+    - +.dettol.pl
+    - +.dettol.pk
+    - +.dettol.nl
+    - +.dettol.net
+    - +.dettol.ie
+    - +.dettol.hu
+    - +.dettol.ru
+    - +.nurofen.cz
+    - +.nurofen.sk
+    - +.nurofen.hu
+    - +.nurofen.com
+    - +.nurofen.ru
+    - +.nurofen.hr
+    - +.nurofengel.com
+    - +.nurofen.at
+    - +.nurofen.pl
+    - +.nurofen.fr
+    - +.aerogardcn.com
+    - +.schiffvitamins.com
+    - +.movefreerewards.com
+    - +.movefreeoffers.com
+    - +.movefrees.com
     - +.enfagrow4.com
     - +.nutramigen.pl
     - +.nutramigen.net
@@ -33,60 +175,75 @@ payload:
     - +.enfamil.es
     - +.enfamil.com
     - +.enfamil.ca
+    - +.move-free.net
+    - +.keepmovingwithmovefree.com
+    - +.pifpafarabia.com
+    - +.morteincam.com
+    - +.mortein.com
+    - +.durex.pl
+    - +.durex.no
+    - +.durex.nl
+    - +.durex.mx
+    - +.durex.lv
+    - +.durex.jp
+    - +.durex.it
+    - +.durex.ie
+    - +.durex.hu
+    - +.durex.fr
+    - +.durex.fi
+    - +.dewitwithdurex.com
+    - +.durex.be
+    - +.finish.sk
+    - +.finishinfo.no
+    - +.yarininsuyu.com
+    - +.finish.at
+    - +.finishkilpailu.fi
+    - +.finishinfo.se
+    - +.finishinfo.ru
+    - +.finisharabia.com
+    - +.finish.de
+    - +.finish.es
+    - +.finish.fr
+    - +.finish.gr
+    - +.finish.hu
+    - +.finishinfo.nl
+    - +.finish.pl
+    - +.finish.pt
+    - +.finish.ro
+    - +.finish.si
+    - +.finishwin.be
+    - +.veet.no
+    - +.rb-crisis.com
+    - +.nurofen.no
+    - +.finishdishwashing.com
+    - +.finishinfo.be
+    - +.finishinfo.cl
+    - +.finishinfo.com
+    - +.finishinfo.jp
+    - +.finishinfo.it
+    - +.finishinfo.cz
+    - +.finishinfo.fi
+    - +.durex.cz
+    - +.durex.de
+    - +.durex.dk
+    - +.durex.es
+    - +.dotherex.com
+    - +.durex.ru
+    - +.durex.se
+    - +.durex.us
+    - +.durexcam.com
     - +.meadjohnson.com
     - +.meadjohnson.net
-    - +.nurofen.fr
-    - +.nurofen.pl
-    - +.nurofen.at
-    - +.veet.de
-    - +.veet.es
-    - +.veet.fi
-    - +.veet.fr
-    - +.veet.hu
-    - +.veet.jp
-    - +.veet.nl
-    - +.veet.no
-    - +.veet.pt
-    - +.veet.ro
-    - +.veetbangladesh.com
-    - +.veet.be
-    - +.veet.ca
-    - +.veet.com
-    - +.veet.at
-    - +.veet.us
-    - +.veetarabia.com
-    - +.nurofengel.com
-    - +.nurofen.hr
-    - +.nurofen.ru
-    - +.nurofen.com
-    - +.nurofen.hu
-    - +.nurofen.sk
-    - +.nurofen.cz
-    - +.nurofen.de
-    - +.nurofen.es
-    - +.nurofen.ro
-    - +.nurofen.pt
-    - +.nurofen.bg
-    - +.nurofen.ie
-    - +.nurofen.it
-    - +.nurofen.net
-    - +.nurofen.no
-    - +.veet.ru
-    - +.veetcentroamerica.com
-    - +.veetclub.it
-    - +.veet.se
-    - +.veet.ch
-    - +.veet.dk
-    - +.veet.cl
-    - +.veet.tv
-    - +.vanish.sk
-    - +.woolite.ca
-    - +.woolite.com
-    - +.woolite.pl
-    - +.woolite.us
-    - +.woolitecarpet.com
-    - +.aerogardcn.com
-    - +.vanish.fi
+    - +.durexcanada.com
+    - +.durexchina.com
+    - +.mucinex.ca
+    - +.mucinex.cn
+    - +.mucinex.com
+    - +.mucinex.net
+    - +.mucinex.tv
+    - +.mucinexprofessional.com
+    - +.durexindia.com
+    - +.durexloveclub.com
     - +.airwick.fi
     - +.airwick.pl
     - +.airwick.ca
@@ -118,54 +275,14 @@ payload:
     - +.airwick.be
     - +.airwick.pt
     - +.airwick.ro
-    - +.vanish.si
-    - +.vanish.dk
-    - +.vanish.de
-    - +.vanish.ie
-    - +.vanish.it
-    - +.vanish.nl
-    - +.vanish.no
-    - +.vanish.hu
-    - +.clearasil.us
-    - +.mucinex.ca
-    - +.mucinex.cn
-    - +.mucinex.com
-    - +.mucinex.net
-    - +.mucinex.tv
-    - +.mucinexprofessional.com
-    - +.vanish.pt
-    - +.vanish.ro
-    - +.strepsils.ru
-    - +.strepsils.es
-    - +.dobendan.de
-    - +.strepsilsarabia.com
-    - +.repsils.no
-    - +.strepsils.at
-    - +.strepsils.ch
-    - +.strepsils.hr
-    - +.strepsils.fr
-    - +.reckitt.net
-    - +.rb-crisis.com
-    - +.rb.net
-    - +.strepsils.pt
-    - +.cepacol.ca
-    - +.strepsils.net
-    - +.strepsils.ie
-    - +.strepsils.hu
-    - +.strepsils.si
-    - +.strepsils.fi
-    - +.strepsils.us
-    - +.vanish.ru
-    - +.vanish.pl
-    - +.powerofresolve.ca
-    - +.vanish.fr
-    - +.vanisharabia.com
-    - +.vanishcentroamerica.com
-    - +.vanishinfo.cz
-    - +.vanishstains.com
-    - +.vanish.cl
-    - +.vanish.ch
-    - +.vanish.be
+    - +.durexukraine.com
+    - +.durex.com
+    - +.durexusa.com
+    - +.lovesexdurex.com
+    - +.playbydurex.com
+    - +.finish.lv
+    - +.trydurex.net
+    - +.trydurex.tv
     - +.durex.pt
     - +.durex.ro
     - +.durex-shop.ch
@@ -174,176 +291,111 @@ payload:
     - +.durex.at
     - +.durex.ee
     - +.durex.cl
-    - +.trydurex.tv
-    - +.trydurex.net
-    - +.shopdurex.com
-    - +.playbydurex.com
-    - +.lovesexdurex.com
-    - +.durexusa.com
-    - +.durex.com
-    - +.durexukraine.com
-    - +.durexloveclub.com
-    - +.durexindia.com
-    - +.durexchina.com
-    - +.durexcanada.com
-    - +.durexcam.com
-    - +.durex.us
-    - +.durex.se
-    - +.durex.ru
-    - +.dotherex.com
-    - +.durex.es
-    - +.durex.dk
-    - +.durex.de
-    - +.durex.cz
-    - +.durex.be
-    - +.dewitwithdurex.com
-    - +.durex.fi
-    - +.durex.fr
-    - +.durex.hu
-    - +.durex.ie
-    - +.durex.it
-    - +.durex.jp
-    - +.durex.lv
-    - +.durex.mx
-    - +.durex.nl
-    - +.durex.no
-    - +.durex.pl
-    - +.vanish.at
-    - +.spraynwash.com
-    - +.powerofresolve.com
-    - +.vanish.es
-    - +.vanish.se
-    - +.lysol.net
-    - +.digital-rb.com
-    - +.lysol.com
-    - +.lysol.cl
-    - +.lysol.ca
-    - +.dettol.ru
-    - +.dettol.hu
-    - +.dettol.ie
-    - +.dettol.net
-    - +.dettol.nl
-    - +.dettol.pk
-    - +.dettol.pl
-    - +.finish.sk
-    - +.finishinfo.no
-    - +.yarininsuyu.com
-    - +.finish.at
-    - +.finishkilpailu.fi
-    - +.finishinfo.se
-    - +.finishinfo.ru
-    - +.finisharabia.com
-    - +.finish.de
-    - +.finish.es
-    - +.finish.fr
-    - +.finish.gr
-    - +.finish.hu
-    - +.finishinfo.nl
-    - +.finish.pl
-    - +.finish.pt
-    - +.finish.ro
-    - +.finish.si
-    - +.finishwin.be
-    - +.finish.bg
-    - +.finish.lv
-    - +.finishdishwashing.ca
-    - +.finishdishwashing.com
-    - +.finishinfo.be
-    - +.finishinfo.cl
-    - +.finishinfo.com
-    - +.finishinfo.jp
-    - +.finishinfo.it
-    - +.finishinfo.cz
-    - +.finishinfo.fi
-    - +.dettol.com
-    - +.dettol.pt
-    - +.dettol.at
-    - +.dettol.be
-    - +.dettolarabia.com
-    - +.dettolcleannaija.com
-    - +.dettolthailand.com
-    - +.dettol.cl
-    - +.dettol.ch
-    - +.mortein.com
-    - +.morteincam.com
-    - +.pifpafarabia.com
-    - +.dettol.cz
-    - +.dettol.fr
-    - +.dettol-prize.com
-    - +.calgoncarbon-china.com
-    - +.calgon.tv
-    - +.calgon.be
-    - +.calgon.pt
-    - +.keepmovingwithmovefree.com
-    - +.move-free.net
-    - +.movefrees.com
-    - +.movefreeoffers.com
-    - +.movefreerewards.com
-    - +.schiffvitamins.com
-    - +.calgon.fr
-    - +.calgon.ru
-    - +.calgon.ie
-    - +.calgon.it
-    - +.calgon.com
-    - +.calgon.at
-    - +.calgon.de
-    - +.calgon.es
-    - +.calgonit.com
-    - +.calgon.ch
-    - +.calgoncarbon.com
-    - +.durex.com.my
-    - +.mortein.com.pk
-    - +.mortein.com.ng
-    - +.mortein.com.br
-    - +.mortein.com.au
-    - +.calgon.co.uk
-    - +.calgon.com.tr
-    - +.mortein.co.za
-    - +.mortein.co.nz
-    - +.mortein.co.in
+    - +.mucinex.com.cn
+    - +.mucinex.co.nz
+    - +.airwick.co.uk
+    - +.airwick.co.za
+    - +.airwick.com.au
+    - +.airwick.com.br
+    - +.airwick.com.mx
+    - +.airwick.com.tr
+    - +.aerogard.com.au
+    - +.nurofen.co.nz
+    - +.meadjohnson.com.tw
+    - +.meadjohnson.com.hk
     - +.finish.co.kr
     - +.finish.co.nz
     - +.finish.co.uk
     - +.finish.co.za
     - +.finish.com.hr
-    - +.finish.com.tr
+    - +.dettol.com.au
     - +.finishbrasil.com.br
     - +.finishinfo.com.ar
     - +.finishinfo.com.au
-    - +.durex.com.hr
-    - +.durex.co.il
-    - +.durex.co.nz
-    - +.durex.co.th
-    - +.durex.co.uk
-    - +.durex.co.za
-    - +.durex.co.id
-    - +.dettol.co.nz
-    - +.dettol.com.sg
-    - +.dettol.com.ng
-    - +.dettol.com.my
-    - +.dettol.com.hk
-    - +.dettol.com.eg
-    - +.dettol.com.br
-    - +.dettol.com.bd
-    - +.dettol.com.au
-    - +.dettol.co.uk
+    - +.enfa.co.id
+    - +.enfa.com.vn
+    - +.enfabebe.com.br
     - +.dettol.co.ke
-    - +.dettol.co.in
-    - +.dettolsitishield.co.in
-    - +.dettol.co.id
-    - +.espadoldettol.com.ar
-    - +.durex.com.co
-    - +.durex.com.bd
-    - +.durex.com.au
-    - +.durex.com.ng
-    - +.lizol.co.in
-    - +.lysol.co.cr
-    - +.lysol.com.mx
-    - +.durex.com.pk
-    - +.durex.com.ph
-    - +.durex.com.tr
-    - +.durex.com.pe
+    - +.enfabebe.com.do
+    - +.enfabebe.com.ec
+    - +.enfabebe.com.mx
+    - +.enfabebe.com.pe
+    - +.bebepremium3.com.bo
+    - +.enfamama.com.ph
+    - +.enfamama.com.ar
+    - +.enfabebe3.com.ar
+    - +.enfagrow.com.sg
     - +.durex.com.sg
+    - +.durex.com.pe
+    - +.durex.com.tr
+    - +.durex.com.ph
+    - +.durex.com.pk
+    - +.durex.com.ng
+    - +.durex.com.my
+    - +.durex.com.au
+    - +.durex.com.bd
+    - +.durex.com.co
+    - +.durex.co.id
+    - +.durex.co.za
+    - +.durex.co.uk
+    - +.durex.co.th
+    - +.durex.co.nz
+    - +.durex.co.il
+    - +.durex.com.hr
+    - +.enfagrow.com.ph
+    - +.enfagrow.com.my
+    - +.enfagrow.com.bn
+    - +.mortein.co.in
+    - +.mortein.co.nz
+    - +.mortein.co.za
+    - +.mortein.com.au
+    - +.mortein.com.br
+    - +.mortein.com.ng
+    - +.mortein.com.pk
+    - +.enfabebe.com.ve
+    - +.enfagrow.co.in
+    - +.espadoldettol.com.ar
+    - +.dettol.co.id
+    - +.dettolsitishield.co.in
+    - +.dettol.co.in
+    - +.enfabebe.com.co
+    - +.veet.com.bd
+    - +.airwick.co.nz
+    - +.finish.com.tr
+    - +.dettol.com.bd
+    - +.dettol.com.br
+    - +.dettol.com.eg
+    - +.dettol.com.hk
+    - +.dettol.com.my
+    - +.dettol.com.ng
+    - +.dettol.com.sg
+    - +.dettol.co.nz
+    - +.calgon.com.tr
+    - +.calgon.co.uk
+    - +.vanishstains.com.au
+    - +.vanish.co.id
+    - +.vanish.co.il
+    - +.vanish.co.in
+    - +.vanishbancaseulook.com.br
+    - +.o2action.co.kr
+    - +.vanish.co.uk
+    - +.nurofen.com.au
+    - +.nurofen.co.uk
+    - +.nurofen.co.il
+    - +.nurofen.com.sg
+    - +.nurofen.co.za
+    - +.dettol.co.uk
+    - +.vanish.co.za
+    - +.vanish.com.ar
+    - +.vanish.com.br
+    - +.vanish.com.co
+    - +.vanish.com.hr
+    - +.vanish.com.mx
+    - +.vanish.com.my
+    - +.vanish.com.pe
+    - +.vanish.com.sg
+    - +.vanish.com.tr
+    - +.vanish.co.nz
     - +.graneodin.com.mx
     - +.strepsils.co.nz
     - +.strepsils.co.za
@@ -355,61 +407,9 @@ payload:
     - +.strepsils.com.ph
     - +.strepsils.com.tw
     - +.strepsils.co.kr
-    - +.mucinex.com.cn
-    - +.mucinex.co.nz
-    - +.airwick.co.in
-    - +.airwick.co.nz
-    - +.airwick.co.uk
-    - +.airwick.co.za
-    - +.airwick.com.au
-    - +.airwick.com.br
-    - +.airwick.com.mx
-    - +.airwick.com.tr
-    - +.aerogard.com.au
-    - +.nurofen.co.nz
-    - +.vanish.co.nz
-    - +.vanish.com.tr
-    - +.vanish.com.sg
-    - +.vanish.com.pe
-    - +.vanish.com.my
-    - +.vanish.com.mx
-    - +.vanish.com.hr
-    - +.vanish.com.co
-    - +.vanish.com.br
-    - +.vanish.com.ar
-    - +.vanish.co.za
-    - +.vanish.co.uk
-    - +.o2action.co.kr
-    - +.vanishbancaseulook.com.br
-    - +.vanish.co.in
-    - +.vanish.co.il
-    - +.vanish.co.id
-    - +.vanishstains.com.au
-    - +.nurofen.co.za
-    - +.nurofen.com.sg
-    - +.nurofen.co.il
-    - +.nurofen.co.uk
-    - +.nurofen.com.au
-    - +.meadjohnson.com.tw
-    - +.meadjohnson.com.hk
-    - +.enfa.co.id
-    - +.enfa.com.vn
-    - +.enfabebe.com.br
-    - +.enfabebe.com.co
-    - +.enfabebe.com.do
-    - +.enfabebe.com.ec
-    - +.enfabebe.com.mx
-    - +.enfabebe.com.pe
-    - +.bebepremium3.com.bo
-    - +.enfamama.com.ph
-    - +.enfamama.com.ar
-    - +.enfabebe3.com.ar
-    - +.enfagrow.com.sg
-    - +.enfagrow.com.ph
-    - +.enfagrow.com.my
-    - +.enfagrow.com.bn
-    - +.enfabebe.com.ve
-    - +.enfagrow.co.in
+    - +.lysol.com.mx
+    - +.lysol.co.cr
+    - +.lizol.co.in
     - +.veet.co.za
     - +.veet.com.tr
     - +.veet.com.sg
@@ -420,7 +420,7 @@ payload:
     - +.veet.com.hk
     - +.veet.com.co
     - +.veet.com.br
-    - +.veet.com.bd
+    - +.airwick.co.in
     - +.veet.com.au
     - +.veet.com.ar
     - +.veet.co.uk
@@ -430,29 +430,29 @@ payload:
     - +.veet.co.id
     - +.reckittbenckiser.cn
     - +.reckittbenckiser.com.cn
-    - +.enfinitas.com.cn
-    - +.meadjohnson.com.cn
-    - +.nurofen.cn
-    - +.nurofen.com.cn
-    - +.woolite.cn
-    - +.woolite.com.cn
-    - +.aerogard.com.cn
-    - +.airwick.com.cn
     - +.clearasil.cn
     - +.clearasil.com.cn
+    - +.lysol.cn
+    - +.lysol.com.cn
     - +.strepsils.cn
     - +.strepsils.com.cn
+    - +.vanish.cn
+    - +.woolite.cn
+    - +.woolite.com.cn
+    - +.calgon.cn
+    - +.dettol.com.cn
+    - +.dishwashingexpert.com.cn
+    - +.finish.com.cn
+    - +.enfinitas.com.cn
+    - +.meadjohnson.com.cn
+    - +.airwick.com.cn
     - +.durex.com.cn
     - +.durexchina.com.cn
     - +.lovesexdurex.cn
-    - +.dishwashingexpert.com.cn
-    - +.finish.com.cn
     - +.mortein.cn
     - +.movefree.cn
-    - +.calgon.cn
-    - +.dettol.com.cn
-    - +.lysol.cn
-    - +.lysol.com.cn
-    - +.vanish.cn
+    - +.aerogard.com.cn
+    - +.nurofen.cn
+    - +.nurofen.com.cn
     - +.veet.cn
     - +.veet.com.cn

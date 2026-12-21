@@ -7,26 +7,9 @@ payload:
     - +.gcdn.co
     - +.gcore.com
     - +.gcore.pro
-    - +.cdn77.com
-    - +.cdn77.org
-    - +.imgix.com
-    - +.imgix.net
     - +.esm.run
     - +.jsdelivr.com
     - +.jsdelivr.net
-    - +.delvenetworks.com
-    - +.limelight.com
-    - +.lldns.net
-    - +.llnw-trials.com
-    - +.llnw.com
-    - +.llnw.net
-    - +.llnwd.net
-    - +.llnwi.net
-    - +.stackpath.com
-    - +.stackpath.dev
-    - +.vrcdn.cloud
-    - +.vrcdn.live
-    - +.vrcdn.video
     - +.ak1.net
     - +.aka-ai.com
     - +.aka-ai.net
@@ -95,6 +78,18 @@ payload:
     - +.iamakamai.net
     - +.soasta-dswb.com
     - +.srtcdn.net
+    - +.cdn77.com
+    - +.cdn77.org
+    - +.imgix.com
+    - +.imgix.net
+    - +.pagecdn.com
+    - +.pagecdn.io
+    - +.quantil.com
+    - +.stackpath.com
+    - +.stackpath.dev
+    - +.vrcdn.cloud
+    - +.vrcdn.live
+    - +.vrcdn.video
     - +.argotunnel.com
     - +.browser.run
     - +.cfargotunnel.com
@@ -159,9 +154,14 @@ payload:
     - +.fastlydns.net
     - +.fastlylabs.com
     - +.fastlylb.net
-    - +.pagecdn.com
-    - +.pagecdn.io
-    - +.quantil.com
+    - +.delvenetworks.com
+    - +.limelight.com
+    - +.lldns.net
+    - +.llnw-trials.com
+    - +.llnw.com
+    - +.llnw.net
+    - +.llnwd.net
+    - +.llnwi.net
     - +.akamai.co.kr
     - +.one.one.one
     - +.accdn.com.cn

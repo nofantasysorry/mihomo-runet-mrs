@@ -6,47 +6,47 @@ payload:
     - +.xiguacity.cn
     - +.yushiyan.net
     - +.xuetangx.com
-    - +.kuaiduizuoye.com
     - +.smartedu.cn
     - +.eduyun.cn
     - +.univs.cn
     - +.cedf.cn
-    - +.zybang.com
-    - +.zuoyebang.com
-    - +.zuoyebang.cc
     - +.chesicc.cn
     - +.chesicc.com
-    - +.shanbay.com
     - +.chesicc.net
-    - +.baydn.com
-    - +.tongxuepie.com
-    - +.schoopia.com
     - +.chsi.cn
-    - +.yeshj.com
-    - +.hujiang.com
-    - +.gfbzb.cn
-    - +.gfbzb.com
-    - +.hjfile.cn
-    - +.hjapi.com
-    - +.gfbzb.net
-    - +.ncss.cn
-    - +.cctalk.com
-    - +.mojidict.com
-    - +.shareintelli.com
-    - +.qgzb.net
-    - +.hugecore.net
-    - +.zbbm.net
-    - +.neea.cn
+    - +.shanbay.com
+    - +.baydn.com
+    - +.koopass.com
+    - +.koolearn.com
+    - +.koocdn.com
     - +.17zuoye.net
-    - +.mypep.cn
     - +.17zuoye.com
     - +.17zuoye.cn
+    - +.yuketang.cn
+    - +.rainclassroom.com
+    - +.gfbzb.cn
+    - +.gfbzb.com
+    - +.tongxuepie.com
+    - +.schoopia.com
+    - +.gfbzb.net
+    - +.ncss.cn
+    - +.yeshj.com
+    - +.hujiang.com
+    - +.hjfile.cn
+    - +.qgzb.net
+    - +.hjapi.com
+    - +.zbbm.net
+    - +.neea.cn
+    - +.cctalk.com
+    - +.mypep.cn
+    - +.mojidict.com
+    - +.shareintelli.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.llscdn.com
-    - +.yuketang.cn
+    - +.hugecore.net
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -97,7 +97,7 @@ payload:
     - +.huijiaoyun.com
     - +.edu.cn
     - +.ictbda.com
-    - +.rainclassroom.com
+    - +.applysquare.net
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -125,7 +125,7 @@ payload:
     - +.53zaixian.com
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.fenbilantian.com
+    - +.applysquare.com
     - +.saduck.top
     - +.sparke.cn
     - +.szu.app
@@ -151,19 +151,6 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
-    - +.chinesemooc.org
-    - +.cnmooc.org
-    - +.icourse163.org
-    - +.icourses.cn
-    - +.mooc.cn
-    - +.openlearning.com
-    - +.pmphmooc.com
-    - +.fenbilantian.cn
-    - +.applysquare.com
-    - +.applysquare.net
-    - +.koocdn.com
-    - +.koolearn.com
-    - +.koopass.com
     - +.100tal.com
     - +.aoshu.com
     - +.eduu.com
@@ -189,6 +176,19 @@ payload:
     - +.fenbi.com
     - +.fenbike.cn
     - +.fenbike.com
+    - +.fenbilantian.cn
+    - +.fenbilantian.com
+    - +.zuoyebang.cc
+    - +.zuoyebang.com
+    - +.zybang.com
+    - +.kuaiduizuoye.com
+    - +.chinesemooc.org
+    - +.cnmooc.org
+    - +.icourse163.org
+    - +.icourses.cn
+    - +.mooc.cn
+    - +.openlearning.com
+    - +.pmphmooc.com
     - +.chdi.com.cn
     - +.qgzb.com.cn
     - +.icve.com.cn

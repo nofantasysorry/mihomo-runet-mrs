@@ -1,27 +1,17 @@
 payload:
+    - st-ok-pts.cdn-vk.ru
+    - st-ok.cdn-vk.ru
     - e122475.dscg.akamaiedge.net
     - licdn.cn.cdn20.com
     - linkedin.sc.omtrdc.net
     - fbcdn-a.akamaihd.net
-    - st-ok-pts.cdn-vk.ru
-    - st-ok.cdn-vk.ru
-    - +.facebooksafety.com
-    - +.facebooktv.org
+    - +.facebookbrand.net
+    - +.facebookexchange.com
     - +.truthsocial.com
     - +.joinmastodon.org
     - +.mastodon.online
     - +.mastodon.social
     - +.pawoo.net
-    - +.mixi.jp
-    - +.mixi.net
-    - +.bsky.app
-    - +.bsky.network
-    - +.bsky.social
-    - +.bizographics.com
-    - +.licdn.com
-    - +.linkedin.at
-    - +.linkedin.com
-    - +.lnkd.in
     - +.misskey.io
     - +.misskeyusercontent.jp
     - +.oekakiskey.com
@@ -41,49 +31,43 @@ payload:
     - +.misskey.design
     - +.misskey.flowers
     - +.9ineverse.com
-    - +.threads.com
-    - +.oktech.ru
-    - +.okl.lt
-    - +.ok.ru
-    - +.ok.me
-    - +.odnoklassniki.tj
-    - +.okcdn.ru
-    - +.insideok.ru
-    - +.odkl.ru
-    - +.odnoklassniki.ru
-    - +.odnoklassniki.by
-    - +.odnoklassniki.am
-    - +.odnoklassniki.lv
-    - +.odnoklasniki.by
-    - +.apiok.ru
-    - +.odnoklasniki.ua
+    - +.mixi.jp
+    - +.mixi.net
     - +.odnoklassniki.eu
-    - +.wwwinstagram.com
-    - +.threads.net
-    - +.twitter.jp
-    - +.x.com
-    - +.cms-twdigitalassets.com
-    - +.t.co
-    - +.tellapart.com
-    - +.tweetdeck.com
-    - +.twimg.com
-    - +.twitpic.com
-    - +.twitter.biz
-    - +.twittercommunity.com
-    - +.pscp.tv
-    - +.periscope.tv
-    - +.twitter.com
-    - +.twitterflightschool.com
-    - +.twitterinc.com
-    - +.twitteroauth.com
-    - +.twitterstat.us
-    - +.twtrdns.net
-    - +.twttr.com
-    - +.twttr.net
-    - +.twvid.com
+    - +.odnoklasniki.ua
+    - +.apiok.ru
     - +.vine.co
-    - +.web-instagram.net
-    - +.onlineinstagram.com
+    - +.twvid.com
+    - +.twttr.net
+    - +.twttr.com
+    - +.twtrdns.net
+    - +.twitterstat.us
+    - +.twitteroauth.com
+    - +.twitterinc.com
+    - +.twitterflightschool.com
+    - +.twitter.com
+    - +.periscope.tv
+    - +.pscp.tv
+    - +.twittercommunity.com
+    - +.odnoklasniki.by
+    - +.odnoklassniki.lv
+    - +.odnoklassniki.am
+    - +.odnoklassniki.by
+    - +.odnoklassniki.ru
+    - +.odkl.ru
+    - +.insideok.ru
+    - +.okcdn.ru
+    - +.odnoklassniki.tj
+    - +.ok.me
+    - +.ok.ru
+    - +.okl.lt
+    - +.oktech.ru
+    - +.twitter.biz
+    - +.twitpic.com
+    - +.twimg.com
+    - +.tweetdeck.com
+    - +.threads.com
+    - +.threads.net
     - +.mvk.com
     - +.vk.cc
     - +.vk.com
@@ -97,7 +81,7 @@ payload:
     - +.userapi.com
     - +.userapi.ru
     - +.vk-cdn.me
-    - +.facebookshop.com
+    - +.vk-cdn.net
     - +.vk-portal.net
     - +.vkcache.com
     - +.vkcdnservice.com
@@ -113,14 +97,96 @@ payload:
     - +.vkuserlive.net
     - +.vkuservideo.com
     - +.vkuservideo.net
-    - +.vkuservideo.ru
+    - +.facebookcareer.com
     - +.vk.me
     - +.vkmessenger.app
     - +.vkmessenger.com
     - +.vkpay.app
-    - +.fansly.com
+    - +.vkpay.com
     - +.vkpay.io
     - +.vkpay.ru
+    - +.bsky.app
+    - +.bsky.network
+    - +.bsky.social
+    - +.achat-followers-instagram.com
+    - +.acheter-followers-instagram.com
+    - +.acheterdesfollowersinstagram.com
+    - +.acheterfollowersinstagram.com
+    - +.bookstagram.com
+    - +.carstagram.com
+    - +.cdninstagram.com
+    - +.chickstagram.com
+    - +.ig.me
+    - +.igcdn.com
+    - +.fansly.com
+    - +.igtv.com
+    - +.imstagram.com
+    - +.imtagram.com
+    - +.instaadder.com
+    - +.instachecker.com
+    - +.instafallow.com
+    - +.instafollower.com
+    - +.instagainer.com
+    - +.instagda.com
+    - +.instagify.com
+    - +.instagmania.com
+    - +.instagor.com
+    - +.instagram-brand.com
+    - +.instagram-engineering.com
+    - +.instagram-help.com
+    - +.instagram-press.com
+    - +.instagram-press.net
+    - +.instagram.com
+    - +.instagramci.com
+    - +.instagramcn.com
+    - +.instagramdi.com
+    - +.instagramhashtags.net
+    - +.instagramhilecim.com
+    - +.instagramhilesi.org
+    - +.instagramium.com
+    - +.instagramizlenme.com
+    - +.instagramkusu.com
+    - +.instagramlogin.com
+    - +.instagramm.com
+    - +.instagramn.com
+    - +.instagrampartners.com
+    - +.instagramphoto.com
+    - +.instagramq.com
+    - +.instagramsepeti.com
+    - +.instagramtakipcisatinal.net
+    - +.instagramtakiphilesi.com
+    - +.instagramtips.com
+    - +.instagramtr.com
+    - +.instagran.com
+    - +.instagranm.com
+    - +.instagrem.com
+    - +.instagrm.com
+    - +.instagtram.com
+    - +.instagy.com
+    - +.instamgram.com
+    - +.instangram.com
+    - +.instanttelegram.com
+    - +.instaplayer.net
+    - +.instastyle.tv
+    - +.instgram.com
+    - +.intagram.com
+    - +.intagrm.com
+    - +.intgram.com
+    - +.kingstagram.com
+    - +.lnstagram-help.com
+    - +.theinstagramhack.com
+    - +.oninstagram.com
+    - +.online-instagram.com
+    - +.onlineinstagram.com
+    - +.web-instagram.net
+    - +.wwwinstagram.com
+    - +.bizographics.com
+    - +.licdn.com
+    - +.linkedin.at
+    - +.linkedin.com
+    - +.lnkd.in
+    - +.tellapart.com
+    - +.t.co
     - +.aboutfacebook.com
     - +.accessfacebookfromschool.com
     - +.acebooik.com
@@ -237,9 +303,9 @@ payload:
     - +.facebookawards.com
     - +.facebookblueprint.net
     - +.facebookbrand.com
-    - +.facebookbrand.net
-    - +.facebookcanadianelectionintegrityinitiative.com
-    - +.facebookcareer.com
+    - +.igsonar.com
+    - +.onlyfans.com
+    - +.vkuservideo.ru
     - +.facebookcheats.com
     - +.facebookck.com
     - +.facebookclub.com
@@ -252,7 +318,7 @@ payload:
     - +.facebookdusexe.org
     - +.facebookemail.com
     - +.facebookenespanol.com
-    - +.facebookexchange.com
+    - +.facebookcanadianelectionintegrityinitiative.com
     - +.facebookexchange.net
     - +.facebookfacebook.com
     - +.facebookflow.com
@@ -303,9 +369,9 @@ payload:
     - +.facebookporno.net
     - +.facebookportal.com
     - +.facebooks.com
-    - +.vkpay.com
-    - +.onlyfans.com
-    - +.vk-cdn.net
+    - +.facebooksafety.com
+    - +.facebooksecurity.net
+    - +.facebookshop.com
     - +.facebooksignup.net
     - +.facebooksite.net
     - +.facebookstories.com
@@ -318,7 +384,7 @@ payload:
     - +.facebooksz.com
     - +.facebookthreads.net
     - +.facebooktv.net
-    - +.facebooksecurity.net
+    - +.facebooktv.org
     - +.facebookvacation.com
     - +.facebookw.com
     - +.facebookworld.com
@@ -514,98 +580,29 @@ payload:
     - +.redkix.com
     - +.workplace.com
     - +.workplaceusecases.com
-    - +.achat-followers-instagram.com
-    - +.acheter-followers-instagram.com
-    - +.acheterdesfollowersinstagram.com
-    - +.acheterfollowersinstagram.com
-    - +.bookstagram.com
-    - +.carstagram.com
-    - +.cdninstagram.com
-    - +.chickstagram.com
-    - +.ig.me
-    - +.igcdn.com
-    - +.igsonar.com
-    - +.igtv.com
-    - +.imstagram.com
-    - +.imtagram.com
-    - +.instaadder.com
-    - +.instachecker.com
-    - +.instafallow.com
-    - +.instafollower.com
-    - +.instagainer.com
-    - +.instagda.com
-    - +.instagify.com
-    - +.instagmania.com
-    - +.instagor.com
-    - +.instagram-brand.com
-    - +.instagram-engineering.com
-    - +.instagram-help.com
-    - +.instagram-press.com
-    - +.instagram-press.net
-    - +.instagram.com
-    - +.instagramci.com
-    - +.instagramcn.com
-    - +.instagramdi.com
-    - +.instagramhashtags.net
-    - +.instagramhilecim.com
-    - +.instagramhilesi.org
-    - +.instagramium.com
-    - +.instagramizlenme.com
-    - +.instagramkusu.com
-    - +.instagramlogin.com
-    - +.instagramm.com
-    - +.instagramn.com
-    - +.instagrampartners.com
-    - +.instagramphoto.com
-    - +.instagramq.com
-    - +.instagramsepeti.com
-    - +.instagramtakipcisatinal.net
-    - +.instagramtakiphilesi.com
-    - +.instagramtips.com
-    - +.instagramtr.com
-    - +.instagran.com
-    - +.instagranm.com
-    - +.instagrem.com
-    - +.instagrm.com
-    - +.instagtram.com
-    - +.instagy.com
-    - +.instamgram.com
-    - +.instangram.com
-    - +.instanttelegram.com
-    - +.instaplayer.net
-    - +.instastyle.tv
-    - +.instgram.com
-    - +.intagram.com
-    - +.intagrm.com
-    - +.intgram.com
-    - +.kingstagram.com
-    - +.lnstagram-help.com
-    - +.theinstagramhack.com
-    - +.oninstagram.com
-    - +.online-instagram.com
+    - +.twitter.jp
+    - +.x.com
+    - +.cms-twdigitalassets.com
+    - +.mixi.co.jp
+    - +.misskey.noellabo.jp
+    - +.mof.kemomi.me
+    - +.msk.ilnk.info
+    - +.labo.wovs.tk
+    - +.mi.kochudaho.me
     - +.mi.mashiro.site
-    - +.l-0005.dc-msedge.net
-    - +.misskey.yukineko.me
-    - +.mk.shrimpia.network
-    - +.mi.nakn.jp
+    - +.l-0005.l-msedge.net
     - +.misskey.04.si
     - +.msk.kitazawa.me
-    - +.mof.kemomi.me
+    - +.mi.nakn.jp
     - +.odnoklassniki.co.ee
     - +.mk.yopo.work
-    - +.msk.ilnk.info
-    - +.mi.kochudaho.me
+    - +.mk.shrimpia.network
+    - +.misskey.yukineko.me
     - +.misskey.always-we-need.games
     - +.misskey.ranranhome.info
-    - +.misskey.noellabo.jp
+    - +.l-0005.dc-msedge.net
     - +.misskey.gamelore.fun
-    - +.l-0005.l-msedge.net
-    - +.labo.wovs.tk
-    - +.mixi.co.jp
     - +.twitter.map.fastly.net
-    - +.licdn.cn
-    - +.linkedin.cn
-    - +.ads-twitter.com
     - +.adv.vk.com
     - +.analytics.vk.com
     - +.ms.vk.com
@@ -621,8 +618,11 @@ payload:
     - analytics.vk.ru
     - stats.vk-portal.net
     - target.vk.com
+    - +.graph.instagram.com
+    - +.graph-fallback.instagram.com
+    - +.licdn.cn
+    - +.linkedin.cn
     - +.analytics.facebook.com
     - +.facebookads.com
     - +.pixel.facebook.com
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
+    - +.ads-twitter.com
