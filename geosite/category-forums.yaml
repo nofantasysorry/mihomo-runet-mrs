@@ -18,43 +18,10 @@ payload:
     - +.spacebattles.com
     - +.v2ex.co
     - +.v2ex.com
-    - +.2ch.net
-    - +.5ch.io
-    - +.5ch.net
-    - +.6park.com
-    - +.6parkbbs.com
-    - +.6parknews.com
-    - +.cool18.com
-    - +.popo8.com
-    - +.parkvv.com
-    - +.xwbo.com
-    - +.ck101.com
-    - +.ckcdn.com
-    - +.ckck.fun
-    - +.dcard.cc
-    - +.dcard.io
-    - +.dcard.link
-    - +.dcard.tw
-    - +.habr.com
-    - +.habrastorage.org
-    - +.soyjak.party
-    - +.soyjak.st
-    - +.2ch.hk
-    - +.2ch.life
-    - +.2ch.org
-    - +.2ch.su
-    - +.fanfiction.net
-    - +.5i01.com
-    - +.mobile01.com
-    - +.xda-cdn.com
-    - +.xda-developers.com
-    - +.xdaforums.com
-    - +.xdaimages.com
-    - +.4cdn.org
-    - +.4chan.org
-    - +.4channel.org
     - +.lih.kg
     - +.lihkg.com
+    - +.livejournal.com
+    - +.livejournal.net
     - +.redd.it
     - +.reddit.com
     - +.redditblog.com
@@ -65,20 +32,21 @@ payload:
     - +.redditspace.com
     - +.redditstatic.com
     - +.redditstatus.com
+    - +.fanfiction.net
+    - +.hkgolden.com
+    - +.hkgolden.media
     - +.ptt.cc
     - +.ptt2.cc
     - +.ptt3.cc
-    - +.broadbandreports.com
-    - +.dslr.net
-    - +.dslreports.com
-    - +.dzen.ru
-    - +.dzeninfra.ru
-    - +.hkgolden.com
-    - +.hkgolden.media
-    - +.linux.do
-    - +.ldstatic.com
-    - +.livejournal.com
-    - +.livejournal.net
+    - +.maintracker.org
+    - +.rutracker.cc
+    - +.rutracker.cr
+    - +.rutracker.me
+    - +.rutracker.net
+    - +.rutracker.nl
+    - +.rutracker.org
+    - +.rutracker.wiki
+    - +.rutrk.org
     - +.22112211.xyz
     - +.deepflood.com
     - +.nodeget.com
@@ -94,20 +62,52 @@ payload:
     - +.pixnet.pro
     - +.pixnet.tw
     - +.pixplug.in
+    - +.2ch.hk
+    - +.2ch.life
+    - +.2ch.org
+    - +.2ch.su
+    - +.6park.com
+    - +.6parkbbs.com
+    - +.6parknews.com
+    - +.cool18.com
+    - +.popo8.com
+    - +.parkvv.com
+    - +.xwbo.com
+    - +.broadbandreports.com
+    - +.dslr.net
+    - +.dslreports.com
+    - +.dzen.ru
+    - +.dzeninfra.ru
+    - +.habr.com
+    - +.habrastorage.org
+    - +.5i01.com
+    - +.mobile01.com
     - +.qr.ae
     - +.quora.com
     - +.quoracdn.net
     - +.poe.com
     - +.poecdn.net
-    - +.maintracker.org
-    - +.rutracker.cc
-    - +.rutracker.cr
-    - +.rutracker.me
-    - +.rutracker.net
-    - +.rutracker.nl
-    - +.rutracker.org
-    - +.rutracker.wiki
-    - +.rutrk.org
+    - +.soyjak.party
+    - +.soyjak.st
+    - +.4cdn.org
+    - +.4chan.org
+    - +.4channel.org
+    - +.2ch.net
+    - +.5ch.io
+    - +.5ch.net
+    - +.ck101.com
+    - +.ckcdn.com
+    - +.ckck.fun
+    - +.dcard.cc
+    - +.dcard.io
+    - +.dcard.link
+    - +.dcard.tw
+    - +.linux.do
+    - +.ldstatic.com
+    - +.xda-cdn.com
+    - +.xda-developers.com
+    - +.xdaforums.com
+    - +.xdaimages.com
     - +.reddit.app.link
     - +.pixinsight.com.tw
     - +.reddit.map.fastly.net

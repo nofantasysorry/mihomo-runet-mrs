@@ -1,13 +1,4 @@
 payload:
-    - DOMAIN-SUFFIX,visa.cn
-    - DOMAIN-SUFFIX,visa.com.cn
-    - DOMAIN-SUFFIX,financialsoccer.com.cn
-    - DOMAIN-SUFFIX,practicalmoneyskills.cn
-    - DOMAIN-SUFFIX,practicalmoneyskills.com.cn
-    - DOMAIN-SUFFIX,visainfinite.cn
-    - DOMAIN-SUFFIX,visapay.cn
-    - DOMAIN-SUFFIX,visaplatinum.cn
-    - DOMAIN-SUFFIX,visaplatinum.com.cn
     - DOMAIN-SUFFIX,ifastps.com.cn
     - DOMAIN-SUFFIX,anfutong.cn
     - DOMAIN-SUFFIX,anfutong.com.cn
@@ -27,3 +18,12 @@ payload:
     - DOMAIN-SUFFIX,pricelessbeijing.cn
     - DOMAIN-SUFFIX,pricelessbeijing.com.cn
     - DOMAIN-SUFFIX,travelex.com.cn
+    - DOMAIN-SUFFIX,visa.cn
+    - DOMAIN-SUFFIX,visa.com.cn
+    - DOMAIN-SUFFIX,financialsoccer.com.cn
+    - DOMAIN-SUFFIX,practicalmoneyskills.cn
+    - DOMAIN-SUFFIX,practicalmoneyskills.com.cn
+    - DOMAIN-SUFFIX,visainfinite.cn
+    - DOMAIN-SUFFIX,visapay.cn
+    - DOMAIN-SUFFIX,visaplatinum.cn
+    - DOMAIN-SUFFIX,visaplatinum.com.cn

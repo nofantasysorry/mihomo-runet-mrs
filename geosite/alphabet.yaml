@@ -1,5 +1,22 @@
 payload:
     - google-ohttp-relay-safebrowsing.fastly-edge.com
+    - alt7-mtalk.google.com
+    - alt8-mtalk.google.com
+    - mtalk-dev.google.com
+    - mtalk-staging.google.com
+    - mtalk4.google.com
+    - yt3.googleusercontent.com
+    - firebase.googleapis.com
+    - firebaseappcheck.googleapis.com
+    - firebaseappdistribution.googleapis.com
+    - firebaseapptesters.googleapis.com
+    - firebasedynamiclinks-ipv4.googleapis.com
+    - firebasedynamiclinks-ipv6.googleapis.com
+    - firebasedynamiclinks.googleapis.com
+    - firebaseinappmessaging.googleapis.com
+    - firebaseinstallations.googleapis.com
+    - firebaseperusertopics-pa.googleapis.com
+    - firebaseremoteconfig.googleapis.com
     - scholar.google.ae
     - scholar.google.at
     - scholar.google.be
@@ -76,27 +93,10 @@ payload:
     - scholar.google.sk
     - scholar.googleusercontent.com
     - scholar.l.google.com
-    - alt7-mtalk.google.com
-    - alt8-mtalk.google.com
-    - mtalk-dev.google.com
-    - mtalk-staging.google.com
-    - mtalk4.google.com
     - publicca.googleapis.com
     - preprod-publicca.googleapis.com
     - clients1.google.com
     - pki.google.com
-    - yt3.googleusercontent.com
-    - firebase.googleapis.com
-    - firebaseappcheck.googleapis.com
-    - firebaseappdistribution.googleapis.com
-    - firebaseapptesters.googleapis.com
-    - firebasedynamiclinks-ipv4.googleapis.com
-    - firebasedynamiclinks-ipv6.googleapis.com
-    - firebasedynamiclinks.googleapis.com
-    - firebaseinappmessaging.googleapis.com
-    - firebaseinstallations.googleapis.com
-    - firebaseperusertopics-pa.googleapis.com
-    - firebaseremoteconfig.googleapis.com
     - ai.google.dev
     - alkalicore-pa.clients.google.com
     - alkalicore-pa.clients6.google.com
@@ -173,32 +173,11 @@ payload:
     - +.google.cz
     - +.google.de
     - +.google.dj
-    - +.androidify.com
-    - +.android.com
-    - +.google.ad
-    - +.kaggleusercontent.com
-    - +.kaggle.net
-    - +.kaggle.io
-    - +.kaggle.com
-    - +.deepmind.com
-    - +.ai.studio
-    - +.sheets.new
-    - +.gemma.ai
-    - +.g.ai
-    - +.golang.org
-    - +.golang.net
-    - +.golang.com
-    - +.godoc.org
-    - +.go.dev
-    - +.go-lang.org
-    - +.go-lang.net
-    - +.go-lang.com
-    - +.firebaseio.com
-    - +.firebaseapp.com
-    - +.firebase.io
-    - +.firebase.dev
-    - +.firebase.com
-    - +.crashlytics.com
+    - +.fastlane.tools
+    - +.fastlane.ci
+    - +.dartpad.dev
+    - +.dartlang.org
+    - +.dart.dev
     - +.blogspot.mk
     - +.blogspot.md
     - +.blogspot.lu
@@ -208,7 +187,7 @@ payload:
     - +.blogspot.de
     - +.blogspot.it
     - +.blogspot.is
-    - +.blogspot.in
+    - +.sheets.new
     - +.blogspot.ie
     - +.blogspot.hu
     - +.blogspot.hr
@@ -240,6 +219,27 @@ payload:
     - +.blogspot.td
     - +.blogspot.dk
     - +.blogspot.ug
+    - +.blogspot.vn
+    - +.blogspot.cl
+    - +.blogspot.ch
+    - +.blogspot.cf
+    - +.blogspot.ca
+    - +.blogspot.bj
+    - +.blogspot.bg
+    - +.blogspot.be
+    - +.blogspot.ba
+    - +.blogspot.am
+    - +.blogspot.al
+    - +.blogspot.ae
+    - +.blogspot.mx
+    - +.blogspot.nl
+    - +.androidify.com
+    - +.android.com
+    - +.google.ad
+    - +.deepmind.com
+    - +.ai.studio
+    - +.gemma.ai
+    - +.g.ai
     - +.google.dk
     - +.google.dm
     - +.google.dz
@@ -429,11 +429,9 @@ payload:
     - +.googlecert.net
     - +.googlecode.com
     - +.googlecommerce.com
-    - +.blogspot.vn
-    - +.blogspot.cl
-    - +.blogspot.ch
-    - +.blogspot.cf
-    - +.blogspot.ca
+    - +.xn--ngstr-lra8j.com
+    - +.googleplay.com
+    - +.firebaseio.com
     - +.googledanmark.com
     - +.googledomains.com
     - +.googledrive.com
@@ -471,7 +469,7 @@ payload:
     - +.haplorrhini.com
     - +.hdrplusdata.org
     - +.hindiweb.com
-    - +.blogspot.bj
+    - +.firebaseapp.com
     - +.html5rocks.com
     - +.hwgo.com
     - +.iamremarkable.org
@@ -536,6 +534,7 @@ payload:
     - +.schemer.com
     - +.google.sn
     - +.gv.com
+    - +.blogspot.in
     - +.slides.new
     - +.google.cv
     - +.google.am
@@ -554,7 +553,7 @@ payload:
     - +.tfhub.dev
     - +.thecleversense.com
     - +.thegooglestore.com
-    - +.blogspot.bg
+    - +.firebase.io
     - +.thinkquarterly.com
     - +.thinkwithgoogle.com
     - +.tiltbrush.com
@@ -583,7 +582,7 @@ payload:
     - +.widevine.com
     - +.withgoogle.com
     - +.womenwill.com
-    - +.blogspot.be
+    - +.firebase.dev
     - +.womenwill.id
     - +.womenwill.in
     - +.womenwill.mx
@@ -597,17 +596,17 @@ payload:
     - +.xn--gogl-1nd42e.com
     - +.xplr.co
     - +.zukunftswerkstatt.de
-    - +.deps.dev
-    - +.deps.info
-    - +.opensourceinsight.dev
-    - +.opensourceinsights.dev
-    - +.googleplay.com
-    - +.xn--ngstr-lra8j.com
-    - +.blogspot.ba
-    - +.blogspot.am
-    - +.blogspot.al
-    - +.blogspot.ae
-    - +.blogspot.mx
+    - +.flutter.dev
+    - +.flutterapp.com
+    - +.pub.dev
+    - +.go-lang.com
+    - +.go-lang.net
+    - +.go-lang.org
+    - +.go.dev
+    - +.godoc.org
+    - +.golang.com
+    - +.golang.net
+    - +.golang.org
     - +.charlestonroadregistry.com
     - +.crr.com
     - +.get.app
@@ -620,6 +619,16 @@ payload:
     - +.iam.soy
     - +.new.day
     - +.xn--p8j9a0d9c9a.xn--q9jyb4c
+    - +.v8.dev
+    - +.v8project.org
+    - +.kaggle.com
+    - +.kaggle.io
+    - +.kaggle.net
+    - +.kaggleusercontent.com
+    - +.deps.dev
+    - +.deps.info
+    - +.opensourceinsight.dev
+    - +.opensourceinsights.dev
     - +.polymer-project.org
     - +.polymerproject.org
     - +.google.ae
@@ -721,19 +730,18 @@ payload:
     - +.youtube.cz
     - +.youtube.de
     - +.youtube.dk
-    - +.blogspot.nl
-    - +.v8project.org
-    - +.v8.dev
-    - +.pub.dev
-    - +.flutterapp.com
-    - +.flutter.dev
-    - +.dartpad.dev
-    - +.dartlang.org
-    - +.dart.dev
-    - +.fastlane.tools
-    - +.fastlane.ci
-    - +.google.com.pe
+    - +.firebase.com
+    - +.crashlytics.com
+    - +.google.com.pg
     - +.google.co.ke
+    - +.youtube.com.tw
+    - +.youtube.com.tr
+    - +.youtube.com.tn
+    - +.youtube.com.sv
+    - +.youtube.com.sg
+    - +.youtube.com.sa
+    - +.youtube.com.ro
+    - +.youtube.com.qa
     - +.youtube.com.py
     - +.youtube.com.pt
     - +.youtube.com.pk
@@ -796,14 +804,6 @@ payload:
     - +.youtube.co.ae
     - +.google.co.ao
     - +.google.co.bw
-    - +.youtube.com.sa
-    - +.youtube.com.sg
-    - +.youtube.com.sv
-    - +.youtube.com.tn
-    - +.youtube.com.tr
-    - +.youtube.com.tw
-    - +.youtube.com.ua
-    - +.youtube.com.uy
     - +.youtube.com.ve
     - +.youtube.co.zw
     - +.womenwill.com.br
@@ -816,8 +816,8 @@ payload:
     - +.google.com.ua
     - +.google.com.tw
     - +.google.com.tr
-    - +.google.com.tj
-    - +.blogspot.com.uy
+    - +.google.com.my
+    - +.google.com.sv
     - +.google.com.sl
     - +.google.com.sg
     - +.google.com.sb
@@ -827,17 +827,18 @@ payload:
     - +.google.com.pr
     - +.google.com.pk
     - +.google.com.ph
-    - +.google.com.pg
-    - +.youtube.com.ro
-    - +.blogspot.com.cy
+    - +.youtube.com.uy
+    - +.google.com.mt
+    - +.google.co.ck
+    - +.google.com.pe
+    - +.google.com.pa
     - +.google.com.om
     - +.google.com.np
     - +.google.com.ni
     - +.google.com.ng
     - +.google.com.na
-    - +.google.com.my
+    - +.google.com.tj
     - +.google.com.mx
-    - +.google.com.mt
     - +.google.com.mm
     - +.google.com.ly
     - +.google.com.lb
@@ -855,26 +856,6 @@ payload:
     - +.google.com.do
     - +.google.com.cy
     - +.google.com.cu
-    - +.blogspot.com.tr
-    - +.blogspot.com.es
-    - +.google.com.sv
-    - +.blogspot.com.ar
-    - +.google.com.pa
-    - +.blogspot.com.eg
-    - +.blogspot.com.ee
-    - +.blogspot.com.au
-    - +.blogspot.com.co
-    - +.blogspot.com.ng
-    - +.blogspot.com.br
-    - +.blogspot.com.mt
-    - +.blogspot.co.za
-    - +.blogspot.co.uk
-    - +.blogspot.co.nz
-    - +.blogspot.co.ke
-    - +.blogspot.co.il
-    - +.blogspot.co.id
-    - +.blogspot.co.at
-    - +.blogspot.com.by
     - +.google.com.co
     - +.google.com.bz
     - +.google.com.br
@@ -902,11 +883,30 @@ payload:
     - +.google.co.ma
     - +.google.co.ls
     - +.google.co.kr
-    - +.youtube.com.qa
+    - +.youtube.com.ua
     - +.google.co.jp
-    - +.google.co.ck
     - +.google.co.in
     - +.google.co.il
+    - +.blogspot.com.tr
+    - +.blogspot.com.es
+    - +.blogspot.com.uy
+    - +.blogspot.com.ar
+    - +.blogspot.com.cy
+    - +.blogspot.com.eg
+    - +.blogspot.com.ee
+    - +.blogspot.com.au
+    - +.blogspot.com.co
+    - +.blogspot.com.ng
+    - +.blogspot.com.br
+    - +.blogspot.com.mt
+    - +.blogspot.co.za
+    - +.blogspot.co.uk
+    - +.blogspot.co.nz
+    - +.blogspot.co.ke
+    - +.blogspot.co.il
+    - +.blogspot.co.id
+    - +.blogspot.co.at
+    - +.blogspot.com.by
     - +.google.co.id
     - +.google.co.cr
     - +.google.cn
@@ -1082,6 +1082,13 @@ payload:
     - alt5-mtalk.google.com
     - alt6-mtalk.google.com
     - mtalk.google.com
+    - +.ggpht.cn
+    - +.ads.youtube.com
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
     - redirector.c.play.google.com
     - pki-goog.l.google.com
     - c.pki.goog
@@ -1090,10 +1097,3 @@ payload:
     - crl.pki.goog
     - crls.pki.goog
     - ocsp.pki.goog
-    - +.ggpht.cn
-    - +.ads.youtube.com
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com
