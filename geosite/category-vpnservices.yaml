@@ -22,29 +22,18 @@ payload:
     - +.ssrpass.pw
     - +.stc-server.com
     - +.hutao.cloud
-    - +.n3ro.lol
-    - +.n3ro.net
-    - +.n3ro.wtf
-    - +.nordcdn.com
-    - +.nordvpn.com
-    - +.squirrelvpn.com
-    - +.squirrelgroup.net
-    - +.928.plus
-    - +.zind.cloud
-    - +.boslife.biz
-    - +.boslife.net
-    - +.hitun.io
-    - +.xn--90wwvt03e.com
-    - +.cylink.pro
-    - +.cylink0122.icu
     - +.duyaoss.com
     - +.duyaossr.com
     - +.shadowsocks.com
     - +.shadowsocks.nl
-    - +.justmysocks.net
-    - +.justmysocks1.net
-    - +.justmysocks2.net
-    - +.justmysocks4.net
+    - +.surflite.co
+    - +.surflite.net
+    - +.cylink.pro
+    - +.cylink0122.icu
+    - +.hitun.io
+    - +.xn--90wwvt03e.com
+    - +.squirrelvpn.com
+    - +.squirrelgroup.net
     - +.vilavpn.com
     - +.vilavpn.xyz
     - +.vilavpn1.xyz
@@ -54,11 +43,21 @@ payload:
     - +.vilavpn5.xyz
     - +.vilavpn6.xyz
     - +.vilavpn7.xyz
-    - +.airport-gov-cn.com
-    - +.cnix-gov-cn.com
-    - +.xn--d4ty0ojsqzfd.com
-    - +.surflite.co
-    - +.surflite.net
+    - +.boslife.biz
+    - +.boslife.net
+    - +.justmysocks.net
+    - +.justmysocks1.net
+    - +.justmysocks2.net
+    - +.justmysocks4.net
+    - +.n3ro.lol
+    - +.n3ro.net
+    - +.n3ro.wtf
+    - +.nordcdn.com
+    - +.nordvpn.com
+    - +.paofu.cloud
+    - +.paofuyun.me
+    - +.928.plus
+    - +.zind.cloud
     - +.dlercloud.com
     - +.dlercloud.org
     - +.dlercloud.me
@@ -66,5 +65,6 @@ payload:
     - +.nexitally.com
     - +.nexitallysafe.com
     - +.nexitcore.com
-    - +.paofu.cloud
-    - +.paofuyun.me
+    - +.airport-gov-cn.com
+    - +.cnix-gov-cn.com
+    - +.xn--d4ty0ojsqzfd.com

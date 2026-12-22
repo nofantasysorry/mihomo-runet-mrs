@@ -5,7 +5,7 @@ payload:
     - throneproj.github.io
     - trojan-gfw.github.io
     - xtls.github.io
-    - +.whonix.org
+    - +.wikileaks.org
     - +.stash.ws
     - +.akasha.world
     - +.amnezia.org
@@ -54,27 +54,41 @@ payload:
     - +.sing-box.app
     - +.sspanel.net
     - +.stash.wiki
-    - +.wikileaks.org
+    - +.wireguard.com
     - +.stunnel.org
     - +.telex.cc
     - +.tribler.org
     - +.tunsafe.com
     - +.turkeyblocks.org
-    - +.torproject.org
     - +.uproxy.org
     - +.vpnrouter.homes
     - +.vuvuzela.io
     - +.wgtunnel.com
-    - +.wiresock.net
-    - +.ahmia.fi
-    - +.crustwebsites.net
-    - +.2dust.link
+    - +.whonix.org
     - +.zeronet.io
-    - +.epicbrowser.com
+    - +.ahmia.fi
+    - +.pao-pao.net
+    - +.2dust.link
+    - +.citizenlab.ca
+    - +.citizenlab.org
     - +.haveibeenpwned.com
     - +.pwnedpasswords.com
-    - +.softether.org
-    - +.softether-download.com
+    - +.torproject.org
+    - +.epicbrowser.com
+    - +.applecensorship.com
+    - +.freebrowser.org
+    - +.freewechat.com
+    - +.freeweibo.com
+    - +.freezhihu.org
+    - +.googlecensorship.org
+    - +.googleplaycensorship.com
+    - +.greatfire.org
+    - +.greatfirevpn.com
+    - +.manyvoices.news
+    - +.wiresock.net
+    - +.wikiunblocked.org
+    - +.getlantern.org
+    - +.lantern.io
     - +.ipns.co
     - +.ipfs.tech
     - +.cloudflare-ipfs.com
@@ -85,45 +99,31 @@ payload:
     - +.via0.com
     - +.nftstorage.link
     - +.jorropo.net
-    - +.wireguard.com
+    - +.crustwebsites.net
     - +.4everland.io
     - +.dweb.link
-    - +.lantern.io
-    - +.getlantern.org
-    - +.wikiunblocked.org
-    - +.pao-pao.net
-    - +.manyvoices.news
-    - +.greatfirevpn.com
-    - +.greatfire.org
-    - +.googleplaycensorship.com
     - +.ceno.app
     - +.censorship.no
-    - +.citizenlab.ca
-    - +.citizenlab.org
-    - +.paskoocheh.com
     - +.v2ray.com
     - +.v2ray.cool
-    - +.v2fly.org
-    - +.opengw.net
-    - +.vpngate.jp
     - +.vpngate.net
+    - +.vpngate.jp
+    - +.opengw.net
+    - +.softether-download.com
+    - +.softether.org
+    - +.v2fly.org
     - +.docs.rw
     - +.log.rw
     - +.remna.dev
     - +.remna.st
     - +.try.rw
-    - +.applecensorship.com
-    - +.freebrowser.org
-    - +.freewechat.com
-    - +.freeweibo.com
-    - +.freezhihu.org
-    - +.googlecensorship.org
-    - +.ipfs.fleek.co
-    - +.ipfs.lain.la
-    - +.ipfs.best-practice.se
+    - +.paskoocheh.com
     - +.ipfs.eternum.io
     - +.gateway.pinata.cloud
     - +.ipfs.runfission.com
     - +.ipfs.anonymize.com
     - +.twister.net.co
+    - +.ipfs.best-practice.se
+    - +.ipfs.lain.la
+    - +.ipfs.fleek.co
     - +.ipfs.eth.aragon.network

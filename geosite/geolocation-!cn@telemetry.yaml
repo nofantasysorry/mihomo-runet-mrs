@@ -1,31 +1,19 @@
 payload:
-    - +.paypalbeacon.com
-    - sentry.ppy.sh
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
     - dc.services.visualstudio.com
     - rt.services.visualstudio.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - http-intake.logs.us5.datadoghq.com
-    - o1158394.ingest.us.sentry.io
-    - sentry.ppy.sh
-    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
-    - +.ffe390afd658c19dcbf707e0597b846d.de
-    - +.cloudflareinsights.com
-    - +.akstat.io
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - +.adobestats.io
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
     - +.data.microsoft.com
     - +.telemetry.microsoft.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
     - +.in.applicationinsights.azure.com
     - dc.applicationinsights.azure.com
     - live.applicationinsights.azure.com
@@ -33,7 +21,19 @@ payload:
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
+    - +.adobestats.io
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
     - incoming.telemetry.mozilla.org
     - incoming-telemetry.thunderbird.net
+    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
+    - +.ffe390afd658c19dcbf707e0597b846d.de
+    - sentry.ppy.sh
+    - +.akstat.io
+    - +.cloudflareinsights.com
+    - sentry.ppy.sh
+    - http-intake.logs.us5.datadoghq.com
+    - o1158394.ingest.us.sentry.io
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.paypalbeacon.com

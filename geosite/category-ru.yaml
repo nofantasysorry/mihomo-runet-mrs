@@ -1,9 +1,6 @@
 payload:
-    - sberpro.vedomosti.ru
     - st-ok-pts.cdn-vk.ru
     - st-ok.cdn-vk.ru
-    - kp-config-smart-tv.akamaized.net
-    - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
     - bilet.nspk.ru
     - metro.spb.ru
     - mos.transport.vtb.ru
@@ -11,11 +8,14 @@ payload:
     - transport.mos.ru
     - arenda.yandex.ru
     - taxi.yandex.ru
-    - edu.tinkoff.ru
-    - education.tbank.ru
+    - mvideo.edna.io
+    - sberpro.vedomosti.ru
     - kp-config-smart-tv.akamaized.net
     - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-    - mvideo.edna.io
+    - kp-config-smart-tv.akamaized.net
+    - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
+    - edu.tinkoff.ru
+    - education.tbank.ru
     - +.moscow
     - +.yandex
     - +.xn--p1ai
@@ -28,7 +28,6 @@ payload:
     - +.tatar
     - +.su
     - +.ru
-    - +.ucoz.club
     - +.netmonet.co
     - +.tips.tips
     - +.adygtelecom.com
@@ -63,85 +62,26 @@ payload:
     - +.public.express
     - +.xlnk.ms
     - +.mfa.center
-    - +.kontur-inc.com
-    - +.kontur.host
-    - +.ktalk.host
-    - +.cdek.shopping
-    - +.ideco.dev
-    - +.myoffice.team
-    - +.genetic-technologies.am
-    - +.genotek.am
-    - +.genotek.es
-    - +.genotek.eu
-    - +.genotek.health
-    - +.eligens.cl
-    - +.eligens.io
-    - +.megamarket.tech
-    - +.sberauto.com
-    - +.sberbank-tele.com
-    - +.sbercloud.tech
-    - +.cloudru.cn
-    - +.eaptechka.online
-    - +.giga.chat
-    - +.jivo.chat
-    - +.jivochat.com
-    - +.jivochat.de
-    - +.jivochat.es
-    - +.jivochat.ng
-    - +.jivosite.com
-    - +.sber.pro
-    - +.accesspoint.uz
-    - +.getsynapse.io
-    - +.zvuk-b2b.com
-    - +.zvuk.com
-    - +.2gis.cz
-    - +.2gis.ae
-    - +.2gis.az
-    - +.2gis.by
-    - +.2gis.com
-    - +.2gis.tech
-    - +.2gis.am
-    - +.2gis.ge
-    - +.2gis.kz
-    - +.2gis.kg
-    - +.2gis.tj
-    - +.2gis.uz
-    - +.spasibo.market
-    - +.spasibo.digital
-    - +.okkoapi.tv
-    - +.okko.sport
-    - +.okko.tv
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sberbank.com
-    - +.joyreactor.cc
-    - +.opennet.dev
-    - +.sky.pro
-    - +.standoff365.com
-    - +.ptsecurity.com
-    - +.yaplakal.com
-    - +.carrot-mail.io
-    - +.carrotquest-mail.io
-    - +.carrotquest.app
-    - +.carrotquest.io
-    - +.carrottrack.app
-    - +.dashly.app
-    - +.dashly.help
-    - +.dashly.io
-    - +.dashly.me
-    - +.dashlytrack.app
-    - +.mail-carrotquest.io
-    - +.pushgrow.io
-    - +.kvantora.ai
-    - +.gerwin.io
-    - +.tokenator.top
-    - +.rugpt.io
-    - +.copymonkey.app
-    - +.devmachine.ai
-    - +.robotext.io
-    - +.polza.ai
-    - +.oskelly.co
-    - +.acmvid.com
+    - +.ds-servers.com
+    - +.dsn.host
+    - +.dsncdn.net
+    - +.netcraze.club
+    - +.netcraze.link
+    - +.netcraze.pro
+    - +.servicepipe.tech
+    - +.smena.cafe
+    - +.megafon.cloud
+    - +.megafon.com
+    - +.hellodoc.app
+    - +.reso-med.com
+    - +.medsi.com
+    - +.medrocket.me
+    - +.medsi.pro
+    - +.smartmed.pro
+    - +.reaviz.com
+    - +.emias.info
+    - +.gorzdrav.org
+    - +.pz.help
     - +.drweb.by
     - +.drweb.cn
     - +.drweb.com
@@ -152,7 +92,154 @@ payload:
     - +.drweb-av.es
     - +.drweb-av.it
     - +.drweb-av.pl
-    - +.magnit.com
+    - +.mts-ws.net
+    - +.at.ua
+    - +.dbo-dengi.online
+    - +.tvoyodbo.online
+    - +.ideco.dev
+    - +.timeweb.cloud
+    - +.timeweb.com
+    - +.timeweb.org
+    - +.timeweb.tech
+    - +.timewebcloud.kz
+    - +.twc1.net
+    - +.joyreactor.cc
+    - +.opennet.dev
+    - +.yaplakal.com
+    - +.kaspersky.nl
+    - +.kaspersky.be
+    - +.kaspersky.my
+    - +.kaspersky.ca
+    - +.kaspersky.se
+    - +.kaspersky.rs
+    - +.kaspersky.ro
+    - +.kaspersky.ma
+    - +.kaspersky.pt
+    - +.kaspersky.es
+    - +.kaspersky.com
+    - +.kaspersky-labs.com
+    - +.kaspersky.kz
+    - +.kaspersky.it
+    - +.kaspersky.gr
+    - +.kaspersky.fr
+    - +.kaspersky.cz
+    - +.kaspersky.de
+    - +.kaspersky.dk
+    - +.kaspersky.dz
+    - +.kaspersky.fi
+    - +.ukit.me
+    - +.ukit.group
+    - +.ukit.com
+    - +.ukit.ai
+    - +.ucozmedia.com
+    - +.ucoz.ua
+    - +.ucoz.club
+    - +.ucozmail.com
+    - +.ucoz.pl
+    - +.ucoz.org
+    - +.botmechanic.io
+    - +.mindbox.cloud
+    - +.mindbox.group
+    - +.mindbox.site
+    - +.mindbox.so
+    - +.popmechanic.io
+    - +.kvantora.ai
+    - +.gerwin.io
+    - +.tokenator.top
+    - +.rugpt.io
+    - +.copymonkey.app
+    - +.devmachine.ai
+    - +.robotext.io
+    - +.giga.chat
+    - +.polza.ai
+    - +.ucoz.net
+    - +.ucoz.md
+    - +.ucoz.lv
+    - +.beget.app
+    - +.beget.cloud
+    - +.beget.com
+    - +.beget.de
+    - +.beget.email
+    - +.beget.hosting
+    - +.beget.pro
+    - +.beget.tech
+    - +.begetcdn.cloud
+    - +.sprut.io
+    - +.myoffice.team
+    - +.ptsecurity.com
+    - +.standoff365.com
+    - +.bitrix.info
+    - +.bitrix24.com
+    - +.bitrix24.net
+    - +.bitrix24.tech
+    - +.bitrix24public.com
+    - +.bitrixphone.com
+    - +.bitrixsoft.com
+    - +.sky.pro
+    - +.flowwow-images.com
+    - +.flowwow.com
+    - +.funpay.com
+    - +.sfunpay.com
+    - +.ozon.tm
+    - +.ozon.tech
+    - +.ozon.app
+    - +.ozon.by
+    - +.ozon.com
+    - +.ozon.travel
+    - +.ozon.dev
+    - +.ozon.express
+    - +.ozon.global
+    - +.ozoncamp.pro
+    - +.ozon.li
+    - +.ozon.market
+    - +.xn--e1adjldbbpv.xn--90ais
+    - +.rocketozon.by
+    - +.ozon.kz
+    - +.ozoncom.by
+    - +.ozonglobalevents.com
+    - +.ozonpartners.by
+    - +.ozonrocet.by
+    - +.ozonroket.by
+    - +.ozonru.com
+    - +.ozonru.eu
+    - +.ozonru.me
+    - +.ozonusercontent.com
+    - +.mp.world
+    - +.paywb.com
+    - +.wbstatic.net
+    - +.rwbautomation.tech
+    - +.warehouse.domains
+    - +.wb.am
+    - +.wb.kg
+    - +.wb.kz
+    - +.wbautomation.tech
+    - +.wbcontent.net
+    - +.wbr.by
+    - +.wbwh.tech
+    - +.wibes.com
+    - +.wildberries.am
+    - +.wildberries.by
+    - +.wildberries.es
+    - +.wildberries.eu
+    - +.wildberries.ge
+    - +.wildberries.kg
+    - +.wildberries.kz
+    - +.wildberries.tj
+    - +.wildberries.tm
+    - +.wildberries.uz
+    - +.xn--90ab.com
+    - +.poudobnee.com
+    - +.autoru.me
+    - +.cm.expert
+    - +.avito.com
+    - +.avito.st
+    - +.avito.tech
+    - +.cian.site
+    - +.ucoz.kz
+    - +.ucoz.hu
+    - +.ucoz.fr
+    - +.ucoz.es
+    - +.ucoz.de
     - +.armgs.team
     - +.bargipsy.com
     - +.boosty.to
@@ -254,6 +341,7 @@ payload:
     - +.my.com
     - +.dev-my.games
     - +.it-territory.com
+    - +.knightspeak.com
     - +.my.games
     - +.pixonic.com
     - +.prod-my.games
@@ -306,49 +394,42 @@ payload:
     - +.vkpay.app
     - +.vkpay.com
     - +.vkpay.io
-    - +.kaspersky.nl
-    - +.kaspersky.be
-    - +.kaspersky.my
-    - +.kaspersky.ca
-    - +.kaspersky.se
-    - +.kaspersky.rs
-    - +.kaspersky.ro
-    - +.kaspersky.ma
-    - +.kaspersky.pt
-    - +.kaspersky.es
-    - +.kaspersky.com
-    - +.kaspersky-labs.com
-    - +.kaspersky.kz
-    - +.kaspersky.it
-    - +.kaspersky.gr
-    - +.kaspersky.fr
-    - +.kaspersky.cz
-    - +.kaspersky.de
-    - +.kaspersky.dk
-    - +.kaspersky.dz
-    - +.kaspersky.fi
-    - +.sokolov.io
-    - +.x5static.net
-    - +.x5.tech
-    - +.x5.team
-    - +.emias.info
-    - +.edu22.info
-    - +.netschool.website
-    - +.kchr.info
-    - +.ukit.com
-    - +.volganet.net
-    - +.khural.org
-    - +.sobranie.info
-    - +.admkamyshin.info
-    - +.barnaul.org
-    - +.kaspiysk.org
-    - +.murom.info
-    - +.novoshakhtinsk.org
-    - +.ntagil.org
-    - +.oskol.city
-    - +.rubtsovsk.org
-    - +.x5.media
-    - +.x5.group
+    - +.ucoztemplates.com
+    - +.chipcore.com
+    - +.haicomdc.com
+    - +.selcdn.net
+    - +.selectel.academy
+    - +.selectel.blog
+    - +.selectel.com
+    - +.selectel.dev
+    - +.selectel.info
+    - +.selectel.io
+    - +.selectel.live
+    - +.servercore.com
+    - +.servercore.live
+    - +.slc.tl
+    - +.tehnodom.com
+    - +.vscale.blog
+    - +.vscale.io
+    - +.callbackkiller.com
+    - +.cbkiller.com
+    - +.envybox.company
+    - +.envybox.family
+    - +.envybox.io
+    - +.envybox.kg
+    - +.envycdp.com
+    - +.envycrm.com
+    - +.saas-support.com
+    - +.whitesaas.com
+    - +.mobile-bb.com
+    - +.bk6bba-resources.com
+    - +.fon.bet
+    - +.fon.promo
+    - +.cdek.shopping
+    - +.sistema-capital.com
+    - +.renins.com
+    - +.lexgarant.com
+    - +.amt-insurance.com
     - +.rtde.live
     - +.de-rt.org
     - +.eadaily.com
@@ -463,77 +544,106 @@ payload:
     - +.rt-school.online
     - +.ruptly.agency
     - +.ruptly.tv
-    - +.x5.digital
-    - +.x5.com
-    - +.beget.app
-    - +.beget.cloud
-    - +.beget.com
-    - +.beget.de
-    - +.beget.email
-    - +.beget.hosting
-    - +.beget.pro
-    - +.beget.tech
-    - +.begetcdn.cloud
-    - +.sprut.io
-    - +.bitrix.info
-    - +.bitrix24.com
-    - +.bitrix24.net
-    - +.bitrix24.tech
-    - +.bitrix24public.com
-    - +.bitrixphone.com
-    - +.bitrixsoft.com
-    - +.usocial.pro
-    - +.ucoz.co
-    - +.ucoz.ae
-    - +.ucoz.com
     - +.ucoz.site
-    - +.ucoztemplates.com
-    - +.ucoz.de
-    - +.ucoz.es
-    - +.ucoz.fr
-    - +.ucoz.hu
-    - +.ucoz.kz
-    - +.ucoz.lv
-    - +.ucoz.md
-    - +.ucoz.net
-    - +.ucoz.org
-    - +.ucoz.pl
-    - +.ucozmail.com
+    - +.ucoz.com
+    - +.carrot-mail.io
+    - +.carrotquest-mail.io
+    - +.carrotquest.app
+    - +.carrotquest.io
+    - +.carrottrack.app
+    - +.dashly.app
+    - +.dashly.help
+    - +.dashly.io
+    - +.dashly.me
+    - +.dashlytrack.app
+    - +.mail-carrotquest.io
+    - +.pushgrow.io
+    - +.edu22.info
+    - +.netschool.website
+    - +.kchr.info
     - +.ru.com
-    - +.ucoz.ua
-    - +.ucozmedia.com
-    - +.knightspeak.com
-    - +.ukit.group
-    - +.ukit.me
-    - +.at.ua
-    - +.x5.ai
-    - +.perekrestok.com
-    - +.okolo.app
-    - +.bk6bba-resources.com
-    - +.fon.bet
-    - +.fon.promo
-    - +.mobile-bb.com
+    - +.wildberries.lt
+    - +.volganet.net
+    - +.khural.org
+    - +.sobranie.info
+    - +.admkamyshin.info
+    - +.barnaul.org
+    - +.kaspiysk.org
+    - +.murom.info
+    - +.novoshakhtinsk.org
+    - +.ntagil.org
+    - +.oskol.city
+    - +.rubtsovsk.org
+    - +.ucoz.ae
+    - +.durovscode.com
+    - +.seclab.lat
+    - +.ixbt.com
+    - +.ixbt.games
+    - +.ixbt.pro
+    - +.ixbt.market
+    - +.ixbt.media
+    - +.ixbt.shop
+    - +.ixbt.site
+    - +.ixbt.video
+    - +.greywallpass.com
+    - +.avs.io
+    - +.aviasales.com
+    - +.mosmetro.tech
+    - +.gismeteo.by
+    - +.gismeteo.com
+    - +.gismeteo.net
+    - +.gismeteo.st
+    - +.meteofor.com
+    - +.meteofor.st
+    - +.tilda.cc
+    - +.tilda.ws
+    - +.tildaapi.com
+    - +.tildacdn.com
+    - +.tildacdn.net
+    - +.zsttk.net
+    - +.reg.cloud
+    - +.reg.com
+    - +.whoosh.bike
     - +.gramotei.online
     - +.tak-pravilno.com
     - +.tomyo.app
     - +.mel.fm
-    - +.hh.by
-    - +.hh.kz
-    - +.rabota.by
-    - +.botmechanic.io
-    - +.mindbox.cloud
-    - +.mindbox.group
-    - +.mindbox.site
-    - +.mindbox.so
-    - +.popmechanic.io
-    - +.whoosh.bike
-    - +.megafon.cloud
-    - +.megafon.com
-    - +.zsttk.net
-    - +.sistema-capital.com
-    - +.renins.com
-    - +.lexgarant.com
-    - +.amt-insurance.com
+    - +.ucoz.co
+    - +.genetic-technologies.am
+    - +.genotek.am
+    - +.genotek.es
+    - +.genotek.eu
+    - +.genotek.health
+    - +.eligens.cl
+    - +.eligens.io
+    - +.usocial.pro
+    - +.dodois.com
+    - +.dodois.io
+    - +.dodopizza.com
+    - +.dodostatic.net
+    - +.evrasia.rest
+    - +.fix-price.com
+    - +.lenta.com
+    - +.lenta.tech
+    - +.ostin.com
+    - +.uni.rest
+    - +.unirest.tech
+    - +.magnit.com
+    - +.acmvid.com
+    - +.oskelly.co
+    - +.5post.market
+    - +.chizhik.club
+    - +.okolo.app
+    - +.perekrestok.com
+    - +.x5.ai
+    - +.x5.com
+    - +.x5.digital
+    - +.x5.group
+    - +.x5.media
+    - +.x5.team
+    - +.x5.tech
+    - +.x5static.net
+    - +.sokolov.io
     - +.groupib.ae
     - +.cert-gib.com
     - +.group-ib.com
@@ -555,224 +665,65 @@ payload:
     - +.f6.dev
     - +.f6.security
     - +.facct.email
-    - +.mts-ws.net
-    - +.dbo-dengi.online
-    - +.tvoyodbo.online
-    - +.servicepipe.tech
-    - +.smena.cafe
-    - +.netcraze.club
-    - +.netcraze.link
-    - +.netcraze.pro
-    - +.tilda.cc
-    - +.tilda.ws
-    - +.tildaapi.com
-    - +.tildacdn.com
-    - +.tildacdn.net
-    - +.callbackkiller.com
-    - +.cbkiller.com
-    - +.envybox.company
-    - +.envybox.family
-    - +.envybox.io
-    - +.envybox.kg
-    - +.envycdp.com
-    - +.envycrm.com
-    - +.saas-support.com
-    - +.whitesaas.com
-    - +.durovscode.com
-    - +.seclab.lat
-    - +.ixbt.com
-    - +.ixbt.games
-    - +.ixbt.pro
-    - +.ixbt.market
-    - +.ixbt.media
-    - +.ixbt.shop
-    - +.ixbt.site
-    - +.ixbt.video
+    - +.kontur-inc.com
+    - +.kontur.host
+    - +.ktalk.host
+    - +.megamarket.tech
+    - +.sberauto.com
+    - +.sberbank-tele.com
+    - +.sbercloud.tech
+    - +.cloudru.cn
+    - +.eaptechka.online
+    - +.jivo.chat
+    - +.jivochat.com
+    - +.jivochat.de
+    - +.jivochat.es
+    - +.jivochat.ng
+    - +.jivosite.com
+    - +.sber.pro
+    - +.accesspoint.uz
+    - +.getsynapse.io
+    - +.zvuk-b2b.com
+    - +.zvuk.com
+    - +.2gis.cz
+    - +.2gis.ae
+    - +.2gis.az
+    - +.2gis.by
+    - +.2gis.com
+    - +.2gis.tech
+    - +.2gis.am
+    - +.2gis.ge
+    - +.2gis.kz
+    - +.2gis.kg
+    - +.2gis.tj
+    - +.2gis.uz
+    - +.spasibo.market
+    - +.spasibo.digital
+    - +.okkoapi.tv
+    - +.okko.sport
+    - +.okko.tv
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sberbank.com
+    - +.rabota.by
+    - +.hh.kz
     - +.promodj.com
     - +.beeline.tv
     - +.kinescopecdn.net
     - +.trbcdn.net
     - +.24h.tv
     - +.volna.top
+    - +.restream-media.net
     - +.ivicdn.tv
     - +.premier.one
     - +.smotreshka.tv
     - +.kinorium.com
     - +.cdnvideohub.com
     - +.ivi.tv
-    - +.rutube.sport
-    - +.wink.am
-    - +.restream-media.net
     - +.more.tv
-    - +.chipcore.com
-    - +.haicomdc.com
-    - +.selcdn.net
-    - +.selectel.academy
-    - +.selectel.blog
-    - +.selectel.com
-    - +.selectel.dev
-    - +.selectel.info
-    - +.selectel.io
-    - +.selectel.live
-    - +.servercore.com
-    - +.servercore.live
-    - +.slc.tl
-    - +.tehnodom.com
-    - +.vscale.blog
-    - +.vscale.io
-    - +.avito.com
-    - +.avito.st
-    - +.avito.tech
-    - +.cian.site
-    - +.poudobnee.com
-    - +.flowwow-images.com
-    - +.flowwow.com
-    - +.funpay.com
-    - +.sfunpay.com
-    - +.ozon.tm
-    - +.ozon.tech
-    - +.ozon.app
-    - +.ozon.by
-    - +.ozon.com
-    - +.ozon.travel
-    - +.ozon.dev
-    - +.ozon.express
-    - +.ozon.global
-    - +.ozoncamp.pro
-    - +.ozon.li
-    - +.ozon.market
-    - +.xn--e1adjldbbpv.xn--90ais
-    - +.rocketozon.by
-    - +.ozon.kz
-    - +.ozoncom.by
-    - +.ozonglobalevents.com
-    - +.ozonpartners.by
-    - +.ozonrocet.by
-    - +.ozonroket.by
-    - +.ozonru.com
-    - +.ozonru.eu
-    - +.ozonru.me
-    - +.ozonusercontent.com
-    - +.mp.world
-    - +.paywb.com
-    - +.rwbautomation.tech
-    - +.warehouse.domains
-    - +.wb.am
-    - +.wb.kg
-    - +.wb.kz
-    - +.wbcontent.net
-    - +.wbr.by
-    - +.wbstatic.net
-    - +.wbwh.tech
-    - +.wibes.com
-    - +.wildberries.am
-    - +.wildberries.by
-    - +.wildberries.es
-    - +.wildberries.eu
-    - +.wildberries.ge
-    - +.wildberries.kg
-    - +.wildberries.kz
-    - +.wildberries.lt
-    - +.wildberries.tj
-    - +.wildberries.tm
-    - +.wildberries.uz
-    - +.xn--90ab.com
-    - +.wbautomation.tech
-    - +.cm.expert
-    - +.autoru.me
-    - +.greywallpass.com
-    - +.avs.io
-    - +.aviasales.com
-    - +.mosmetro.tech
-    - +.ds-servers.com
-    - +.dsn.host
-    - +.dsncdn.net
-    - +.gismeteo.by
-    - +.gismeteo.com
-    - +.gismeteo.net
-    - +.gismeteo.st
-    - +.meteofor.com
-    - +.meteofor.st
-    - +.reg.cloud
-    - +.reg.com
-    - +.alfabank.sale
-    - +.alfabank.st
-    - +.payzonaecom.com
-    - +.bank131.com
-    - +.gazprombank.com
-    - +.gazprombank.investments
-    - +.moex.com
-    - +.pvubank.com
-    - +.home.bank
-    - +.hva.im
-    - +.tochka-tech.com
-    - +.tochka.com
-    - +.ubs.com
-    - +.vtb-direct.com
-    - +.vtb.com
-    - +.vtbglobalperspectives.com
-    - +.yandex-bank.net
-    - +.best2pay.net
-    - +.koronapay.com
-    - +.rbsgate.com
-    - +.rbsuat.com
-    - +.alefbank.com
-    - +.energotransbank.com
-    - +.maritimebank.com
-    - +.priovtb.com
-    - +.pskb.com
-    - +.prodcontest.com
-    - +.xn--h1ao.site
-    - +.4epenaxa.com
-    - +.atomyze.tech
-    - +.codeseason.by
-    - +.etna.ai
-    - +.jump.taxi
-    - +.koshelek.app
-    - +.rosbank-credit.com
-    - +.safeliner.tech
-    - +.sage-observability.tech
-    - +.t-bank.by
-    - +.alfa.me
-    - +.t-finance.group
-    - +.t-tech.dev
-    - +.t-tech.team
-    - +.t.finance
-    - +.tbank-online.com
-    - +.tdev.by
-    - +.tinkoff-group.com
-    - +.tinkoff.ai
-    - +.tinkoffmobile.com
-    - +.unidraw.io
-    - +.xn--90aifd0az.shop
-    - +.xn--b1aechhj6bof8g5a.site
-    - +.xn--d1abkf4ap.fun
-    - +.chizhik.club
-    - +.5post.market
-    - +.o7.com
-    - +.hellodoc.app
-    - +.reso-med.com
-    - +.medsi.com
-    - +.medrocket.me
-    - +.medsi.pro
-    - +.smartmed.pro
-    - +.reaviz.com
-    - +.gorzdrav.org
-    - +.pz.help
-    - +.comss.club
-    - +.comss.info
-    - +.comss.me
-    - +.comss.net
-    - +.comss.news
-    - +.comss.one
-    - +.comss.online
-    - +.comss.org
-    - +.timeweb.cloud
-    - +.timeweb.com
-    - +.timeweb.org
-    - +.timeweb.tech
-    - +.timewebcloud.kz
-    - +.twc1.net
+    - +.wink.am
+    - +.rutube.sport
+    - +.hh.by
     - +.ru.net
     - +.yandex.kg
     - +.yastat.net
@@ -797,6 +748,7 @@ payload:
     - +.turbopages.org
     - +.ya.cc
     - +.yadi.sk
+    - +.yandex-bank.net
     - +.yandex-team.com
     - +.yandex.aero
     - +.yandex.asia
@@ -851,37 +803,90 @@ payload:
     - +.yango.taxi
     - +.yango.tech
     - +.yangofellowship.com
-    - +.unirest.tech
-    - +.uni.rest
-    - +.ostin.com
-    - +.lenta.tech
-    - +.ukit.ai
-    - +.dodois.com
-    - +.dodois.io
-    - +.dodopizza.com
-    - +.dodostatic.net
-    - +.evrasia.rest
-    - +.fix-price.com
-    - +.lenta.com
-    - +.2gis.com.cy
-    - +.jivochat.com.pe
-    - +.yandex.com.am
-    - +.yandex.com.tr
-    - +.yandex.com.ua
-    - +.yango.co.il
-    - +.gazetarussa.com.br
+    - +.comss.org
+    - +.comss.online
+    - +.comss.one
+    - +.comss.news
+    - +.comss.net
+    - +.comss.me
+    - +.comss.info
+    - +.comss.club
+    - +.alfabank.sale
+    - +.alfabank.st
+    - +.payzonaecom.com
+    - +.bank131.com
+    - +.gazprombank.com
+    - +.gazprombank.investments
+    - +.moex.com
+    - +.pvubank.com
+    - +.home.bank
+    - +.hva.im
+    - +.tochka-tech.com
+    - +.tochka.com
+    - +.ubs.com
+    - +.vtb-direct.com
+    - +.vtb.com
+    - +.vtbglobalperspectives.com
+    - +.best2pay.net
+    - +.koronapay.com
+    - +.rbsgate.com
+    - +.rbsuat.com
+    - +.alefbank.com
+    - +.energotransbank.com
+    - +.maritimebank.com
+    - +.priovtb.com
+    - +.pskb.com
+    - +.prodcontest.com
+    - +.xn--h1ao.site
+    - +.4epenaxa.com
+    - +.atomyze.tech
+    - +.codeseason.by
+    - +.etna.ai
+    - +.jump.taxi
+    - +.koshelek.app
+    - +.rosbank-credit.com
+    - +.safeliner.tech
+    - +.sage-observability.tech
+    - +.t-bank.by
+    - +.alfa.me
+    - +.t-finance.group
+    - +.t-tech.dev
+    - +.t-tech.team
+    - +.t.finance
+    - +.tbank-online.com
+    - +.tdev.by
+    - +.tinkoff-group.com
+    - +.tinkoff.ai
+    - +.tinkoffmobile.com
+    - +.unidraw.io
+    - +.xn--90aifd0az.shop
+    - +.xn--b1aechhj6bof8g5a.site
+    - +.xn--d1abkf4ap.fun
+    - +.o7.com
+    - +.ucoz.com.br
+    - +.ucoz.co.il
     - +.ru.ccb.com
     - +.wildberries.co.il
+    - +.yandex.co.il
+    - +.yandex.com.am
+    - +.yandex.com.ge
+    - +.yandex.com.tr
+    - +.odnoklassniki.co.ee
+    - +.yango.co.il
+    - +.jivochat.co.in
+    - +.jivochat.co.za
+    - +.jivochat.com.br
+    - +.jivochat.com.co
+    - +.jivochat.com.pe
+    - +.jivochat.com.tr
+    - +.2gis.com.cy
+    - +.group-ib.co.uk
+    - +.eligens.com.br
+    - +.gazetarussa.com.br
     - +.ozon.com.by
     - +.ozonru.co.il
     - +.ozon.com.kz
     - +.ewisdom.us.kg
-    - +.group-ib.co.uk
-    - +.ucoz.co.uk
-    - +.ucoz.com.br
-    - +.ucoz.com.ro
-    - +.yandex.co.il
-    - +.yandex.com.ge
     - +.kaspersky.co.in
     - +.kaspersky.co.jp
     - +.kaspersky.co.kr
@@ -895,15 +900,10 @@ payload:
     - +.kaspersky.com.tw
     - +.kaspersky.com.vn
     - +.kaspersky.co.uk
-    - +.odnoklassniki.co.ee
     - +.drweb.co.jp
-    - +.jivochat.co.in
-    - +.jivochat.co.za
-    - +.jivochat.com.br
-    - +.jivochat.com.co
-    - +.jivochat.com.tr
-    - +.ucoz.co.il
-    - +.eligens.com.br
+    - +.yandex.com.ua
+    - +.ucoz.com.ro
+    - +.ucoz.co.uk
     - +.mcc250.pub.3gppnetwork.org
     - +.adriver.ru
     - +.flocktory.com
@@ -911,98 +911,8 @@ payload:
     - +.targetads.io
     - +.terratraf.com
     - +.terratraf.io
-    - metrika.kontur.ru
-    - sentry.kontur.host
-    - +.neon.click
-    - +.sbermarketing.ru
-    - error-tracking.megamarket.tech
-    - metrics.21-school.ru
-    - sentry.sberauto.com
-    - tracing-http.megamarket.tech
-    - +.ads.sber.ru
-    - +.clickstream.sberbank.ru
-    - visor.sberbank.ru
-    - api-eu.carrotquest.app
-    - api-eu.carrotquest.io
-    - api-ru.carrotquest.app
-    - api-ru.carrotquest.io
-    - api-secure.carrotquest.app
-    - api-secure.carrottrack.app
-    - api.carrotquest.app
-    - api.carrotquest.io
-    - api.carrottrack.app
-    - api.dashly.app
-    - api.dashlytrack.app
-    - +.ad.mail.ru
-    - +.ads.viqeo.tv
-    - +.adsadvisor.io
-    - +.alt-ad.mail.ru
-    - +.apptracer.ru
-    - +.cxhub.ru
-    - +.metrics.viqeo.tv
-    - +.myadx.net
-    - +.r.mail.ru
-    - +.radar.imgsmail.ru
-    - +.relap.mail.ru
-    - +.target.my.com
-    - +.top-fwz1.mail.ru
-    - +.trace-flow.ru
-    - +.tracker-api.my.com
-    - +.tracker.my.com
-    - 1l-hit.mail.ru
-    - 1l-hit.vkplay.ru
-    - ad4.mail.ru
-    - ads-integration.rustore.ru
-    - ads.dahlmessenger.com
-    - ads.icq.com
-    - ads.rustore.ru
-    - adsapp.dahlmessenger.com
-    - adsapp.telega.info
-    - adsapp.stage.telega.info
-    - adv.rustore.ru
-    - alt-r.my.com
-    - an.mail.ru
-    - b2.mail.ru
-    - bs.mail.ru
-    - click.rustore.ru
-    - pixel.rustore.ru
-    - r0.mail.ru
-    - r0.mradx.net
-    - r1.mail.ru
-    - reklama.mail.ru
-    - rs.mail.ru
-    - sentry-ng.g.smailru.net
-    - srch-telemeter10.g.smailru.net
-    - sentry.dev-my.com
-    - sentry.dev-my.games
-    - sentry.rustore.ru
-    - sentry.viqeo.tv
-    - stacks.vk-portal.net
-    - stats.dahlmessenger.com
-    - stats.dev.telega.info
-    - stats.rustore.ru
-    - stats.telega.info
-    - t.mail.ru
-    - top-staging.mail.ru
-    - whiteline.mail.ru
-    - xray.mail.ru
-    - +.log.dzen.ru
-    - +.ms.dzen.ru
-    - +.adv.vk.com
-    - +.analytics.vk.com
-    - +.ms.vk.com
-    - +.ms.vk.ru
-    - +.target.vk.ru
-    - +.vk-analytics.ru
-    - adblogger.vk.com
-    - adblogger.vk.ru
-    - ads.vk.com
-    - ads.vk.ru
-    - adv.vk.ru
-    - advk.vk.ru
-    - analytics.vk.ru
-    - stats.vk-portal.net
-    - target.vk.com
+    - +.a.mts.ru
+    - +.obs.mts.ru
     - +.kaspersky.com.cn
     - activation-v2.kaspersky.com
     - activation-v2.geo.kaspersky.com
@@ -1110,9 +1020,6 @@ payload:
     - api.mindbox.ru
     - sentry.mindbox.ru
     - sentry.popmechanic.ru
-    - +.a.mts.ru
-    - +.obs.mts.ru
-    - stats.avito.ru
     - ad.ozone.ru
     - adv.ozon.ru
     - agency-adv.ozon.ru
@@ -1146,10 +1053,102 @@ payload:
     - marketplace-sentry.wb.ru
     - sentry.wb.ru
     - web-analytics.wildberries.ru
+    - stats.avito.ru
+    - +.ad.mail.ru
+    - +.ads.viqeo.tv
+    - +.adsadvisor.io
+    - +.alt-ad.mail.ru
+    - +.apptracer.ru
+    - +.cxhub.ru
+    - +.metrics.viqeo.tv
+    - +.myadx.net
+    - +.r.mail.ru
+    - +.radar.imgsmail.ru
+    - +.relap.mail.ru
+    - +.target.my.com
+    - +.top-fwz1.mail.ru
+    - +.trace-flow.ru
+    - +.tracker-api.my.com
+    - +.tracker.my.com
+    - 1l-hit.mail.ru
+    - 1l-hit.vkplay.ru
+    - ad4.mail.ru
+    - ads-integration.rustore.ru
+    - ads.dahlmessenger.com
+    - ads.icq.com
+    - ads.rustore.ru
+    - adsapp.dahlmessenger.com
+    - adsapp.telega.info
+    - adsapp.stage.telega.info
+    - adv.rustore.ru
+    - alt-r.my.com
+    - an.mail.ru
+    - b2.mail.ru
+    - bs.mail.ru
+    - click.rustore.ru
+    - pixel.rustore.ru
+    - r0.mail.ru
+    - r0.mradx.net
+    - r1.mail.ru
+    - reklama.mail.ru
+    - rs.mail.ru
+    - sentry-ng.g.smailru.net
+    - srch-telemeter10.g.smailru.net
+    - sentry.dev-my.com
+    - sentry.dev-my.games
+    - sentry.rustore.ru
+    - sentry.viqeo.tv
+    - stacks.vk-portal.net
+    - stats.dahlmessenger.com
+    - stats.dev.telega.info
+    - stats.rustore.ru
+    - stats.telega.info
+    - t.mail.ru
+    - top-staging.mail.ru
+    - whiteline.mail.ru
+    - xray.mail.ru
+    - +.log.dzen.ru
+    - +.ms.dzen.ru
+    - +.adv.vk.com
+    - +.analytics.vk.com
+    - +.ms.vk.com
+    - +.ms.vk.ru
+    - +.target.vk.ru
+    - +.vk-analytics.ru
+    - adblogger.vk.com
+    - adblogger.vk.ru
+    - ads.vk.com
+    - ads.vk.ru
+    - adv.vk.ru
+    - advk.vk.ru
+    - analytics.vk.ru
+    - stats.vk-portal.net
+    - target.vk.com
+    - api-eu.carrotquest.app
+    - api-eu.carrotquest.io
+    - api-ru.carrotquest.app
+    - api-ru.carrotquest.io
+    - api-secure.carrotquest.app
+    - api-secure.carrottrack.app
+    - api.carrotquest.app
+    - api.carrotquest.io
+    - api.carrottrack.app
+    - api.dashly.app
+    - api.dashlytrack.app
+    - ads.x5.ru
+    - ads.x5media.ru
+    - sentry.x5.ru
+    - metrika.kontur.ru
+    - sentry.kontur.host
+    - +.neon.click
+    - +.sbermarketing.ru
+    - error-tracking.megamarket.tech
+    - metrics.21-school.ru
+    - sentry.sberauto.com
+    - tracing-http.megamarket.tech
     - +.ads.sber.ru
     - +.clickstream.sberbank.ru
     - visor.sberbank.ru
-    - sentry.iptv.rt.ru
     - +.yandex-ad.cn
     - +.adfox.ru
     - +.adfox.yandex.ru
@@ -1192,6 +1191,7 @@ payload:
     - mc.yango.com
     - pixel.yandex.com
     - report.ap.yandex-net.ru
-    - ads.x5.ru
-    - ads.x5media.ru
-    - sentry.x5.ru
+    - +.ads.sber.ru
+    - +.clickstream.sberbank.ru
+    - visor.sberbank.ru
+    - sentry.iptv.rt.ru

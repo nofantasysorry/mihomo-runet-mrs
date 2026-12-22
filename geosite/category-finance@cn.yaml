@@ -1,17 +1,4 @@
 payload:
-    - +.ifastps.com.cn
-    - +.anfutong.cn
-    - +.anfutong.com.cn
-    - +.beibao.cn
-    - +.beibao.com.cn
-    - +.paypal.com.cn
-    - +.paypal.net.cn
-    - +.paypal.org.cn
-    - +.paypalcommunity.cn
-    - +.paypalhere.cn
-    - +.paypalhere.com.cn
-    - +.xn--bnq297cix3a.cn
-    - +.xoom.net.cn
     - +.mastercard.cn
     - +.mastercard.com.cn
     - +.priceless.com.cn
@@ -27,3 +14,16 @@ payload:
     - +.visapay.cn
     - +.visaplatinum.cn
     - +.visaplatinum.com.cn
+    - +.ifastps.com.cn
+    - +.anfutong.cn
+    - +.anfutong.com.cn
+    - +.beibao.cn
+    - +.beibao.com.cn
+    - +.paypal.com.cn
+    - +.paypal.net.cn
+    - +.paypal.org.cn
+    - +.paypalcommunity.cn
+    - +.paypalhere.cn
+    - +.paypalhere.com.cn
+    - +.xn--bnq297cix3a.cn
+    - +.xoom.net.cn

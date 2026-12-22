@@ -1,17 +1,6 @@
 payload:
-    - +.wb.ru
-    - +.ozonstatus.ru
-    - +.avito.com
-    - +.avito.ru
-    - +.avito.st
-    - +.avito.tech
-    - +.cian.ru
-    - +.cian.site
-    - +.ciangroup.ru
-    - +.dmir.ru
-    - +.poudobnee.com
-    - +.xn--80aaafbpzn5blfby1p.xn--p1ai
-    - +.xn--80aaeib8abrryx4k.xn--p1ai
+    - +.wbrep.ru
+    - +.rwb.ru
     - +.flowwow-images.com
     - +.flowwow.com
     - +.funpay.com
@@ -44,7 +33,7 @@ payload:
     - +.ozon.kz
     - +.ozoncard.ru
     - +.ozoncom.by
-    - +.drom.ru
+    - +.ozoncorporate.ru
     - +.ozone.ru
     - +.ozonglobalevents.com
     - +.ozonpartners.by
@@ -55,8 +44,8 @@ payload:
     - +.ozonru.com
     - +.ozonru.eu
     - +.ozonru.me
-    - +.ozonsport.ru
-    - +.wbautomation.ru
+    - +.drom.ru
+    - +.ozonstatus.ru
     - +.ozonusercontent.com
     - +.digital-wb.ru
     - +.digitalwb.ru
@@ -67,7 +56,7 @@ payload:
     - +.paywb.com
     - +.paywb.ru
     - +.russoutdoor.ru
-    - +.rwb.ru
+    - +.wbstatic.net
     - +.rwbautomation.ru
     - +.rwbautomation.tech
     - +.rwbgeo.ru
@@ -81,9 +70,9 @@ payload:
     - +.wb.am
     - +.wb.kg
     - +.wb.kz
-    - +.ozoncorporate.ru
-    - +.rdrom.ru
-    - +.wilberes.ru
+    - +.wb.ru
+    - +.wbautomation.ru
+    - +.wbautomation.tech
     - +.wbbasket.ru
     - +.wbcontent.net
     - +.wbdubna.ru
@@ -92,9 +81,9 @@ payload:
     - +.wbmotivator.ru
     - +.wbpay.ru
     - +.wbr.by
-    - +.wbrep.ru
-    - +.wbstatic.net
-    - +.wbstatic.ru
+    - +.ozonsport.ru
+    - +.rdrom.ru
+    - +.wildberrise.ru
     - +.wbtek.ru
     - +.wbwh.ru
     - +.wbwh.tech
@@ -130,7 +119,7 @@ payload:
     - +.widberri.ru
     - +.widberris.ru
     - +.wieldberris.ru
-    - +.wbautomation.tech
+    - +.wilberes.ru
     - +.wilberies.ru
     - +.wilberris.ru
     - +.wilberry.ru
@@ -141,7 +130,7 @@ payload:
     - +.wildberiss.ru
     - +.wildberr.ru
     - +.wildberriess.ru
-    - +.wildberrise.ru
+    - +.wbstatic.ru
     - +.wildbiries.ru
     - +.wildbirris.ru
     - +.wildbress.ru
@@ -157,16 +146,26 @@ payload:
     - +.xn--80acbjgmges7ca.xn--p1ai
     - +.xn--80acbjgsdq2cl.xn--p1ai
     - +.apiauto.ru
-    - +.cm.expert
-    - +.avto.ru
-    - +.autoru.me
+    - +.xn--80aaeib8abrryx4k.xn--p1ai
+    - +.xn--80aaafbpzn5blfby1p.xn--p1ai
+    - +.poudobnee.com
+    - +.dmir.ru
     - +.auto.ru
+    - +.autoru.me
+    - +.avto.ru
+    - +.cm.expert
+    - +.avito.com
+    - +.avito.ru
+    - +.avito.st
+    - +.avito.tech
+    - +.cian.ru
+    - +.cian.site
+    - +.ciangroup.ru
     - +.ewisdom.us.kg
     - +.ozon.com.kz
     - +.ozonru.co.il
     - +.ozon.com.by
     - +.wildberries.co.il
-    - stats.avito.ru
     - ad.ozone.ru
     - adv.ozon.ru
     - agency-adv.ozon.ru
@@ -200,3 +199,4 @@ payload:
     - marketplace-sentry.wb.ru
     - sentry.wb.ru
     - web-analytics.wildberries.ru
+    - stats.avito.ru
