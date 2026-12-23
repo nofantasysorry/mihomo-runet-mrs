@@ -90,8 +90,8 @@ payload:
     - scholar.l.google.com
     - imperial.insendi.com
     - +.mit
-    - +.1lib.cz
-    - +.reaxys.com
+    - +.b-ok.cc
+    - +.elsevier.io
     - +.acs.org
     - +.agu.org
     - +.aiaa.org
@@ -131,7 +131,7 @@ payload:
     - +.brill.com
     - +.bvdinfo.com
     - +.cairn.info
-    - +.libsolutions.net
+    - +.b-ok.global
     - +.cas.org
     - +.ceicdata.com
     - +.chemnetbase.com
@@ -165,14 +165,14 @@ payload:
     - +.hindawi.com
     - +.hotcrp.com
     - +.icevirtuallibrary.com
-    - +.sci-hub.st
-    - +.sci-hub.ee
-    - +.sci-hub.se
     - +.scopus.com
+    - +.scival.com
+    - +.reaxys.com
+    - +.mendeley.com
     - +.igi-global.com
     - +.igpublish.com
-    - +.scival.com
-    - +.bookshome.net
+    - +.knovel.com
+    - +.fundinginstitutional.com
     - +.informs.org
     - +.ioinformatics.org
     - +.iop.org
@@ -184,11 +184,11 @@ payload:
     - +.jmlr.org
     - +.jneurosci.org
     - +.jove.com
-    - +.mendeley.com
+    - +.evise.com
     - +.jstor.org
     - +.karger.com
     - +.kuke.com
-    - +.knovel.com
+    - +.engineeringvillage.com
     - +.lexisnexis.com
     - +.literatumonline.com
     - +.mdpi.com
@@ -196,11 +196,11 @@ payload:
     - +.morganclaypool.com
     - +.nature.com
     - +.naturemag.org
-    - +.fundinginstitutional.com
-    - +.evise.com
+    - +.b-ok.org
+    - +.elsevier.com
     - +.nejm.org
     - +.neurology.org
-    - +.engineeringvillage.com
+    - +.elsevier-ae.com
     - +.oecd-ilibrary.org
     - +.openreview.net
     - +.optica.org
@@ -250,18 +250,26 @@ payload:
     - +.worldscientific.com
     - +.yale.edu
     - +.zenodo.org
-    - +.apa.org
-    - +.psyccareers.com
-    - +.aclweb.org
-    - +.mit.edu
-    - +.mit.net
-    - +.mitpressjournals.org
     - +.sciencedirect.com
     - +.sciencedirectassets.com
-    - +.tandfonline.com
-    - +.taylorandfrancis.com
-    - +.taylorfrancis.com
-    - +.elsevier.io
+    - +.apress.com
+    - +.springer.com
+    - +.springerlink.com
+    - +.springernature.com
+    - +.wkap.nl
+    - +.clarivate.com
+    - +.webofknowledge.com
+    - +.webofscience.com
+    - +.newisiknowledge.com
+    - +.isiknowledge.com
+    - +.doi.org
+    - +.doi.info
+    - +.sci-hub.se
+    - +.sci-hub.ee
+    - +.sci-hub.st
+    - +.els-cdn.com
+    - +.clinicalkey.com
+    - +.cell.com
     - +.bookshome.info
     - +.z-lib.org
     - +.1lib.domains
@@ -277,18 +285,18 @@ payload:
     - +.art1lib.com
     - +.b-ok.africa
     - +.booksc.org
-    - +.b-ok.cc
-    - +.b-ok.global
-    - +.b-ok.org
-    - +.book4you.org
+    - +.aacrjournals.org
+    - +.capitaliq.com
+    - +.acm.org
+    - +.ieeemagnetics.org
     - +.bookfi.net
     - +.booksc.eu
     - +.booksc.me
     - +.b-ok.asia
-    - +.aacrjournals.org
-    - +.capitaliq.com
-    - +.acm.org
-    - +.elsevier.com
+    - +.1lib.cz
+    - +.libsolutions.net
+    - +.bookshome.net
+    - +.bookshome.world
     - +.de1lib.org
     - +.zlibcdn2.com
     - +.hk1lib.org
@@ -309,7 +317,40 @@ payload:
     - +.z-library.se
     - +.zlib.life
     - +.zlibcdn.com
-    - +.elsevier-ae.com
+    - +.psyccareers.com
+    - +.xn--uis44a.xn--j6w193g
+    - +.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
+    - +.hku.hk
+    - +.edu.hk
+    - +.xn--pssu7cv61af44b.xn--j6w193g
+    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
+    - +.hkust.hk
+    - +.hkbu.hk
+    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
+    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
+    - +.polyu.hk
+    - +.eduhk.hk
+    - +.xn--wcvs22d.xn--j6w193g
+    - +.xn--fiq80y3xbiwrs0kiu9d.hk
+    - +.xn--fiq80y3xbiwr.xn--j6w193g
+    - +.cityu.hk
+    - +.xn--pssu7cv61af44b.hk
+    - +.xn--pssu7ci2j23mp9ny48b.hk
+    - +.xn--fiq80y3xbiwr.hk
+    - +.cuhk.hk
+    - +.xn--fiq80y.hk
+    - +.xn--fiq80y.xn--j6w193g
+    - +.apa.org
+    - +.srttu.edu
+    - +.sharif.ir
+    - +.sharif.edu
+    - +.sanjesh.org
+    - +.jtt.ir
+    - +.iranlms.ir
+    - +.edu.ir
+    - +.ac.ir
+    - +.taylorfrancis.com
+    - +.taylorandfrancis.com
     - +.oxfordlawtrove.com
     - +.cambridgedigital.net
     - +.cambridgeschoolshakespeare.com
@@ -346,14 +387,18 @@ payload:
     - +.anb.org
     - +.oxfordscholarship.com
     - +.oxfordwesternmusic.com
-    - +.els-cdn.com
-    - +.clinicalkey.com
-    - +.cell.com
-    - +.doi.info
-    - +.doi.org
-    - +.srttu.edu
-    - +.sharif.ir
-    - +.sharif.edu
+    - +.tandfonline.com
+    - +.proquest.com
+    - +.serialssolutions.com
+    - +.vtsociety.org
+    - +.technologyandsociety.org
+    - +.signalprocessingsociety.org
+    - +.photonicssociety.org
+    - +.mtt.org
+    - +.aclweb.org
+    - +.mit.edu
+    - +.mit.net
+    - +.mitpressjournals.org
     - +.ieee.org
     - +.ieee.tv
     - +.tryengineering.org
@@ -397,71 +442,26 @@ payload:
     - +.ieeecsc.org
     - +.ieeecss.org
     - +.ieeedeis.org
-    - +.ieeemagnetics.org
+    - +.book4you.org
     - +.ieeenano.org
     - +.ieeeoes.org
     - +.ieeesmc.org
     - +.ieeesystemscouncil.org
     - +.itsoc.org
-    - +.mtt.org
-    - +.photonicssociety.org
-    - +.signalprocessingsociety.org
-    - +.technologyandsociety.org
-    - +.vtsociety.org
-    - +.clarivate.com
-    - +.webofknowledge.com
-    - +.webofscience.com
-    - +.newisiknowledge.com
-    - +.isiknowledge.com
-    - +.serialssolutions.com
-    - +.proquest.com
-    - +.apress.com
-    - +.springer.com
-    - +.springerlink.com
-    - +.springernature.com
-    - +.wkap.nl
-    - +.hku.hk
-    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
-    - +.cuhk.hk
-    - +.edu.hk
-    - +.xn--fiq80y.xn--j6w193g
-    - +.xn--fiq80y3xbiwr.hk
-    - +.xn--fiq80y3xbiwr.xn--j6w193g
-    - +.xn--pssu7cv61af44b.hk
-    - +.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
-    - +.xn--wcvs22d.xn--j6w193g
-    - +.eduhk.hk
-    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
-    - +.xn--uis44a.xn--j6w193g
-    - +.xn--pssu7cv61af44b.xn--j6w193g
-    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
-    - +.cityu.hk
-    - +.xn--fiq80y.hk
-    - +.xn--fiq80y3xbiwrs0kiu9d.hk
-    - +.hkbu.hk
-    - +.polyu.hk
-    - +.hkust.hk
-    - +.xn--pssu7ci2j23mp9ny48b.hk
-    - +.bookshome.world
-    - +.sanjesh.org
-    - +.jtt.ir
-    - +.iranlms.ir
-    - +.edu.ir
-    - +.ac.ir
-    - +.sci-hub.mksa.top
-    - +.sci.hubg.org
+    - +.acaric.co.jp
     - +.dlib.eastview.com
-    - +.dln1.ncdn.ec
     - +.tandf.co.uk
+    - +.academic.eb.com
+    - +.dln1.ncdn.ec
+    - +.sci.hubg.org
+    - +.sci-hub.mksa.top
+    - +.sci-hub.it.nf
     - +.nii.ac.jp
     - +.ncl.edu.tw
     - +.lawdata.com.tw
-    - +.sci-hub.it.nf
+    - +.amdigital.co.uk
     - +.infolinker.com.tw
     - +.hanzhen.xmulib.org
     - +.icsd.fiz-karlsruhe.de
-    - +.amdigital.co.uk
-    - +.acaric.co.jp
-    - +.academic.eb.com
     - +.jstage.jst.go.jp
     - +.ncbi.nlm.nih.gov
