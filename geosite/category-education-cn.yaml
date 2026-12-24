@@ -6,22 +6,22 @@ payload:
     - +.xiguacity.cn
     - +.yushiyan.net
     - +.xuetangx.com
+    - +.xmcimg.com
     - +.smartedu.cn
     - +.eduyun.cn
     - +.univs.cn
     - +.cedf.cn
-    - +.chesicc.cn
-    - +.chesicc.com
-    - +.chesicc.net
-    - +.chsi.cn
-    - +.xmcimg.com
     - +.muchong.com
     - +.zuowen.com
     - +.zhongkao.com
+    - +.chesicc.cn
+    - +.chesicc.com
     - +.youjiao.com
+    - +.chesicc.net
     - +.xueersi.com
     - +.xesimg.com
     - +.tal.com
+    - +.chsi.cn
     - +.speiyou.com
     - +.kmf.com
     - +.gfbzb.cn
@@ -151,12 +151,17 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
+    - +.chinesemooc.org
+    - +.cnmooc.org
+    - +.icourse163.org
+    - +.icourses.cn
+    - +.mooc.cn
+    - +.openlearning.com
+    - +.pmphmooc.com
+    - +.hjapi.com
     - +.17zuoye.cn
     - +.17zuoye.com
     - +.17zuoye.net
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
     - +.koocdn.com
     - +.koolearn.com
     - +.koopass.com
@@ -178,16 +183,11 @@ payload:
     - +.kuaiduizuoye.com
     - +.rainclassroom.com
     - +.yuketang.cn
-    - +.chinesemooc.org
-    - +.cnmooc.org
-    - +.icourse163.org
-    - +.icourses.cn
-    - +.mooc.cn
-    - +.openlearning.com
-    - +.pmphmooc.com
-    - +.hjapi.com
     - +.applysquare.com
     - +.applysquare.net
+    - +.hugecore.net
+    - +.shareintelli.com
+    - +.mojidict.com
     - +.cctalk.com
     - +.chdi.com.cn
     - +.qgzb.com.cn

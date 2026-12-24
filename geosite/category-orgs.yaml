@@ -23,14 +23,21 @@ payload:
     - +.who.int
     - +.wi-fi.org
     - +.wto.org
+    - +.rolfoundation.org
+    - +.rolsociety.org
+    - +.ccstatic.org
+    - +.creativecommons.org
+    - +.creativecommons.engineering
+    - +.licensebuttons.net
     - +.csis.org
     - +.emojipedia.org
     - +.worldemojiawards.com
     - +.worldemojiday.com
     - +.xn--yt8h.la
-    - +.paskoocheh.com
-    - +.rolfoundation.org
-    - +.rolsociety.org
+    - +.f-dro1d.org
+    - +.f-droid.com
+    - +.f-droid.org
+    - +.fdroid.org
     - +.openmaps.org
     - +.openstreetmap.com
     - +.openstreetmap.net
@@ -41,14 +48,6 @@ payload:
     - +.stateofthemap.com
     - +.stateofthemap.org
     - +.ppy.sh
-    - +.ccstatic.org
-    - +.creativecommons.org
-    - +.creativecommons.engineering
-    - +.licensebuttons.net
-    - +.f-dro1d.org
-    - +.f-droid.com
-    - +.f-droid.org
-    - +.fdroid.org
     - +.attestation.app
     - +.grapheneos.app
     - +.grapheneos.ca
@@ -129,4 +128,5 @@ payload:
     - +.musicbrainz.org
     - +.nist.gov
     - +.time.gov
+    - +.paskoocheh.com
     - sentry.ppy.sh

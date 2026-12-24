@@ -3,9 +3,6 @@
 +.reactorms.com.cn
 download.visualstudio.microsoft.com
 vscode.download.prss.microsoft.com
-crashlyticsreports-pa.googleapis.com
-firebase-settings.crashlytics.com
-update.crashlytics.com
 cdn.ampproject.org
 cdn.apple-mapkit.com
 cdn1.apple-mapkit.com
@@ -23,3 +20,6 @@ cdn-cn4.apple-mapkit.com
 +.swiftui.com.cn
 +.jetbrains.com.cn
 +.cdn.jetbrains.com
+crashlyticsreports-pa.googleapis.com
+firebase-settings.crashlytics.com
+update.crashlytics.com

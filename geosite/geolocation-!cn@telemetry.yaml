@@ -1,39 +1,39 @@
 payload:
-    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
-    - +.ffe390afd658c19dcbf707e0597b846d.de
-    - http-intake.logs.us5.datadoghq.com
-    - o1158394.ingest.us.sentry.io
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - +.akstat.io
-    - +.cloudflareinsights.com
     - +.paypalbeacon.com
-    - sentry.ppy.sh
-    - sentry.ppy.sh
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
     - +.data.microsoft.com
     - +.telemetry.microsoft.com
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
     - +.in.applicationinsights.azure.com
     - dc.applicationinsights.azure.com
     - live.applicationinsights.azure.com
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - +.adobestats.io
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
+    - +.adobestats.io
+    - sentry.ppy.sh
+    - http-intake.logs.us5.datadoghq.com
+    - o1158394.ingest.us.sentry.io
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.cloudflareinsights.com
+    - +.akstat.io
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - sentry.ppy.sh
+    - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
+    - +.ffe390afd658c19dcbf707e0597b846d.de

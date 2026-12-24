@@ -67,8 +67,10 @@ payload:
     - +.whonix.org
     - +.zeronet.io
     - +.ahmia.fi
-    - +.censorship.no
+    - +.paskoocheh.com
     - +.2dust.link
+    - +.citizenlab.ca
+    - +.citizenlab.org
     - +.applecensorship.com
     - +.freebrowser.org
     - +.freewechat.com
@@ -81,21 +83,22 @@ payload:
     - +.manyvoices.news
     - +.pao-pao.net
     - +.wikiunblocked.org
-    - +.getlantern.org
-    - +.lantern.io
-    - +.epicbrowser.com
-    - +.ceno.app
-    - +.wiresock.net
     - +.haveibeenpwned.com
     - +.pwnedpasswords.com
-    - +.softether.org
-    - +.softether-download.com
-    - +.torproject.org
+    - +.wiresock.net
+    - +.opengw.net
+    - +.vpngate.jp
+    - +.vpngate.net
     - +.docs.rw
     - +.log.rw
     - +.remna.dev
     - +.remna.st
     - +.try.rw
+    - +.ceno.app
+    - +.censorship.no
+    - +.softether.org
+    - +.softether-download.com
+    - +.torproject.org
     - +.ipns.co
     - +.ipfs.tech
     - +.cloudflare-ipfs.com
@@ -109,18 +112,15 @@ payload:
     - +.crustwebsites.net
     - +.4everland.io
     - +.dweb.link
-    - +.opengw.net
-    - +.vpngate.jp
-    - +.vpngate.net
-    - +.paskoocheh.com
-    - +.citizenlab.org
-    - +.citizenlab.ca
+    - +.epicbrowser.com
+    - +.getlantern.org
+    - +.lantern.io
+    - +.v2ray.com
     - +.v2fly.org
     - +.v2ray.cool
-    - +.v2ray.com
-    - +.ipfs.eternum.io
-    - +.gateway.pinata.cloud
     - +.ipfs.runfission.com
+    - +.gateway.pinata.cloud
+    - +.ipfs.eternum.io
     - +.ipfs.anonymize.com
     - +.twister.net.co
     - +.ipfs.best-practice.se
