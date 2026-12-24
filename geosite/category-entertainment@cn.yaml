@@ -1,26 +1,4 @@
 payload:
-    - +.amazonprimevideo.cn
-    - +.amazonprimevideo.com.cn
-    - amp-api.podcasts.apple.com
-    - podcasts.apple.com
-    - +.legendofzelda.cn
-    - +.legendofzelda.com.cn
-    - +.miitomo.com.cn
-    - +.nintendolabo.cn
-    - +.nintendoswitch.cn
-    - +.nintendoswitch.com.cn
-    - +.supersmashbros.cn
-    - +.supersmashbros.com.cn
-    - +.xn--mts47c3w9b1qr.cn
-    - +.mariokart.cn
-    - +.mariokart.com.cn
-    - +.supermariobros.com.cn
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
-    - +.yostar.cn
-    - +.bluearchive-cn.com
-    - gog.qtlglb.com
-    - +.xboxlive.cn
     - +.csgo.com.cn
     - +.csgo.wmsj.cn
     - +.dota2.com.cn
@@ -38,6 +16,28 @@ payload:
     - xz.pphimalayanrt.com
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
+    - +.legendofzelda.cn
+    - +.legendofzelda.com.cn
+    - +.miitomo.com.cn
+    - +.nintendolabo.cn
+    - +.nintendoswitch.cn
+    - +.nintendoswitch.com.cn
+    - +.supersmashbros.cn
+    - +.supersmashbros.com.cn
+    - +.xn--mts47c3w9b1qr.cn
+    - +.mariokart.cn
+    - +.mariokart.com.cn
+    - +.supermariobros.com.cn
+    - gog.qtlglb.com
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
+    - +.yostar.cn
+    - +.xboxlive.cn
+    - +.bluearchive-cn.com
+    - +.shanghaidisneyresort.com
+    - +.ggpht.cn
+    - amp-api.podcasts.apple.com
+    - podcasts.apple.com
     - amp-api-edge.media.apple.com
     - amp-api-edge.music.apple.com
     - amp-api.music.apple.com
@@ -100,5 +100,5 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
-    - +.ggpht.cn
-    - +.shanghaidisneyresort.com
+    - +.amazonprimevideo.cn
+    - +.amazonprimevideo.com.cn

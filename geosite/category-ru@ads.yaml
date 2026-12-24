@@ -5,9 +5,10 @@ payload:
     - +.targetads.io
     - +.terratraf.com
     - +.terratraf.io
-    - ads.x5.ru
-    - ads.x5media.ru
-    - sentry.x5.ru
+    - metrika.kontur.ru
+    - sentry.kontur.host
+    - +.a.mts.ru
+    - +.obs.mts.ru
     - +.ad.mail.ru
     - +.ads.viqeo.tv
     - +.adsadvisor.io
@@ -78,18 +79,6 @@ payload:
     - analytics.vk.ru
     - stats.vk-portal.net
     - target.vk.com
-    - sentry.iptv.rt.ru
-    - metrika.kontur.ru
-    - sentry.kontur.host
-    - +.neon.click
-    - +.sbermarketing.ru
-    - error-tracking.megamarket.tech
-    - metrics.21-school.ru
-    - sentry.sberauto.com
-    - tracing-http.megamarket.tech
-    - +.ads.sber.ru
-    - +.clickstream.sberbank.ru
-    - visor.sberbank.ru
     - +.adfox.ru
     - +.adfox.yandex.ru
     - +.admetrica.ru
@@ -131,6 +120,21 @@ payload:
     - mc.yango.com
     - pixel.yandex.com
     - report.ap.yandex-net.ru
+    - ads.x5.ru
+    - ads.x5media.ru
+    - sentry.x5.ru
+    - +.neon.click
+    - +.sbermarketing.ru
+    - error-tracking.megamarket.tech
+    - metrics.21-school.ru
+    - sentry.sberauto.com
+    - tracing-http.megamarket.tech
+    - +.ads.sber.ru
+    - +.clickstream.sberbank.ru
+    - visor.sberbank.ru
+    - +.ads.sber.ru
+    - +.clickstream.sberbank.ru
+    - visor.sberbank.ru
     - +.e.mindbox.ru
     - +.g.mindbox.ru
     - +.s.mindbox.ru
@@ -141,9 +145,6 @@ payload:
     - api.mindbox.ru
     - sentry.mindbox.ru
     - sentry.popmechanic.ru
-    - +.ads.sber.ru
-    - +.clickstream.sberbank.ru
-    - visor.sberbank.ru
     - api-eu.carrotquest.app
     - api-eu.carrotquest.io
     - api-ru.carrotquest.app
@@ -189,5 +190,4 @@ payload:
     - sentry.wb.ru
     - web-analytics.wildberries.ru
     - stats.avito.ru
-    - +.a.mts.ru
-    - +.obs.mts.ru
+    - sentry.iptv.rt.ru

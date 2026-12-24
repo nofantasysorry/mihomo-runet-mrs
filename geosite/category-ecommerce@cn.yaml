@@ -1,7 +1,24 @@
 payload:
+    - +.hm.com.cn
+    - +.ikea.cn
+    - +.ingka-dt.cn
+    - +.ingka-internal.cn
+    - +.ingka-system.cn
+    - +.gucci.cn
     - +.miniso.cn
     - +.minisohome.cn
     - +.minsio.cn
+    - +.shopee.cn
+    - +.shopeesz.com
+    - +.adidas.cn
+    - +.adidas.com.cn
+    - +.adidasspecialtysports.cn
+    - +.bestbuy.cn
+    - +.bestbuy.com.cn
+    - +.magnoliaav.com.cn
+    - +.booking.cn
+    - +.muji.com.cn
+    - +.walmart.cn
     - +.farfetch.cn
     - +.farfetch.com.cn
     - +.farfetch.net.cn
@@ -25,10 +42,6 @@ payload:
     - +.nikerunclub.com.cn
     - +.nikerunning.com.cn
     - +.nikestore.cn
-    - +.booking.cn
-    - +.hm.com.cn
-    - +.shopee.cn
-    - +.shopeesz.com
     - +.adcommerce.cn
     - +.appforebay.cn
     - +.connectcommerce.cn
@@ -66,16 +79,3 @@ payload:
     - +.kijijidns.com.cn
     - +.mobileinternational.com.cn
     - +.terapeak.cn
-    - +.muji.com.cn
-    - +.bestbuy.cn
-    - +.bestbuy.com.cn
-    - +.magnoliaav.com.cn
-    - +.adidas.cn
-    - +.adidas.com.cn
-    - +.adidasspecialtysports.cn
-    - +.ikea.cn
-    - +.ingka-dt.cn
-    - +.ingka-internal.cn
-    - +.ingka-system.cn
-    - +.gucci.cn
-    - +.walmart.cn

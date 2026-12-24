@@ -23,8 +23,7 @@ payload:
     - +.who.int
     - +.wi-fi.org
     - +.wto.org
-    - +.rolfoundation.org
-    - +.rolsociety.org
+    - +.paskoocheh.com
     - +.ccstatic.org
     - +.creativecommons.org
     - +.creativecommons.engineering
@@ -38,16 +37,6 @@ payload:
     - +.f-droid.com
     - +.f-droid.org
     - +.fdroid.org
-    - +.openmaps.org
-    - +.openstreetmap.com
-    - +.openstreetmap.net
-    - +.openstreetmap.org
-    - +.openstreetmaps.org
-    - +.osm.org
-    - +.osmfoundation.org
-    - +.stateofthemap.com
-    - +.stateofthemap.org
-    - +.ppy.sh
     - +.attestation.app
     - +.grapheneos.app
     - +.grapheneos.ca
@@ -64,6 +53,17 @@ payload:
     - +.grapheneos.social
     - +.seamlessupdate.app
     - +.vanadium.app
+    - +.acousticbrainz.org
+    - +.bookbrainz.org
+    - +.coverartarchive.org
+    - +.critiquebrainz.org
+    - +.listenbrainz.org
+    - +.messybrainz.org
+    - +.metabrainz.org
+    - +.musicbrainz.org
+    - +.nist.gov
+    - +.time.gov
+    - +.ppy.sh
     - +.ieee.org
     - +.ieee.tv
     - +.tryengineering.org
@@ -118,15 +118,15 @@ payload:
     - +.signalprocessingsociety.org
     - +.technologyandsociety.org
     - +.vtsociety.org
-    - +.acousticbrainz.org
-    - +.bookbrainz.org
-    - +.coverartarchive.org
-    - +.critiquebrainz.org
-    - +.listenbrainz.org
-    - +.messybrainz.org
-    - +.metabrainz.org
-    - +.musicbrainz.org
-    - +.nist.gov
-    - +.time.gov
-    - +.paskoocheh.com
+    - +.openmaps.org
+    - +.openstreetmap.com
+    - +.openstreetmap.net
+    - +.openstreetmap.org
+    - +.openstreetmaps.org
+    - +.osm.org
+    - +.osmfoundation.org
+    - +.stateofthemap.com
+    - +.stateofthemap.org
+    - +.rolfoundation.org
+    - +.rolsociety.org
     - sentry.ppy.sh

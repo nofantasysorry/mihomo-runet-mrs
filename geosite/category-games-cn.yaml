@@ -1,7 +1,7 @@
 payload:
     - end-api.shallow.ink
     - end.shallow.ink
-    - +.3304399.net
+    - +.heroesports.com
     - +.123u.com
     - +.37wanimg.com
     - +.7k7k.com
@@ -22,7 +22,7 @@ payload:
     - +.happyelements.com
     - +.leyuansu.com
     - +.heavenlywind.cc
-    - +.3839.com
+    - +.shyxhy.com
     - +.huanle.com
     - +.juwan.com
     - +.ku25.com
@@ -47,16 +47,16 @@ payload:
     - +.zjshulong.com
     - +.tanwan.com
     - +.twyx.cn
-    - +.3839apk.com
+    - +.yingxiong.com
     - +.zx.com
     - +.tgpro.top
     - +.tgprocs.net
     - +.wahlap.net
     - +.7road.com
     - +.wan.com
-    - +.lingxigames.com
-    - +.jiaoyimao.com
-    - +.jiaoyimao.cn
+    - +.biligame.net
+    - +.biligame.com
+    - +.biligame.co
     - +.winegame.net
     - +.wo1wan.com
     - +.ycgame.com
@@ -64,8 +64,42 @@ payload:
     - +.yysls.cn
     - +.zt-g.com
     - +.ztgame.com
+    - +.9game.cn
+    - +.aligames.com
+    - +.jiaoyimao.cn
+    - +.jiaoyimao.com
+    - +.lingxigames.com
+    - +.17173.com
+    - +.17173cdn.com
+    - +.1y.com
+    - +.1ycdn.com
+    - +.changyou.com
+    - +.cy.com
+    - +.playcool.com
+    - +.yeyou.com
+    - +.yeyoucdn.com
     - +.cowlevel.net
     - +.cdncl.net
+    - +.tiancity.com
+    - +.tiancitycdn.com
+    - +.seasungames.cn
+    - +.seasungames.com
+    - +.seasunwbl.com
+    - +.xishanju.com
+    - +.xoyo.com
+    - +.xoyocdn.com
+    - +.cbjq.com
+    - +.testplus.cn
+    - +.vrzwk.cn
+    - +.vrzwk.com
+    - +.vrzwk.net
+    - +.vrzwk.top
+    - +.sl916.com
+    - +.hero.com
+    - +.herogame.com
+    - +.bhsr.com
+    - +.37wan.net
+    - +.twyxh.com
     - +.mhystatic.com
     - +.mhyurl.cn
     - +.mihayo.com
@@ -77,16 +111,10 @@ payload:
     - +.miyoushe.com
     - +.benghuai.com
     - +.bh3.com
-    - +.bhsr.com
+    - +.37.com
     - +.themisweeps.com
     - +.yuanshen.com
     - +.juequling.com
-    - +.tiancity.com
-    - +.tiancitycdn.com
-    - +.vrzwk.cn
-    - +.vrzwk.com
-    - +.vrzwk.net
-    - +.vrzwk.top
     - +.dobest.com
     - +.langrenclub.com
     - +.sanguosha.cn
@@ -97,9 +125,9 @@ payload:
     - +.yokaverse.com
     - +.zhuoyou.com
     - +.3304399.com
-    - +.4399api.net
-    - +.37wan.net
-    - +.twyxh.com
+    - +.3304399.net
+    - +.3839.com
+    - +.3839apk.com
     - +.3839app.com
     - +.3839app.net
     - +.3839img.com
@@ -111,7 +139,7 @@ payload:
     - +.4399.com
     - +.4399.net
     - +.4399api.com
-    - +.37.com
+    - +.4399api.net
     - +.4399biule.com
     - +.4399dmw.com
     - +.4399er.com
@@ -159,37 +187,9 @@ payload:
     - +.yxhapi.com
     - +.yxhhdl.com
     - +.yxhimg.com
-    - +.sl916.com
     - +.bilibiligame.cn
     - +.bilibiligame.co
     - +.bilibiligame.net
-    - +.biligame.co
-    - +.biligame.com
-    - +.biligame.net
-    - +.17173.com
-    - +.17173cdn.com
-    - +.1y.com
-    - +.1ycdn.com
-    - +.changyou.com
-    - +.cy.com
-    - +.playcool.com
-    - +.yeyou.com
-    - +.yeyoucdn.com
-    - +.hero.com
-    - +.herogame.com
-    - +.heroesports.com
-    - +.shyxhy.com
-    - +.yingxiong.com
-    - +.seasungames.cn
-    - +.seasungames.com
-    - +.seasunwbl.com
-    - +.xishanju.com
-    - +.xoyo.com
-    - +.xoyocdn.com
-    - +.cbjq.com
-    - +.testplus.cn
-    - +.9game.cn
-    - +.aligames.com
     - +.tgk-wcaime.wahlap.com
     - +.nikkigames.com.cn
     - +.37.com.cn

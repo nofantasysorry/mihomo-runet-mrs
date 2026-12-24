@@ -1,73 +1,63 @@
 payload:
-    - standchartbank.sc.omtrdc.net
-    - standchartbank.tt.omtrdc.net
     - venmo.s3.amazonaws.com
     - edu.tinkoff.ru
     - education.tbank.ru
-    - +.softbank
+    - standchartbank.sc.omtrdc.net
+    - standchartbank.tt.omtrdc.net
     - +.hsbc
-    - +.aversbank.ru
-    - +.paypal.ca
+    - +.softbank
+    - +.paypalonline.org
+    - +.4c.ru
+    - +.jivara.global
     - +.mql5.com
     - +.tradingview.com
-    - +.tuncommercialbank.com
-    - +.nptsibinbank.com
-    - +.agdbank.com
-    - +.ayabank.com
-    - +.ysx-mm.com
-    - +.yomabank.com
-    - +.ablmm.com
-    - +.shwebank.com
-    - +.mmtourismbank.com
-    - +.kbzbank.com
-    - +.kbzpay.com
-    - +.mabbank.com
-    - +.mwdbank.com
-    - +.mdbankpublic.com
-    - +.mobmyanmar.com
-    - +.wbrks.com
-    - +.lbkrs.com
-    - +.lbctrl.com
-    - +.longportapp.com
-    - +.longbridgehk.com
-    - +.longbridgeapp.com
-    - +.longbridge.sg
-    - +.longbridge.hk
-    - +.longbridge.global
-    - +.longbridge.com
-    - +.longbridge.cn
-    - +.longbridge.cloud
-    - +.xiaohu8.com
-    - +.tigerbbs.com
-    - +.tigerbbs.cn
-    - +.fibank.bg
-    - +.meawallet.app
-    - +.myfin.bg
-    - +.interactivebrokers.com
-    - +.ibkr.com
-    - +.ibllc.com
-    - +.interactivebrokers.ie
-    - +.interactivebrokers.ca
-    - +.interactivebrokers.eu
-    - +.ibkr.ca
-    - +.ibkr.eu
-    - +.ibkr.ie
-    - +.ibkrguides.com
-    - +.skytigris.cn
-    - +.laohu8.com
-    - +.itigerup.com
-    - +.itigergrowtha.com
-    - +.itigergrowth.com
-    - +.itiger.com
-    - +.vv1865.com
-    - +.hsbc-transactionservices.de
-    - +.hsbc.uk
-    - +.hsbc-zertifikate.de
+    - +.hsbcnet.com
+    - +.hsbcinnovationbanking.com
+    - +.hsbctrinkaus.de
+    - +.hsbc.fr
+    - +.hsbcprivatebank.com
+    - +.hsbc.ae
+    - +.hsbc.am
+    - +.hsbc.bm
+    - +.hsbc-alternatives.de
+    - +.hsbc.net
+    - +.hsbc.de
+    - +.hsbc.com
+    - +.hsbc.ca
     - +.hsbc.lk
-    - +.sc.com
-    - +.standardchartered.com
+    - +.hsbc-zertifikate.de
+    - +.hsbc.uk
+    - +.hsbc-transactionservices.de
+    - +.vv1865.com
+    - +.transferwise.com
+    - +.wise.com
     - +.agri-bank.com
     - +.ansarbank.com
+    - +.visa.sk
+    - +.visa.se
+    - +.visa.ro
+    - +.visa.pt
+    - +.visa.pl
+    - +.visa.no
+    - +.visa.nl
+    - +.visa.mq
+    - +.visa.mn
+    - +.visa.lv
+    - +.visa.lt
+    - +.visasoutheasteurope.com
+    - +.visa.so
+    - +.visabusinessinsights.com
+    - +.visa.hu
+    - +.visa.hk
+    - +.visa.gr
+    - +.visa.gp
+    - +.visa.gd
+    - +.visa.fr
+    - +.visa.fi
+    - +.visa.es
+    - +.visa.dk
+    - +.visa.de
+    - +.visa.cz
     - +.bank-maskan.ir
     - +.bankmellat.ir
     - +.banksepah.ir
@@ -98,6 +88,40 @@ payload:
     - +.shaparak.ir
     - +.sinabank.ir
     - +.tejaratbank.ir
+    - +.tuncommercialbank.com
+    - +.nptsibinbank.com
+    - +.agdbank.com
+    - +.ayabank.com
+    - +.ysx-mm.com
+    - +.yomabank.com
+    - +.ablmm.com
+    - +.shwebank.com
+    - +.mmtourismbank.com
+    - +.kbzbank.com
+    - +.kbzpay.com
+    - +.mabbank.com
+    - +.mwdbank.com
+    - +.mdbankpublic.com
+    - +.mobmyanmar.com
+    - +.visa.sx
+    - +.visa.tc
+    - +.visabg.com
+    - +.visaeurope.at
+    - +.visaeurope.ch
+    - +.visaeurope.lu
+    - +.visa.is
+    - +.visaeurope.si
+    - +.visaitalia.com
+    - +.visakorea.com
+    - +.visamiddleeast.com
+    - +.visa.ky
+    - +.finlitsummit.org
+    - +.myvisaluxuryhotels.com
+    - +.visainfinite.ca
+    - +.visainfiniteluxuryhotels.ca
+    - +.visaluxuryhotelcollection.com
+    - +.visaluxuryhotels.com
+    - +.visasignaturehotels.com
     - +.futu.cn
     - +.futu.link
     - +.futu5.com
@@ -119,341 +143,128 @@ payload:
     - +.moomoo.com
     - +.moomooequity.com
     - +.moomootrustee.com
-    - +.account-paypal.info
-    - +.account-paypal.net
-    - +.account-paypal.org
-    - +.accountpaypal.com
-    - +.accountpaypal.net
-    - +.accountpaypal.org
-    - +.anfutong.com
-    - +.beibao.com
-    - +.bill-safe.com
-    - +.billmelater.com
-    - +.billmelater.info
-    - +.billmelater.net
-    - +.bml.info
-    - +.buyfast-paysmart.net
-    - +.cashify.com
-    - +.devtools-paypal.com
-    - +.experiencebillmelater.com
-    - +.fundpaypal.com
-    - +.gmoney.org
-    - +.i-o-u.info
-    - +.login-paypal.com
-    - +.login-paypal.info
-    - +.mywaytopay.info
-    - +.mywaytopay.net
-    - +.pa9pal.com
-    - +.paaypal.com
-    - +.paily.net
-    - +.paily.org
-    - +.paipal.com
-    - +.pavpal.com
-    - +.paydiant.com
-    - +.paylike.com
-    - +.paypa1.com
-    - +.paypa1.org
-    - +.paypaal.com
-    - +.paypal-activate.com
-    - +.paypal-activate.info
-    - +.paypal-activate.org
-    - +.paypal-apac.com
-    - +.paypal-apps.com
-    - +.paypal-biz.com
-    - +.paypal-brandcentral.com
-    - +.paypal-business.com
-    - +.paypal-business.net
-    - +.paypal-business.org
-    - +.paypal-cardcash.com
-    - +.paypal-cash.com
-    - +.paypal-center.com
-    - +.paypal-center.info
-    - +.paypal-center.net
-    - +.paypal-center.org
-    - +.paypal-communication.com
-    - +.paypal-communications.com
-    - +.paypal-communications.net
-    - +.paypal-community.com
-    - +.paypal-community.net
-    - +.paypal-comunidad.com
-    - +.paypal-corp.com
-    - +.paypal-database.com
-    - +.paypal-database.us
-    - +.paypal-donations.com
-    - +.paypal-dynamic.com
-    - +.paypal-engineering.com
-    - +.paypal-europe.com
-    - +.paypal-excelinvoicing.com
-    - +.paypal-exchanges.com
-    - +.paypal-forward.com
-    - +.paypal-galactic.com
-    - +.paypal-gift.com
-    - +.paypal-gifts.com
-    - +.paypal-gpplus.com
-    - +.paypal-here.com
-    - +.paypal-hrsystem.com
-    - +.paypal-innovationlab.com
-    - +.paypal-integration.com
-    - +.paypal-japan.com
-    - +.paypal-knowledge.com
-    - +.paypal-labs.com
-    - +.paypal-latam.com
-    - +.paypal-learning.com
-    - +.paypal-login.com
-    - +.paypal-login.info
-    - +.paypal-login.org
-    - +.paypal-login.us
-    - +.paypal-luxury.com
-    - +.paypal-mainstreet.net
-    - +.paypal-marketing.com
-    - +.paypal-media.com
-    - +.paypal-merchantloyalty.com
-    - +.paypal-mobilemoney.com
-    - +.paypal-network.org
-    - +.paypal-notice.com
-    - +.paypal-notify.com
-    - +.paypal-online.info
-    - +.paypal-online.net
-    - +.paypal-online.org
-    - +.paypal-optimizer.com
-    - +.paypal-pages.com
-    - +.paypal-photocard.com
-    - +.paypal-plaza.com
-    - +.paypal-portal.com
-    - +.paypal-prepagata.com
-    - +.paypal-prepagata.net
-    - +.paypal-prepaid.com
-    - +.paypal-profile.com
-    - +.paypal-proserv.com
-    - +.paypal-qrshopping.org
-    - +.paypal-recargacelular.com
-    - +.paypal-redeem.com
-    - +.paypal-referral.com
-    - +.paypal-retail.com
-    - +.paypal-scoop.com
-    - +.paypal-search.com
-    - +.paypal-secure.net
-    - +.paypal-secure.org
-    - +.paypal-security.net
-    - +.paypal-security.org
-    - +.paypal-service.org
-    - +.paypal-signin.com
-    - +.hsbc.ca
-    - +.paypal-special.com
-    - +.paypal-specialoffers.com
-    - +.paypal-sptam.com
-    - +.paypal-support.com
-    - +.paypal-survey.com
-    - +.paypal-survey.org
-    - +.paypal-status.com
-    - +.paypal-team.com
-    - +.paypal-viewpoints.net
-    - +.hsbc.com
-    - +.paypal.com
-    - +.paypal.hk
-    - +.paypal.info
-    - +.paypal.jp
-    - +.paypal.me
-    - +.paypal.so
-    - +.paypal.us
-    - +.paypalbenefits.com
-    - +.paypalbrasil.com
-    - +.paypalcommunity.com
-    - +.paypalcommunity.net
-    - +.paypalcommunity.org
-    - +.paypalcorp.com
-    - +.paypalcredit.com
-    - +.paypalcreditcard.com
-    - +.paypalgivingfund.org
-    - +.paypalhere.com
-    - +.paypalhere.info
-    - +.paypalhere.net
-    - +.paypalhere.org
-    - +.paypalhere.tv
-    - +.paypali.net
-    - +.paypalinc.com
-    - +.paypalindia.com
-    - +.paypalinsuranceservices.org
-    - +.paypall.com
-    - +.paypallabs.com
-    - +.paypalme.com
-    - +.paypalnet.net
-    - +.paypalnet.org
-    - +.paypalnetwork.info
-    - +.paypalnetwork.net
-    - +.paypalnetwork.org
-    - +.paypalobjects.com
-    - +.paypalonline.net
-    - +.paypalonline.org
-    - +.paypalprepagata.com
-    - +.paypalprepagata.net
-    - +.paypalservice.com
-    - +.paypalshopping.com
-    - +.paypalshopping.net
-    - +.paypalsurvey.com
-    - +.paypalx.com
-    - +.paypaly.com
-    - +.payppal.com
-    - +.payypal.com
-    - +.pdncommunity.com
-    - +.pp-soc.com
-    - +.ppaypal.com
-    - +.pppds.com
-    - +.pypl.com
-    - +.pypl.info
-    - +.pypl.net
-    - +.pypl.tv
-    - +.secure-paypal.info
-    - +.securepaypal.info
-    - +.sslpaypal.org
-    - +.thepaypalshop.com
-    - +.theshoppingexpresslane.net
-    - +.www-paypal.info
-    - +.www-paypal.us
-    - +.braintreegateway.com
-    - +.braintreegateway.tv
-    - +.braintreepayments.com
-    - +.braintreepayments.info
-    - +.braintreepayments.org
-    - +.braintreepayments.tv
-    - +.braintreepaymentsolutions.com
-    - +.braintreeps.com
-    - +.briantreepayments.net
-    - +.briantreepayments.tv
-    - +.card.io
-    - +.getbraintree.com
-    - +.krakenjs.com
-    - +.loanbuilder.com
-    - +.swiftcapital.com
-    - +.simility.com
-    - +.cashify.net
-    - +.swiftbank.info
-    - +.swiftbank.us
-    - +.swiftfinancial.com
-    - +.swiftfinancial.info
-    - +.swiftfinancial.net
-    - +.venmo-touch.com
-    - +.venmo.com
-    - +.venmo.info
-    - +.venmo.net
-    - +.venmo.org
-    - +.cash2.com
-    - +.filipino-music.net
-    - +.s-xoom.com
-    - +.webmoneyinfo.com
-    - +.wiremoneytoirelandwithxoomeasierandcheaper.com
-    - +.wwwxoom.com
-    - +.xoom-experience.com
-    - +.xoom.com
-    - +.xoom.io
-    - +.xoom.us
-    - +.xoomcom.com
-    - +.hsbc.de
-    - +.hsbc.net
-    - +.fxcorporate.com
-    - +.sb-mobile.jp
-    - +.sb-telecom.net
-    - +.softbank-ipo.com
-    - +.softbank-jp.com
-    - +.softbank-robotics.com
-    - +.softbank-telecom.com
-    - +.softbank-telecom.net
-    - +.softbank.jp
-    - +.softbank.tv
-    - +.softbankbb.com
-    - +.softbankbb.net
-    - +.softbankci.com
-    - +.softbankhawksstore.jp
-    - +.softbankmobile.net
-    - +.softbankrobotics.com
-    - +.softbanktelecom.com
-    - +.softbankusa.net
-    - +.softbankventuresasia.com
-    - +.softbankworld.com
+    - +.interactivebrokers.com
+    - +.ibkr.com
+    - +.ibllc.com
+    - +.interactivebrokers.ie
+    - +.interactivebrokers.ca
+    - +.interactivebrokers.eu
+    - +.ibkr.ca
+    - +.ibkr.eu
+    - +.ibkr.ie
+    - +.ibkrguides.com
+    - +.connaissancesfinancierespratiques.ca
+    - +.visa.be
+    - +.visa.ca
+    - +.financialsoccer.ca
+    - +.lightbridge.com
+    - +.miamifintechfestival.com
+    - +.mhshosting.com
+    - +.practicalbusinessskills.com
+    - +.practicalmoneyskills.ca
+    - +.practicalmoneyskills.jp
+    - +.soccerfinancier.ca
+    - +.itiger.com
+    - +.itigergrowth.com
+    - +.itigergrowtha.com
+    - +.itigerup.com
+    - +.laohu8.com
+    - +.skytigris.cn
+    - +.tigerbbs.cn
+    - +.tigerbbs.com
+    - +.xiaohu8.com
+    - +.link.com
+    - +.stripe-terminal-local-reader.net
+    - +.stripe.com
+    - +.stripe.dev
+    - +.stripe.events
+    - +.stripe.global
+    - +.stripe.network
+    - +.stripecdn.com
     - +.a-bank.jp
     - +.smtb.jp
     - +.sonybank.jp
-    - +.hsbc-alternatives.de
-    - +.hsbc.bm
-    - +.hsbc.am
-    - +.hsbc.ae
-    - +.hsbcprivatebank.com
-    - +.hsbc.fr
-    - +.hsbctrinkaus.de
-    - +.hsbcinnovationbanking.com
-    - +.hsbcnet.com
-    - +.firstrade.com
-    - +.xn--d1abkf4ap.fun
-    - +.xn--b1aechhj6bof8g5a.site
-    - +.xn--90aifd0az.shop
-    - +.unidraw.io
-    - +.travel-tec.ru
-    - +.tpension.ru
-    - +.tmiaf.ru
-    - +.tinsurancefuture.ru
-    - +.tinsurance.ru
-    - +.tinkoffmobile.com
-    - +.tinkoffjournal.ru
-    - +.tinkoffinsurancefuture.ru
-    - +.tinkoffinsurance.ru
-    - +.tinkoffcapital.ru
-    - +.tinkoff.ru
-    - +.tinkoff.ai
-    - +.tinkoff-group.com
-    - +.time-messenger.ru
-    - +.tdev.by
-    - +.tcsbank.ru
-    - +.tconf.ru
-    - +.tbank.ru
-    - +.tbank-online.com
-    - +.tb.ru
-    - +.tb-esim.ru
-    - +.t.finance
-    - +.t-tolk.ru
-    - +.t-technologies.ru
-    - +.t-tech.team
-    - +.t-tech.ru
-    - +.t-tech.dev
-    - +.t-stekovka.ru
-    - +.t-static.ru
-    - +.t-static-wv.ru
-    - +.t-pulse.ru
-    - +.t-ofp.ru
-    - +.t-j.ru
-    - +.t-investlab.ru
-    - +.t-human.ru
-    - +.t-finance.ru
-    - +.t-finance.group
-    - +.t-dengi.ru
-    - +.t-cpa.ru
-    - +.t-capital-funds.ru
-    - +.alfa.me
-    - +.t-bank.by
-    - +.t-bank-app.su
-    - +.t-bank-app.ru
-    - +.t-access.ru
-    - +.sgcheck.ru
-    - +.sage-observability.tech
-    - +.safeliner.tech
-    - +.rusfinancebank.ru
-    - +.rusfinance.ru
-    - +.rosbank.ru
-    - +.rosbank-leasing.ru
-    - +.rosbank-dom.ru
-    - +.rosbank-credit.com
-    - +.rosbank-capital.ru
-    - +.rosbank-auto.ru
-    - +.rf-sim-mobile.ru
-    - +.rbcredit.ru
-    - +.rbcollect.ru
-    - +.private-banking.ru
-    - +.phoenix-ca.ru
-    - +.my-tbank.ru
-    - +.mfk-t-finance.ru
-    - +.max-tcs.ru
-    - +.malotogo.ru
-    - +.lifestyle-tec.ru
-    - +.koshelek.app
+    - +.torcidadeouro.com
+    - +.vaultify.com
+    - +.vaultify.info
+    - +.vaultify.net
+    - +.visa-atm.com
+    - +.visa-news.jp
+    - +.visabank.org
+    - +.visa.ie
+    - +.visaca.com
+    - +.visacarddesignlab.com
+    - +.visacards.com
+    - +.visacheckout.net
+    - +.visacheckout.org
+    - +.visaconciergelac.com
+    - +.visadigital.com
+    - +.visadigitalconcierge.com
+    - +.visa.com
+    - +.visadns.com
+    - +.visadpsonline.us
+    - +.visaeverywhereshop.com
+    - +.visafintechfasttrack.com
+    - +.visafulfillment.com
+    - +.visagiftcard.us
+    - +.visaglobalfinance.com
+    - +.visaicsdirect.com
+    - +.visanet.net
+    - +.visapcsdirect.com
+    - +.visaplus.com
+    - +.visasavingsedge.ca
+    - +.visb.org
+    - +.visa.cl
+    - +.eubluecardvisa.com
+    - +.dnsvisa.com
+    - +.standardchartered.com
+    - +.sc.com
+    - +.softbankworld.com
+    - +.softbankventuresasia.com
+    - +.softbankusa.net
+    - +.softbanktelecom.com
+    - +.softbankrobotics.com
+    - +.softbankmobile.net
+    - +.softbankhawksstore.jp
+    - +.softbankci.com
+    - +.softbankbb.net
+    - +.softbankbb.com
+    - +.softbank.tv
+    - +.softbank.jp
+    - +.softbank-telecom.net
+    - +.softbank-telecom.com
+    - +.softbank-robotics.com
+    - +.softbank-jp.com
+    - +.softbank-ipo.com
+    - +.sb-telecom.net
+    - +.sb-mobile.jp
+    - +.paypalprepagata.net
+    - +.app-pay.jp
+    - +.wbrks.com
+    - +.lbkrs.com
+    - +.lbctrl.com
+    - +.longportapp.com
+    - +.longbridgehk.com
+    - +.longbridgeapp.com
+    - +.longbridge.sg
+    - +.longbridge.hk
+    - +.paypalprepagata.com
+    - +.longbridge.global
+    - +.longbridge.com
+    - +.longbridge.cn
+    - +.longbridge.cloud
+    - +.myfin.bg
+    - +.meawallet.app
+    - +.fibank.bg
+    - +.sberspasibo.ru
+    - +.cplsb.ru
+    - +.yoomoney.ru
+    - +.yookassa.ru
+    - +.sbrf.ru
+    - +.sberbank.ru
+    - +.sberbank.com
+    - +.sber.ru
+    - +.sber-bank.by
     - +.ifastgp.com
     - +.fundsupermart.com
     - +.ifastcorp.com
@@ -461,12 +272,12 @@ payload:
     - +.fsmone.com
     - +.ifastnetwork.com
     - +.ifasttv.com
-    - +.karta-banka-rf.ru
-    - +.karmahelp.ru
-    - +.jumpwork.ru
-    - +.jump.taxi
-    - +.jira-tcsbank.ru
-    - +.jfn.su
+    - +.bps-sberbank.by
+    - +.tinkoff-edu.ru
+    - +.prodcontest.com
+    - +.cu.ru
+    - +.centraluniversity.ru
+    - +.xn--h1ao.site
     - +.mastercard.lu
     - +.mastercard.gr
     - +.mastercard.az
@@ -593,233 +404,303 @@ payload:
     - +.corporatecashpassport.com
     - +.mastercardbiz.ca
     - +.shinhangmc.com
-    - +.it-piknik.ru
-    - +.it-picnic.ru
-    - +.it-katok.ru
-    - +.gosdolgi.ru
-    - +.gainstech.ru
-    - +.etna.ai
-    - +.era-invest.ru
-    - +.enterly.ru
-    - +.electronicsignature.ru
-    - +.dolyame.ru
-    - +.depository.ru
-    - +.deltacredit.ru
-    - +.data-tscbank.ru
-    - +.custody.ru
-    - +.codeseason.by
-    - +.cdn-tinkoff.ru
-    - +.cardsmobile.ru
-    - +.capitalt.ru
-    - +.novobank.ru
-    - +.bankline.ru
-    - +.babki.ru
-    - +.atomyze.tech
-    - +.atomyze.ru
-    - +.4epenaxa.com
-    - +.4c.ru
-    - +.2w.ru
-    - +.xn--90aifd0azb.xn--p1acf
-    - +.xn----8sbwjbxyd.xn--p1ai
-    - +.xn----8sbkfzespdwig.xn--p1ai
-    - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
-    - +.spasibosberbank.ru
-    - +.visainfiniteluxuryhotels.ca
-    - +.jivara.global
-    - +.paypal-signin.us
-    - +.spasibosb.ru
-    - +.spasibobonus.ru
-    - +.spasibo.market
-    - +.spasibo.digital
-    - +.sberspasibo.ru
-    - +.cplsb.ru
-    - +.yoomoney.ru
-    - +.yookassa.ru
-    - +.sbrf.ru
-    - +.sberbank.ru
-    - +.sberbank.com
-    - +.sber.ru
-    - +.sber-bank.by
-    - +.bps-sberbank.by
-    - +.ziraatbank.ru
-    - +.wb-bank.ru
-    - +.ns-bank.ru
-    - +.vlb100.ru
-    - +.transferwise.com
-    - +.wise.com
+    - +.xn--d1abkf4ap.fun
+    - +.xn--b1aechhj6bof8g5a.site
+    - +.xn--90aifd0az.shop
+    - +.unidraw.io
+    - +.travel-tec.ru
+    - +.tpension.ru
+    - +.tmiaf.ru
+    - +.tinsurancefuture.ru
+    - +.tinsurance.ru
+    - +.tinkoffmobile.com
+    - +.tinkoffjournal.ru
+    - +.tinkoffinsurancefuture.ru
+    - +.tinkoffinsurance.ru
+    - +.tinkoffcapital.ru
+    - +.tinkoff.ru
+    - +.tinkoff.ai
+    - +.tinkoff-group.com
+    - +.time-messenger.ru
+    - +.tdev.by
+    - +.tcsbank.ru
+    - +.tconf.ru
+    - +.tbank.ru
+    - +.tbank-online.com
+    - +.tb.ru
+    - +.tb-esim.ru
+    - +.t.finance
+    - +.t-tolk.ru
+    - +.t-technologies.ru
+    - +.t-tech.team
+    - +.alfa.me
+    - +.t-tech.dev
+    - +.t-stekovka.ru
+    - +.t-static.ru
+    - +.t-static-wv.ru
+    - +.t-pulse.ru
+    - +.t-ofp.ru
+    - +.t-j.ru
+    - +.t-investlab.ru
+    - +.t-human.ru
+    - +.t-finance.ru
+    - +.t-finance.group
+    - +.t-dengi.ru
+    - +.t-cpa.ru
+    - +.t-capital-funds.ru
+    - +.t-calls.ru
+    - +.t-bank.by
+    - +.t-bank-app.su
+    - +.t-bank-app.ru
+    - +.t-access.ru
+    - +.sgcheck.ru
+    - +.sage-observability.tech
+    - +.safeliner.tech
     - +.n26.com
     - +.number26.de
     - +.tech26.de
+    - +.account-paypal.info
+    - +.account-paypal.net
+    - +.account-paypal.org
+    - +.accountpaypal.com
+    - +.accountpaypal.net
+    - +.accountpaypal.org
+    - +.anfutong.com
+    - +.beibao.com
+    - +.bill-safe.com
+    - +.billmelater.com
+    - +.billmelater.info
+    - +.billmelater.net
+    - +.bml.info
+    - +.buyfast-paysmart.net
+    - +.cashify.com
+    - +.devtools-paypal.com
+    - +.experiencebillmelater.com
+    - +.fundpaypal.com
+    - +.gmoney.org
+    - +.i-o-u.info
+    - +.login-paypal.com
+    - +.login-paypal.info
+    - +.mywaytopay.info
+    - +.mywaytopay.net
+    - +.pa9pal.com
+    - +.paaypal.com
+    - +.paily.net
+    - +.paily.org
+    - +.paipal.com
+    - +.pavpal.com
+    - +.paydiant.com
+    - +.paylike.com
+    - +.paypa1.com
+    - +.paypa1.org
+    - +.paypaal.com
+    - +.paypal-activate.com
+    - +.paypal-activate.info
+    - +.paypal-activate.org
+    - +.paypal-apac.com
+    - +.paypal-apps.com
+    - +.paypal-biz.com
+    - +.paypal-brandcentral.com
+    - +.paypal-business.com
+    - +.paypal-business.net
+    - +.paypal-business.org
+    - +.paypal-cardcash.com
+    - +.paypal-cash.com
+    - +.paypal-center.com
+    - +.paypal-center.info
+    - +.paypal-center.net
+    - +.paypal-center.org
+    - +.paypal-communication.com
+    - +.paypal-communications.com
+    - +.paypal-communications.net
+    - +.paypal-community.com
+    - +.paypal-community.net
+    - +.paypal-comunidad.com
+    - +.paypal-corp.com
+    - +.paypal-database.com
+    - +.paypal-database.us
+    - +.paypal-donations.com
+    - +.paypal-dynamic.com
+    - +.paypal-engineering.com
+    - +.paypal-europe.com
+    - +.paypal-excelinvoicing.com
+    - +.paypal-exchanges.com
+    - +.paypal-forward.com
+    - +.paypal-galactic.com
+    - +.paypal-gift.com
+    - +.paypal-gifts.com
+    - +.paypal-gpplus.com
+    - +.paypal-here.com
+    - +.paypal-hrsystem.com
+    - +.paypal-innovationlab.com
+    - +.paypal-integration.com
+    - +.paypal-japan.com
+    - +.paypal-knowledge.com
+    - +.paypal-labs.com
+    - +.paypal-latam.com
+    - +.paypal-learning.com
+    - +.paypal-login.com
+    - +.paypal-login.info
+    - +.paypal-login.org
+    - +.paypal-login.us
+    - +.paypal-luxury.com
+    - +.paypal-mainstreet.net
+    - +.paypal-marketing.com
+    - +.paypal-media.com
+    - +.paypal-merchantloyalty.com
+    - +.paypal-mobilemoney.com
+    - +.paypal-network.org
+    - +.paypal-notice.com
+    - +.paypal-notify.com
+    - +.paypal-online.info
+    - +.paypal-online.net
+    - +.paypal-online.org
+    - +.paypal-optimizer.com
+    - +.paypal-pages.com
+    - +.paypal-photocard.com
+    - +.paypal-plaza.com
+    - +.paypal-portal.com
+    - +.paypal-prepagata.com
+    - +.paypal-prepagata.net
+    - +.paypal-prepaid.com
+    - +.paypal-profile.com
+    - +.paypal-proserv.com
+    - +.paypal-qrshopping.org
+    - +.paypal-recargacelular.com
+    - +.paypal-redeem.com
+    - +.paypal-referral.com
+    - +.paypal-retail.com
+    - +.paypal-scoop.com
+    - +.paypal-search.com
+    - +.paypal-secure.net
+    - +.paypal-secure.org
+    - +.paypal-security.net
+    - +.paypal-security.org
+    - +.paypal-service.org
+    - +.paypal-signin.com
+    - +.paypal-signin.us
+    - +.paypal-special.com
+    - +.paypal-specialoffers.com
+    - +.paypal-sptam.com
+    - +.paypal-support.com
+    - +.paypal-survey.com
+    - +.paypal-survey.org
+    - +.paypal-status.com
+    - +.paypal-team.com
+    - +.paypal-viewpoints.net
+    - +.paypal.ca
+    - +.paypal.com
+    - +.paypal.hk
+    - +.paypal.info
+    - +.paypal.jp
+    - +.paypal.me
+    - +.paypal.so
+    - +.paypal.us
+    - +.paypalbenefits.com
+    - +.paypalbrasil.com
+    - +.paypalcommunity.com
+    - +.paypalcommunity.net
+    - +.paypalcommunity.org
+    - +.paypalcorp.com
+    - +.paypalcredit.com
+    - +.paypalcreditcard.com
+    - +.paypalgivingfund.org
+    - +.paypalhere.com
+    - +.paypalhere.info
+    - +.paypalhere.net
+    - +.paypalhere.org
+    - +.paypalhere.tv
+    - +.paypali.net
+    - +.paypalinc.com
+    - +.paypalindia.com
+    - +.paypalinsuranceservices.org
+    - +.paypall.com
+    - +.paypallabs.com
+    - +.paypalme.com
+    - +.paypalnet.net
+    - +.paypalnet.org
+    - +.paypalnetwork.info
+    - +.paypalnetwork.net
+    - +.paypalnetwork.org
+    - +.paypalobjects.com
+    - +.paypalonline.net
+    - +.investpay.ru
+    - +.rusfinancebank.ru
+    - +.rusfinance.ru
+    - +.paypalservice.com
+    - +.paypalshopping.com
+    - +.paypalshopping.net
+    - +.paypalsurvey.com
+    - +.paypalx.com
+    - +.paypaly.com
+    - +.payppal.com
+    - +.payypal.com
+    - +.pdncommunity.com
+    - +.pp-soc.com
+    - +.ppaypal.com
+    - +.pppds.com
+    - +.pypl.com
+    - +.pypl.info
+    - +.pypl.net
+    - +.pypl.tv
+    - +.secure-paypal.info
+    - +.securepaypal.info
+    - +.sslpaypal.org
+    - +.thepaypalshop.com
+    - +.theshoppingexpresslane.net
+    - +.www-paypal.info
+    - +.www-paypal.us
+    - +.braintreegateway.com
+    - +.braintreegateway.tv
+    - +.braintreepayments.com
+    - +.braintreepayments.info
+    - +.braintreepayments.org
+    - +.braintreepayments.tv
+    - +.braintreepaymentsolutions.com
+    - +.braintreeps.com
+    - +.briantreepayments.net
+    - +.briantreepayments.tv
+    - +.card.io
+    - +.getbraintree.com
+    - +.krakenjs.com
+    - +.loanbuilder.com
+    - +.swiftcapital.com
+    - +.simility.com
+    - +.cashify.net
+    - +.swiftbank.info
+    - +.swiftbank.us
+    - +.swiftfinancial.com
+    - +.swiftfinancial.info
+    - +.swiftfinancial.net
+    - +.venmo-touch.com
+    - +.venmo.com
+    - +.venmo.info
+    - +.venmo.net
+    - +.venmo.org
+    - +.cash2.com
+    - +.filipino-music.net
+    - +.s-xoom.com
+    - +.webmoneyinfo.com
+    - +.wiremoneytoirelandwithxoomeasierandcheaper.com
+    - +.wwwxoom.com
+    - +.xoom-experience.com
+    - +.xoom.com
+    - +.xoom.io
+    - +.xoom.us
+    - +.xoomcom.com
+    - +.rosbank.ru
+    - +.rosbank-leasing.ru
     - +.aboutschwab.com
     - +.schwab.com
     - +.schwabassetmanagement.com
     - +.schwabcdn.com
     - +.schwabplan.com
     - +.thinkorswim.com
-    - +.vfbank.ru
-    - +.venets-bank.ru
-    - +.vbrr.ru
-    - +.link.com
-    - +.stripe-terminal-local-reader.net
-    - +.stripe.com
-    - +.stripe.dev
-    - +.stripe.events
-    - +.stripe.global
-    - +.stripe.network
-    - +.stripecdn.com
-    - +.dnsvisa.com
-    - +.eubluecardvisa.com
-    - +.visa.cl
-    - +.visb.org
-    - +.visasavingsedge.ca
-    - +.visaplus.com
-    - +.visapcsdirect.com
-    - +.visanet.net
-    - +.visaicsdirect.com
-    - +.visaglobalfinance.com
-    - +.visagiftcard.us
-    - +.visafulfillment.com
-    - +.visafintechfasttrack.com
-    - +.visaeverywhereshop.com
-    - +.visadpsonline.us
-    - +.visadns.com
-    - +.visa.com
-    - +.visadigitalconcierge.com
-    - +.visadigital.com
-    - +.visaconciergelac.com
-    - +.visacheckout.org
-    - +.visacheckout.net
-    - +.visacards.com
-    - +.visacarddesignlab.com
-    - +.visaca.com
-    - +.visa.ie
-    - +.visabank.org
-    - +.visa-news.jp
-    - +.visa-atm.com
-    - +.vaultify.net
-    - +.vaultify.info
-    - +.vaultify.com
-    - +.torcidadeouro.com
-    - +.soccerfinancier.ca
-    - +.practicalmoneyskills.jp
-    - +.practicalmoneyskills.ca
-    - +.practicalbusinessskills.com
-    - +.mhshosting.com
-    - +.miamifintechfestival.com
-    - +.lightbridge.com
-    - +.financialsoccer.ca
-    - +.visa.ca
-    - +.visa.be
-    - +.connaissancesfinancierespratiques.ca
-    - +.visasignaturehotels.com
-    - +.visaluxuryhotels.com
-    - +.visaluxuryhotelcollection.com
-    - +.uralsib.ru
-    - +.visainfinite.ca
-    - +.myvisaluxuryhotels.com
-    - +.finlitsummit.org
-    - +.visa.ky
-    - +.visamiddleeast.com
-    - +.visakorea.com
-    - +.visaitalia.com
-    - +.visaeurope.si
-    - +.visa.is
-    - +.visaeurope.lu
-    - +.visaeurope.ch
-    - +.visaeurope.at
-    - +.visabg.com
-    - +.visa.tc
-    - +.visa.sx
-    - +.visa.cz
-    - +.visa.de
-    - +.visa.dk
-    - +.visa.es
-    - +.visa.fi
-    - +.visa.fr
-    - +.visa.gd
-    - +.visa.gp
-    - +.visa.gr
-    - +.visa.hk
-    - +.visa.hu
-    - +.visabusinessinsights.com
-    - +.visa.so
-    - +.visasoutheasteurope.com
-    - +.visa.lt
-    - +.visa.lv
-    - +.visa.mn
-    - +.visa.mq
-    - +.visa.nl
-    - +.visa.no
-    - +.visa.pl
-    - +.visa.pt
-    - +.visa.ro
-    - +.visa.se
-    - +.visa.sk
-    - +.uralprombank.ru
-    - +.uralfd.ru
-    - +.united.ru
-    - +.ubrr.ru
-    - +.toyota-bank.ru
-    - +.timerbank.ru
-    - +.thbank.ru
-    - +.tatsotsbank.ru
-    - +.tagbank.ru
-    - +.svoi.ru
-    - +.xn--h1ao.site
-    - +.socium-bank.ru
-    - +.sngb.ru
-    - +.smbcr-bank.ru
-    - +.slbank.ru
-    - +.slavbank.ru
-    - +.sinara.ru
-    - +.sibsoc.ru
-    - +.sevnb.ru
-    - +.selkombank.ru
-    - +.seb.ru
-    - +.sdm.ru
-    - +.sbibankllc.ru
-    - +.centraluniversity.ru
-    - +.cu.ru
-    - +.prodcontest.com
-    - +.rshb.ru
-    - +.rsb.ru
-    - +.resocreditbank.ru
-    - +.rencredit.ru
-    - +.rencapbank.ru
-    - +.raiffeisen.ru
-    - +.pskb.com
-    - +.priovtb.com
-    - +.priobye.ru
-    - +.primbank.ru
-    - +.poidem.ru
-    - +.pikhtabank.ru
-    - +.orbank.ru
-    - +.okbank.ru
-    - +.nskbl.ru
-    - +.vlbb.ru
-    - +.alfabank.ru
-    - +.t-calls.ru
-    - +.norvikbank.ru
-    - +.noosferabank.ru
-    - +.nipbank.ru
-    - +.nico-bank.ru
-    - +.mvs-bank.ru
-    - +.modulbank.ru
-    - +.mfk-bank.ru
-    - +.mcbank.ru
-    - +.maritimebank.com
-    - +.lockobank.ru
-    - +.lanta.ru
-    - +.kuzbank.ru
-    - +.kubankredit.ru
-    - +.kremlinbank.ru
-    - +.kbb.ru
-    - +.kamkombank.ru
-    - +.jpmorgan.ru
-    - +.ingobank.ru
-    - +.in-bank.ru
+    - +.rosbank-dom.ru
+    - +.rosbank-credit.com
+    - +.rosbank-capital.ru
     - +.novikom.ru
-    - +.booking-tec.ru
+    - +.gosdolgi.ru
     - +.alfabank.sale
     - +.alfabank.st
     - +.alfadirect.ru
@@ -833,7 +714,7 @@ payload:
     - +.bcs.ru
     - +.broker.ru
     - +.chelinvest.ru
-    - +.investpay.ru
+    - +.firstrade.com
     - +.dbmoscow.ru
     - +.deutsche-bank.ru
     - +.deutschebank.ru
@@ -934,7 +815,7 @@ payload:
     - +.autofinancebank.ru
     - +.autokreditbank.ru
     - +.avangard.ru
-    - +.app-pay.jp
+    - +.aversbank.ru
     - +.bancaintesa.ru
     - +.bank-arzamas.ru
     - +.bank-hlynov.ru
@@ -970,80 +851,139 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.tinkoff-edu.ru
+    - +.spasibosberbank.ru
     - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
     - +.genbank.ru
     - +.ibamoscow.ru
     - +.icbcmoscow.ru
-    - +.visa.com.ai
-    - +.visa.com.az
-    - +.visa.com.sg
-    - +.visa.co.id
-    - +.visa.com.hn
-    - +.visa.co.in
-    - +.visa.co.jp
-    - +.visa.co.ke
-    - +.visa.co.ni
-    - +.visa.co.nz
-    - +.visa.co.th
-    - +.visa.co.uk
-    - +.visa.co.ve
-    - +.visa.co.za
-    - +.visa.com.ag
-    - +.tochigibank.co.jp
-    - +.visa.com.ar
-    - +.visa.com.au
-    - +.mastercard.com.ng
-    - +.visa.com.bo
-    - +.visa.com.br
-    - +.visa.com.bs
-    - +.visa.com.bz
-    - +.visa.com.co
-    - +.visa.com.cy
-    - +.visa.com.dm
-    - +.visa.com.do
-    - +.visa.com.ec
-    - +.visa.com.ge
-    - +.visa.com.gt
-    - +.visa.com.ph
-    - +.visa.com.vn
-    - +.visa.com.tt
-    - +.visa.co.cr
-    - +.visa.com.jm
-    - +.visa.com.kh
-    - +.visa.com.kn
-    - +.visa.com.kz
-    - +.visa.com.lc
-    - +.visa.com.lk
-    - +.visa.com.ms
-    - +.visa.com.mx
-    - +.visaluxuryhotels.com.ar
-    - +.visa.com.my
-    - +.visaluxuryhotelcollection.com.mx
-    - +.visaluxuryhotelcollection.com.br
-    - +.visa.com.ng
-    - +.visa.com.pa
-    - +.visa.com.pe
-    - +.visa.com.gy
-    - +.visa.com.pr
-    - +.visa.com.py
-    - +.visa.com.ru
-    - +.visa.com.hk
-    - +.visa.com.sv
-    - +.visa.com.tr
-    - +.visa.com.tw
-    - +.visa.com.ua
-    - +.visa.com.uy
-    - +.visa.com.vc
-    - +.visa.com.vi
-    - +.visa.com.hr
-    - +.visa.co.il
-    - +.mastercard.co.ve
-    - +.schwab.com.sg
-    - +.schwab.com.hk
+    - +.in-bank.ru
+    - +.ingobank.ru
+    - +.jpmorgan.ru
+    - +.kamkombank.ru
+    - +.kbb.ru
+    - +.kremlinbank.ru
+    - +.kubankredit.ru
+    - +.kuzbank.ru
+    - +.lanta.ru
+    - +.lockobank.ru
+    - +.maritimebank.com
+    - +.mcbank.ru
+    - +.mfk-bank.ru
+    - +.modulbank.ru
+    - +.mvs-bank.ru
+    - +.nico-bank.ru
+    - +.nipbank.ru
+    - +.noosferabank.ru
+    - +.norvikbank.ru
+    - +.t-tech.ru
+    - +.alfabank.ru
+    - +.vlbb.ru
+    - +.nskbl.ru
+    - +.okbank.ru
+    - +.orbank.ru
+    - +.pikhtabank.ru
+    - +.poidem.ru
+    - +.primbank.ru
+    - +.priobye.ru
+    - +.priovtb.com
+    - +.pskb.com
+    - +.raiffeisen.ru
+    - +.rencapbank.ru
+    - +.rencredit.ru
+    - +.resocreditbank.ru
+    - +.rsb.ru
+    - +.rshb.ru
+    - +.spasibosb.ru
+    - +.spasibobonus.ru
+    - +.spasibo.market
+    - +.sbibankllc.ru
+    - +.sdm.ru
+    - +.seb.ru
+    - +.selkombank.ru
+    - +.sevnb.ru
+    - +.sibsoc.ru
+    - +.sinara.ru
+    - +.slavbank.ru
+    - +.slbank.ru
+    - +.smbcr-bank.ru
+    - +.sngb.ru
+    - +.socium-bank.ru
+    - +.spasibo.digital
+    - +.svoi.ru
+    - +.tagbank.ru
+    - +.tatsotsbank.ru
+    - +.thbank.ru
+    - +.timerbank.ru
+    - +.toyota-bank.ru
+    - +.ubrr.ru
+    - +.united.ru
+    - +.uralfd.ru
+    - +.uralprombank.ru
+    - +.uralsib.ru
+    - +.vbrr.ru
+    - +.venets-bank.ru
+    - +.vfbank.ru
+    - +.vlb100.ru
+    - +.ns-bank.ru
+    - +.wb-bank.ru
+    - +.ziraatbank.ru
+    - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
+    - +.xn----8sbkfzespdwig.xn--p1ai
+    - +.xn----8sbwjbxyd.xn--p1ai
+    - +.xn--90aifd0azb.xn--p1acf
+    - +.2w.ru
+    - +.fxcorporate.com
+    - +.4epenaxa.com
+    - +.atomyze.ru
+    - +.atomyze.tech
+    - +.babki.ru
+    - +.bankline.ru
+    - +.booking-tec.ru
+    - +.capitalt.ru
+    - +.cardsmobile.ru
+    - +.cdn-tinkoff.ru
+    - +.codeseason.by
+    - +.custody.ru
+    - +.data-tscbank.ru
+    - +.deltacredit.ru
+    - +.depository.ru
+    - +.dolyame.ru
+    - +.electronicsignature.ru
+    - +.enterly.ru
+    - +.era-invest.ru
+    - +.etna.ai
+    - +.gainstech.ru
+    - +.novobank.ru
+    - +.it-katok.ru
+    - +.it-picnic.ru
+    - +.it-piknik.ru
+    - +.jfn.su
+    - +.jira-tcsbank.ru
+    - +.jump.taxi
+    - +.jumpwork.ru
+    - +.karmahelp.ru
+    - +.karta-banka-rf.ru
+    - +.koshelek.app
+    - +.lifestyle-tec.ru
+    - +.malotogo.ru
+    - +.max-tcs.ru
+    - +.mfk-t-finance.ru
+    - +.my-tbank.ru
+    - +.phoenix-ca.ru
+    - +.private-banking.ru
+    - +.rbcollect.ru
+    - +.rbcredit.ru
+    - +.rf-sim-mobile.ru
+    - +.rosbank-auto.ru
+    - +.mastercard.co.nz
+    - +.travelex.com.my
     - +.schwab.co.uk
+    - +.paypal.com.sg
+    - +.paypal.com.hk
+    - +.sagabank.co.jp
+    - +.shokochukin.co.jp
     - +.worldcurrencycard.co.za
     - +.bidvestbank.co.za
     - +.mastercard.co.id
@@ -1052,23 +992,26 @@ payload:
     - +.mastercard.co.jp
     - +.mastercard.co.ke
     - +.mastercard.co.kr
-    - +.mastercard.co.nz
+    - +.fukuokabank.co.jp
     - +.travelex.com.tr
     - +.travelex.com.om
-    - +.travelex.com.my
+    - +.ogakikyoritsu.co.jp
     - +.travelex.com.hk
     - +.travelex.com.au
     - +.mastercard.co.th
     - +.travelex.co.uk
     - +.travelex.co.nz
     - +.travelex.co.jp
+    - +.travelex.co.in
+    - +.mastercard.co.uk
+    - +.mastercard.co.ve
     - +.mastercard.co.za
     - +.mastercard.com.ar
     - +.mastercard.com.au
     - +.mastercard.com.bh
     - +.mastercard.com.br
     - +.mastercard.com.bz
-    - +.visa.co.ao
+    - +.mastercard.com.co
     - +.mastercard.com.cy
     - +.mastercard.com.eg
     - +.mastercard.com.ge
@@ -1078,7 +1021,7 @@ payload:
     - +.mastercard.com.lb
     - +.mastercard.com.mx
     - +.mastercard.com.my
-    - +.tajimabank.co.jp
+    - +.mastercard.com.ng
     - +.mastercard.com.pe
     - +.mastercard.com.ph
     - +.mastercard.com.sa
@@ -1100,7 +1043,7 @@ payload:
     - +.fsmone.com.my
     - +.fsmone.com.hk
     - +.yokohamabank.co.jp
-    - +.tohobank.co.jp
+    - +.yamanashibank.co.jp
     - +.yamaguchibank.co.jp
     - +.yamagatabank.co.jp
     - +.tsukubabank.co.jp
@@ -1108,37 +1051,40 @@ payload:
     - +.tottoribank.co.jp
     - +.tomibank.co.jp
     - +.tohoku-bank.co.jp
-    - +.yamanashibank.co.jp
-    - +.mastercard.com.co
-    - +.visasignature.co.kr
-    - +.miyazakibank.co.jp
+    - +.ssb.msk.ru
+    - +.ru.ccb.com
+    - +.finance.ozon.ru
+    - +.bank.yandex.ru
+    - +.vtb-grants.fut.ru
+    - +.tohobank.co.jp
+    - +.tochigibank.co.jp
+    - +.tajimabank.co.jp
+    - +.surugabank.co.jp
     - +.smbctb.co.jp
     - +.smbc.co.jp
     - +.shonai.co.jp
-    - +.shokochukin.co.jp
     - +.shizuokabank.co.jp
     - +.shinwabank.co.jp
     - +.shimizubank.co.jp
     - +.shikokubank.co.jp
     - +.shigagin.co.jp
-    - +.sevenbank.co.jp
+    - +.schwab.com.sg
     - +.sbishinseibank.co.jp
     - +.saninbank.co.jp
     - +.saitama-resona.co.jp
-    - +.sagabank.co.jp
     - +.ryukyubank.co.jp
     - +.resonabank.co.jp
     - +.rakuten-bank.co.jp
     - +.paypay-bank.co.jp
     - +.okinawabank.co.jp
     - +.oitabank.co.jp
-    - +.ogakikyoritsu.co.jp
+    - +.fukuibank.co.jp
     - +.nochubank.or.jp
     - +.nishinipponbank.co.jp
     - +.nantobank.co.jp
     - +.musashinobank.co.jp
     - +.mizuhobank.co.jp
-    - +.surugabank.co.jp
+    - +.miyazakibank.co.jp
     - +.mie.co.jp
     - +.michinokubank.co.jp
     - +.kyotobank.co.jp
@@ -1154,7 +1100,7 @@ payload:
     - +.jfc.go.jp
     - +.iyobank.co.jp
     - +.iwatebank.co.jp
-    - +.ikedashinsen.co.jp
+    - +.gunmabank.co.jp
     - +.hyakugo.co.jp
     - +.hokuyobank.co.jp
     - +.hokutobank.co.jp
@@ -1162,19 +1108,14 @@ payload:
     - +.hokkoku.co.jp
     - +.hiroshimabank.co.jp
     - +.higobank.co.jp
-    - +.gunmabank.co.jp
-    - +.fukuokabank.co.jp
-    - +.fukuibank.co.jp
-    - +.daiichibank.co.jp
+    - +.ikedashinsen.co.jp
+    - +.sevenbank.co.jp
+    - +.schwab.com.hk
+    - +.cbm.com.mm
     - +.citibank.co.jp
     - +.chugokubank.co.jp
     - +.chikubank.co.jp
     - +.chibakogyo-bank.co.jp
-    - +.ssb.msk.ru
-    - +.ru.ccb.com
-    - +.finance.ozon.ru
-    - +.bank.yandex.ru
-    - +.vtb-grants.fut.ru
     - +.chibabank.co.jp
     - +.boj.or.jp
     - +.bk.mufg.jp
@@ -1185,44 +1126,11 @@ payload:
     - +.82bank.co.jp
     - +.77bank.co.jp
     - +.114bank.co.jp
-    - +.paypal.com.sg
-    - +.paypal.com.hk
-    - +.mastercard.co.uk
-    - +.travelex.co.in
     - +.interactivebrokers.co.in
     - +.ibkr.com.hk
     - +.interactivebrokers.com.sg
     - +.interactivebrokers.com.hk
     - +.interactivebrokers.com.au
-    - +.hsbc.co.mu
-    - +.hsbc.com.vn
-    - +.hsbc.com.br
-    - +.hsbc.com.eg
-    - +.hsbc.com.hk
-    - +.hsbc.com.mo
-    - +.hsbc.com.mt
-    - +.hsbc.com.mx
-    - +.hsbc.com.my
-    - +.hsbcamanah.com.my
-    - +.hsbc.com.ph
-    - +.hsbc.com.sg
-    - +.hsbc.com.tr
-    - +.hsbc.com.tw
-    - +.hsbc.com.uy
-    - +.hsbc.com.bh
-    - +.hsbc.com.bd
-    - +.hsbc.com.au
-    - +.hsbc.com.ar
-    - +.hsbc.co.uk
-    - +.hsbc.co.th
-    - +.hsbc.co.nz
-    - +.hsbc.co.jp
-    - +.hsbc.co.kr
-    - +.hsbc.co.in
-    - +.hsbc.co.id
-    - +.hsbc.com.cn
-    - +.hsbcqh.com.cn
-    - +.hsbcinsurance.com.cn
     - +.ibkr.com.sg
     - +.interactivebrokers.co.uk
     - +.interactivebrokers.co.jp
@@ -1230,7 +1138,7 @@ payload:
     - +.ibkr.co.in
     - +.ibkr.com.au
     - +.cbbank.com.mm
-    - +.cbm.com.mm
+    - +.daiichibank.co.jp
     - +.waveomoney.com.mm
     - +.uab.com.mm
     - +.chid.com.mm
@@ -1244,6 +1152,105 @@ payload:
     - +.mmftb.gov.mm
     - +.mmbbank.com.mm
     - +.firstprivatebank.com.mm
+    - +.hsbcinsurance.com.cn
+    - +.hsbcqh.com.cn
+    - +.hsbc.com.cn
+    - +.hsbc.co.id
+    - +.hsbc.co.in
+    - +.hsbc.co.kr
+    - +.hsbc.co.jp
+    - +.hsbc.co.nz
+    - +.hsbc.co.th
+    - +.hsbc.co.uk
+    - +.hsbc.com.ar
+    - +.hsbc.com.au
+    - +.hsbc.com.bd
+    - +.hsbc.com.bh
+    - +.hsbc.com.uy
+    - +.hsbc.com.tw
+    - +.hsbc.com.tr
+    - +.hsbc.com.sg
+    - +.hsbc.com.ph
+    - +.hsbcamanah.com.my
+    - +.hsbc.com.my
+    - +.hsbc.com.mx
+    - +.hsbc.com.mt
+    - +.hsbc.com.mo
+    - +.hsbc.com.hk
+    - +.hsbc.com.eg
+    - +.hsbc.com.br
+    - +.hsbc.com.vn
+    - +.hsbc.co.mu
+    - +.visa.co.il
+    - +.visa.com.hr
+    - +.visa.com.vi
+    - +.visa.com.vc
+    - +.visa.com.uy
+    - +.visa.com.ua
+    - +.visa.com.tw
+    - +.visa.com.tr
+    - +.visa.com.sv
+    - +.visa.com.hk
+    - +.visa.com.ru
+    - +.visa.com.py
+    - +.visa.com.pr
+    - +.visa.com.gy
+    - +.visa.com.pe
+    - +.visa.com.pa
+    - +.visa.com.ng
+    - +.visaluxuryhotelcollection.com.br
+    - +.visaluxuryhotelcollection.com.mx
+    - +.visa.com.my
+    - +.visaluxuryhotels.com.ar
+    - +.visa.com.mx
+    - +.visa.com.ms
+    - +.visa.com.lk
+    - +.visa.com.lc
+    - +.visa.com.kz
+    - +.visa.com.kn
+    - +.visa.com.kh
+    - +.visa.com.jm
+    - +.visa.co.cr
+    - +.visa.com.tt
+    - +.visa.com.vn
+    - +.visa.com.ph
+    - +.visa.com.gt
+    - +.visa.com.ge
+    - +.visa.com.ec
+    - +.visa.com.do
+    - +.visa.com.dm
+    - +.visa.com.cy
+    - +.visa.com.co
+    - +.visa.com.bz
+    - +.visa.com.bs
+    - +.visa.com.br
+    - +.visa.com.bo
+    - +.visa.com.az
+    - +.visa.com.au
+    - +.visa.com.ar
+    - +.visa.com.ai
+    - +.visa.com.ag
+    - +.visa.co.za
+    - +.visa.co.ve
+    - +.visa.co.uk
+    - +.visa.co.th
+    - +.visa.co.nz
+    - +.visa.co.ni
+    - +.visa.co.ke
+    - +.visa.co.jp
+    - +.visa.co.in
+    - +.visa.com.hn
+    - +.visa.co.id
+    - +.visa.com.sg
+    - +.visasignature.co.kr
+    - +.visa.co.ao
+    - +.ifastps.com.cn
+    - +.mastercard.cn
+    - +.mastercard.com.cn
+    - +.priceless.com.cn
+    - +.pricelessbeijing.cn
+    - +.pricelessbeijing.com.cn
+    - +.travelex.com.cn
     - +.anfutong.cn
     - +.anfutong.com.cn
     - +.beibao.cn
@@ -1257,13 +1264,9 @@ payload:
     - +.paypalhere.com.cn
     - +.xn--bnq297cix3a.cn
     - +.xoom.net.cn
-    - +.ifastps.com.cn
-    - +.mastercard.cn
-    - +.mastercard.com.cn
-    - +.priceless.com.cn
-    - +.pricelessbeijing.cn
-    - +.pricelessbeijing.com.cn
-    - +.travelex.com.cn
+    - +.ads.sber.ru
+    - +.clickstream.sberbank.ru
+    - visor.sberbank.ru
     - +.visa.cn
     - +.visa.com.cn
     - +.financialsoccer.com.cn
@@ -1273,6 +1276,3 @@ payload:
     - +.visapay.cn
     - +.visaplatinum.cn
     - +.visaplatinum.com.cn
-    - +.ads.sber.ru
-    - +.clickstream.sberbank.ru
-    - visor.sberbank.ru

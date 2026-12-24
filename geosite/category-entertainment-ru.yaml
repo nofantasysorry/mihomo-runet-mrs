@@ -1,25 +1,29 @@
 payload:
     - kp-config-smart-tv.akamaized.net
     - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-    - +.promodj.com
-    - +.beeline.tv
+    - +.cdnvideo.ru
+    - +.cdnvideohub.com
     - +.kinescopecdn.net
     - +.trbcdn.net
-    - +.cdnvideo.ru
+    - +.kinorium.com
     - +.24h.tv
     - +.amediateka.ru
-    - +.volna.top
+    - +.beeline.tv
     - +.ivi.ru
-    - +.restream-media.net
+    - +.ivi.tv
     - +.ivicdn.tv
     - +.premier.one
     - +.smotreshka.tv
     - +.start.ru
     - +.tvigle.ru
     - +.viju.ru
-    - +.kinorium.com
-    - +.cdnvideohub.com
-    - +.ivi.tv
+    - +.promodj.com
+    - +.volna.top
+    - +.okkoapi.tv
+    - +.playfamily.ru
+    - +.okko.sport
+    - +.okko.tv
+    - +.restream-media.net
     - +.restream.ru
     - +.more.tv
     - +.wink.am
@@ -29,9 +33,5 @@ payload:
     - +.rtbcdn.ru
     - +.rutube.sport
     - +.kinopoisk.ru
-    - +.okko.tv
-    - +.okko.sport
-    - +.okkoapi.tv
-    - +.playfamily.ru
-    - +.kp.yandex.net
     - +.kinopoisk-ru.clstorage.net
+    - +.kp.yandex.net
