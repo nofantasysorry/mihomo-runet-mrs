@@ -1,8 +1,15 @@
 payload:
     - dropbox.zendesk.com
     - paper-attachments.s3.amazonaws.com
-    - +.megapay.nz
+    - +.dropboxusercontent.com
+    - +.megaad.nz
     - +.freeterabox.com
+    - +.nephobox.com
+    - +.terabox.com
+    - +.terabox1024.com
+    - +.teraboxcdn.com
+    - +.userdrive.org
+    - +.usersdrive.com
     - +.addtodropbox.com
     - +.dash.ai
     - +.db.tt
@@ -21,40 +28,33 @@ payload:
     - +.dropboxmail.com
     - +.dropboxpartners.com
     - +.dropboxstatic.com
-    - +.dropboxteam.com
-    - +.dropboxusercontent.com
+    - +.pikpakdrive.com
+    - +.bestclouddrive.com
     - +.getdropbox.com
     - +.hellofax.com
     - +.hellosign.com
     - +.mega.io
-    - +.terabox.com
-    - +.usersdrive.com
-    - +.livefilestore.com
+    - +.mega.nz
+    - +.1024terabox.com
+    - +.megapay.nz
     - +.megas4.com
     - +.transfer.it
-    - +.teraboxcdn.com
     - +.1drv.com
     - +.1drv.ms
-    - +.userdrive.org
+    - +.livefilestore.com
     - +.onedrive.co
     - +.onedrive.com
     - +.onedrive.eu
     - +.onedrive.net
     - +.onedrive.org
-    - +.terabox1024.com
-    - +.mega.nz
-    - +.nephobox.com
     - +.mypikpak.com
     - +.mypikpak.net
     - +.pickpackapp.com
     - +.pikpak.io
     - +.pikpak.me
-    - +.pikpakdrive.com
-    - +.1024terabox.com
-    - +.bestclouddrive.com
-    - +.megaad.nz
-    - +.storage.live.com
-    - +.onedrive.live.com
-    - +.onedrive.co.uk
+    - +.dropboxteam.com
     - +.mega.co.nz
+    - +.onedrive.co.uk
+    - +.onedrive.live.com
+    - +.storage.live.com
     - o4504926511693824.ingest.sentry.io

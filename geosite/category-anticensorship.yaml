@@ -5,8 +5,8 @@ payload:
     - throneproj.github.io
     - trojan-gfw.github.io
     - xtls.github.io
-    - +.2dust.link
-    - +.ahmia.fi
+    - +.wikileaks.org
+    - +.stash.ws
     - +.akasha.world
     - +.amnezia.org
     - +.browserleaks.com
@@ -54,7 +54,7 @@ payload:
     - +.sing-box.app
     - +.sspanel.net
     - +.stash.wiki
-    - +.stash.ws
+    - +.wireguard.com
     - +.stunnel.org
     - +.telex.cc
     - +.tribler.org
@@ -65,24 +65,17 @@ payload:
     - +.vuvuzela.io
     - +.wgtunnel.com
     - +.whonix.org
-    - +.wikileaks.org
-    - +.wireguard.com
-    - +.wiresock.net
     - +.zeronet.io
-    - +.softether.org
-    - +.softether-download.com
+    - +.ahmia.fi
+    - +.greatfirevpn.com
+    - +.2dust.link
     - +.ceno.app
     - +.censorship.no
+    - +.haveibeenpwned.com
+    - +.pwnedpasswords.com
     - +.getlantern.org
     - +.lantern.io
-    - +.v2ray.com
-    - +.v2ray.cool
-    - +.v2fly.org
-    - +.docs.rw
-    - +.log.rw
-    - +.remna.dev
-    - +.remna.st
-    - +.try.rw
+    - +.paskoocheh.com
     - +.epicbrowser.com
     - +.applecensorship.com
     - +.freebrowser.org
@@ -92,19 +85,19 @@ payload:
     - +.googlecensorship.org
     - +.googleplaycensorship.com
     - +.greatfire.org
-    - +.greatfirevpn.com
+    - +.wiresock.net
     - +.manyvoices.news
     - +.pao-pao.net
     - +.wikiunblocked.org
-    - +.haveibeenpwned.com
-    - +.pwnedpasswords.com
-    - +.citizenlab.ca
-    - +.citizenlab.org
-    - +.paskoocheh.com
     - +.torproject.org
     - +.opengw.net
     - +.vpngate.jp
     - +.vpngate.net
+    - +.docs.rw
+    - +.log.rw
+    - +.remna.dev
+    - +.remna.st
+    - +.try.rw
     - +.ipns.co
     - +.ipfs.tech
     - +.cloudflare-ipfs.com
@@ -118,11 +111,18 @@ payload:
     - +.crustwebsites.net
     - +.4everland.io
     - +.dweb.link
-    - +.twister.net.co
-    - +.ipfs.anonymize.com
-    - +.ipfs.runfission.com
+    - +.citizenlab.ca
+    - +.citizenlab.org
+    - +.softether.org
+    - +.softether-download.com
+    - +.v2fly.org
+    - +.v2ray.cool
+    - +.v2ray.com
     - +.gateway.pinata.cloud
     - +.ipfs.eternum.io
+    - +.ipfs.runfission.com
+    - +.ipfs.anonymize.com
+    - +.twister.net.co
     - +.ipfs.best-practice.se
     - +.ipfs.lain.la
     - +.ipfs.fleek.co

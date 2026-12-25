@@ -1,4 +1,24 @@
 payload:
+    - sentry.hetzner.company
+    - +.applicationinsights.io
+    - +.applicationinsights.net
+    - +.aria.ms
+    - +.data.microsoft.com
+    - +.telemetry.microsoft.com
+    - +.nelreports.net
+    - +.in.applicationinsights.azure.com
+    - dc.applicationinsights.azure.com
+    - live.applicationinsights.azure.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
     - +.apptracer.ru
     - +.metrics.viqeo.tv
     - sentry-ng.g.smailru.net
@@ -11,28 +31,8 @@ payload:
     - stats.dev.telega.info
     - stats.rustore.ru
     - stats.telega.info
-    - +.log.dzen.ru
     - stats.vk-portal.net
-    - sentry.hetzner.company
-    - sentry.iptv.rt.ru
-    - +.adobestats.io
-    - +.applicationinsights.io
-    - +.applicationinsights.net
-    - +.aria.ms
-    - +.data.microsoft.com
-    - +.telemetry.microsoft.com
-    - +.nelreports.net
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.in.applicationinsights.azure.com
-    - dc.applicationinsights.azure.com
-    - live.applicationinsights.azure.com
+    - +.log.dzen.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -56,9 +56,9 @@ payload:
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
     - update.crashlytics.com
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
+    - sentry.iptv.rt.ru
+    - +.adobestats.io
     - sentry.mindbox.ru
     - sentry.popmechanic.ru
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
