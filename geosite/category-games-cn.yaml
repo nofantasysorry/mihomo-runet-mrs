@@ -1,7 +1,7 @@
 payload:
     - end-api.shallow.ink
     - end.shallow.ink
-    - +.5054399.net
+    - +.mihoyogift.com
     - +.123u.com
     - +.37wanimg.com
     - +.7k7k.com
@@ -22,7 +22,7 @@ payload:
     - +.happyelements.com
     - +.leyuansu.com
     - +.heavenlywind.cc
-    - +.5wyxi.com
+    - +.mihoyomall.com
     - +.huanle.com
     - +.juwan.com
     - +.ku25.com
@@ -47,16 +47,16 @@ payload:
     - +.zjshulong.com
     - +.tanwan.com
     - +.twyx.cn
-    - +.71acg.com
+    - +.miyoushe.com
     - +.zx.com
     - +.tgpro.top
     - +.tgprocs.net
     - +.wahlap.net
     - +.7road.com
     - +.wan.com
-    - +.cdncl.net
-    - +.cowlevel.net
-    - +.zhuoyou.com
+    - +.testplus.cn
+    - +.cbjq.com
+    - +.xoyocdn.com
     - +.winegame.net
     - +.wo1wan.com
     - +.ycgame.com
@@ -64,13 +64,54 @@ payload:
     - +.yysls.cn
     - +.zt-g.com
     - +.ztgame.com
+    - +.dobest.com
+    - +.langrenclub.com
+    - +.sanguosha.cn
+    - +.sanguosha.com
+    - +.xhlsgs.com
+    - +.xinwuji.com
+    - +.yokagames.com
+    - +.yokaverse.com
+    - +.zhuoyou.com
+    - +.17173.com
+    - +.17173cdn.com
+    - +.1y.com
+    - +.1ycdn.com
+    - +.changyou.com
+    - +.cy.com
+    - +.playcool.com
+    - +.yeyou.com
+    - +.yeyoucdn.com
+    - +.vrzwk.cn
+    - +.vrzwk.com
+    - +.vrzwk.net
+    - +.vrzwk.top
+    - +.tiancity.com
+    - +.tiancitycdn.com
     - +.sl916.com
+    - +.cowlevel.net
+    - +.cdncl.net
+    - +.mhystatic.com
+    - +.mhyurl.cn
+    - +.mihayo.com
+    - +.mihayou.com
+    - +.mihoyo.com
+    - +.mihoyocg.com
+    - +.3839app.net
+    - +.37wan.net
+    - +.twyxh.com
+    - +.benghuai.com
+    - +.bh3.com
+    - +.bhsr.com
+    - +.themisweeps.com
+    - +.yuanshen.com
+    - +.juequling.com
     - +.3304399.com
     - +.3304399.net
     - +.3839.com
     - +.3839apk.com
     - +.3839app.com
-    - +.3839app.net
+    - +.37.com
     - +.3839img.com
     - +.3839pay.com
     - +.3839pic.com
@@ -97,9 +138,9 @@ payload:
     - +.4399youxi.com
     - +.4399yyy.com
     - +.5054399.com
-    - +.img4399.com
-    - +.37wan.net
-    - +.twyxh.com
+    - +.5054399.net
+    - +.5wyxi.com
+    - +.71acg.com
     - +.71acg.net
     - +.abdf002.com
     - +.appeeres.com
@@ -111,7 +152,7 @@ payload:
     - +.haohaowan.net
     - +.i3839.com
     - +.ihykb.com
-    - +.37.com
+    - +.img4399.com
     - +.mail4399.com
     - +.maindown4399.com
     - +.me4399.com
@@ -133,63 +174,22 @@ payload:
     - +.jiaoyimao.cn
     - +.jiaoyimao.com
     - +.lingxigames.com
-    - +.vrzwk.cn
-    - +.vrzwk.com
-    - +.vrzwk.net
-    - +.vrzwk.top
+    - +.hero.com
+    - +.herogame.com
+    - +.heroesports.com
+    - +.shyxhy.com
+    - +.yingxiong.com
     - +.bilibiligame.cn
     - +.bilibiligame.co
     - +.bilibiligame.net
     - +.biligame.co
     - +.biligame.com
     - +.biligame.net
-    - +.mhystatic.com
-    - +.mhyurl.cn
-    - +.mihayo.com
-    - +.mihayou.com
-    - +.mihoyo.com
-    - +.mihoyocg.com
-    - +.mihoyogift.com
-    - +.mihoyomall.com
-    - +.miyoushe.com
-    - +.benghuai.com
-    - +.bh3.com
-    - +.bhsr.com
-    - +.themisweeps.com
-    - +.yuanshen.com
-    - +.juequling.com
-    - +.tiancity.com
-    - +.tiancitycdn.com
-    - +.17173.com
-    - +.17173cdn.com
-    - +.1y.com
-    - +.1ycdn.com
-    - +.changyou.com
-    - +.cy.com
-    - +.playcool.com
-    - +.yeyou.com
-    - +.yeyoucdn.com
-    - +.hero.com
-    - +.herogame.com
-    - +.heroesports.com
-    - +.shyxhy.com
-    - +.yingxiong.com
     - +.seasungames.cn
     - +.seasungames.com
     - +.seasunwbl.com
     - +.xishanju.com
     - +.xoyo.com
-    - +.xoyocdn.com
-    - +.cbjq.com
-    - +.testplus.cn
-    - +.dobest.com
-    - +.langrenclub.com
-    - +.sanguosha.cn
-    - +.sanguosha.com
-    - +.xhlsgs.com
-    - +.xinwuji.com
-    - +.yokagames.com
-    - +.yokaverse.com
     - +.tgk-wcaime.wahlap.com
     - +.nikkigames.com.cn
     - +.37.com.cn
