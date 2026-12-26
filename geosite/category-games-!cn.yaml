@@ -1,53 +1,6 @@
 payload:
-    - d1unuk07s6td74.cloudfront.net
-    - d348twzf7a8p5.cloudfront.net
-    - devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-    - doy2mn9upadnk.cloudfront.net
-    - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
-    - roblox-poc.global.ssl.fastly.net
-    - robloxcorp.s.llnwi.net
-    - prd-priconne-redive.akamaized.net
-    - datarouter.apps.netherrealm.com
-    - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
-    - blizzard.nefficient.co.kr
-    - blzddist1-a.akamaihd.net
-    - blzddistkr1-a.akamaihd.net
-    - bnetcmsus-a.akamaihd.net
-    - bnetproduct-a.akamaihd.net
-    - bnetshopus.akamaized.net
-    - blizzcon-a.akamaihd.net
-    - blzmedia-a.akamaihd.net
-    - blznav.akamaized.net
-    - ea.tt.omtrdc.net
-    - eaassets-a.akamaihd.net
-    - cloudsync-prod.s3.amazonaws.com
-    - origin-a.akamaihd.net
-    - rtm.tnt-ea.com
-    - ssl-lvlt.cdn.ea.com
-    - pubg1.battleye.com
-    - prodforza.blob.core.windows.net
-    - supercell.helpshift.com
-    - supercell.zendesk.com
-    - gamedownloads-rockstargames-com.akamaized.net
-    - media-rockstargames-com.akamaized.net
-    - videos-rockstargames-com.akamaized.net
-    - opgg-static.akamaized.net
     - riotgamespatcher-a.akamaihd.net
     - lolstatic-a.akamaihd.net
-    - avatargarenanow-a.akamaihd.net
-    - cdngarenanow-a.akamaihd.net
-    - dlgarenanow-a.akamaihd.net
-    - dlmobilegarena-a.akamaihd.net
-    - gog-cdn-lumen.secure2.footprint.net
-    - gog-cdn.akamaized.net
-    - a.ppy.sh
-    - assets.ppy.sh
-    - c.ppy.sh
-    - osu.ppy.sh
-    - m1.ppy.sh
-    - lazer.ppy.sh
-    - notify.ppy.sh
-    - spectator.ppy.sh
     - ubisoft-uplay-savegames.s3.amazonaws.com
     - ubisoft-orbit-savegames.s3.amazonaws.com
     - ubistatic1-a.akamaihd.net
@@ -75,6 +28,52 @@ payload:
     - ubistatic23-a.akamaihd.net
     - ubistatic24-a.akamaihd.net
     - ubisoft.siteintercept.qualtrics.com
+    - datarouter.apps.netherrealm.com
+    - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+    - ea.tt.omtrdc.net
+    - eaassets-a.akamaihd.net
+    - cloudsync-prod.s3.amazonaws.com
+    - origin-a.akamaihd.net
+    - rtm.tnt-ea.com
+    - ssl-lvlt.cdn.ea.com
+    - opgg-static.akamaized.net
+    - supercell.helpshift.com
+    - supercell.zendesk.com
+    - blizzard.nefficient.co.kr
+    - blzddist1-a.akamaihd.net
+    - blzddistkr1-a.akamaihd.net
+    - bnetcmsus-a.akamaihd.net
+    - bnetproduct-a.akamaihd.net
+    - bnetshopus.akamaized.net
+    - blizzcon-a.akamaihd.net
+    - blzmedia-a.akamaihd.net
+    - blznav.akamaized.net
+    - pubg1.battleye.com
+    - a.ppy.sh
+    - assets.ppy.sh
+    - c.ppy.sh
+    - osu.ppy.sh
+    - m1.ppy.sh
+    - lazer.ppy.sh
+    - notify.ppy.sh
+    - spectator.ppy.sh
+    - d1unuk07s6td74.cloudfront.net
+    - d348twzf7a8p5.cloudfront.net
+    - devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
+    - doy2mn9upadnk.cloudfront.net
+    - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+    - roblox-poc.global.ssl.fastly.net
+    - robloxcorp.s.llnwi.net
+    - prodforza.blob.core.windows.net
+    - avatargarenanow-a.akamaihd.net
+    - cdngarenanow-a.akamaihd.net
+    - dlgarenanow-a.akamaihd.net
+    - dlmobilegarena-a.akamaihd.net
+    - gog-cdn-lumen.secure2.footprint.net
+    - gog-cdn.akamaized.net
+    - gamedownloads-rockstargames-com.akamaized.net
+    - media-rockstargames-com.akamaized.net
+    - videos-rockstargames-com.akamaized.net
     - hb.imgix.net
     - steamcommunity-a.akamaihd.net.edgesuite.net
     - a4e8s8k3.map2.ssl.hwcdn.net
@@ -92,10 +91,11 @@ payload:
     - steamvideo-a.akamaihd.net
     - steamcloudsweden.blob.core.windows.net
     - steamugcquincy.blob.core.windows.net
+    - prd-priconne-redive.akamaized.net
     - +.playstation
     - +.xbox
-    - +.xboxab.com
-    - +.needforspeedtakedown.com
+    - +.nintendo.ru
+    - +.embark.games
     - +.dodi-repacks.site
     - +.fabricmc.net
     - +.fanatical.com
@@ -130,161 +130,87 @@ payload:
     - +.thunderstore.io
     - +.thunderstore.org
     - +.wplace.live
-    - +.playparagon.com
-    - +.cubicmotion.com
-    - +.quixel.com
-    - +.battlebreakers.com
-    - +.eac-cdn.com
-    - +.easy.ac
-    - +.easyanticheat.net
-    - +.epicgames.com
-    - +.epicgames.dev
-    - +.epicgamescdn.com
-    - +.fab.com
-    - +.fortnite.com
-    - +.hyprsense.com
-    - +.paragon.com
-    - +.artstationmedia.com
-    - +.capturingreality.com
-    - +.quixel.se
-    - +.radgametools.com
-    - +.realityscan.com
-    - +.roborecall.com
-    - +.shadowcomplex.com
-    - +.sketchfab.com
-    - +.spyjinx.com
-    - +.twinmotion.com
-    - +.unrealengine.com
-    - +.unrealtournament.com
-    - +.3lateral.com
-    - +.artstation.com
-    - +.modrinth.com
-    - +.nexon.com
-    - +.nexon.io
-    - +.nexon.net
-    - +.vrchat.cloud
-    - +.playartifact.com
-    - +.valvesoftware.com
-    - +.valve.net
-    - +.underlords.com
-    - +.dota2.com
-    - +.vrchat.com
-    - +.vrchat.net
-    - +.roblox.com
-    - +.gooblox.com
-    - +.goblox.com
-    - +.rowblox.com
-    - +.humancoexperience.com
-    - +.rblx.co
-    - +.rblx.com
-    - +.rblx.org
-    - +.rbx.com
-    - +.rbxcdn.com
-    - +.rowblocks.com
-    - +.rbxlabs.com
-    - +.blox.com
-    - +.ro-blox.com
-    - +.roadblocks.com
-    - +.roblocks.com
-    - +.robloxlabs.com
-    - +.roblox.ca
-    - +.roblox.cc
-    - +.roblox.cl
-    - +.rbxinfra.net
-    - +.goblocks.com
-    - +.rbxtrk.com
-    - +.roblox.de
-    - +.roblox.dk
-    - +.roblox.eu
-    - +.roblox.fr
-    - +.roblox.hu
-    - +.roblox.it
-    - +.roblox.jp
-    - +.roblox.kr
-    - +.roblox.mx
-    - +.roblox.net
-    - +.roblox.org
-    - +.roblox.ph
-    - +.roblox.pt
-    - +.roblox.sk
-    - +.roblox.tv
-    - +.roblox.uk
-    - +.roblox.us
-    - +.roblox.vn
-    - +.steamstatic.com
-    - +.steamserver.net
-    - +.steampowered.com
-    - +.steamos.cloud
-    - +.curseforge.com
-    - +.forgecdn.net
-    - +.lowiro.com
+    - +.leaguehighschool.com
+    - +.molesports.com
+    - +.historyofdota.net
+    - +.historyofdota.org
+    - +.competetft.com
+    - +.lcsmerch.com
+    - +.playriftbound.com
+    - +.rdatasrv.net
+    - +.rgmerch.io
+    - +.rgpub.io
+    - +.riot-games.com
+    - +.themageseeker.com
+    - +.riot.com
+    - +.riot.net
+    - +.riotcdn.com
+    - +.riotcdn.net
+    - +.riotesports.com
+    - +.riotesportsdata.com
+    - +.songofnunu.com
+    - +.riotgames.com
+    - +.riotgames.info
+    - +.riotgames.io
+    - +.riotgames.jp
+    - +.riotgames.net
+    - +.riotgames.tv
+    - +.riotpin.com
+    - +.riotpoints.com
+    - +.riotsports.com
+    - +.rstatic.net
+    - +.supremacy.com
+    - +.supremacy.net
+    - +.tellstones.com
+    - +.arcane.com
+    - +.championshipseriesleague.com
+    - +.emea-competitiveops.com
+    - +.historyofdota.com
+    - +.instituteofwar.org
+    - +.leagueoflegends.ca
+    - +.ruinedking.com
+    - +.leagueoflegends.com
+    - +.leagueoflegends.info
+    - +.leagueoflegends.kr
+    - +.leagueoflegends.net
+    - +.leagueoflegends.org
+    - +.leagueoflegendsscripts.com
+    - +.leaguesharp.info
+    - +.leaguoflegends.com
+    - +.learnwithleague.com
+    - +.lol-europe.com
+    - +.lolclub.org
+    - +.lolespor.com
+    - +.lolesports.com
+    - +.lolfanart.net
+    - +.lolpcs.com
+    - +.riotforgegames.com
+    - +.lolstatic.com
+    - +.lolusercontent.com
+    - +.pvp.net
+    - +.pvp.tv
+    - +.teamfighttactics.com
+    - +.ulol.com
+    - +.wildriftesports.com
+    - +.playruneterra.com
+    - +.playvalorant.com
+    - +.valorantesports.com
+    - +.bandletale.com
+    - +.convrgencegame.com
+    - +.hextechmayhem.com
+    - +.ubi.com
+    - +.ubisoft.com
+    - +.ubisoftconnect.com
+    - +.uplay.com
     - +.priconne-redive.jp
-    - +.steamgames.com
-    - +.steamdeck.com
     - +.warnerbrosgames.com
     - +.wbagora.com
     - +.wbgames.com
     - +.wbinsights.com
-    - +.arma3.com
-    - +.armaplatform.com
-    - +.bistudio.com
-    - +.bohemia.net
-    - +.dayz.com
-    - +.makearmanotwar.com
-    - +.silicagame.com
-    - +.vigorgame.com
-    - +.ylands.com
     - +.tarkov.com
     - +.eft-store.com
     - +.escapefromtarkov.com
-    - +.dinopoloclub.com
-    - +.playstation.com
-    - +.playstation.net
-    - +.playstationnetwork.com
-    - +.sonyentertainmentnetwork.com
-    - +.candycrush.com
-    - +.king.com
-    - +.activisionblizzard.com
-    - +.activisionblizzardmedia.com
-    - +.benefitsforeveryworld.com
-    - +.europeanwarzoneseries.com
-    - +.activision.com
-    - +.callofduty.com
-    - +.callofdutyendowment.com
-    - +.callofdutyendowment.org
-    - +.callofdutyleague.com
-    - +.callofdutymobile.com
-    - +.crashbandicoot.com
-    - +.demonware.net
-    - +.highmoonstudios.com
-    - +.infinityward.com
-    - +.ravensoftware.com
-    - +.sekirothegame.com
-    - +.sierragames.com
-    - +.skylanders.com
-    - +.sledgehammergames.com
-    - +.solidstate.com
-    - +.spyrothedragon.com
-    - +.tonyhawk.com
-    - +.tonyhawkthegame.com
-    - +.treyarch.com
-    - +.worldseriesofwarzone.com
-    - +.blizzard.com
-    - +.blizzardgearstore.com
-    - +.blz-contentstack.com
-    - +.battle.net
-    - +.diablo.com
-    - +.diablo3.com
-    - +.diablo4.com
-    - +.diabloimmortal.com
-    - +.firesidegatherings.com
-    - +.playhearthstone.com
-    - +.heroesofthestorm.com
-    - +.playoverwatch.com
-    - +.starcraft.com
-    - +.starcraft2.com
-    - +.playwarcraft3.com
-    - +.worldofwarcraft.com
+    - +.modrinth.com
     - +.awayoutgame.com
     - +.battlefieldbadcompany2.com
     - +.battlefront2.com
@@ -403,7 +329,7 @@ payload:
     - +.needforspeedredline.com
     - +.needforspeedshowdown.com
     - +.needforspeedstreetkings.com
-    - +.xboxgamepass.com
+    - +.needforspeedtakedown.com
     - +.needforspeedtherun.com
     - +.needforspeedtimeattack.com
     - +.needforspeedundergroundeast.com
@@ -442,82 +368,86 @@ payload:
     - +.lordofultima.com
     - +.origin.com
     - +.origin.tv
-    - +.steamconnecttest.com
-    - +.steamcontent.com
-    - +.xboxgamestudios.com
-    - +.activematter.game
-    - +.artstorm.com
-    - +.crossout.net
-    - +.crsed.net
-    - +.cubicodyssey.game
-    - +.enlisted.net
-    - +.gaijin.net
-    - +.gaijinent.com
-    - +.modernwarships.com
-    - +.star-conflict.com
-    - +.warthunder.com
-    - +.wtmobile.com
-    - +.cdpred.services
-    - +.cdprojekt.com
-    - +.cdprojekt.red
-    - +.cdprojektred.com
-    - +.cyberpunk.net
-    - +.playgwent.com
     - +.thewitcher.com
-    - +.kraftonde.com
-    - +.playbattlegrounds.com
-    - +.pubg.com
-    - +.chunkbase.com
-    - +.gamepass.com
-    - +.orithegame.com
-    - +.renovacionxboxlive.com
-    - +.tellmewhygame.com
-    - +.xbox.co
-    - +.xbox.com
-    - +.xbox.eu
-    - +.xbox.org
-    - +.xbox360.co
-    - +.xbox360.com
-    - +.xbox360.eu
-    - +.xbox360.org
-    - +.wariolandshakeit.com
-    - +.dodi-repacks.download
-    - +.acesofthunder.net
-    - +.xboxlive.com
-    - +.xboxone.co
-    - +.xboxone.com
-    - +.xboxone.eu
-    - +.xboxplayanywhere.com
-    - +.xboxservices.com
-    - +.xboxstudios.com
-    - +.xbx.lv
-    - +.forza.net
-    - +.forzamotorsport.net
-    - +.forzaracingchampionship.com
-    - +.forzarc.com
-    - +.callersbane.com
-    - +.minecraft-services.net
-    - +.minecraft.net
-    - +.minecraftservices.com
-    - +.minecraftshop.com
-    - +.mojang.com
-    - +.beth.games
-    - +.bethesda.net
-    - +.bethesdagamestudios.com
-    - +.bethsoft.com
-    - +.doom.com
-    - +.elderscrolls.com
+    - +.playgwent.com
+    - +.cyberpunk.net
+    - +.cdprojektred.com
+    - +.cdprojekt.red
+    - +.cdprojekt.com
+    - +.lowiro.com
+    - +.snk-corp.info
+    - +.snkesports.com
+    - +.snkplaymore.info
+    - +.cdpred.services
+    - +.op.gg
+    - +.boombeach.com
+    - +.brawlstars.com
+    - +.brawlstarsgame.com
+    - +.clash.com
+    - +.clashmini.com
+    - +.clashofclans.com
+    - +.clashroyale.com
+    - +.clashroyaleapp.com
+    - +.gamesfirsthelsinki.com
+    - +.hayday.com
+    - +.haydaygame.com
+    - +.mo.co
+    - +.seeurlpcl.com
+    - +.squadbusters.com
+    - +.supercell.com
+    - +.supercell.net
+    - +.supercellcreators.com
+    - +.supercellgames.com
+    - +.supercellid.com
+    - +.supercellstore.com
+    - +.supr.cl
+    - +.arcraiders.com
+    - +.embark-studios.com
+    - +.nintendo.se
+    - +.reachthefinals.com
+    - +.playparagon.com
+    - +.cubicmotion.com
+    - +.quixel.com
+    - +.battlebreakers.com
+    - +.eac-cdn.com
+    - +.easy.ac
+    - +.easyanticheat.net
+    - +.epicgames.com
+    - +.epicgames.dev
+    - +.epicgamescdn.com
+    - +.fab.com
+    - +.fortnite.com
+    - +.hyprsense.com
+    - +.paragon.com
+    - +.artstationmedia.com
+    - +.capturingreality.com
+    - +.quixel.se
+    - +.radgametools.com
+    - +.realityscan.com
+    - +.roborecall.com
+    - +.shadowcomplex.com
+    - +.sketchfab.com
+    - +.spyjinx.com
+    - +.twinmotion.com
+    - +.unrealengine.com
+    - +.unrealtournament.com
+    - +.3lateral.com
+    - +.artstation.com
+    - +.ynoproject.net
+    - +.pandanet-igs.com
     - +.gamesplanet.com
     - +.gametap.com
     - +.gpstatic.com
-    - +.yo-star.com
-    - +.yostar.net
-    - +.yostarplat.com
-    - +.stargazer-games.com
-    - +.stellasora.global
-    - +.stellasora.jp
-    - +.steamcommunity.com
-    - +.steam-chat.com
+    - +.genshinimpact.com
+    - +.honkaiimpact3.com
+    - +.honkaistarrail.com
+    - +.hoyo.link
+    - +.hoyolab.com
+    - +.hoyoverse.com
+    - +.nintendo.tw
+    - +.zenlesszonezero.com
+    - +.itch.io
+    - +.itch.zone
     - +.fireemblemawakening.com
     - +.wiipartyu.com
     - +.ayudanintendo.com
@@ -550,9 +480,9 @@ payload:
     - +.nintendo.nl
     - +.nintendo.no
     - +.nintendo.pt
-    - +.nintendo.ru
-    - +.nintendo.se
-    - +.nintendo.tw
+    - +.activision.com
+    - +.dodi-repacks.download
+    - +.n0vadesktop.com
     - +.nintendo3ds.com
     - +.nintendodsi.com
     - +.nintendoeurope.com
@@ -566,7 +496,7 @@ payload:
     - +.playnintendo.com
     - +.thelegendarystarfy.com
     - +.thewonderful101.com
-    - +.amdgaming.com
+    - +.wariolandshakeit.com
     - +.wariowarediy.com
     - +.yoshisnewisland.com
     - +.ac-pocketcamp.com
@@ -624,14 +554,165 @@ payload:
     - +.wiisports.com
     - +.wiisportsresort.com
     - +.wiiugamepad.com
-    - +.steam-api.com
-    - +.steam.tv
-    - +.s.team
-    - +.steamusercontent.com
+    - +.joyjoy.net
     - +.nikke-sea.com
     - +.nikke-kr.com
-    - +.bluearchive.jp
     - +.nikke-jp.com
+    - +.nikke-fr.com
+    - +.nikke-en.com
+    - +.candycrush.com
+    - +.king.com
+    - +.activisionblizzard.com
+    - +.activisionblizzardmedia.com
+    - +.benefitsforeveryworld.com
+    - +.europeanwarzoneseries.com
+    - +.amdgaming.com
+    - +.callofduty.com
+    - +.callofdutyendowment.com
+    - +.callofdutyendowment.org
+    - +.callofdutyleague.com
+    - +.callofdutymobile.com
+    - +.crashbandicoot.com
+    - +.demonware.net
+    - +.highmoonstudios.com
+    - +.infinityward.com
+    - +.ravensoftware.com
+    - +.sekirothegame.com
+    - +.sierragames.com
+    - +.skylanders.com
+    - +.sledgehammergames.com
+    - +.solidstate.com
+    - +.spyrothedragon.com
+    - +.tonyhawk.com
+    - +.tonyhawkthegame.com
+    - +.treyarch.com
+    - +.worldseriesofwarzone.com
+    - +.blizzard.com
+    - +.blizzardgearstore.com
+    - +.blz-contentstack.com
+    - +.battle.net
+    - +.diablo.com
+    - +.diablo3.com
+    - +.diablo4.com
+    - +.diabloimmortal.com
+    - +.firesidegatherings.com
+    - +.playhearthstone.com
+    - +.heroesofthestorm.com
+    - +.playoverwatch.com
+    - +.starcraft.com
+    - +.starcraft2.com
+    - +.playwarcraft3.com
+    - +.worldofwarcraft.com
+    - +.sih-db.com
+    - +.sih.app
+    - +.steaminventoryhelper.com
+    - +.masteroforion.com
+    - +.wargaming.com
+    - +.wargaming.net
+    - +.wgcdn.co
+    - +.wgcrowd.io
+    - +.worldoftanks.com
+    - +.worldoftanks.eu
+    - +.worldofwarplanes.com
+    - +.worldofwarships.asia
+    - +.worldofwarships.com
+    - +.wotblitz.com
+    - +.wowsblitz.com
+    - +.kraftonde.com
+    - +.playbattlegrounds.com
+    - +.pubg.com
+    - +.arma3.com
+    - +.armaplatform.com
+    - +.bistudio.com
+    - +.bohemia.net
+    - +.dayz.com
+    - +.makearmanotwar.com
+    - +.silicagame.com
+    - +.vigorgame.com
+    - +.ylands.com
+    - +.acesofthunder.net
+    - +.activematter.game
+    - +.artstorm.com
+    - +.crossout.net
+    - +.crsed.net
+    - +.cubicodyssey.game
+    - +.enlisted.net
+    - +.gaijin.net
+    - +.gaijinent.com
+    - +.modernwarships.com
+    - +.star-conflict.com
+    - +.warthunder.com
+    - +.wtmobile.com
+    - +.roblox.com
+    - +.gooblox.com
+    - +.goblox.com
+    - +.rowblox.com
+    - +.humancoexperience.com
+    - +.rblx.co
+    - +.rblx.com
+    - +.rblx.org
+    - +.rbx.com
+    - +.rbxcdn.com
+    - +.rowblocks.com
+    - +.rbxlabs.com
+    - +.blox.com
+    - +.ro-blox.com
+    - +.roadblocks.com
+    - +.roblocks.com
+    - +.robloxlabs.com
+    - +.roblox.ca
+    - +.roblox.cc
+    - +.roblox.cl
+    - +.rbxinfra.net
+    - +.goblocks.com
+    - +.rbxtrk.com
+    - +.roblox.de
+    - +.roblox.dk
+    - +.roblox.eu
+    - +.roblox.fr
+    - +.roblox.hu
+    - +.roblox.it
+    - +.roblox.jp
+    - +.roblox.kr
+    - +.roblox.mx
+    - +.roblox.net
+    - +.roblox.org
+    - +.roblox.ph
+    - +.roblox.pt
+    - +.roblox.sk
+    - +.roblox.tv
+    - +.roblox.uk
+    - +.roblox.us
+    - +.roblox.vn
+    - +.nikke-de.com
+    - +.pinkcore.net
+    - +.pinkcore.com
+    - +.curseforge.com
+    - +.forgecdn.net
+    - +.nexon.com
+    - +.nexon.io
+    - +.nexon.net
+    - +.nexusmods.com
+    - +.nexus-cdn.com
+    - +.bluearchive.jp
+    - +.playartifact.com
+    - +.valvesoftware.com
+    - +.steamunlocked.net
+    - +.yo-star.com
+    - +.yostar.net
+    - +.yostarplat.com
+    - +.stargazer-games.com
+    - +.stellasora.global
+    - +.stellasora.jp
+    - +.valve.net
+    - +.underlords.com
+    - +.faceit-cdn.net
+    - +.faceit.com
+    - +.fce.gg
+    - +.projectmoon.studio
+    - +.limbuscompany.global
+    - +.limbuscompanyapi.com
+    - +.limbuscompanycdn.org
     - +.konamionline.com
     - +.yugioh-card.com
     - +.konamicrossmedia.com
@@ -650,32 +731,77 @@ payload:
     - +.konamistyle.jp
     - +.resella.jp
     - +.resellablue.com
-    - +.nikke-fr.com
-    - +.projectmoon.studio
-    - +.limbuscompany.global
-    - +.limbuscompanyapi.com
-    - +.limbuscompanycdn.org
-    - +.boombeach.com
-    - +.brawlstars.com
-    - +.brawlstarsgame.com
-    - +.clash.com
-    - +.clashmini.com
-    - +.clashofclans.com
-    - +.clashroyale.com
-    - +.clashroyaleapp.com
-    - +.gamesfirsthelsinki.com
-    - +.hayday.com
-    - +.haydaygame.com
-    - +.mo.co
-    - +.seeurlpcl.com
-    - +.squadbusters.com
-    - +.supercell.com
-    - +.supercell.net
-    - +.supercellcreators.com
-    - +.supercellgames.com
-    - +.supercellid.com
-    - +.supercellstore.com
-    - +.supr.cl
+    - +.dota2.com
+    - +.dinopoloclub.com
+    - +.playstation.com
+    - +.playstation.net
+    - +.playstationnetwork.com
+    - +.sonyentertainmentnetwork.com
+    - +.vrchat.cloud
+    - +.vrchat.com
+    - +.vrchat.net
+    - +.chunkbase.com
+    - +.gamepass.com
+    - +.orithegame.com
+    - +.renovacionxboxlive.com
+    - +.tellmewhygame.com
+    - +.xbox.co
+    - +.xbox.com
+    - +.xbox.eu
+    - +.xbox.org
+    - +.xbox360.co
+    - +.xbox360.com
+    - +.xbox360.eu
+    - +.xbox360.org
+    - +.xboxab.com
+    - +.xboxgamepass.com
+    - +.xboxgamestudios.com
+    - +.xboxlive.com
+    - +.xboxone.co
+    - +.xboxone.com
+    - +.xboxone.eu
+    - +.xboxplayanywhere.com
+    - +.xboxservices.com
+    - +.xboxstudios.com
+    - +.xbx.lv
+    - +.beth.games
+    - +.bethesda.net
+    - +.bethesdagamestudios.com
+    - +.bethsoft.com
+    - +.doom.com
+    - +.elderscrolls.com
+    - +.forza.net
+    - +.forzamotorsport.net
+    - +.forzaracingchampionship.com
+    - +.forzarc.com
+    - +.callersbane.com
+    - +.minecraft-services.net
+    - +.minecraft.net
+    - +.minecraftservices.com
+    - +.minecraftshop.com
+    - +.mojang.com
+    - +.garena.com
+    - +.garena.live
+    - +.garena.my
+    - +.garena.ph
+    - +.garena.sg
+    - +.garena.tv
+    - +.garena.tw
+    - +.garena.vn
+    - +.garenanow.com
+    - +.seagroup.com
+    - +.steamstatic.com
+    - +.steamserver.net
+    - +.gog.com
+    - +.gog-services.com
+    - +.gog-statics.com
+    - +.gogalaxy.com
+    - +.cygames.com
+    - +.cygames.jp
+    - +.worldflipper.jp
+    - +.steampowered.com
+    - +.steamos.cloud
+    - +.steamgames.com
     - +.take2games.com
     - +.2k.com
     - +.2kcoretech.online
@@ -690,185 +816,60 @@ payload:
     - +.zynga.com
     - +.zyngaplayersupport.com
     - +.zyngapoker.com
-    - +.faceit-cdn.net
-    - +.faceit.com
-    - +.fce.gg
-    - +.op.gg
-    - +.masteroforion.com
-    - +.wargaming.com
-    - +.wargaming.net
-    - +.wgcdn.co
-    - +.wgcrowd.io
-    - +.worldoftanks.com
-    - +.worldoftanks.eu
-    - +.worldofwarplanes.com
-    - +.worldofwarships.asia
-    - +.worldofwarships.com
-    - +.wotblitz.com
-    - +.wowsblitz.com
-    - +.steamunlocked.net
-    - +.arcraiders.com
-    - +.embark-studios.com
-    - +.embark.games
-    - +.reachthefinals.com
-    - +.leaguehighschool.com
-    - +.molesports.com
-    - +.historyofdota.net
-    - +.historyofdota.org
-    - +.competetft.com
-    - +.lcsmerch.com
-    - +.playriftbound.com
-    - +.rdatasrv.net
-    - +.rgmerch.io
-    - +.rgpub.io
-    - +.riot-games.com
-    - +.themageseeker.com
-    - +.riot.com
-    - +.riot.net
-    - +.riotcdn.com
-    - +.riotcdn.net
-    - +.riotesports.com
-    - +.riotesportsdata.com
-    - +.songofnunu.com
-    - +.riotgames.com
-    - +.riotgames.info
-    - +.riotgames.io
-    - +.riotgames.jp
-    - +.riotgames.net
-    - +.riotgames.tv
-    - +.riotpin.com
-    - +.riotpoints.com
-    - +.riotsports.com
-    - +.rstatic.net
-    - +.supremacy.com
-    - +.supremacy.net
-    - +.tellstones.com
-    - +.arcane.com
-    - +.championshipseriesleague.com
-    - +.emea-competitiveops.com
-    - +.historyofdota.com
-    - +.instituteofwar.org
-    - +.leagueoflegends.ca
-    - +.ruinedking.com
-    - +.leagueoflegends.com
-    - +.leagueoflegends.info
-    - +.leagueoflegends.kr
-    - +.leagueoflegends.net
-    - +.leagueoflegends.org
-    - +.leagueoflegendsscripts.com
-    - +.leaguesharp.info
-    - +.leaguoflegends.com
-    - +.learnwithleague.com
-    - +.lol-europe.com
-    - +.lolclub.org
-    - +.lolespor.com
-    - +.lolesports.com
-    - +.lolfanart.net
-    - +.lolpcs.com
-    - +.riotforgegames.com
-    - +.lolstatic.com
-    - +.lolusercontent.com
-    - +.pvp.net
-    - +.pvp.tv
-    - +.teamfighttactics.com
-    - +.ulol.com
-    - +.wildriftesports.com
-    - +.playruneterra.com
-    - +.playvalorant.com
-    - +.valorantesports.com
-    - +.bandletale.com
-    - +.convrgencegame.com
-    - +.hextechmayhem.com
-    - +.nikke-en.com
-    - +.nikke-de.com
-    - +.nexusmods.com
-    - +.nexus-cdn.com
-    - +.garena.com
-    - +.garena.live
-    - +.garena.my
-    - +.garena.ph
-    - +.garena.sg
-    - +.garena.tv
-    - +.garena.tw
-    - +.garena.vn
-    - +.garenanow.com
-    - +.seagroup.com
     - +.humblebundle.com
-    - +.pinkcore.net
-    - +.itch.io
-    - +.itch.zone
-    - +.gog.com
-    - +.gog-services.com
-    - +.gog-statics.com
-    - +.gogalaxy.com
-    - +.pinkcore.com
-    - +.pandanet-igs.com
-    - +.ynoproject.net
-    - +.cygames.com
-    - +.cygames.jp
-    - +.worldflipper.jp
-    - +.joyjoy.net
-    - +.uplay.com
-    - +.ubisoftconnect.com
-    - +.snk-corp.info
-    - +.snkesports.com
-    - +.snkplaymore.info
-    - +.ubisoft.com
-    - +.genshinimpact.com
-    - +.honkaiimpact3.com
-    - +.honkaistarrail.com
-    - +.hoyo.link
-    - +.hoyolab.com
-    - +.hoyoverse.com
-    - +.n0vadesktop.com
-    - +.zenlesszonezero.com
-    - +.sih-db.com
-    - +.sih.app
-    - +.steaminventoryhelper.com
-    - +.ubi.com
+    - +.steamusercontent.com
+    - +.s.team
+    - +.steam.tv
+    - +.steam-api.com
+    - +.steam-chat.com
+    - +.steamcommunity.com
+    - +.steamcontent.com
+    - +.steamconnecttest.com
+    - +.steamdeck.com
     - +.fortnite-vod.akamaized.net
+    - +.nintendo.co.kr
+    - +.nexoncdn.co.kr
     - +.cygames.co.jp
+    - +.garena.co.id
+    - +.konami.co.jp
+    - +.yostar-pictures.co.jp
     - +.yostar.co.jp
-    - +.umamusume.akamaized.net
     - +.pjsekai.sega.jp
     - +.sekai.colorfulpalette.org
-    - +.garena.co.th
-    - +.garena.co.id
-    - +.riot-store.co.kr
-    - +.riotgames.co.kr
-    - +.yostar-pictures.co.jp
+    - +.nexon.co.jp
+    - +.mobimon.com.tw
     - +.lolshop.co.kr
-    - +.dungeonkeeper.com.cn
-    - +.nintendo.com.pt
-    - +.nintendo.com.hk
-    - +.eakorea.co.kr
-    - +.nintendo.co.uk
-    - +.nintendo.co.jp
-    - +.nintendo.co.kr
-    - +.leagueoflegends.co.kr
-    - +.worldflipper.akamaized.net
-    - +.konami.co.jp
-    - +.nintendo.co.za
     - +.roblox.co.uk
+    - +.leagueoflegends.co.kr
+    - +.riotgames.co.kr
+    - +.nexongames.co.kr
+    - +.riot-store.co.kr
+    - +.garena.co.th
+    - +.eakorea.co.kr
+    - +.dungeonkeeper.com.cn
     - +.roblox.co.jp
     - +.roblox-api.arkoselabs.com
-    - +.nexongames.co.kr
-    - +.nexoncdn.co.kr
-    - +.nexon.co.jp
+    - +.nintendo.com.pt
+    - +.nintendo.com.hk
+    - +.nintendo.co.za
+    - +.nintendo.co.uk
+    - +.nintendo.co.jp
+    - +.umamusume.akamaized.net
     - +.egdownload.fastly-edge.com
+    - +.worldflipper.akamaized.net
     - +.snk-corp.co.jp
-    - +.mobimon.com.tw
-    - +.steam.cdn.webra.ru
-    - +.steam.apac.qtlglb.com
     - +.steam.eca.qtlglb.com
-    - +.steam.naeu.qtlglb.com
-    - +.steam.ru.qtlglb.com
+    - +.steam.cdn.webra.ru
     - +.steam.cdn.on.net
+    - +.steam.ru.qtlglb.com
+    - +.steam.naeu.qtlglb.com
+    - +.steam.apac.qtlglb.com
     - +.steam.cdn.orcon.net.nz
-    - +.steam.cdn.slingshot.co.nz
     - +.edge.steam-dns.top.comcast.net
-    - +.xboxlive.cn
-    - +.yostar.cn
+    - +.steam.cdn.slingshot.co.nz
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
+    - +.log-upload-os.hoyoverse.com
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn
     - +.miitomo.com.cn
@@ -881,13 +882,11 @@ payload:
     - +.mariokart.cn
     - +.mariokart.com.cn
     - +.supermariobros.com.cn
-    - +.bluearchive-cn.com
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
+    - sentry.ppy.sh
+    - +.yostar.cn
+    - +.xboxlive.cn
     - gog.qtlglb.com
     - +.insights-collector.gog.com
-    - sentry.ppy.sh
-    - +.log-upload-os.hoyoverse.com
     - +.csgo.com.cn
     - +.csgo.wmsj.cn
     - +.dota2.com.cn
@@ -905,3 +904,4 @@ payload:
     - xz.pphimalayanrt.com
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
+    - +.bluearchive-cn.com

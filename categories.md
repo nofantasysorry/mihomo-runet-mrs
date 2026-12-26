@@ -328,6 +328,8 @@ Generated automatically from the latest conversion output.
 - `category-blog-cn.mrs`
 - `category-bourse-ir.mrs`
 - `category-browser-!cn.mrs`
+- `category-captcha.mrs`
+- `category-captcha@cn.mrs`
 - `category-cas.mrs`
 - `category-cas@cn.mrs`
 - `category-cdn-!cn.mrs`

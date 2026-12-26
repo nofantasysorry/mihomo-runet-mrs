@@ -8,6 +8,12 @@ payload:
     - DOMAIN-SUFFIX,visapay.cn
     - DOMAIN-SUFFIX,visaplatinum.cn
     - DOMAIN-SUFFIX,visaplatinum.com.cn
+    - DOMAIN-SUFFIX,mastercard.cn
+    - DOMAIN-SUFFIX,mastercard.com.cn
+    - DOMAIN-SUFFIX,priceless.com.cn
+    - DOMAIN-SUFFIX,pricelessbeijing.cn
+    - DOMAIN-SUFFIX,pricelessbeijing.com.cn
+    - DOMAIN-SUFFIX,travelex.com.cn
     - DOMAIN-SUFFIX,anfutong.cn
     - DOMAIN-SUFFIX,anfutong.com.cn
     - DOMAIN-SUFFIX,beibao.cn
@@ -20,10 +26,4 @@ payload:
     - DOMAIN-SUFFIX,paypalhere.com.cn
     - DOMAIN-SUFFIX,xn--bnq297cix3a.cn
     - DOMAIN-SUFFIX,xoom.net.cn
-    - DOMAIN-SUFFIX,mastercard.cn
-    - DOMAIN-SUFFIX,mastercard.com.cn
-    - DOMAIN-SUFFIX,priceless.com.cn
-    - DOMAIN-SUFFIX,pricelessbeijing.cn
-    - DOMAIN-SUFFIX,pricelessbeijing.com.cn
-    - DOMAIN-SUFFIX,travelex.com.cn
     - DOMAIN-SUFFIX,ifastps.com.cn
