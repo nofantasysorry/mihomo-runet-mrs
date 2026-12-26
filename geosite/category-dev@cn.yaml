@@ -2,7 +2,6 @@ payload:
     - crashlyticsreports-pa.googleapis.com
     - firebase-settings.crashlytics.com
     - update.crashlytics.com
-    - cdn.ampproject.org
     - cdn.apple-mapkit.com
     - cdn1.apple-mapkit.com
     - cdn2.apple-mapkit.com
@@ -17,6 +16,7 @@ payload:
     - +.researchkit.com.cn
     - +.swiftui.cn
     - +.swiftui.com.cn
+    - cdn.ampproject.org
     - +.jetbrains.com.cn
     - +.cdn.jetbrains.com
     - +.microsoftreactor.cn

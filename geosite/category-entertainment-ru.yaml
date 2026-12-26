@@ -17,11 +17,15 @@ payload:
     - +.smotreshka.tv
     - +.start.ru
     - +.tvigle.ru
-    - +.rtbcdn.ru
+    - +.wink.am
     - +.cdnvideohub.com
     - +.24h.tv
-    - +.kinopoisk.ru
+    - +.rutube.ru
+    - +.rutubelist.ru
+    - +.rtbcdn.ru
     - +.rutube.sport
+    - +.kinopoisk.ru
+    - +.wink.ru
     - +.cdnvideo.ru
     - +.okkoapi.tv
     - +.playfamily.ru
@@ -30,9 +34,5 @@ payload:
     - +.restream-media.net
     - +.restream.ru
     - +.more.tv
-    - +.wink.am
-    - +.wink.ru
-    - +.rutube.ru
-    - +.rutubelist.ru
     - +.kp.yandex.net
     - +.kinopoisk-ru.clstorage.net

@@ -2,6 +2,8 @@ payload:
     - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
     - DOMAIN-SUFFIX,leagueoflegends.cn
     - DOMAIN-SUFFIX,lpl.com.cn
+    - DOMAIN-SUFFIX,bluearchive-cn.com
+    - DOMAIN-SUFFIX,yostar.cn
     - DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
     - DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
     - DOMAIN-SUFFIX,legendofzelda.cn
@@ -16,7 +18,6 @@ payload:
     - DOMAIN-SUFFIX,mariokart.cn
     - DOMAIN-SUFFIX,mariokart.com.cn
     - DOMAIN-SUFFIX,supermariobros.com.cn
-    - DOMAIN-SUFFIX,yostar.cn
     - DOMAIN-SUFFIX,xboxlive.cn
     - DOMAIN,gog.qtlglb.com
     - DOMAIN-SUFFIX,csgo.com.cn
@@ -36,4 +37,3 @@ payload:
     - DOMAIN,xz.pphimalayanrt.com
     - DOMAIN-SUFFIX,steamchina.com
     - DOMAIN-SUFFIX,gstore.val.manlaxy.com
-    - DOMAIN-SUFFIX,bluearchive-cn.com
