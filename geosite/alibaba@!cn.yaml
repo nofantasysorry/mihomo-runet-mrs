@@ -10,8 +10,6 @@ payload:
     - +.tmall.hk
     - +.tmall.ru
     - +.fliggy.hk
-    - +.youku.tv
-    - +.youkuplay.com
     - +.ap-southeast-1.aliyuncs.com
     - +.cn-hongkong.aliyuncs.com
     - +.oss-ap-northeast-1.aliyuncs.com
@@ -38,3 +36,5 @@ payload:
     - +.alibabacloud.com.tw
     - +.alibabacloudsso.com
     - +.alicloud.com
+    - +.youku.tv
+    - +.youkuplay.com

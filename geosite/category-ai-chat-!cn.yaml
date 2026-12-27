@@ -1,4 +1,10 @@
 payload:
+    - openaiapi-site.azureedge.net
+    - openaiassets.blob.core.windows.net
+    - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+    - openaicom.imgix.net
+    - openaicomproductionae4b.blob.core.windows.net
+    - production-openaicom-storage.azureedge.net
     - alkalicore-pa.clients.google.com
     - alkalicore-pa.clients6.google.com
     - alkalimakersuite-pa.clients.google.com
@@ -37,20 +43,11 @@ payload:
     - copilotprodattachments.blob.core.windows.net
     - ppl-ai-file-upload.s3.amazonaws.com
     - pplx-res.cloudinary.com
-    - openaiapi-site.azureedge.net
-    - openaiassets.blob.core.windows.net
-    - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-    - openaicom.imgix.net
-    - openaicomproductionae4b.blob.core.windows.net
-    - production-openaicom-storage.azureedge.net
-    - +.cursorapi.com
-    - +.searchgpt.com
-    - +.cohere.ai
+    - +.oaistatic.com
+    - +.openaifoundation.org
     - +.cohere.com
     - +.copilot-stg.com
-    - +.sora.com
     - +.copilot.com
-    - +.openai.com
     - +.deepwiki.com
     - +.deepwiki.org
     - +.clipdrop.co
@@ -87,8 +84,10 @@ payload:
     - +.dify.ai
     - +.dreamgen.com
     - +.duck.ai
-    - +.chatgpt.com
     - +.h2o.ai
+    - +.lpsnmedia.net
+    - +.liveperson.net
+    - +.windsurf.com
     - +.kiro.dev
     - +.langchain.com
     - +.lmstudio.ai
@@ -96,8 +95,8 @@ payload:
     - +.magnific.com
     - +.midjourney.com
     - +.minimax.io
-    - +.chatgpt.site
-    - +.mozilla.ai
+    - +.mistral.ai
+    - +.windsurf.build
     - +.notegpt.io
     - +.nousresearch.com
     - +.novelai.net
@@ -116,6 +115,59 @@ payload:
     - +.tapnow.ai
     - +.tripo3d.ai
     - +.undetectable.ai
+    - +.elevenlabs.com
+    - +.elevenlabs.io
+    - +.elevenlabsusercontent.com
+    - +.envato-static.com
+    - +.envato.com
+    - +.envatousercontent.com
+    - +.themeforest.net
+    - +.groq.com
+    - +.hf.co
+    - +.hf.space
+    - +.huggingface.co
+    - +.grazie.ai
+    - +.jetbrains.ai
+    - +.codeiumdata.com
+    - +.coderabbit.ai
+    - +.llama.com
+    - +.meta.ai
+    - +.metaaiusercontent.com
+    - +.metaaivm.com
+    - +.muse.ai
+    - +.vibes.ai
+    - +.pplx.ai
+    - +.mozilla.ai
+    - +.cohere.ai
+    - +.codeium.com
+    - +.chat.com
+    - +.crixet.com
+    - +.openai.org
+    - +.oaistatsig.com
+    - +.oaiusercontent.com
+    - +.openaimerge.com
+    - +.chatgpt.site
+    - +.chatgpt.com
+    - +.openai.com
+    - +.searchgpt.com
+    - +.sora.com
+    - +.perplexity.com
+    - +.perplexity.ai
+    - +.manuscdn.com
+    - +.manus.im
+    - +.cerebras.ai
+    - +.youmind.ai
+    - +.youmind.com
+    - +.youmind.site
+    - +.grok.com
+    - +.grokbot.com
+    - +.grokipedia.com
+    - +.x.ai
+    - +.cursorvm.com
+    - +.comfy.org
+    - +.comfyci.org
+    - +.comfyregistry.org
+    - +.oystermercury.top
     - +.antigravity-unleash.goog
     - +.generativeai.google
     - +.antigravity.google
@@ -132,40 +184,20 @@ payload:
     - +.g.ai
     - +.notebook.google
     - +.gemma.ai
-    - +.openaimerge.com
-    - +.oaiusercontent.com
-    - +.oaistatsig.com
-    - +.openaifoundation.org
-    - +.crixet.com
-    - +.mistral.ai
-    - +.chat.com
-    - +.oaistatic.com
-    - +.openai.org
-    - +.vibes.ai
-    - +.muse.ai
-    - +.metaaivm.com
-    - +.metaaiusercontent.com
-    - +.meta.ai
-    - +.poe.com
+    - +.cursorapi.com
+    - +.cursor.sh
+    - +.cursor.com
+    - +.cursor-cdn.com
     - +.poecdn.net
-    - +.grok.com
-    - +.grokbot.com
-    - +.grokipedia.com
-    - +.x.ai
-    - +.llama.com
-    - +.youmind.ai
-    - +.youmind.com
-    - +.youmind.site
-    - +.cerebras.ai
-    - +.comfy.org
-    - +.comfyci.org
-    - +.comfyregistry.org
-    - +.oystermercury.top
-    - +.groq.com
-    - +.liveperson.net
-    - +.lpsnmedia.net
-    - +.manus.im
-    - +.manuscdn.com
+    - +.poe.com
+    - +.githubcopilot.com
+    - +.claudeusercontent.com
+    - +.claudestudio.com
+    - +.claudepages.dev
+    - +.claudemcpcontent.com
+    - +.claudemcpclient.com
+    - +.claudeacademy.com
+    - +.claude.site
     - +.ant.dev
     - +.anthropic.com
     - +.anthropic.team
@@ -177,64 +209,38 @@ payload:
     - +.claude.com
     - +.claude.dev
     - +.claude.new
-    - +.claude.site
-    - +.claudeacademy.com
-    - +.claudemcpclient.com
-    - +.claudemcpcontent.com
-    - +.claudepages.dev
-    - +.claudestudio.com
-    - +.claudeusercontent.com
-    - +.cursor-cdn.com
-    - +.cursor.com
-    - +.cursor.sh
-    - +.coderabbit.ai
-    - +.cursorvm.com
-    - +.envato-static.com
-    - +.envato.com
-    - +.envatousercontent.com
-    - +.themeforest.net
-    - +.codeium.com
-    - +.codeiumdata.com
-    - +.windsurf.build
-    - +.windsurf.com
-    - +.githubcopilot.com
-    - +.hf.co
-    - +.hf.space
-    - +.huggingface.co
-    - +.grazie.ai
-    - +.jetbrains.ai
-    - +.elevenlabsusercontent.com
-    - +.perplexity.ai
-    - +.perplexity.com
-    - +.pplx.ai
-    - +.elevenlabs.com
-    - +.elevenlabs.io
-    - +.notebook.google.com
+    - +.copilot.cloud.microsoft
+    - +.aistudio.google.com
     - +.ai.google.dev
     - +.grok.x.com
-    - +.opal.google.com
-    - +.aistudio.google.com
-    - +.notebooklm.google.com
     - +.bard.google.com
-    - +.ai.meta.com
-    - +.turn.livekit.cloud
     - +.flow.google.com
-    - +.copilot.cloud.microsoft
-    - +.labs.google.com
-    - +.aidemos.meta.com
     - +.gemini.google.com
-    - +.jules.google.com
-    - +.antigravity.google.com
-    - +.makersuite.google.com
+    - +.notebooklm.google.com
     - +.gemini.gstatic.com
-    - +.host.livekit.cloud
-    - +.copilot.microsoft.com
+    - +.notebook.google.com
     - +.stitch.withgoogle.com
+    - +.opal.google.com
+    - +.antigravity.google.com
+    - +.jules.google.com
+    - +.labs.google.com
+    - +.copilot.microsoft.com
+    - +.turn.livekit.cloud
+    - +.host.livekit.cloud
     - +.chatgpt.livekit.cloud
+    - +.ai.meta.com
+    - +.makersuite.google.com
+    - +.aidemos.meta.com
     - +.gateway.ai.cloudflare.com
-    - +.grazie.aws.intellij.net
     - +.coderabbit.gallery.vsassets.io
+    - +.grazie.aws.intellij.net
     - +.openai.com.cdn.cloudflare.net
+    - browser-intake-datadoghq.com
+    - o207216.ingest.sentry.io
+    - o207216.ingest.us.sentry.io
+    - o33249.ingest.sentry.io
+    - o33249.ingest.us.sentry.io
+    - openai.qualtrics.com
     - +.coze.com
     - +.marscode.com
     - +.trae.ai
@@ -246,9 +252,3 @@ payload:
     - o1158394.ingest.us.sentry.io
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
-    - browser-intake-datadoghq.com
-    - o207216.ingest.sentry.io
-    - o207216.ingest.us.sentry.io
-    - o33249.ingest.sentry.io
-    - o33249.ingest.us.sentry.io
-    - openai.qualtrics.com

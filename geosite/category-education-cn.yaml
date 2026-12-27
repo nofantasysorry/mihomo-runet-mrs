@@ -14,39 +14,39 @@ payload:
     - +.chesicc.com
     - +.chesicc.net
     - +.chsi.cn
-    - +.shanbay.com
-    - +.baydn.com
-    - +.17zuoye.net
-    - +.17zuoye.com
-    - +.17zuoye.cn
+    - +.yeshj.com
+    - +.hujiang.com
+    - +.hjfile.cn
+    - +.hjapi.com
+    - +.cctalk.com
+    - +.mojidict.com
+    - +.shareintelli.com
+    - +.hugecore.net
+    - +.applysquare.net
+    - +.applysquare.com
+    - +.gfbzb.cn
+    - +.gfbzb.com
     - +.pmphmooc.com
     - +.openlearning.com
+    - +.gfbzb.net
+    - +.ncss.cn
     - +.mooc.cn
     - +.icourses.cn
     - +.icourse163.org
-    - +.gfbzb.cn
-    - +.gfbzb.com
-    - +.cnmooc.org
-    - +.chinesemooc.org
-    - +.gfbzb.net
-    - +.ncss.cn
-    - +.yuketang.cn
-    - +.rainclassroom.com
-    - +.koopass.com
     - +.qgzb.net
-    - +.koolearn.com
+    - +.cnmooc.org
     - +.zbbm.net
     - +.neea.cn
-    - +.koocdn.com
+    - +.chinesemooc.org
     - +.mypep.cn
-    - +.yeshj.com
-    - +.hujiang.com
+    - +.shanbay.com
+    - +.baydn.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.llscdn.com
-    - +.hjfile.cn
+    - +.tongxuepie.com
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -97,7 +97,7 @@ payload:
     - +.huijiaoyun.com
     - +.edu.cn
     - +.ictbda.com
-    - +.hjapi.com
+    - +.schoopia.com
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -125,7 +125,7 @@ payload:
     - +.53zaixian.com
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.cctalk.com
+    - +.koopass.com
     - +.saduck.top
     - +.sparke.cn
     - +.szu.app
@@ -151,8 +151,11 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
-    - +.schoopia.com
-    - +.tongxuepie.com
+    - +.rainclassroom.com
+    - +.yuketang.cn
+    - +.17zuoye.cn
+    - +.17zuoye.com
+    - +.17zuoye.net
     - +.100tal.com
     - +.aoshu.com
     - +.eduu.com
@@ -184,11 +187,8 @@ payload:
     - +.zuoyebang.com
     - +.zybang.com
     - +.kuaiduizuoye.com
-    - +.applysquare.com
-    - +.applysquare.net
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
+    - +.koocdn.com
+    - +.koolearn.com
     - +.chdi.com.cn
     - +.ncss.org.cn
     - +.rudder.com.cn
@@ -198,18 +198,18 @@ payload:
     - +.zbbm.gov.cn
     - +.qgzb.gov.cn
     - +.qgzb.com.cn
-    - +.gatzs.com.cn
+    - +.icve.com.cn
     - +.zww.com.cn
     - +.modex.com.cn
     - +.cbern.com.cn
     - +.gfbzb.com.cn
+    - +.chsi.com.cn
     - +.chinayz.com.cn
     - +.chesicc.org.cn
     - +.chesicc.net.cn
-    - +.icve.com.cn
     - +.chesicc.com.cn
     - +.chei.com.cn
     - +.gfbzb.gov.cn
     - +.cedf.org.cn
-    - +.chsi.com.cn
+    - +.gatzs.com.cn
     - +.syh.zybang.com

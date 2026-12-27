@@ -1,12 +1,12 @@
 payload:
     - kp-config-smart-tv.akamaized.net
     - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-    - +.viju.ru
-    - +.trbcdn.net
+    - +.cdnvideo.ru
+    - +.cdnvideohub.com
     - +.kinescopecdn.net
-    - +.promodj.com
+    - +.trbcdn.net
     - +.kinorium.com
-    - +.volna.top
+    - +.24h.tv
     - +.amediateka.ru
     - +.beeline.tv
     - +.delta-dubbing.online
@@ -17,12 +17,9 @@ payload:
     - +.smotreshka.tv
     - +.start.ru
     - +.tvigle.ru
-    - +.rtbcdn.ru
-    - +.cdnvideohub.com
-    - +.24h.tv
-    - +.kinopoisk.ru
-    - +.rutube.sport
-    - +.cdnvideo.ru
+    - +.viju.ru
+    - +.promodj.com
+    - +.volna.top
     - +.okkoapi.tv
     - +.playfamily.ru
     - +.okko.sport
@@ -34,5 +31,8 @@ payload:
     - +.wink.ru
     - +.rutube.ru
     - +.rutubelist.ru
-    - +.kp.yandex.net
+    - +.rtbcdn.ru
+    - +.rutube.sport
+    - +.kinopoisk.ru
     - +.kinopoisk-ru.clstorage.net
+    - +.kp.yandex.net
