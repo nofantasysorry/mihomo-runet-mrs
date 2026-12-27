@@ -1,6 +1,4 @@
 payload:
-    - amp-api.podcasts.apple.com
-    - podcasts.apple.com
     - +.apple-itunes.cn
     - +.itunes-apple.cn
     - +.itunesapple.cn
@@ -56,13 +54,15 @@ payload:
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
     - +.shanghaidisneyresort.com
-    - +.ggpht.cn
     - +.amazonprimevideo.cn
     - +.amazonprimevideo.com.cn
+    - +.ggpht.cn
     - +.leagueoflegends.cn
     - +.lpl.com.cn
-    - +.bluearchive-cn.com
+    - gog.qtlglb.com
     - +.yostar.cn
+    - +.xboxlive.cn
+    - +.bluearchive-cn.com
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn
     - +.miitomo.com.cn
@@ -75,8 +75,6 @@ payload:
     - +.mariokart.cn
     - +.mariokart.com.cn
     - +.supermariobros.com.cn
-    - +.xboxlive.cn
-    - gog.qtlglb.com
     - +.csgo.com.cn
     - +.csgo.wmsj.cn
     - +.dota2.com.cn
@@ -94,6 +92,8 @@ payload:
     - xz.pphimalayanrt.com
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
+    - amp-api.podcasts.apple.com
+    - podcasts.apple.com
     - amp-api-edge.media.apple.com
     - amp-api-edge.music.apple.com
     - amp-api.music.apple.com

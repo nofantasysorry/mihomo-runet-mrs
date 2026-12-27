@@ -1,8 +1,6 @@
 payload:
     - +.ir
     - +.xn--mgba3a4f16a
-    - +.ompfinex.com
-    - +.irfarabi.com
     - +.loxblog.com
     - +.niniweblog.com
     - +.rozblog.com
@@ -26,11 +24,34 @@ payload:
     - +.melodify.app
     - +.melodify.pw
     - +.telewebion.net
+    - +.filimo.com
+    - +.filimo.school
     - +.aparat.com
     - +.aparatkids.com
     - +.aparatsport.com
-    - +.filimo.com
-    - +.filimo.school
+    - +.asriran.com
+    - +.eghtesadnews.com
+    - +.fararu.com
+    - +.hawzahnews.com
+    - +.iraneconomist.com
+    - +.mehrnews.com
+    - +.parsine.com
+    - +.qodsna.com
+    - +.saat24.com
+    - +.sobhanehonline.com
+    - +.tasnimnews.com
+    - +.tejaratnews.com
+    - +.7sobh.com
+    - +.abrarnews.com
+    - +.donya-e-eqtesad.com
+    - +.ebtekarnews.com
+    - +.ettelaat.com
+    - +.financialtribune.com
+    - +.blogfa.com
+    - +.khabarvarzeshi.com
+    - +.khorasannews.com
+    - +.resalat-news.com
+    - +.tehrantimes.com
     - +.digi-kala.com
     - +.janebi.com
     - +.sheypoor.com
@@ -41,85 +62,8 @@ payload:
     - +.digistyle.com
     - +.divar.cloud
     - +.divarcdn.com
-    - +.adivery.com
-    - +.kaprila.com
-    - +.najva.com
-    - +.sabavision.com
-    - +.yektanet.com
-    - +.sanjesh.org
-    - +.sharif.edu
-    - +.srttu.edu
-    - +.flightio.com
-    - +.mrbilit.com
-    - +.tap30.services
-    - +.tap33.me
-    - +.tapsi.cab
-    - +.cdnsnapptrip.com
-    - +.snapp-box.com
-    - +.snapp.cab
-    - +.snapp.doctor
-    - +.snapp.express
-    - +.snapp.ninja
-    - +.snapp.site
-    - +.blogfa.com
-    - +.snapp.taxi
-    - +.snapp.tech
-    - +.snappcloud.io
-    - +.snappfood.dev
-    - +.snapproom.com
-    - +.snapptrip.com
-    - +.agri-bank.com
-    - +.ansarbank.com
-    - +.blubank.com
-    - +.hibank24.com
-    - +.parsian-bank.com
-    - +.sb24.com
-    - +.mellatbroker.com
-    - +.ok-ex.io
-    - +.talarebourse.com
-    - +.abanbroker.com
-    - +.bahmanbroker.com
-    - +.bkisecurities.com
-    - +.bt-broker.com
-    - +.danabroker.com
-    - +.emofid.com
-    - +.mofidonline.com
-    - +.etminansahm.com
-    - +.hafezbourse.com
-    - +.ramzinex.com
-    - +.bmibourse.com
-    - +.bourseiness.com
-    - +.sdbhouse.com
-    - +.novinbourse.com
-    - +.oibroker.com
-    - +.omidsahm.com
-    - +.saderatbourse.com
-    - +.sahandbroker.com
-    - +.samanbourse.com
-    - +.arman-ati.com
-    - +.sepahbourse.com
-    - +.tadbirgar.com
-    - +.abantether.com
-    - +.bit24.cash
-    - +.exir.io
-    - +.farhad-exchange.com
-    - +.jibitex.com
-    - +.maskanbourse.com
-    - +.snapp.supply
-    - +.blogsky.com
-    - +.tetherland.com
-    - +.asanpardakht.com
-    - +.bitbarg.me
-    - +.zarinpal.com
-    - +.mydigipay.com
-    - +.behpardakht.com
-    - +.asanpardakht.net
-    - +.vandar.app
-    - +.vandar.io
-    - +.weswap.digital
     - +.abrha.net
     - +.afranet.com
-    - +.tehrantimes.com
     - +.arvancloud.com
     - +.arzex.io
     - +.cafebazaar.org
@@ -140,8 +84,53 @@ payload:
     - +.skyroom.online
     - +.smshooshmand.com
     - +.softgozar.com
+    - +.snapptrip.com
     - +.yasdl.com
     - +.zhaket.com
+    - +.cdnsnapptrip.com
+    - +.snapp-box.com
+    - +.snapp.cab
+    - +.snapp.doctor
+    - +.snapp.express
+    - +.snapp.ninja
+    - +.snapp.site
+    - +.snapp.supply
+    - +.snapp.taxi
+    - +.snapp.tech
+    - +.snappcloud.io
+    - +.snappfood.dev
+    - +.snapproom.com
+    - +.iran-newspaper.com
+    - +.blogsky.com
+    - +.maskanbourse.com
+    - +.maktabkhooneh.org
+    - +.newdars.com
+    - +.toplearn.com
+    - +.melotar.com
+    - +.iranlms.org
+    - +.webinarplus.online
+    - +.agrieng.org
+    - +.flightio.com
+    - +.mrbilit.com
+    - +.tap30.services
+    - +.tap33.me
+    - +.tapsi.cab
+    - +.agri-bank.com
+    - +.ansarbank.com
+    - +.blubank.com
+    - +.hibank24.com
+    - +.parsian-bank.com
+    - +.sb24.com
+    - +.quera.org
+    - +.asanpardakht.com
+    - +.bitbarg.me
+    - +.zarinpal.com
+    - +.mydigipay.com
+    - +.behpardakht.com
+    - +.asanpardakht.net
+    - +.vandar.app
+    - +.vandar.io
+    - +.weswap.digital
     - +.bale.ai
     - +.eitaa.com
     - +.gap.im
@@ -149,16 +138,43 @@ payload:
     - +.niniban.com
     - +.ninisite.com
     - +.virasty.com
+    - +.mellatbroker.com
+    - +.ok-ex.io
+    - +.talarebourse.com
+    - +.abanbroker.com
+    - +.bahmanbroker.com
+    - +.bkisecurities.com
+    - +.bt-broker.com
+    - +.danabroker.com
+    - +.emofid.com
+    - +.mofidonline.com
+    - +.etminansahm.com
+    - +.hafezbourse.com
+    - +.irfarabi.com
+    - +.bmibourse.com
+    - +.bourseiness.com
+    - +.sdbhouse.com
+    - +.novinbourse.com
+    - +.oibroker.com
+    - +.omidsahm.com
+    - +.saderatbourse.com
+    - +.sahandbroker.com
+    - +.samanbourse.com
+    - +.arman-ati.com
+    - +.sepahbourse.com
+    - +.tadbirgar.com
+    - +.abantether.com
+    - +.bit24.cash
+    - +.exir.io
+    - +.farhad-exchange.com
+    - +.jibitex.com
     - +.faradars.org
-    - +.maktabkhooneh.org
-    - +.newdars.com
-    - +.toplearn.com
-    - +.melotar.com
-    - +.iranlms.org
-    - +.webinarplus.online
-    - +.quera.org
-    - +.agrieng.org
-    - +.resalat-news.com
+    - +.ompfinex.com
+    - +.ramzinex.com
+    - +.tabdeal.org
+    - +.tetherland.com
+    - +.yektanet.com
+    - +.sabavision.com
     - +.bimeonline.com
     - +.dana-insurance.com
     - +.dayins.com
@@ -167,25 +183,9 @@ payload:
     - +.novininsurance.com
     - +.mellatinsurance.com
     - +.sinainsurance.com
-    - +.khorasannews.com
-    - +.asriran.com
-    - +.eghtesadnews.com
-    - +.fararu.com
-    - +.hawzahnews.com
-    - +.tabdeal.org
-    - +.iraneconomist.com
-    - +.mehrnews.com
-    - +.parsine.com
-    - +.qodsna.com
-    - +.saat24.com
-    - +.sobhanehonline.com
-    - +.tasnimnews.com
-    - +.tejaratnews.com
-    - +.7sobh.com
-    - +.abrarnews.com
-    - +.donya-e-eqtesad.com
-    - +.ebtekarnews.com
-    - +.ettelaat.com
-    - +.financialtribune.com
-    - +.iran-newspaper.com
-    - +.khabarvarzeshi.com
+    - +.najva.com
+    - +.sanjesh.org
+    - +.sharif.edu
+    - +.srttu.edu
+    - +.kaprila.com
+    - +.adivery.com

@@ -67,35 +67,15 @@ payload:
     - +.whonix.org
     - +.zeronet.io
     - +.ahmia.fi
-    - +.freezhihu.org
+    - +.c4rex.co
     - +.2dust.link
+    - +.ceno.app
+    - +.censorship.no
     - +.haveibeenpwned.com
     - +.pwnedpasswords.com
     - +.getlantern.org
     - +.lantern.io
     - +.paskoocheh.com
-    - +.citizenlab.ca
-    - +.citizenlab.org
-    - +.torproject.org
-    - +.softether.org
-    - +.softether-download.com
-    - +.ceno.app
-    - +.censorship.no
-    - +.applecensorship.com
-    - +.freebrowser.org
-    - +.freewechat.com
-    - +.freeweibo.com
-    - +.wiresock.net
-    - +.googlecensorship.org
-    - +.googleplaycensorship.com
-    - +.greatfire.org
-    - +.greatfirevpn.com
-    - +.manyvoices.news
-    - +.pao-pao.net
-    - +.wikiunblocked.org
-    - +.v2ray.com
-    - +.v2ray.cool
-    - +.v2fly.org
     - +.opengw.net
     - +.vpngate.jp
     - +.vpngate.net
@@ -105,22 +85,42 @@ payload:
     - +.cf-ipfs.com
     - +.ipfs.io
     - +.ipfs-gateway.cloud
-    - +.c4rex.co
+    - +.wiresock.net
     - +.via0.com
     - +.nftstorage.link
     - +.jorropo.net
     - +.crustwebsites.net
     - +.4everland.io
     - +.dweb.link
-    - +.docs.rw
-    - +.log.rw
-    - +.remna.dev
-    - +.remna.st
+    - +.applecensorship.com
+    - +.freebrowser.org
+    - +.freewechat.com
+    - +.freeweibo.com
     - +.epicbrowser.com
     - +.try.rw
-    - +.ipfs.runfission.com
-    - +.gateway.pinata.cloud
+    - +.remna.st
+    - +.remna.dev
+    - +.log.rw
+    - +.freezhihu.org
+    - +.googlecensorship.org
+    - +.googleplaycensorship.com
+    - +.greatfire.org
+    - +.greatfirevpn.com
+    - +.manyvoices.news
+    - +.pao-pao.net
+    - +.wikiunblocked.org
+    - +.softether.org
+    - +.softether-download.com
+    - +.torproject.org
+    - +.citizenlab.ca
+    - +.citizenlab.org
+    - +.v2ray.com
+    - +.v2ray.cool
+    - +.v2fly.org
+    - +.docs.rw
     - +.ipfs.eternum.io
+    - +.gateway.pinata.cloud
+    - +.ipfs.runfission.com
     - +.ipfs.anonymize.com
     - +.twister.net.co
     - +.ipfs.best-practice.se
