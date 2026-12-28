@@ -1,3 +1,5 @@
+DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,insights-collector.gog.com
@@ -5,5 +7,3 @@ DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN,adeventtracker.spotify.com
 DOMAIN,adstudio-assets.scdn.co
 DOMAIN,bloodhound.spotify.com
-DOMAIN,disney.my.sentry.io
-DOMAIN-SUFFIX,ads-pixiv.net
