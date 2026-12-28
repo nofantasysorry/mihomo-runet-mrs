@@ -1,8 +1,14 @@
 payload:
     - discord-attachments-uploads-prd.storage.googleapis.com
     - hammerandchisel.ssl.zendesk.com
-    - +.signal.link
-    - +.discordactivities.com
+    - +.teamspeak-services.com
+    - +.element.io
+    - +.clubhouseapi.com
+    - +.joinclubhouse.com
+    - +.intercom.com
+    - +.intercom.io
+    - +.intercomassets.com
+    - +.intercomcdn.com
     - +.linemobile.com
     - +.lineshoppingseller.com
     - +.line-apps-beta.com
@@ -21,8 +27,47 @@ payload:
     - +.gcld-line.com
     - +.linemyshop.com
     - +.line.me
+    - +.viber.com
+    - +.viber.co
+    - +.viber.me
+    - +.vbcdn.com
+    - +.vbcdn.net
+    - +.fluxer.app
+    - +.fluxer.com
+    - +.fluxer.dev
+    - +.fluxer.gg
+    - +.fluxer.gift
+    - +.fluxer.media
+    - +.fluxer.tools
+    - +.fluxerapp.com
+    - +.fluxerstatus.com
+    - +.fluxerstatic.com
+    - +.fluxerusercontent.com
+    - +.arewereadyyet.com
+    - +.cinny.in
+    - +.cdn-telegram.org
+    - +.fluffychat.im
+    - +.matrix.org
+    - +.matrix.to
+    - +.modular.im
+    - +.riot.im
+    - +.vector.im
     - +.nicegram.app
     - +.nicegram.cloud
+    - +.signal.art
+    - +.botim.me
+    - +.signal.link
+    - +.signal.me
+    - +.signal.tube
+    - +.signal.org
+    - +.signalusers.org
+    - +.whispersystems.org
+    - +.temp-mail.org
+    - +.freenode.net
+    - +.mail.com
+    - +.ui-portal.de
+    - +.uicdn.com
+    - +.uimserv.net
     - +.pm.me
     - +.proton.me
     - +.protonmail.ch
@@ -32,6 +77,41 @@ payload:
     - +.protonvpn.ch
     - +.protonvpn.com
     - +.protonweb.com
+    - +.myteamspeak.com
+    - +.teamspeak.com
+    - +.signal.group
+    - +.clubhouse.com
+    - +.telegram.me
+    - +.contest.com
+    - +.fragment.com
+    - +.graph.org
+    - +.quiz.directory
+    - +.t.me
+    - +.tdesktop.com
+    - +.telega.one
+    - +.telegra.ph
+    - +.telegram-cdn.org
+    - +.telegram.dog
+    - +.comments.app
+    - +.telegram.org
+    - +.telegram.space
+    - +.telesco.pe
+    - +.tg.dev
+    - +.ton.org
+    - +.toncenter.com
+    - +.tx.me
+    - +.usercontent.dev
+    - +.wa.me
+    - +.whatsapp-plus.info
+    - +.whatsapp-plus.me
+    - +.whatsapp-plus.net
+    - +.whatsapp.cc
+    - +.whatsapp.com
+    - +.whatsapp.info
+    - +.whatsapp.net
+    - +.whatsapp.org
+    - +.whatsapp.tv
+    - +.whatsappbrand.com
     - +.dis.gd
     - +.discord.co
     - +.discord.com
@@ -45,7 +125,7 @@ payload:
     - +.discord.store
     - +.discord.tools
     - +.discord-activities.com
-    - +.signal.me
+    - +.discordactivities.com
     - +.discordapp.com
     - +.discordapp.net
     - +.discordmerch.com
@@ -55,74 +135,15 @@ payload:
     - +.airhorn.solutions
     - +.airhornbot.com
     - +.bigbeans.solutions
-    - +.botim.me
+    - +.watchanimeattheoffice.com
     - +.discordapp.io
     - +.discordcdn.com
     - +.keybase.io
     - +.keybaseapi.com
-    - +.mail.com
-    - +.ui-portal.de
-    - +.uicdn.com
-    - +.uimserv.net
-    - +.arewereadyyet.com
-    - +.cinny.in
-    - +.element.io
-    - +.fluffychat.im
-    - +.matrix.org
-    - +.matrix.to
-    - +.modular.im
-    - +.riot.im
-    - +.vector.im
     - +.fbmessenger.com
     - +.m.me
     - +.messenger.com
     - +.nbabot.net
-    - +.signal.art
-    - +.signal.group
-    - +.watchanimeattheoffice.com
-    - +.freenode.net
-    - +.tdesktop.com
-    - +.signal.org
-    - +.signalusers.org
-    - +.whispersystems.org
-    - +.cdn-telegram.org
-    - +.comments.app
-    - +.contest.com
-    - +.fragment.com
-    - +.graph.org
-    - +.quiz.directory
-    - +.t.me
-    - +.signal.tube
-    - +.telega.one
-    - +.telegra.ph
-    - +.telegram-cdn.org
-    - +.telegram.dog
-    - +.telegram.me
-    - +.telegram.org
-    - +.telegram.space
-    - +.telesco.pe
-    - +.tg.dev
-    - +.ton.org
-    - +.toncenter.com
-    - +.tx.me
-    - +.usercontent.dev
-    - +.temp-mail.org
-    - +.viber.com
-    - +.viber.co
-    - +.viber.me
-    - +.vbcdn.com
-    - +.vbcdn.net
-    - +.wa.me
-    - +.whatsapp-plus.info
-    - +.whatsapp-plus.me
-    - +.whatsapp-plus.net
-    - +.whatsapp.cc
-    - +.whatsapp.com
-    - +.whatsapp.info
-    - +.whatsapp.net
-    - +.whatsapp.org
-    - +.whatsapp.tv
-    - +.whatsappbrand.com
     - +.slack-core.com
     - +.slack-edge.com
     - +.slack-files.com
@@ -134,27 +155,6 @@ payload:
     - +.slackcertified.com
     - +.slackdemo.com
     - +.slackhq.com
-    - +.myteamspeak.com
-    - +.teamspeak.com
-    - +.teamspeak-services.com
-    - +.clubhouse.com
-    - +.clubhouseapi.com
-    - +.joinclubhouse.com
-    - +.fluxer.app
-    - +.fluxer.com
-    - +.fluxer.dev
-    - +.fluxer.gg
-    - +.fluxer.gift
-    - +.fluxer.media
-    - +.fluxer.tools
-    - +.fluxerapp.com
-    - +.fluxerstatus.com
-    - +.fluxerstatic.com
-    - +.fluxerusercontent.com
-    - +.intercom.com
-    - +.intercom.io
-    - +.intercomassets.com
-    - +.intercomcdn.com
     - +.linefriends.com.tw
     - +.line.naver.jp
     - +.s-bid.rmp.rakuten.com

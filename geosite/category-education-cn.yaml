@@ -6,22 +6,22 @@ payload:
     - +.xiguacity.cn
     - +.yushiyan.net
     - +.xuetangx.com
+    - +.kuaiduizuoye.com
     - +.smartedu.cn
     - +.eduyun.cn
     - +.univs.cn
     - +.cedf.cn
-    - +.chesicc.cn
-    - +.chesicc.com
-    - +.chesicc.net
-    - +.chsi.cn
-    - +.kuaiduizuoye.com
     - +.zybang.com
     - +.zuoyebang.com
     - +.zuoyebang.cc
+    - +.chesicc.cn
+    - +.chesicc.com
     - +.fenbilantian.com
+    - +.chesicc.net
     - +.fenbilantian.cn
     - +.fenbike.com
     - +.fenbike.cn
+    - +.chsi.cn
     - +.fenbi.com
     - +.fbstatic.cn
     - +.gfbzb.cn
@@ -37,16 +37,16 @@ payload:
     - +.banmaaike.com
     - +.zbbm.net
     - +.neea.cn
-    - +.tongxuepie.com
+    - +.xmcimg.com
     - +.mypep.cn
-    - +.schoopia.com
-    - +.yeshj.com
+    - +.muchong.com
+    - +.zuowen.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.llscdn.com
-    - +.hujiang.com
+    - +.zhongkao.com
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -97,7 +97,7 @@ payload:
     - +.huijiaoyun.com
     - +.edu.cn
     - +.ictbda.com
-    - +.hjfile.cn
+    - +.youjiao.com
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -125,7 +125,7 @@ payload:
     - +.53zaixian.com
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.hjapi.com
+    - +.xueersi.com
     - +.saduck.top
     - +.sparke.cn
     - +.szu.app
@@ -151,19 +151,34 @@ payload:
     - +.qianxuecloud.com
     - +.qianxueyunke.com
     - +.zhixingyunke.com
-    - +.rainclassroom.com
-    - +.yuketang.cn
+    - +.chinesemooc.org
+    - +.cnmooc.org
+    - +.icourse163.org
+    - +.icourses.cn
+    - +.mooc.cn
+    - +.openlearning.com
+    - +.pmphmooc.com
+    - +.xesimg.com
     - +.17zuoye.cn
     - +.17zuoye.com
     - +.17zuoye.net
-    - +.applysquare.com
-    - +.applysquare.net
     - +.hugecore.net
     - +.shareintelli.com
     - +.mojidict.com
+    - +.cctalk.com
+    - +.hjapi.com
+    - +.hjfile.cn
+    - +.hujiang.com
+    - +.yeshj.com
+    - +.rainclassroom.com
+    - +.yuketang.cn
+    - +.applysquare.com
+    - +.applysquare.net
     - +.koocdn.com
     - +.koolearn.com
     - +.koopass.com
+    - +.schoopia.com
+    - +.tongxuepie.com
     - +.baydn.com
     - +.shanbay.com
     - +.100tal.com
@@ -174,21 +189,6 @@ payload:
     - +.kmf.com
     - +.speiyou.com
     - +.tal.com
-    - +.xesimg.com
-    - +.xueersi.com
-    - +.youjiao.com
-    - +.zhongkao.com
-    - +.zuowen.com
-    - +.muchong.com
-    - +.xmcimg.com
-    - +.chinesemooc.org
-    - +.cnmooc.org
-    - +.icourse163.org
-    - +.icourses.cn
-    - +.mooc.cn
-    - +.openlearning.com
-    - +.pmphmooc.com
-    - +.cctalk.com
     - +.chdi.com.cn
     - +.qgzb.com.cn
     - +.icve.com.cn

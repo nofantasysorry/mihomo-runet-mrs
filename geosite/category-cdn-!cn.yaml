@@ -7,6 +7,9 @@ payload:
     - +.gcdn.co
     - +.gcore.com
     - +.gcore.pro
+    - +.quantil.com
+    - +.stackpath.com
+    - +.stackpath.dev
     - +.ak1.net
     - +.aka-ai.com
     - +.aka-ai.net
@@ -75,9 +78,6 @@ payload:
     - +.iamakamai.net
     - +.soasta-dswb.com
     - +.srtcdn.net
-    - +.pagecdn.com
-    - +.pagecdn.io
-    - +.quantil.com
     - +.cdn77.com
     - +.cdn77.org
     - +.argotunnel.com
@@ -144,11 +144,6 @@ payload:
     - +.fastlydns.net
     - +.fastlylabs.com
     - +.fastlylb.net
-    - +.imgix.com
-    - +.imgix.net
-    - +.esm.run
-    - +.jsdelivr.com
-    - +.jsdelivr.net
     - +.delvenetworks.com
     - +.limelight.com
     - +.lldns.net
@@ -157,11 +152,16 @@ payload:
     - +.llnw.net
     - +.llnwd.net
     - +.llnwi.net
-    - +.stackpath.com
-    - +.stackpath.dev
+    - +.pagecdn.com
+    - +.pagecdn.io
     - +.vrcdn.cloud
     - +.vrcdn.live
     - +.vrcdn.video
+    - +.imgix.com
+    - +.imgix.net
+    - +.esm.run
+    - +.jsdelivr.com
+    - +.jsdelivr.net
     - +.akamai.co.kr
     - +.one.one.one
     - +.accdn.com.cn
