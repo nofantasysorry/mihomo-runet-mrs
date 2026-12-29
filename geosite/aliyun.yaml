@@ -63,6 +63,8 @@ payload:
     - +.oss-cn-zhangjiakou.aliyuncs.com
     - +.oss-enet.aliyuncs.com
     - +.registry.aliyuncs.com
+    - +.dashscope.aliyuncs.com
+    - +.cn-beijing.maas.aliyuncs.com
     - +.ap-southeast-1.aliyuncs.com
     - +.cn-hongkong.aliyuncs.com
     - +.oss-ap-northeast-1.aliyuncs.com

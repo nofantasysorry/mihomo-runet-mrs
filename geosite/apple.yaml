@@ -13,8 +13,8 @@ payload:
     - appleworldwidedeveloper.sc.omtrdc.net
     - p-events-delivery.akamaized.net
     - +.apple
-    - +.beatbydreuk2014.com
-    - +.onsalekey.com
+    - +.beatsshop-uk.com
+    - +.gobuyonlinestore.net
     - +.apple.be
     - +.apple.bg
     - +.apple.bs
@@ -23,40 +23,40 @@ payload:
     - +.apple.cl
     - +.apple.cm
     - +.apple.co
-    - +.wwwicloud.com
-    - +.mylcloud.net
-    - +.myicloud.net
-    - +.me.com
-    - +.ios-icloud.com
-    - +.icloudsetup.com
-    - +.icloudsecure.net
-    - +.icloudos.net
+    - +.wwwapplemusic.com
+    - +.musickit.net
+    - +.applemusicfestival.com
+    - +.applemusicconnect.com
+    - +.applemusic.wang
+    - +.applemusic.hamburg
+    - +.applemusic.com
+    - +.applemusic.co
     - +.apple.com
-    - +.icloudos.de
-    - +.icloudo.net
-    - +.icloudo.de
-    - +.icloudo.com
-    - +.icloudpay.net
-    - +.icloudnet.net
-    - +.icloudmusic.net
-    - +.icloudmail.net
-    - +.icloudhome.com
-    - +.icloud.ie
-    - +.icloud-content.com
-    - +.icloud.si
-    - +.icloudads.net
-    - +.icloud.vn
-    - +.icloud.sk
-    - +.applemx-icloud.com
-    - +.icloud.se
-    - +.icloud.ro
-    - +.icloud.pt
-    - +.icloud.org
-    - +.icloud.om
-    - +.icloud.lv
-    - +.icloud.jp
-    - +.icloud.is
-    - +.icloude.com
+    - +.applemusic.berlin
+    - +.webkit.org
+    - +.researchkit.tv
+    - +.researchkit.org
+    - +.researchkit.net
+    - +.researchkit.hk
+    - +.researchandcare.org
+    - +.carekit.org
+    - +.webkitgtk.org
+    - +.apple-mapkit.com
+    - +.foundationdb.org
+    - +.apple-cloudkit.com
+    - +.servicetalk.io
+    - +.macosforge.org
+    - +.macruby.org
+    - +.calendarserver.org
+    - +.wpewebkit.org
+    - +.webobjects.com
+    - +.appleswift.com
+    - +.swift.org
+    - +.macruby.net
+    - +.cups.org
+    - +.macruby.com
+    - +.applepodcasts.com
+    - +.yourmonsterbeats.com
     - +.apple.cz
     - +.apple.de
     - +.apple.dk
@@ -82,7 +82,7 @@ payload:
     - +.apple.me
     - +.apple.my
     - +.apple.net
-    - +.icloud.hu
+    - +.vipbeatsbydre.com
     - +.apple.nl
     - +.apple.no
     - +.apple.pk
@@ -109,7 +109,7 @@ payload:
     - +.appleappstore.net
     - +.appleappstore.tv
     - +.appsto.re
-    - +.icloud.fr
+    - +.vip-beats.com
     - +.appstore.hk
     - +.appstore.my
     - +.appstore.ph
@@ -131,7 +131,7 @@ payload:
     - +.appleid.hk
     - +.ids-apple.com
     - +.myappleid.com
-    - +.icloud.fi
+    - +.usa-beatsbydreheadphonesonsale.net
     - +.apple.news
     - +.appleenews.com
     - +.applenews.berlin
@@ -154,8 +154,8 @@ payload:
     - +.apple-pay.rs
     - +.apple-pay.wang
     - +.applepay.berlin
-    - +.icloud.ee
-    - +.icloudbrowser.net
+    - +.ubnw.net
+    - +.topbeatsforsale.com
     - +.applepay.hamburg
     - +.applepay.hk
     - +.applepay.info
@@ -180,33 +180,33 @@ payload:
     - +.applestore.cc
     - +.applestore.ch
     - +.applestore.cm
-    - +.icloud.com
-    - +.icloud.ch
-    - +.icloud-sandbox.com
-    - +.icloud-isupport.com
+    - +.topbeatsdealer.com
+    - +.topbeatsbydrdreoutlet.com
+    - +.thebeatsheadphonesale.com
+    - +.thebeatsbydre.net
     - +.applestore.com
-    - +.icloud.de
-    - +.icloudbox.net
-    - +.webkit.org
-    - +.researchkit.tv
-    - +.researchkit.org
-    - +.researchkit.net
-    - +.researchkit.hk
-    - +.researchandcare.org
-    - +.carekit.org
-    - +.webkitgtk.org
-    - +.apple-mapkit.com
-    - +.foundationdb.org
-    - +.apple-cloudkit.com
-    - +.servicetalk.io
-    - +.macosforge.org
-    - +.macruby.org
+    - +.thebeatsbydre.com
+    - +.the-monster-beats.com
+    - +.szcheapmonsterheadphones.com
+    - +.sverigebeatsbydrdre.com
+    - +.sustainthesound.com
+    - +.studiobeatsbydrdre.com
+    - +.straightouttasomewhere.com
+    - +.solostudioksale.com
+    - +.shopmonsterbeats.com
+    - +.shopdrebeats.com
+    - +.shopcustomizedbeats.com
+    - +.shopbydre.com
+    - +.shopbeatsdre.com
+    - +.shop-headphones.net
+    - +.saleblackfridaydrebeats.com
+    - +.salebeatslasteststyle4you.com
     - +.applestore.de
     - +.applestore.hk
     - +.applestore.kr
     - +.applestore.me
     - +.applestore.net
-    - +.calendarserver.org
+    - +.prostudiobeatscybersale.com
     - +.applestore.ph
     - +.applestore.qa
     - +.applestore.sg
@@ -217,7 +217,7 @@ payload:
     - +.appletv.com
     - +.appletv.fr
     - +.appletv.wang
-    - +.wpewebkit.org
+    - +.promonsterbeatsbydre.com
     - +.applewatch.hk
     - +.applewatch.tv
     - +.applewatch.tw
@@ -227,7 +227,7 @@ payload:
     - +.applewatchsport.com
     - +.i-book.com
     - +.i-book.net
-    - +.webobjects.com
+    - +.powerbeatsbydre.com
     - +.ibook.com
     - +.ibook.eu
     - +.ibook.net
@@ -238,7 +238,7 @@ payload:
     - +.imac-apple.com
     - +.imac-applecomputer.com
     - +.imac.co
-    - +.appleswift.com
+    - +.powerbeatsbydrdre.com
     - +.imac.com
     - +.imac.eu
     - +.imac.gr
@@ -253,15 +253,15 @@ payload:
     - +.euroipad.com
     - +.findmyipad.com
     - +.indiaipad.com
-    - +.swift.org
+    - +.powerbeats2wireless.com
     - +.ipad.de
     - +.ipad.host
     - +.ipad.wang
     - +.ipad3.com
     - +.ipadair.cl
     - +.ipadair.cm
-    - +.macruby.net
-    - +.cups.org
+    - +.pillbeatsblackfridaysale.com
+    - +.pascherbeatsmonster.com
     - +.ipadair.fr
     - +.ipadair.hk
     - +.ipadair.ie
@@ -269,7 +269,7 @@ payload:
     - +.ipadair.tw
     - +.ipadaustralia.com
     - +.ipadmini.cm
-    - +.macruby.com
+    - +.outletbeatsshop.com
     - +.ipadmini.lk
     - +.ipadpro.buzz
     - +.ukipad.com
@@ -280,15 +280,15 @@ payload:
     - +.ipod.ch
     - +.ipod.cm
     - +.ipod.co
-    - +.itunesradio.com
-    - +.itunesparty.com
-    - +.itunesmatch.com
+    - +.onsalekey.com
+    - +.onlinemonsterbeatsonsale.com
+    - +.onbeatsbydresale.com
     - +.ipod.com
-    - +.ituneslogin.net
-    - +.ituneslatino.com
-    - +.12diasdepresentesdeitunes.com
-    - +.itunesfestivals.com
-    - +.itunesessentials.com
+    - +.officialheadphone.com
+    - +.officialdrdre.com
+    - +.officialbeatsbydrestore.com
+    - +.officialbeatsbydreshop.com
+    - +.newmonsterbeatsheadphones.com
     - +.ipod.de
     - +.ipod.es
     - +.ipod.eu
@@ -309,9 +309,9 @@ payload:
     - +.ipodnano.net
     - +.ipodprices.com
     - +.ipodrip.ca
-    - +.itunes12days.com
+    - +.newmonst1erbeatsto1re.com
     - +.ipods.com
-    - +.itunes.us
+    - +.newestbeatsbydre.com
     - +.ipodtouch.co
     - +.ipodtouch.com
     - +.myipod.net
@@ -343,26 +343,26 @@ payload:
     - +.iphone-zh.com
     - +.iphone.cm
     - +.iphone.com
-    - +.itunes.rio
-    - +.itunes.org
+    - +.newdrediscount.com
+    - +.newbeatsblackfriday.com
     - +.iphone.es
     - +.iphone.host
-    - +.itunes.mx
+    - +.negoziomonsterbeats.com
     - +.iphone.pt
     - +.iphone.rs
     - +.iphone.ru
     - +.iphone.wang
     - +.iphone4.com
-    - +.itunesiradio.com
+    - +.negozimonsterbeats.com
     - +.iphone4s.com
     - +.iphone5.com
     - +.iphone5casescovers.com
     - +.iphone5s5case.com
-    - +.12diasderegalosdeitunes.cl
+    - +.namemybeats.com
     - +.iphonecase5.com
     - +.iphonecases100.com
     - +.iphonecases5.com
-    - +.12diasderegalosdeitunes.pe
+    - +.myferrariheadphones.com
     - +.iphonecollcase.com
     - +.iphonefc.com
     - +.iphonegermany.com
@@ -385,11 +385,11 @@ payload:
     - +.macbook.hk
     - +.macbook.tw
     - +.macbook.wang
-    - +.itunes.co
-    - +.itunes.ca
+    - +.mybeatscheapbydre.com
+    - +.mybeatsbydreuk.com
     - +.macbookair.com
-    - +.itunes-radio.net
-    - +.ituneas.com
+    - +.mybeatsbydrestudio.com
+    - +.ms4dre.com
     - +.macbookair.es
     - +.macbookair.hk
     - +.macbookair.kr
@@ -397,7 +397,7 @@ payload:
     - +.macbookair.net
     - +.macbookpro.co
     - +.macbookpro.com
-    - +.itunbes.com
+    - +.monstershopcheapbeats.net
     - +.macbookpro.net
     - +.macbookpro.us
     - +.macbookpros.com
@@ -411,13 +411,13 @@ payload:
     - +.darwinsource.com
     - +.darwinsource.org
     - +.darwinsourcecode.com
-    - +.itun.es
+    - +.monstersdebea.com
     - +.macossierra.com
     - +.macosx.info
     - +.macosxlion.com
     - +.shazam.com
-    - +.12joursdecadeauxdeitunes.com
-    - +.itunesradio.rio
+    - +.monstersbeatbydres.com
+    - +.monsterheadphone.net
     - +.5lml.com
     - +.a0pple.net
     - +.aapl.tw
@@ -452,28 +452,28 @@ payload:
     - +.appleafrica.com
     - +.appleantilles.com
     - +.appleaustralia.com
-    - +.12diasderegalosdeitunes.hn
-    - +.12diasderegalosdeitunes.gt
+    - +.monsterdrebeats-usa.net
+    - +.monsterdrebeats-usa.com
     - +.applebk.net
     - +.applecarbon.com
     - +.applecard.tv
-    - +.12diasderegalosdeitunes.cr
+    - +.monsterdrebeats-canada.net
     - +.applecentar.rs
-    - +.itunesradio.tv
+    - +.monstercheapbeatss.com
     - +.applecentre.info
-    - +.itunesradio.tw
+    - +.monstercasquebeatspascher.net
     - +.applecom.com
     - +.applecomputer-imac.com
-    - +.itunesstore.co
-    - +.itunes.com
+    - +.monsterbydrebeat.com
+    - +.monsterbeatstudio.com
     - +.applecomputer.com
-    - +.12diasderegalosdeitunes.com
-    - +.itunesu.net
+    - +.monsterbeatstienda.com
+    - +.monsterbeatstang.com
     - +.applecomputer.hu
     - +.applecomputer.kr
     - +.applecomputerimac.com
     - +.applecomputerinc.info
-    - +.iutunes.com
+    - +.monsterbeatssydneyaustralia.com
     - +.applecoronavirus.com
     - +.appleexpo.eu
     - +.appleexpo.info
@@ -483,21 +483,21 @@ payload:
     - +.applefinalcutproworld.net
     - +.applefinalcutproworld.org
     - +.applehongkong.com
-    - +.wwwitunes.com
+    - +.monsterbeatsstore.com
     - +.appleinclegal.com
     - +.appleipodsettlement.com
     - +.appleiservices.com
     - +.applelink.com
     - +.applemagickeyboard.com
-    - +.12diasderegalosdeitunes.co
+    - +.monsterbeatsshops.net
     - +.applemasters.info
     - +.appleonline.com
     - +.appleonline.net
     - +.appleoriginalproductions.com
     - +.appleos.tv
     - +.applepencil.net
-    - +.itunesu.com
-    - +.itunes.hk
+    - +.monsterbeatssales.com
+    - +.monsterbeatsru.com
     - +.applereach.com
     - +.applereach.net
     - +.apples-msk.ru
@@ -505,7 +505,7 @@ payload:
     - +.applescreensavers.com
     - +.applescript.info
     - +.appleshare.info
-    - +.yourmonsterbeats.com
+    - +.monsterbeatspascher.net
     - +.applesurveys.com
     - +.appletaiwan.com
     - +.appletips.net
@@ -557,7 +557,7 @@ payload:
     - +.earpod.net
     - +.ecgapp.net
     - +.edu-research.org
-    - +.vipbeatsbydre.com
+    - +.monsterbeatsoutlet.us
     - +.emac.in
     - +.emagic.de
     - +.eworld.com
@@ -571,10 +571,10 @@ payload:
     - +.firewire.eu
     - +.geoport.com
     - +.hopstop.tv
-    - +.vip-beats.com
+    - +.monsterbeatsonlinestoreuk.com
     - +.idvd.eu
     - +.ikids.com
-    - +.usa-beatsbydreheadphonesonsale.net
+    - +.monsterbeatsok.com
     - +.ilife.eu
     - +.ilife.gr
     - +.ilife.wang
@@ -592,10 +592,10 @@ payload:
     - +.jetfuelapps.com
     - +.latticedata.com
     - +.livephotos.tv
-    - +.ubnw.net
+    - +.monsterbeatsnegozi.net
     - +.mac-mini.com
     - +.mac.com
-    - +.topbeatsforsale.com
+    - +.monsterbeatsmall.com
     - +.mac.eu
     - +.mac.rs
     - +.macappsto.re
@@ -610,7 +610,7 @@ payload:
     - +.macreach.com
     - +.macreach.net
     - +.mobileme.dk
-    - +.topbeatsdealer.com
+    - +.monsterbeatsitaly.com
     - +.mzstatic.com
     - +.newton.com
     - +.next.com
@@ -620,7 +620,7 @@ payload:
     - +.quatrowireless.com
     - +.quicktime.cc
     - +.quicktime.com
-    - +.topbeatsbydrdreoutlet.com
+    - +.monsterbeatshere.com
     - +.quicktime.eu
     - +.quicktime.net
     - +.quicktime.tv
@@ -634,7 +634,7 @@ payload:
     - +.tracking-location.com
     - +.truedepth3d.com
     - +.tryrating.com
-    - +.thebeatsheadphonesale.com
+    - +.monsterbeatsheadphones.net
     - +.webobjects.de
     - +.webobjects.eu
     - +.webobjects.net
@@ -651,28 +651,133 @@ payload:
     - +.xn--hxtr4rozx.xn--czr694b
     - +.xn--kput3imi374g.xn--hxt814e
     - +.xn--ruq8a011kt6y.xn--hxt814e
-    - +.thebeatsbydre.net
-    - +.thebeatsbydre.com
-    - +.the-monster-beats.com
-    - +.szcheapmonsterheadphones.com
-    - +.sverigebeatsbydrdre.com
-    - +.sustainthesound.com
-    - +.studiobeatsbydrdre.com
-    - +.straightouttasomewhere.com
-    - +.applemusic.berlin
-    - +.applemusic.co
-    - +.applemusic.com
-    - +.applemusic.hamburg
-    - +.applemusic.wang
-    - +.applemusicconnect.com
-    - +.applemusicfestival.com
-    - +.musickit.net
-    - +.wwwapplemusic.com
-    - +.solostudioksale.com
-    - +.shopmonsterbeats.com
-    - +.applepodcasts.com
-    - +.shopdrebeats.com
-    - +.shopcustomizedbeats.com
+    - +.monsterbeatsheadphone.com
+    - +.monsterbeatsforsale.com
+    - +.monsterbeatsfinland.com
+    - +.monsterbeatsfactory.net
+    - +.monsterbeatsdrdrecheap.com
+    - +.monsterbeatscommunity.com
+    - +.monsterbeatscasques.com
+    - +.monsterbeatsbydreshop.com
+    - +.icloudbox.net
+    - +.icloud.de
+    - +.icloud-isupport.com
+    - +.icloud-sandbox.com
+    - +.icloud.ch
+    - +.icloud.com
+    - +.icloudbrowser.net
+    - +.icloud.ee
+    - +.icloud.fi
+    - +.icloud.fr
+    - +.icloud.hu
+    - +.icloude.com
+    - +.icloud.is
+    - +.icloud.jp
+    - +.icloud.lv
+    - +.icloud.om
+    - +.icloud.org
+    - +.icloud.pt
+    - +.icloud.ro
+    - +.icloud.se
+    - +.applemx-icloud.com
+    - +.icloud.sk
+    - +.icloud.vn
+    - +.icloudads.net
+    - +.icloud.si
+    - +.icloud-content.com
+    - +.icloud.ie
+    - +.icloudhome.com
+    - +.icloudmail.net
+    - +.icloudmusic.net
+    - +.icloudnet.net
+    - +.icloudpay.net
+    - +.icloudo.com
+    - +.icloudo.de
+    - +.icloudo.net
+    - +.icloudos.de
+    - +.icloudos.net
+    - +.icloudsecure.net
+    - +.icloudsetup.com
+    - +.ios-icloud.com
+    - +.me.com
+    - +.myicloud.net
+    - +.mylcloud.net
+    - +.wwwicloud.com
+    - +.monsterbeatsbydres.com
+    - +.itunesu.net
+    - +.apple.at
+    - +.cheaperbeatsbydresale.com
+    - +.monsterbeatsbydrenew.com
+    - +.itunes.hk
+    - +.itunesu.com
+    - +.12diasderegalosdeitunes.co
+    - +.wwwitunes.com
+    - +.iutunes.com
+    - +.monsterbeatsbydrefactory.com
+    - +.12diasderegalosdeitunes.com
+    - +.itunes.com
+    - +.itunesstore.co
+    - +.itunesradio.tw
+    - +.itunesradio.tv
+    - +.12diasderegalosdeitunes.cr
+    - +.12diasderegalosdeitunes.gt
+    - +.12diasderegalosdeitunes.hn
+    - +.itunesradio.rio
+    - +.12joursdecadeauxdeitunes.com
+    - +.itun.es
+    - +.itunbes.com
+    - +.ituneas.com
+    - +.itunes-radio.net
+    - +.itunes.ca
+    - +.itunes.co
+    - +.12diasderegalosdeitunes.pe
+    - +.12diasderegalosdeitunes.cl
+    - +.itunesiradio.com
+    - +.itunes.mx
+    - +.itunes.org
+    - +.itunes.rio
+    - +.itunes.us
+    - +.itunes12days.com
+    - +.itunesessentials.com
+    - +.itunesfestivals.com
+    - +.12diasdepresentesdeitunes.com
+    - +.ituneslatino.com
+    - +.ituneslogin.net
+    - +.itunesmatch.com
+    - +.itunesparty.com
+    - +.itunesradio.com
+    - +.monsterbeatsbydrebilligde.com
+    - +.monsterbeatsbydreaustraliacheap.com
+    - +.monsterbeatsbydre2015.com
+    - +.monsterbeatsbydre-usa.com
+    - +.monsterbeatsbydre-nz.com
+    - +.monsterbeatsbydrdrestudio.com
+    - +.monsterbeatsbydrdrecanada.com
+    - +.monsterbeatsbydrdre-usa.com
+    - +.monsterbeatsbydrdre-nz.com
+    - +.monsterbeatsau.com
+    - +.monsterbeatssalg.com
+    - +.monsterbeatsalestore.com
+    - +.monsterbeatsale.com
+    - +.monsterbeats8beatsbydre.com
+    - +.monsterbeats365buy.com
+    - +.monsterbeats-solo.net
+    - +.monsterbeats-solo.com
+    - +.monsterbeats-onsale.com
+    - +.monsterbeats-headphone.com
+    - +.monsterbeats-cheap.com
+    - +.monster-beats-headphones.com
+    - +.monster-beats-by-dr-dre.com
+    - +.monbeats2013.com
+    - +.mmonsterheadphones.net
+    - +.mbeats-tech.com
+    - +.mairbeats.com
+    - +.lovemarca.com
+    - +.lovebeatsdr.com
+    - +.kobbeatssbydredk.com
+    - +.jkbeats.com
+    - +.italiabeatsbydrdre.com
+    - +.ioffergift.com
     - +.100beatscheap.com
     - +.1monsterbeatsbydreus.com
     - +.2013beatsbydrdreonline.com
@@ -704,16 +809,16 @@ payload:
     - +.beatbydre2013.com
     - +.beatbydremonster.com
     - +.beatbydreheadphonesonsale.com
-    - +.beats-bydreoutletonline.com
-    - +.apple.at
-    - +.ioffergift.com
+    - +.beatbydrekopen.com
+    - +.beatbydreuk2014.com
+    - +.beatdrdres.com
     - +.beatfactoryoutlets.com
     - +.beatmonstersaustralia.net
     - +.beats-by-dre-australia.com
     - +.beats-bydrdre.net
     - +.beats-bydre-mall.com
     - +.beats-bydrecheapsale.com
-    - +.beatbydrekopen.com
+    - +.beats-bydreoutletonline.com
     - +.beats-bydreoutletsale.com
     - +.beats-bydreoutletsale.net
     - +.beats-bydreoutletssale.net
@@ -947,7 +1052,7 @@ payload:
     - +.beatssaustraliabuy.com
     - +.beatssbyaustralia.com
     - +.beatssbydredanmark.com
-    - +.beatsshop-uk.com
+    - +.apple.ae
     - +.beatsshop-usa.com
     - +.beatsshopstore.com
     - +.beatssingapores.com
@@ -1024,7 +1129,7 @@ payload:
     - +.cheapdrdrebeats8.com
     - +.cheapdrdrebeatsca.com
     - +.cheapdrebeats8.net
-    - +.cheaperbeatsbydresale.com
+    - +.imonsterbeats.com
     - +.cheapestbeatsdrdre.com
     - +.cheapheadphonesland.com
     - +.cheapheadphonessale.com
@@ -1113,7 +1218,7 @@ payload:
     - +.gamebeforethegame.com
     - +.getdrebeatssale.com
     - +.gobeatsye.com
-    - +.gobuyonlinestore.net
+    - +.ibeatsbydre.com
     - +.headphones-dre.com
     - +.headphones-outlet-online.com
     - +.headphonesbeatsaudio.com
@@ -1127,121 +1232,28 @@ payload:
     - +.hotmonsterbeats.com
     - +.ibeats-uk.com
     - +.ibeatsbydre.cc
-    - +.ibeatsbydre.com
-    - +.imonsterbeats.com
-    - +.beatdrdres.com
-    - +.italiabeatsbydrdre.com
-    - +.jkbeats.com
-    - +.kobbeatssbydredk.com
-    - +.lovebeatsdr.com
-    - +.lovemarca.com
-    - +.mairbeats.com
-    - +.mbeats-tech.com
-    - +.mmonsterheadphones.net
-    - +.monbeats2013.com
-    - +.monster-beats-by-dr-dre.com
-    - +.monster-beats-headphones.com
-    - +.monsterbeats-cheap.com
-    - +.monsterbeats-headphone.com
-    - +.monsterbeats-onsale.com
-    - +.monsterbeats-solo.com
-    - +.monsterbeats-solo.net
-    - +.monsterbeats365buy.com
-    - +.monsterbeats8beatsbydre.com
-    - +.monsterbeatsale.com
-    - +.monsterbeatsalestore.com
-    - +.monsterbeatssalg.com
-    - +.monsterbeatsau.com
-    - +.monsterbeatsbydrdre-nz.com
-    - +.monsterbeatsbydrdre-usa.com
-    - +.monsterbeatsbydrdrecanada.com
-    - +.monsterbeatsbydrdrestudio.com
-    - +.monsterbeatsbydre-nz.com
-    - +.monsterbeatsbydre-usa.com
-    - +.monsterbeatsbydre2015.com
-    - +.monsterbeatsbydreaustraliacheap.com
-    - +.monsterbeatsbydrebilligde.com
-    - +.monsterbeatsbydrefactory.com
-    - +.monsterbeatsbydrenew.com
-    - +.monsterbeatsbydres.com
-    - +.monsterbeatsbydreshop.com
-    - +.monsterbeatscasques.com
-    - +.monsterbeatscommunity.com
-    - +.monsterbeatsdrdrecheap.com
-    - +.monsterbeatsfactory.net
-    - +.monsterbeatsfinland.com
-    - +.monsterbeatsforsale.com
-    - +.monsterbeatsheadphone.com
-    - +.monsterbeatsheadphones.net
-    - +.monsterbeatshere.com
-    - +.monsterbeatsitaly.com
-    - +.monsterbeatsmall.com
-    - +.monsterbeatsnegozi.net
-    - +.monsterbeatsok.com
-    - +.monsterbeatsonlinestoreuk.com
-    - +.monsterbeatsoutlet.us
-    - +.monsterbeatspascher.net
-    - +.monsterbeatsru.com
-    - +.monsterbeatssales.com
-    - +.monsterbeatsshops.net
-    - +.monsterbeatsstore.com
-    - +.monsterbeatssydneyaustralia.com
-    - +.monsterbeatstang.com
-    - +.monsterbeatstienda.com
-    - +.monsterbeatstudio.com
-    - +.monsterbydrebeat.com
-    - +.monstercasquebeatspascher.net
-    - +.monstercheapbeatss.com
-    - +.monsterdrebeats-canada.net
-    - +.monsterdrebeats-usa.com
-    - +.monsterdrebeats-usa.net
-    - +.monsterheadphone.net
-    - +.monstersbeatbydres.com
-    - +.monstersdebea.com
-    - +.monstershopcheapbeats.net
-    - +.ms4dre.com
-    - +.mybeatsbydrestudio.com
-    - +.mybeatsbydreuk.com
-    - +.mybeatscheapbydre.com
-    - +.myferrariheadphones.com
-    - +.namemybeats.com
-    - +.negozimonsterbeats.com
-    - +.negoziomonsterbeats.com
-    - +.newbeatsblackfriday.com
-    - +.newdrediscount.com
-    - +.newestbeatsbydre.com
-    - +.newmonst1erbeatsto1re.com
-    - +.newmonsterbeatsheadphones.com
-    - +.officialbeatsbydreshop.com
-    - +.officialbeatsbydrestore.com
-    - +.officialdrdre.com
-    - +.officialheadphone.com
-    - +.onbeatsbydresale.com
-    - +.onlinemonsterbeatsonsale.com
-    - +.apple.ae
-    - +.outletbeatsshop.com
-    - +.pascherbeatsmonster.com
-    - +.pillbeatsblackfridaysale.com
-    - +.powerbeats2wireless.com
-    - +.powerbeatsbydrdre.com
-    - +.powerbeatsbydre.com
-    - +.promonsterbeatsbydre.com
-    - +.prostudiobeatscybersale.com
-    - +.salebeatslasteststyle4you.com
-    - +.saleblackfridaydrebeats.com
-    - +.shop-headphones.net
-    - +.shopbeatsdre.com
-    - +.shopbydre.com
-    - +.ipod.co.uk
-    - +.applestore.com.pl
+    - +.appstore.co.id
+    - +.apple.net.gr
+    - +.iphone.com.au
+    - +.12diasderegalosdeitunes.co.cr
+    - +.12diasderegalosdeitunes.co.ni
+    - +.12diasderegalosdeitunes.co.ve
+    - +.12diasderegalosdeitunes.com.co
+    - +.12diasderegalosdeitunes.com.hn
+    - +.12diasderegalosdeitunes.com.ni
+    - +.12diasderegalosdeitunes.com.ve
+    - +.itunes.co.th
     - +.applemusic.com.au
     - +.apple.co.cr
     - +.apple.co.hu
     - +.apple.co.jp
     - +.apple.co.kr
+    - +.apple.co.mz
+    - +.apple.co.nz
+    - +.apple.co.th
     - +.apple-support.akadns.net
-    - +.webobjects.co.uk
-    - +.applestore.com.pt
+    - +.applehongkong.com.hk
+    - +.quicktime.com.au
     - +.mr-apple.com.tw
     - +.mac.com.au
     - +.lojaiphone.com.br
@@ -1252,7 +1264,7 @@ payload:
     - +.applepremiumresellers.com.au
     - +.applepremiumreseller.com.au
     - +.applemalaysia.com.my
-    - +.applehongkong.com.hk
+    - +.macbookpro.com.au
     - +.applecomputers.co.nz
     - +.applecomputer.com.tw
     - +.applecomputer.com.hk
@@ -1266,38 +1278,29 @@ payload:
     - +.1to1conference.com.au
     - +.1to1computing.com.au
     - +.macos.com.au
-    - +.macbookpro.com.au
+    - +.ipodrocks.com.au
     - +.macbookair.com.es
     - +.macbookair.com.au
     - +.macbookair.co.uk
     - +.macbookair.co.kr
     - +.iphoneclaro.com.br
     - +.iphoneacessorios.com.br
+    - +.iphone4.com.br
     - +.iphone.net.gr
     - +.iphone.com.gr
-    - +.iphone.com.au
+    - +.webobjects.co.uk
     - +.ipodshop.com.au
-    - +.ipodrocks.com.au
-    - +.ipod.com.tw
+    - +.apple.com.py
     - +.ipod.com.sg
     - +.ipod.com.hk
     - +.ipod.com.fr
     - +.ipod.com.au
     - +.ipod.co.za
-    - +.ipadair.com.br
+    - +.ipod.co.uk
     - +.ipod.co.nz
-    - +.itunes.co.th
-    - +.12diasderegalosdeitunes.com.ve
-    - +.12diasderegalosdeitunes.com.ni
-    - +.12diasderegalosdeitunes.com.hn
-    - +.12diasderegalosdeitunes.com.co
-    - +.12diasderegalosdeitunes.co.ve
-    - +.12diasderegalosdeitunes.co.ni
-    - +.12diasderegalosdeitunes.co.cr
-    - +.apple.co.mz
     - +.ipadmini.com.lk
     - +.ipadair.com.es
-    - +.applestore.com.ph
+    - +.ipadair.com.br
     - +.ipad.co.kr
     - +.imac.co.nz
     - +.ibook.co.nz
@@ -1307,9 +1310,10 @@ payload:
     - +.applestore.com.sn
     - +.applestore.com.ru
     - +.applestore.com.ro
-    - +.quicktime.com.au
-    - +.iphone4.com.br
-    - +.apple.com.tr
+    - +.applestore.com.pt
+    - +.applestore.com.pl
+    - +.applestore.com.ph
+    - +.applestore.com.my
     - +.applestore.com.jo
     - +.applestore.com.hr
     - +.applestore.com.hk
@@ -1325,14 +1329,13 @@ payload:
     - +.applepay.com.tw
     - +.applepay.co.rs
     - +.apple.comscoreresearch.com
-    - +.appstore.co.id
-    - +.apple.net.gr
+    - +.apple.co.uk
     - +.apple.com.uy
     - +.apple.com.tw
-    - +.applestore.com.my
+    - +.apple.com.tr
     - +.apple.com.sv
     - +.apple.com.sg
-    - +.apple.com.py
+    - +.ipod.com.tw
     - +.apple.com.pt
     - +.apple.com.pr
     - +.apple.com.pl
@@ -1352,10 +1355,7 @@ payload:
     - +.apple.com.bo
     - +.apple.com.au
     - +.apple.com.af
-    - +.apple.co.uk
-    - +.apple.co.th
-    - +.apple.co.nz
-    - +.itunes-apple.com.akadns.net
+    - +.icloud.com.akadns.net
     - +.apple.com.akadns.net
     - +.apple.com.edgekey.net
     - +.cdn-apple.com.akadns.net
@@ -1363,8 +1363,8 @@ payload:
     - +.ls-apple.com.akadns.net
     - +.origin-apple.com.akadns.net
     - +.push-apple.com.akadns.net
-    - +.icloud.com.akadns.net
     - +.icloud.com.edgekey.net
+    - +.itunes-apple.com.akadns.net
     - +.apple.cn
     - +.apple.com.cn
     - +.apple-appstore.cn
@@ -1410,6 +1410,7 @@ payload:
     - api-edge.apps.apple.com
     - communities.apple.com
     - configuration.ls.apple.com
+    - device-config.pcms.apple.com
     - discussionschinese.apple.com
     - fides-pol.apple.com
     - gspe12-cn-ssl.ls.apple.com
@@ -1574,23 +1575,13 @@ payload:
     - +.iadsdk.apple.com
     - +.iad.apple.com
     - +.qwapi.com
-    - amp-api-edge.media.apple.com
-    - amp-api-edge.music.apple.com
-    - amp-api.music.apple.com
-    - js-cdn.music.apple.com
-    - music.apple.com
-    - musicstatus.music.apple.com
-    - play.music.apple.com
-    - speedysub.music.apple.com
-    - amp-api.podcasts.apple.com
-    - podcasts.apple.com
-    - +.beats1.cn
-    - +.beats1.com.cn
-    - +.beats2.com.cn
-    - +.beats4.cn
-    - +.beatsbydre.com
-    - +.beatsbydre.com.cn
-    - +.beatsep.cn
+    - +.apple-icloud.cn
+    - +.appleicloud.cn
+    - +.icloud-apple.cn
+    - +.icloud-content.com.cn
+    - +.icloud.com.cn
+    - +.icloud.net.cn
+    - +.icloudapple.cn
     - +.apple-itunes.cn
     - +.itunes-apple.cn
     - +.itunesapple.cn
@@ -1645,6 +1636,15 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
+    - +.beats1.cn
+    - +.beats1.com.cn
+    - +.beats2.com.cn
+    - +.beats4.cn
+    - +.beatsbydre.com
+    - +.beatsbydre.com.cn
+    - +.beatsep.cn
+    - amp-api.podcasts.apple.com
+    - podcasts.apple.com
     - cdn.apple-mapkit.com
     - cdn1.apple-mapkit.com
     - cdn2.apple-mapkit.com
@@ -1659,6 +1659,14 @@ payload:
     - +.researchkit.com.cn
     - +.swiftui.cn
     - +.swiftui.com.cn
+    - amp-api-edge.media.apple.com
+    - amp-api-edge.music.apple.com
+    - amp-api.music.apple.com
+    - js-cdn.music.apple.com
+    - music.apple.com
+    - musicstatus.music.apple.com
+    - play.music.apple.com
+    - speedysub.music.apple.com
     - certs-lb.apple.com.akadns.net
     - certs.apple.com
     - crl-lb.apple.com.akadns.net
@@ -1667,10 +1675,3 @@ payload:
     - ocsp2.apple.com
     - valid.apple.com
     - valid.origin-apple.com.akadns.net
-    - +.apple-icloud.cn
-    - +.appleicloud.cn
-    - +.icloud-apple.cn
-    - +.icloud-content.com.cn
-    - +.icloud.com.cn
-    - +.icloud.net.cn
-    - +.icloudapple.cn

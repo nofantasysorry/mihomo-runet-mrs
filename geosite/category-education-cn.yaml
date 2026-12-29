@@ -14,39 +14,39 @@ payload:
     - +.chesicc.com
     - +.chesicc.net
     - +.chsi.cn
+    - +.yuketang.cn
+    - +.rainclassroom.com
+    - +.shanbay.com
+    - +.baydn.com
+    - +.mojidict.com
+    - +.shareintelli.com
+    - +.hugecore.net
     - +.17zuoye.net
     - +.17zuoye.com
     - +.17zuoye.cn
-    - +.yuketang.cn
-    - +.rainclassroom.com
-    - +.fenbilantian.com
-    - +.fenbilantian.cn
-    - +.fenbike.com
-    - +.fenbike.cn
-    - +.fenbi.com
     - +.gfbzb.cn
     - +.gfbzb.com
-    - +.fbstatic.cn
-    - +.yuantiku.com
+    - +.pmphmooc.com
+    - +.openlearning.com
     - +.gfbzb.net
     - +.ncss.cn
-    - +.yuansouti.com
-    - +.yuanfudao.com
-    - +.ybccode.com
+    - +.mooc.cn
+    - +.icourses.cn
+    - +.icourse163.org
     - +.qgzb.net
-    - +.xiaoyuankousuan.com
+    - +.cnmooc.org
     - +.zbbm.net
     - +.neea.cn
-    - +.banmaaike.com
+    - +.chinesemooc.org
     - +.mypep.cn
-    - +.xmcimg.com
-    - +.muchong.com
+    - +.kuaiduizuoye.com
+    - +.zybang.com
     - +.diyifanwen.com
     - +.zuowen8.com
     - +.zuowenjun.com
     - +.zuowenku.net
     - +.llscdn.com
-    - +.zuowen.com
+    - +.zuoyebang.com
     - +.21cnjy.com
     - +.91yunxiao.com
     - +.aiyunxiao.com
@@ -97,7 +97,7 @@ payload:
     - +.huijiaoyun.com
     - +.edu.cn
     - +.ictbda.com
-    - +.zhongkao.com
+    - +.zuoyebang.cc
     - +.xir.cn
     - +.j-test.com
     - +.nattest-china.com
@@ -125,7 +125,7 @@ payload:
     - +.53zaixian.com
     - +.quyixian.com
     - +.rongdeji.cn
-    - +.youjiao.com
+    - +.fenbilantian.com
     - +.saduck.top
     - +.sparke.cn
     - +.szu.app
@@ -153,31 +153,14 @@ payload:
     - +.zhixingyunke.com
     - +.applysquare.com
     - +.applysquare.net
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
-    - +.koocdn.com
-    - +.koolearn.com
-    - +.koopass.com
-    - +.baydn.com
-    - +.shanbay.com
-    - +.zuoyebang.cc
-    - +.zuoyebang.com
-    - +.zybang.com
-    - +.kuaiduizuoye.com
-    - +.chinesemooc.org
-    - +.cnmooc.org
-    - +.icourse163.org
-    - +.icourses.cn
-    - +.mooc.cn
-    - +.openlearning.com
-    - +.pmphmooc.com
-    - +.xueersi.com
     - +.cctalk.com
     - +.hjapi.com
     - +.hjfile.cn
     - +.hujiang.com
     - +.yeshj.com
+    - +.koocdn.com
+    - +.koolearn.com
+    - +.koopass.com
     - +.schoopia.com
     - +.tongxuepie.com
     - +.100tal.com
@@ -189,27 +172,44 @@ payload:
     - +.speiyou.com
     - +.tal.com
     - +.xesimg.com
+    - +.xueersi.com
+    - +.youjiao.com
+    - +.zhongkao.com
+    - +.zuowen.com
+    - +.muchong.com
+    - +.xmcimg.com
+    - +.banmaaike.com
+    - +.xiaoyuankousuan.com
+    - +.ybccode.com
+    - +.yuanfudao.com
+    - +.yuansouti.com
+    - +.yuantiku.com
+    - +.fbstatic.cn
+    - +.fenbi.com
+    - +.fenbike.cn
+    - +.fenbike.com
+    - +.fenbilantian.cn
     - +.chdi.com.cn
-    - +.qgzb.com.cn
-    - +.icve.com.cn
-    - +.zww.com.cn
+    - +.ncss.org.cn
+    - +.rudder.com.cn
     - +.pep.com.cn
     - +.peeavp.com.cn
     - +.hep.com.cn
     - +.zbbm.gov.cn
     - +.qgzb.gov.cn
-    - +.gfbzb.com.cn
+    - +.qgzb.com.cn
+    - +.icve.com.cn
+    - +.zww.com.cn
     - +.modex.com.cn
-    - +.rudder.com.cn
     - +.cbern.com.cn
-    - +.gfbzb.gov.cn
+    - +.gfbzb.com.cn
     - +.chsi.com.cn
     - +.chinayz.com.cn
     - +.chesicc.org.cn
     - +.chesicc.net.cn
     - +.chesicc.com.cn
     - +.chei.com.cn
-    - +.ncss.org.cn
+    - +.gfbzb.gov.cn
     - +.cedf.org.cn
     - +.gatzs.com.cn
     - +.syh.zybang.com

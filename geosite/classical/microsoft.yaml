@@ -14,26 +14,6 @@ payload:
     - DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
     - DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
     - DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
-    - DOMAIN,productionresultssa0.blob.core.windows.net
-    - DOMAIN,productionresultssa1.blob.core.windows.net
-    - DOMAIN,productionresultssa2.blob.core.windows.net
-    - DOMAIN,productionresultssa3.blob.core.windows.net
-    - DOMAIN,productionresultssa4.blob.core.windows.net
-    - DOMAIN,productionresultssa5.blob.core.windows.net
-    - DOMAIN,productionresultssa6.blob.core.windows.net
-    - DOMAIN,productionresultssa7.blob.core.windows.net
-    - DOMAIN,productionresultssa8.blob.core.windows.net
-    - DOMAIN,productionresultssa9.blob.core.windows.net
-    - DOMAIN,productionresultssa10.blob.core.windows.net
-    - DOMAIN,productionresultssa11.blob.core.windows.net
-    - DOMAIN,productionresultssa12.blob.core.windows.net
-    - DOMAIN,productionresultssa13.blob.core.windows.net
-    - DOMAIN,productionresultssa14.blob.core.windows.net
-    - DOMAIN,productionresultssa15.blob.core.windows.net
-    - DOMAIN,productionresultssa16.blob.core.windows.net
-    - DOMAIN,productionresultssa17.blob.core.windows.net
-    - DOMAIN,productionresultssa18.blob.core.windows.net
-    - DOMAIN,productionresultssa19.blob.core.windows.net
     - DOMAIN,copilot-proxy.githubusercontent.com
     - DOMAIN,copilot-workspace.githubnext.com
     - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
@@ -65,16 +45,16 @@ payload:
     - DOMAIN,azure.microsoft.com
     - DOMAIN,azuremarketplace.microsoft.com
     - DOMAIN,location.microsoft.com
-    - DOMAIN-SUFFIX,xbox
+    - DOMAIN-SUFFIX,microsoft
     - DOMAIN-SUFFIX,hotmail
     - DOMAIN-SUFFIX,office
     - DOMAIN-SUFFIX,skype
     - DOMAIN-SUFFIX,windows
     - DOMAIN-SUFFIX,bing
     - DOMAIN-SUFFIX,azure
-    - DOMAIN-SUFFIX,microsoft
-    - DOMAIN-SUFFIX,xbox.com
-    - DOMAIN-SUFFIX,managedmeetingrooms.com
+    - DOMAIN-SUFFIX,xbox
+    - DOMAIN-SUFFIX,dependabot.com
+    - DOMAIN-SUFFIX,microsoft-falcon.io
     - DOMAIN-SUFFIX,microsoft.ch
     - DOMAIN-SUFFIX,microsoft.cl
     - DOMAIN-SUFFIX,microsoft.com
@@ -171,12 +151,12 @@ payload:
     - DOMAIN-SUFFIX,live.net
     - DOMAIN-SUFFIX,livingyourambition.com
     - DOMAIN-SUFFIX,makecode.org
-    - DOMAIN-SUFFIX,ghe.com
+    - DOMAIN-SUFFIX,managedmeetingrooms.com
     - DOMAIN-SUFFIX,meetfasttrack.com
     - DOMAIN-SUFFIX,meetyourdevices.com
     - DOMAIN-SUFFIX,mepn.com
     - DOMAIN-SUFFIX,microsoftedgeinsider.com
-    - DOMAIN-SUFFIX,microsoft-falcon.io
+    - DOMAIN-SUFFIX,git.io
     - DOMAIN-SUFFIX,microsoft-int.com
     - DOMAIN-SUFFIX,microsoft-ppe.com
     - DOMAIN-SUFFIX,microsoft-sap-events.com
@@ -198,7 +178,7 @@ payload:
     - DOMAIN-SUFFIX,microsoftlinc.com
     - DOMAIN-SUFFIX,microsoftonline-p.com
     - DOMAIN-SUFFIX,microsoftonline.com
-    - DOMAIN-SUFFIX,ghcr.io
+    - DOMAIN-SUFFIX,microsoftpartnercommunity.com
     - DOMAIN-SUFFIX,microsoftpersonalcontent.com
     - DOMAIN-SUFFIX,microsoftready.com
     - DOMAIN-SUFFIX,microsoftsiteselection.com
@@ -225,11 +205,11 @@ payload:
     - DOMAIN-SUFFIX,msftconnecttest.com
     - DOMAIN-SUFFIX,msfteducation.ca
     - DOMAIN-SUFFIX,msftncsi.com
-    - DOMAIN-SUFFIX,msftnet.org
+    - DOMAIN-SUFFIX,github.ai
     - DOMAIN-SUFFIX,msftstatic.com
     - DOMAIN-SUFFIX,msgamesresearch.com
     - DOMAIN-SUFFIX,msgamestudios.com
-    - DOMAIN-SUFFIX,mshome.net
+    - DOMAIN-SUFFIX,ghe.com
     - DOMAIN-SUFFIX,msidentity.com
     - DOMAIN-SUFFIX,msocdn.com
     - DOMAIN-SUFFIX,msturing.org
@@ -278,7 +258,7 @@ payload:
     - DOMAIN-SUFFIX,successwithteams.com
     - DOMAIN-SUFFIX,surface.com
     - DOMAIN-SUFFIX,svc.ms
-    - DOMAIN-SUFFIX,git.io
+    - DOMAIN-SUFFIX,sway-cdn.com
     - DOMAIN-SUFFIX,sway.com
     - DOMAIN-SUFFIX,sysinternals.com
     - DOMAIN-SUFFIX,t-msedge.net
@@ -295,6 +275,7 @@ payload:
     - DOMAIN-SUFFIX,wbd.ms
     - DOMAIN-SUFFIX,what-fan.net
     - DOMAIN-SUFFIX,windows-int.net
+    - DOMAIN-SUFFIX,windows-ppe.net
     - DOMAIN-SUFFIX,windows.com
     - DOMAIN-SUFFIX,windows.net
     - DOMAIN-SUFFIX,windows.nl
@@ -311,12 +292,12 @@ payload:
     - DOMAIN-SUFFIX,sprinklesapp.com
     - DOMAIN-SUFFIX,renovacionoffice.com
     - DOMAIN-SUFFIX,atom.io
-    - DOMAIN-SUFFIX,dependabot.com
+    - DOMAIN-SUFFIX,microsoft.ca
     - DOMAIN-SUFFIX,gh.io
-    - DOMAIN-SUFFIX,microsoftpartnercommunity.com
+    - DOMAIN-SUFFIX,ghcr.io
+    - DOMAIN-SUFFIX,mshome.net
     - DOMAIN-SUFFIX,microsoft.cat
-    - DOMAIN-SUFFIX,sway-cdn.com
-    - DOMAIN-SUFFIX,github.ai
+    - DOMAIN-SUFFIX,msftnet.org
     - DOMAIN-SUFFIX,github.blog
     - DOMAIN-SUFFIX,github.career
     - DOMAIN-SUFFIX,github.com
@@ -425,13 +406,13 @@ payload:
     - DOMAIN-SUFFIX,office365love.com
     - DOMAIN-SUFFIX,msunlimitedcloudsummit.com
     - DOMAIN-SUFFIX,microsoftpartnersolutions.com
-    - DOMAIN-SUFFIX,microsoft.ca
+    - DOMAIN-SUFFIX,microsoft.by
     - DOMAIN-SUFFIX,gamepass.com
     - DOMAIN-SUFFIX,orithegame.com
     - DOMAIN-SUFFIX,renovacionxboxlive.com
     - DOMAIN-SUFFIX,tellmewhygame.com
     - DOMAIN-SUFFIX,xbox.co
-    - DOMAIN-SUFFIX,microsoft.by
+    - DOMAIN-SUFFIX,xbox.com
     - DOMAIN-SUFFIX,xbox.eu
     - DOMAIN-SUFFIX,xbox.org
     - DOMAIN-SUFFIX,xbox360.co
@@ -449,6 +430,12 @@ payload:
     - DOMAIN-SUFFIX,xboxservices.com
     - DOMAIN-SUFFIX,xboxstudios.com
     - DOMAIN-SUFFIX,xbx.lv
+    - DOMAIN-SUFFIX,callersbane.com
+    - DOMAIN-SUFFIX,minecraft-services.net
+    - DOMAIN-SUFFIX,minecraft.net
+    - DOMAIN-SUFFIX,minecraftservices.com
+    - DOMAIN-SUFFIX,minecraftshop.com
+    - DOMAIN-SUFFIX,mojang.com
     - DOMAIN-SUFFIX,beth.games
     - DOMAIN-SUFFIX,bethesda.net
     - DOMAIN-SUFFIX,bethesdagamestudios.com
@@ -459,12 +446,6 @@ payload:
     - DOMAIN-SUFFIX,forzamotorsport.net
     - DOMAIN-SUFFIX,forzaracingchampionship.com
     - DOMAIN-SUFFIX,forzarc.com
-    - DOMAIN-SUFFIX,callersbane.com
-    - DOMAIN-SUFFIX,minecraft-services.net
-    - DOMAIN-SUFFIX,minecraft.net
-    - DOMAIN-SUFFIX,minecraftservices.com
-    - DOMAIN-SUFFIX,minecraftshop.com
-    - DOMAIN-SUFFIX,mojang.com
     - DOMAIN-SUFFIX,microsoft.be
     - DOMAIN-SUFFIX,aadrm.com
     - DOMAIN-SUFFIX,azure-api.net
@@ -482,6 +463,7 @@ payload:
     - DOMAIN-SUFFIX,azurecosmosdb.com
     - DOMAIN-SUFFIX,azurecosmosdb.info
     - DOMAIN-SUFFIX,azurecosmosdb.net
+    - DOMAIN-SUFFIX,azurecr.io
     - DOMAIN-SUFFIX,azuredatabricks.net
     - DOMAIN-SUFFIX,azuredevopslaunch.com
     - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -507,6 +489,7 @@ payload:
     - DOMAIN-SUFFIX,cosmosdb.net
     - DOMAIN-SUFFIX,devopsms.com
     - DOMAIN-SUFFIX,gotcosmos.com
+    - DOMAIN-SUFFIX,int-azure-api.net
     - DOMAIN-SUFFIX,management-azure-devices-int.net
     - DOMAIN-SUFFIX,management-azure-devices.net
     - DOMAIN-SUFFIX,microsoftazuread-sso.com
@@ -551,6 +534,7 @@ payload:
     - DOMAIN-SUFFIX,skype-edf.akadns.net
     - DOMAIN-SUFFIX,microsoftstore.com.hk
     - DOMAIN-SUFFIX,live.com.au
+    - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
     - DOMAIN-SUFFIX,applicationinsights.io
     - DOMAIN-SUFFIX,applicationinsights.net
     - DOMAIN-SUFFIX,aria.ms
@@ -699,7 +683,6 @@ payload:
     - DOMAIN-SUFFIX,chinacloudapp.cn
     - DOMAIN-SUFFIX,chinacloudsites.cn
     - DOMAIN-SUFFIX,hdinsightservices.cn
-    - DOMAIN-SUFFIX,in.applicationinsights.azure.com
     - DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
     - DOMAIN-SUFFIX,management-azure-devices.cn
     - DOMAIN-SUFFIX,mcchcdn.com
@@ -739,8 +722,6 @@ payload:
     - DOMAIN-SUFFIX,azchcdnq.com
     - DOMAIN-SUFFIX,azchcdnr.com
     - DOMAIN-SUFFIX,azchcdns.com
-    - DOMAIN,dc.applicationinsights.azure.com
-    - DOMAIN,live.applicationinsights.azure.com
     - DOMAIN-SUFFIX,azure-dns.cn
     - DOMAIN-SUFFIX,azure-dns-1.cn
     - DOMAIN-SUFFIX,azure-dns-2.cn
@@ -752,6 +733,7 @@ payload:
     - DOMAIN-SUFFIX,azure-dns-8.cn
     - DOMAIN-SUFFIX,azure-dns-9.cn
     - DOMAIN-SUFFIX,azure-dns-10.cn
+    - DOMAIN-SUFFIX,applicationinsights.azure.com
     - DOMAIN-SUFFIX,bing.com.cn
     - DOMAIN-SUFFIX,bingads.com
     - DOMAIN-SUFFIX,cn.bing.com

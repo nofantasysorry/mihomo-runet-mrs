@@ -13,6 +13,4 @@ payload:
     - DOMAIN,rt.services.visualstudio.com
     - DOMAIN-SUFFIX,browser.events.data.msn.cn
     - DOMAIN-SUFFIX,browser.events.data.msn.com
-    - DOMAIN-SUFFIX,in.applicationinsights.azure.com
-    - DOMAIN,dc.applicationinsights.azure.com
-    - DOMAIN,live.applicationinsights.azure.com
+    - DOMAIN-SUFFIX,applicationinsights.azure.com

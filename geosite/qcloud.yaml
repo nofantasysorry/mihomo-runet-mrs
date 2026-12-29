@@ -1,6 +1,6 @@
 payload:
-    - +.tencentclb.com
-    - +.tencentcdb.cn
+    - +.tencentcloudapi.com
+    - +.tencent-cloud.com
     - +.aitransfy.com
     - +.apaas-zone-test.com
     - +.apdcdn.com
@@ -38,8 +38,10 @@ payload:
     - +.dcloudvod.com
     - +.dcloudvod.net
     - +.dnsv1.com
+    - +.doh.pub
     - +.dothework.cn
     - +.ectencent.cn
+    - +.dnsv5.com
     - +.edgeone.cool
     - +.edgeonedy1.com
     - +.essurl.com
@@ -59,9 +61,9 @@ payload:
     - +.isd.com
     - +.ispqcloud.com
     - +.itopsdk.com
+    - +.dnspod.org
     - +.my-imcloud.com
     - +.my-qcloud.com
-    - +.doh.pub
     - +.myelasticsearch.com
     - +.myqcloud.com
     - +.onexmail.com
@@ -78,8 +80,6 @@ payload:
     - +.qcloudclass.com
     - +.qcloudcos.cn
     - +.qcloudcos.com
-    - +.dnsv5.com
-    - +.dnspod.org
     - +.dnsv3.com
     - +.qclouder.com
     - +.qcloudgme.com
@@ -90,7 +90,7 @@ payload:
     - +.qcloudsmartiot.com
     - +.qcloudtcic.com
     - +.qcloudtiw.com
-    - +.tencentcloud-aiot.com
+    - +.qcloudtrip.com
     - +.qcloudtt.com
     - +.qcloudwaf.com
     - +.qdwebim.com
@@ -110,7 +110,7 @@ payload:
     - +.starlakelab.com
     - +.tapd.cn
     - +.tcdlive.com
-    - +.tcdnhw.com
+    - +.tencentclb.com
     - +.tcdnkcbak.com
     - +.tcdnlive.com
     - +.tcdnlivebak1.com
@@ -137,20 +137,21 @@ payload:
     - +.tefscloud.net
     - +.tenant-zone-dev.com
     - +.tencdns.net
-    - +.tencent-cloud.com
+    - +.dnsv4.com
     - +.tencent-cloud.net
     - +.tencentapps.com
     - +.tencentbyod.com
-    - +.dnsv4.com
+    - +.tencentcdb.cn
     - +.tencentcdb.com
     - +.dns.pub
     - +.tencentclb.cn
-    - +.testmeet.cn
+    - +.tcdnhw.com
     - +.acctdns.net
-    - +.qcloudtrip.com
-    - +.tencentcloudapi.com
+    - +.tdnsv7.net
+    - +.acctdns.com
     - +.tencentcloudclub.com
     - +.tencentcloudcr.com
+    - +.tencentcloudmaas.com
     - +.tencentcloudmarket.com
     - +.tencentcloudns.com
     - +.tencentcloudsec.com
@@ -169,6 +170,7 @@ payload:
     - +.tencentelasticsearch.com
     - +.tencentid.com
     - +.tencentidentity.com
+    - +.tencentmaas.com
     - +.tencentproxy.com
     - +.tencentrio.com
     - +.tencenttid.com
@@ -178,7 +180,7 @@ payload:
     - +.tendbcluster.com
     - +.tendis.net
     - +.dnspod.mobi
-    - +.acctdns.com
+    - +.testmeet.cn
     - +.testwaf.com
     - +.tgovcloud.com
     - +.tidaas.com
@@ -243,7 +245,7 @@ payload:
     - +.tdnsv4.net
     - +.tdnsv5.net
     - +.tdnsv6.net
-    - +.tdnsv7.net
+    - +.tencentcloud-aiot.com
     - +.tdnsv8.net
     - +.tdnsv9.net
     - +.tdnsv10.net

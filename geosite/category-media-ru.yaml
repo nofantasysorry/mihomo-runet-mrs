@@ -1,9 +1,10 @@
 payload:
-    - +.rtde.live
-    - +.de-rt.org
+    - +.rtde.life
+    - +.rtfrance.tv
     - +.e1.ru
     - +.ekat.ru
     - +.gazeta.ru
+    - +.mediametrics.ru
     - +.rambler.ru
     - +.eadaily.com
     - +.eadaily.info
@@ -27,13 +28,13 @@ payload:
     - +.baltnews.lt
     - +.inosmi.ru
     - +.ukraina.ru
-    - +.pressria.ru
+    - +.72.ru
     - +.xn--c1acbl2abdlkab1og.xn--p1ai
     - +.radiosputnik.ru
     - +.sputnikglobe.com
     - +.sputnikimages.com
     - +.sputnikmediabank.com
-    - +.sputniknews.com
+    - +.rtde.me
     - +.tok.media
     - +.ruptly.video
     - +.asiangooglenetwork.com
@@ -56,12 +57,12 @@ payload:
     - +.rtenafrique.tv
     - +.rtenfrancais.tv
     - +.rtenfrance.tv
-    - +.rtfrance.tv
+    - +.rtde.live
     - +.russieactuelle.fr
     - +.de-rt.com
-    - +.rtde.me
+    - +.de-rt.org
     - +.de-rtnews.com
-    - +.72.ru
+    - +.de-rtnews.net
     - +.dert.online
     - +.dert.site
     - +.dert.tech
@@ -72,10 +73,10 @@ payload:
     - +.rtde.expert
     - +.rtde.express
     - +.rtde.info
-    - +.rtde.life
-    - +.de-rtnews.net
+    - +.pressria.ru
     - +.amic.ru
-    - +.rteam.dev
+    - +.sputniknews.com
+    - +.rtde.media
     - +.rtde.online
     - +.rtde.org
     - +.rtde.press
@@ -114,7 +115,7 @@ payload:
     - +.green-box-tv.com
     - +.rttv.com
     - +.rttv.ru
-    - +.rtde.media
+    - +.rteam.dev
     - +.rteam.tech
     - +.ktech.team
     - +.shop-rt.com
