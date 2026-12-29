@@ -1,4 +1,6 @@
 payload:
+    - +.ads-twitter.com
+    - o30969.ingest.us.sentry.io
     - +.adv.vk.com
     - +.analytics.vk.com
     - +.ms.vk.com
@@ -17,6 +19,5 @@ payload:
     - +.analytics.facebook.com
     - +.facebookads.com
     - +.pixel.facebook.com
-    - +.ads-twitter.com
     - +.graph.instagram.com
     - +.graph-fallback.instagram.com

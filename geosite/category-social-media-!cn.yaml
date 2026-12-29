@@ -5,13 +5,37 @@ payload:
     - linkedin.sc.omtrdc.net
     - st-ok-pts.cdn-vk.ru
     - st-ok.cdn-vk.ru
-    - +.faebok.com
-    - +.fb.gg
+    - +.faceebot.com
+    - +.facfacebook.com
     - +.truthsocial.com
     - +.joinmastodon.org
     - +.mastodon.online
     - +.mastodon.social
     - +.pawoo.net
+    - +.mixi.jp
+    - +.mixi.net
+    - +.twitter.jp
+    - +.x.com
+    - +.cms-twdigitalassets.com
+    - +.t.co
+    - +.tellapart.com
+    - +.tweetdeck.com
+    - +.twimg.com
+    - +.twitpic.com
+    - +.twitter.biz
+    - +.twittercommunity.com
+    - +.pscp.tv
+    - +.periscope.tv
+    - +.twitter.com
+    - +.twitterflightschool.com
+    - +.twitterinc.com
+    - +.twitteroauth.com
+    - +.twitterstat.us
+    - +.twtrdns.net
+    - +.twttr.com
+    - +.twttr.net
+    - +.twvid.com
+    - +.vine.co
     - +.mvk.com
     - +.vk.cc
     - +.vk.com
@@ -73,7 +97,7 @@ payload:
     - +.dlfacebook.com
     - +.dotfacebook.com
     - +.dotfacebook.net
-    - +.expresswifi.com
+    - +.facegbook.com
     - +.faacebok.com
     - +.faacebook.com
     - +.faasbook.com
@@ -94,10 +118,10 @@ payload:
     - +.facebboook.com
     - +.facebcook.com
     - +.facebdok.com
-    - +.facebgook.com
+    - +.fansly.com
     - +.facebhook.com
     - +.facebkkk.com
-    - +.faebookc.com
+    - +.facebo-ok.com
     - +.faceboak.com
     - +.facebock.com
     - +.facebocke.com
@@ -118,7 +142,7 @@ payload:
     - +.faceboobok.com
     - +.facebooc.com
     - +.faceboock.com
-    - +.fansly.com
+    - +.facebood.com
     - +.facebooe.com
     - +.faceboof.com
     - +.facebooi.com
@@ -279,9 +303,9 @@ payload:
     - +.facedbook.com
     - +.faceebok.com
     - +.faceebook.com
-    - +.faceebot.com
-    - +.facegbok.com
-    - +.facegbook.com
+    - +.facebgook.com
+    - +.onlyfans.com
+    - +.expresswifi.com
     - +.faceobk.com
     - +.faceobok.com
     - +.faceobook.com
@@ -294,7 +318,7 @@ payload:
     - +.facevbook.com
     - +.facewbook.co
     - +.facewook.com
-    - +.facfacebook.com
+    - +.facegbok.com
     - +.facfebook.com
     - +.fackebook.com
     - +.facnbook.com
@@ -303,9 +327,9 @@ payload:
     - +.facwebook.com
     - +.facxebook.com
     - +.fadebook.com
-    - +.facebood.com
-    - +.onlyfans.com
-    - +.facebo-ok.com
+    - +.faebok.com
+    - +.faebook.com
+    - +.faebookc.com
     - +.faeboook.com
     - +.faecebok.com
     - +.faesebook.com
@@ -318,7 +342,7 @@ payload:
     - +.faycbok.com
     - +.fb.careers
     - +.fb.com
-    - +.faebook.com
+    - +.fb.gg
     - +.fb.me
     - +.fb.watch
     - +.fbacebook.com
@@ -445,8 +469,14 @@ payload:
     - +.redkix.com
     - +.workplace.com
     - +.workplaceusecases.com
+    - +.bizographics.com
+    - +.licdn.com
+    - +.linkedin.at
+    - +.linkedin.com
+    - +.lnkd.in
     - +.misskey.io
     - +.misskeyusercontent.jp
+    - +.threads.net
     - +.oekakiskey.com
     - +.maniakey.homes
     - +.misskey.gg
@@ -465,10 +495,6 @@ payload:
     - +.misskey.flowers
     - +.9ineverse.com
     - +.threads.com
-    - +.threads.net
-    - +.twitter.jp
-    - +.x.com
-    - +.cms-twdigitalassets.com
     - +.oktech.ru
     - +.okl.lt
     - +.ok.ru
@@ -479,25 +505,6 @@ payload:
     - +.odkl.ru
     - +.odnoklassniki.ru
     - +.odnoklassniki.by
-    - +.t.co
-    - +.tellapart.com
-    - +.tweetdeck.com
-    - +.twimg.com
-    - +.twitpic.com
-    - +.twitter.biz
-    - +.twittercommunity.com
-    - +.pscp.tv
-    - +.periscope.tv
-    - +.twitter.com
-    - +.twitterflightschool.com
-    - +.twitterinc.com
-    - +.twitteroauth.com
-    - +.twitterstat.us
-    - +.twtrdns.net
-    - +.twttr.com
-    - +.twttr.net
-    - +.twvid.com
-    - +.vine.co
     - +.odnoklassniki.am
     - +.odnoklassniki.lv
     - +.odnoklasniki.by
@@ -576,33 +583,28 @@ payload:
     - +.onlineinstagram.com
     - +.web-instagram.net
     - +.wwwinstagram.com
-    - +.bizographics.com
-    - +.licdn.com
-    - +.linkedin.at
-    - +.linkedin.com
-    - +.lnkd.in
-    - +.mixi.net
-    - +.mixi.jp
+    - +.mi.nakn.jp
+    - +.l-0005.dc-msedge.net
     - +.misskey.always-we-need.games
-    - +.misskey.noellabo.jp
-    - +.mof.kemomi.me
+    - +.misskey.yukineko.me
+    - +.misskey.04.si
+    - +.msk.kitazawa.me
     - +.msk.ilnk.info
     - +.labo.wovs.tk
-    - +.mi.kochudaho.me
-    - +.mi.mashiro.site
-    - +.misskey.04.si
-    - +.odnoklassniki.co.ee
-    - +.msk.kitazawa.me
-    - +.mi.nakn.jp
-    - +.mixi.co.jp
     - +.mk.yopo.work
     - +.mk.shrimpia.network
-    - +.misskey.yukineko.me
-    - +.l-0005.l-msedge.net
+    - +.mof.kemomi.me
+    - +.mi.mashiro.site
     - +.misskey.ranranhome.info
-    - +.l-0005.dc-msedge.net
+    - +.misskey.noellabo.jp
     - +.misskey.gamelore.fun
+    - +.l-0005.l-msedge.net
+    - +.odnoklassniki.co.ee
+    - +.mi.kochudaho.me
+    - +.mixi.co.jp
     - +.twitter.map.fastly.net
+    - +.ads-twitter.com
+    - o30969.ingest.us.sentry.io
     - +.adv.vk.com
     - +.analytics.vk.com
     - +.ms.vk.com
@@ -621,8 +623,7 @@ payload:
     - +.analytics.facebook.com
     - +.facebookads.com
     - +.pixel.facebook.com
-    - +.ads-twitter.com
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
     - +.licdn.cn
     - +.linkedin.cn
+    - +.graph.instagram.com
+    - +.graph-fallback.instagram.com

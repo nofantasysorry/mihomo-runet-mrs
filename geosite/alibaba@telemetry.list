@@ -24,6 +24,9 @@
 +.plbslog.umeng.com
 +.ulogs.umeng.com
 +.ulogs.umengcloud.com
++.adash-emas.cn-hangzhou.aliyuncs.com
++.adash.man.aliyuncs.com
++.shuqistat.com
 +.adashx.ut.youku.com
 +.e.stat.ykimg.com
 +.h-adashx.ut.youku.com
@@ -34,7 +37,6 @@
 +.stat.youku.com
 +.statis.api.3g.youku.com
 +.v6-adashx.ut.youku.com
-+.shuqistat.com
 +.v6-adashx.ut.cainiao.com
 +.adashx.ut.amap.com
 +.dualstack-logs.amap.com
@@ -43,5 +45,3 @@
 +.adashx.ut.ele.me
 +.h-adashx.ut.ele.me
 +.v6-adashx.ut.ele.me
-+.adash-emas.cn-hangzhou.aliyuncs.com
-+.adash.man.aliyuncs.com

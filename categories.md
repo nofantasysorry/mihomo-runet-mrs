@@ -1815,6 +1815,7 @@ Generated automatically from the latest conversion output.
 - `twitch.mrs`
 - `twitter.mrs`
 - `twitter@ads.mrs`
+- `twitter@telemetry.mrs`
 - `typekit.mrs`
 - `typenetwork.mrs`
 - `typography.mrs`
@@ -1845,6 +1846,7 @@ Generated automatically from the latest conversion output.
 - `upai.mrs`
 - `usersdrive.mrs`
 - `uu-chat.mrs`
+- `v2ex.mrs`
 - `v2ray.mrs`
 - `v8.mrs`
 - `vancl.mrs`
@@ -1947,6 +1949,7 @@ Generated automatically from the latest conversion output.
 - `x5@ads.mrs`
 - `x5@telemetry.mrs`
 - `x@ads.mrs`
+- `x@telemetry.mrs`
 - `xai.mrs`
 - `xbox.mrs`
 - `xbox@cn.mrs`

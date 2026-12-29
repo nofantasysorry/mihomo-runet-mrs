@@ -1809,6 +1809,7 @@ twilio.mrs
 twitch.mrs
 twitter.mrs
 twitter@ads.mrs
+twitter@telemetry.mrs
 typekit.mrs
 typenetwork.mrs
 typography.mrs
@@ -1839,6 +1840,7 @@ uoliv.mrs
 upai.mrs
 usersdrive.mrs
 uu-chat.mrs
+v2ex.mrs
 v2ray.mrs
 v8.mrs
 vancl.mrs
@@ -1941,6 +1943,7 @@ x5.mrs
 x5@ads.mrs
 x5@telemetry.mrs
 x@ads.mrs
+x@telemetry.mrs
 xai.mrs
 xbox.mrs
 xbox@cn.mrs
