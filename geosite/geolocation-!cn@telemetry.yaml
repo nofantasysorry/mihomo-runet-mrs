@@ -1,41 +1,41 @@
 payload:
-    - http-intake.logs.us5.datadoghq.com
-    - o1158394.ingest.us.sentry.io
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - +.applicationinsights.io
-    - +.applicationinsights.net
-    - +.aria.ms
-    - +.data.microsoft.com
-    - +.telemetry.microsoft.com
+    - sentry.ppy.sh
+    - stats.wordpress.com
+    - stats.wp.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - +.applicationinsights.azure.com
-    - +.adobestats.io
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - +.paypalbeacon.com
     - +.analytics-sg.tiktok.com
     - +.analytics.tiktok.com
     - sentry.ppy.sh
     - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
     - +.ffe390afd658c19dcbf707e0597b846d.de
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - http-intake.logs.us5.datadoghq.com
+    - o1158394.ingest.us.sentry.io
+    - +.paypalbeacon.com
+    - +.applicationinsights.io
+    - +.applicationinsights.net
+    - +.aria.ms
+    - +.data.microsoft.com
+    - +.telemetry.microsoft.com
+    - +.applicationinsights.azure.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - stats.wordpress.com
-    - stats.wp.com
     - dc.services.visualstudio.com
     - rt.services.visualstudio.com
-    - sentry.ppy.sh
-    - +.cloudflareinsights.com
+    - +.adobestats.io
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
     - +.akstat.io
+    - +.cloudflareinsights.com

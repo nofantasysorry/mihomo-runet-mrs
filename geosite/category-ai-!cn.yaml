@@ -1,13 +1,17 @@
 payload:
+    - copilot-proxy.githubusercontent.com
+    - copilot-workspace.githubnext.com
+    - production-copilot-host-westus.webpubsub.azure.com
+    - copilotprodattachments.blob.core.windows.net
     - openaiapi-site.azureedge.net
     - openaiassets.blob.core.windows.net
     - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
     - openaicom.imgix.net
     - openaicomproductionae4b.blob.core.windows.net
     - production-openaicom-storage.azureedge.net
+    - servd-anthropic-website.b-cdn.net
     - ppl-ai-file-upload.s3.amazonaws.com
     - pplx-res.cloudinary.com
-    - servd-anthropic-website.b-cdn.net
     - alkalicore-pa.clients.google.com
     - alkalicore-pa.clients6.google.com
     - alkalimakersuite-pa.clients.google.com
@@ -40,11 +44,7 @@ payload:
     - notebooklm.googleapis.com
     - aisandbox-pa.googleapis.com
     - stitch.googleapis.com
-    - copilot-proxy.githubusercontent.com
-    - copilot-workspace.githubnext.com
-    - production-copilot-host-westus.webpubsub.azure.com
-    - copilotprodattachments.blob.core.windows.net
-    - +.ant.dev
+    - +.openaimerge.com
     - +.v0.dev
     - +.cohere.com
     - +.copilot-stg.com
@@ -65,7 +65,7 @@ payload:
     - +.lovable.dev
     - +.lovableproject.com
     - +.v0.app
-    - +.anthropic.com
+    - +.chatgpt.site
     - +.agentclientprotocol.com
     - +.anythingllm.com
     - +.arena.ai
@@ -84,13 +84,13 @@ payload:
     - +.dreamgen.com
     - +.duck.ai
     - +.h2o.ai
-    - +.elevenlabsusercontent.com
-    - +.elevenlabs.io
-    - +.elevenlabs.com
+    - +.youmind.site
+    - +.youmind.com
+    - +.youmind.ai
     - +.kiro.dev
     - +.langchain.com
     - +.lmstudio.ai
-    - +.anthropic.team
+    - +.chatgpt.com
     - +.magnific.com
     - +.midjourney.com
     - +.minimax.io
@@ -114,9 +114,25 @@ payload:
     - +.tapnow.ai
     - +.tripo3d.ai
     - +.undetectable.ai
-    - +.hf.co
-    - +.hf.space
-    - +.huggingface.co
+    - +.cerebras.ai
+    - +.elevenlabs.com
+    - +.elevenlabs.io
+    - +.elevenlabsusercontent.com
+    - +.githubcopilot.com
+    - +.grok.com
+    - +.grokbot.com
+    - +.grokipedia.com
+    - +.x.ai
+    - +.vibes.ai
+    - +.cursor-cdn.com
+    - +.cursor.com
+    - +.cursor.sh
+    - +.cursorapi.com
+    - +.cursorvm.com
+    - +.liveperson.net
+    - +.lpsnmedia.net
+    - +.manus.im
+    - +.manuscdn.com
     - +.openai.org
     - +.oaistatic.com
     - +.chat.com
@@ -124,25 +140,24 @@ payload:
     - +.openaifoundation.org
     - +.oaistatsig.com
     - +.oaiusercontent.com
-    - +.openaimerge.com
-    - +.chatgpt.site
-    - +.chatgpt.com
+    - +.suno.com
+    - +.cohere.ai
+    - +.lovart.ai
     - +.openai.com
     - +.searchgpt.com
     - +.sora.com
-    - +.cerebras.ai
-    - +.groq.com
-    - +.githubcopilot.com
-    - +.themeforest.net
-    - +.envatousercontent.com
-    - +.perplexity.ai
-    - +.perplexity.com
-    - +.pplx.ai
+    - +.muse.ai
+    - +.metaaivm.com
+    - +.metaaiusercontent.com
+    - +.meta.ai
+    - +.llama.com
     - +.poe.com
     - +.poecdn.net
-    - +.claudemcpcontent.com
-    - +.cohere.ai
-    - +.lovart.ai
+    - +.suno.ai
+    - +.coderabbit.ai
+    - +.ant.dev
+    - +.anthropic.com
+    - +.anthropic.team
     - +.antspace.dev
     - +.chatbotclaude.com
     - +.clau.de
@@ -154,7 +169,7 @@ payload:
     - +.claude.site
     - +.claudeacademy.com
     - +.claudemcpclient.com
-    - +.coderabbit.ai
+    - +.claudemcpcontent.com
     - +.claudepages.dev
     - +.claudestudio.com
     - +.claudeusercontent.com
@@ -162,25 +177,23 @@ payload:
     - +.comfyci.org
     - +.comfyregistry.org
     - +.oystermercury.top
-    - +.manus.im
-    - +.manuscdn.com
+    - +.envato-static.com
+    - +.envato.com
+    - +.envatousercontent.com
+    - +.themeforest.net
+    - +.hf.co
+    - +.hf.space
+    - +.huggingface.co
+    - +.grazie.ai
+    - +.jetbrains.ai
+    - +.groq.com
+    - +.perplexity.ai
+    - +.perplexity.com
+    - +.pplx.ai
     - +.codeium.com
     - +.codeiumdata.com
     - +.windsurf.build
     - +.windsurf.com
-    - +.grok.com
-    - +.grokbot.com
-    - +.grokipedia.com
-    - +.x.ai
-    - +.envato.com
-    - +.youmind.ai
-    - +.youmind.com
-    - +.youmind.site
-    - +.cursor-cdn.com
-    - +.cursor.com
-    - +.cursor.sh
-    - +.cursorapi.com
-    - +.cursorvm.com
     - +.flow.google
     - +.antigravity-unleash.goog
     - +.gemma.ai
@@ -198,46 +211,35 @@ payload:
     - +.deepmind.com
     - +.notebooklm.google
     - +.notebook.google
-    - +.envato-static.com
-    - +.suno.com
-    - +.suno.ai
-    - +.vibes.ai
-    - +.muse.ai
-    - +.metaaivm.com
-    - +.metaaiusercontent.com
-    - +.meta.ai
-    - +.llama.com
-    - +.lpsnmedia.net
-    - +.liveperson.net
-    - +.jetbrains.ai
-    - +.grazie.ai
-    - +.grok.x.com
-    - +.notebook.google.com
-    - +.makersuite.google.com
+    - +.turn.livekit.cloud
     - +.gemini.google.com
     - +.copilot.microsoft.com
-    - +.labs.google.com
-    - +.gemini.gstatic.com
-    - +.flow.google.com
-    - +.stitch.withgoogle.com
-    - +.notebooklm.google.com
+    - +.aistudio.google.com
+    - +.notebook.google.com
     - +.opal.google.com
+    - +.notebooklm.google.com
+    - +.stitch.withgoogle.com
+    - +.flow.google.com
+    - +.gemini.gstatic.com
+    - +.labs.google.com
     - +.copilot.cloud.microsoft
-    - +.bard.google.com
-    - +.ai.google.dev
-    - +.turn.livekit.cloud
     - +.jules.google.com
     - +.antigravity.google.com
-    - +.ai.meta.com
-    - +.stitch.google.com
-    - +.aistudio.google.com
-    - +.chatgpt.livekit.cloud
+    - +.grok.x.com
+    - +.bard.google.com
     - +.aidemos.meta.com
+    - +.stitch.google.com
+    - +.makersuite.google.com
     - +.host.livekit.cloud
-    - +.gateway.ai.cloudflare.com
+    - +.chatgpt.livekit.cloud
+    - +.ai.google.dev
+    - +.ai.meta.com
     - +.grazie.aws.intellij.net
     - +.coderabbit.gallery.vsassets.io
+    - +.gateway.ai.cloudflare.com
     - +.openai.com.cdn.cloudflare.net
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
     - browser-intake-datadoghq.com
     - o207216.ingest.sentry.io
     - o207216.ingest.us.sentry.io
@@ -253,5 +255,3 @@ payload:
     - +.ciciai.com
     - +.ciciaicdn.com
     - +.dola.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
