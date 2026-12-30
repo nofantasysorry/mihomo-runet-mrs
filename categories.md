@@ -1990,7 +1990,6 @@ Generated automatically from the latest conversion output.
 - `xunlei.mrs`
 - `xvideos.mrs`
 - `yadro.mrs`
-- `yadro@telemetry.mrs`
 - `yahoo.mrs`
 - `yahoo@ads.mrs`
 - `yahoo@cn.mrs`

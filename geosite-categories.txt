@@ -1984,7 +1984,6 @@ xueqiu.mrs
 xunlei.mrs
 xvideos.mrs
 yadro.mrs
-yadro@telemetry.mrs
 yahoo.mrs
 yahoo@ads.mrs
 yahoo@cn.mrs

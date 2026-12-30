@@ -1,7 +1,4 @@
 payload:
-    - sentry.iptv.rt.ru
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -20,6 +17,7 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
+    - sentry.iptv.rt.ru
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -35,6 +33,15 @@ payload:
     - rt.services.visualstudio.com
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.com
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru
+    - +.adobestats.io
+    - sentry.hetzner.company
     - +.apptracer.ru
     - +.metrics.viqeo.tv
     - sentry-ng.g.smailru.net
@@ -47,16 +54,9 @@ payload:
     - stats.dev.telega.info
     - stats.rustore.ru
     - stats.telega.info
-    - +.log.dzen.ru
     - stats.vk-portal.net
-    - +.adobestats.io
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - sentry.hetzner.company
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com
+    - +.log.dzen.ru
     - incoming.telemetry.mozilla.org
     - incoming-telemetry.thunderbird.net
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com

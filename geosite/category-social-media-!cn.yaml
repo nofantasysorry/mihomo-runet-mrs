@@ -1,12 +1,12 @@
 payload:
-    - fbcdn-a.akamaihd.net
     - e122475.dscg.akamaiedge.net
     - licdn.cn.cdn20.com
     - linkedin.sc.omtrdc.net
+    - fbcdn-a.akamaihd.net
     - st-ok-pts.cdn-vk.ru
     - st-ok.cdn-vk.ru
-    - +.fcacebook.com
-    - +.feceboox.com
+    - +.facvebook.com
+    - +.favebook.com
     - +.truthsocial.com
     - +.alive.bar
     - +.joinmastodon.org
@@ -14,6 +14,50 @@ payload:
     - +.mastodon.social
     - +.pawoo.net
     - +.utopia.cool
+    - +.bizographics.com
+    - +.licdn.com
+    - +.linkedin.at
+    - +.linkedin.com
+    - +.lnkd.in
+    - +.mixi.jp
+    - +.mixi.net
+    - +.mvk.com
+    - +.vk.cc
+    - +.vk.com
+    - +.vk.design
+    - +.vk.link
+    - +.vk.ru
+    - +.vkontakte.com
+    - +.vkontakte.ru
+    - +.cdn-vk.net
+    - +.cdn-vk.ru
+    - +.userapi.com
+    - +.userapi.ru
+    - +.vk-cdn.me
+    - +.vk-cdn.net
+    - +.vk-portal.net
+    - +.vkcache.com
+    - +.vkcdnservice.com
+    - +.vkcloud-static.ru
+    - +.vktech-static.ru
+    - +.vkuser.net
+    - +.vkusercdn.ru
+    - +.vkuserphoto.ru
+    - +.vkuseraudio.com
+    - +.vkuseraudio.net
+    - +.vkuseraudio.ru
+    - +.vkuserlive.com
+    - +.vkuserlive.net
+    - +.vkuservideo.com
+    - +.vkuservideo.net
+    - +.vkuservideo.ru
+    - +.vk.me
+    - +.vkmessenger.app
+    - +.vkmessenger.com
+    - +.vkpay.app
+    - +.vkpay.com
+    - +.facnbook.com
+    - +.vkpay.ru
     - +.aboutfacebook.com
     - +.accessfacebookfromschool.com
     - +.acebooik.com
@@ -56,7 +100,7 @@ payload:
     - +.facebboook.com
     - +.facebcook.com
     - +.facebdok.com
-    - +.fbwat.ch
+    - +.facebgook.com
     - +.facebhook.com
     - +.facebkkk.com
     - +.facebo-ok.com
@@ -259,9 +303,9 @@ payload:
     - +.facfacebook.com
     - +.facfebook.com
     - +.fackebook.com
-    - +.facnbook.com
-    - +.facrbook.com
-    - +.facvebook.com
+    - +.vkpay.io
+    - +.onlyfans.com
+    - +.instagify.com
     - +.facwebook.com
     - +.facxebook.com
     - +.fadebook.com
@@ -276,7 +320,7 @@ payload:
     - +.fasebokk.com
     - +.fasebook.com
     - +.faseboox.com
-    - +.favebook.com
+    - +.facrbook.com
     - +.faycbok.com
     - +.fb.careers
     - +.fb.com
@@ -303,9 +347,9 @@ payload:
     - +.fbthirdpartypixel.net
     - +.fbthirdpartypixel.org
     - +.fburl.com
-    - +.facebgook.com
-    - +.onlyfans.com
-    - +.kingstagram.com
+    - +.fbwat.ch
+    - +.fbworkmail.com
+    - +.fcacebook.com
     - +.fcaebook.com
     - +.fcebook.com
     - +.fcebookk.com
@@ -320,7 +364,7 @@ payload:
     - +.fecbook.com
     - +.feceboock.com
     - +.fecebook.net
-    - +.fbworkmail.com
+    - +.feceboox.com
     - +.fececbook.com
     - +.feook.com
     - +.ferabook.com
@@ -427,7 +471,7 @@ payload:
     - +.instafollower.com
     - +.instagainer.com
     - +.instagda.com
-    - +.instagify.com
+    - +.fansly.com
     - +.instagmania.com
     - +.instagor.com
     - +.instagram-brand.com
@@ -471,7 +515,7 @@ payload:
     - +.intagram.com
     - +.intagrm.com
     - +.intgram.com
-    - +.fansly.com
+    - +.kingstagram.com
     - +.lnstagram-help.com
     - +.theinstagramhack.com
     - +.oninstagram.com
@@ -479,11 +523,6 @@ payload:
     - +.onlineinstagram.com
     - +.web-instagram.net
     - +.wwwinstagram.com
-    - +.bizographics.com
-    - +.licdn.com
-    - +.linkedin.at
-    - +.linkedin.com
-    - +.lnkd.in
     - +.misskey.io
     - +.misskeyusercontent.jp
     - +.oekakiskey.com
@@ -503,23 +542,27 @@ payload:
     - +.misskey.design
     - +.misskey.flowers
     - +.9ineverse.com
-    - +.odnoklassniki.eu
-    - +.odnoklasniki.ua
-    - +.apiok.ru
-    - +.mixi.net
-    - +.mixi.jp
-    - +.threads.net
-    - +.threads.com
     - +.bsky.social
     - +.bsky.network
     - +.bsky.app
-    - +.vkpay.ru
-    - +.vkpay.io
-    - +.vkpay.com
-    - +.vkpay.app
-    - +.vkmessenger.com
-    - +.vkmessenger.app
-    - +.vk.me
+    - +.x.com
+    - +.vine.co
+    - +.twvid.com
+    - +.twttr.net
+    - +.twttr.com
+    - +.twtrdns.net
+    - +.twitterstat.us
+    - +.twitteroauth.com
+    - +.twitterinc.com
+    - +.twitterflightschool.com
+    - +.twittercommunity.com
+    - +.twitter.jp
+    - +.twitter.com
+    - +.twitter.biz
+    - +.twitpic.com
+    - +.odnoklassniki.eu
+    - +.odnoklasniki.ua
+    - +.apiok.ru
     - +.odnoklasniki.by
     - +.odnoklassniki.lv
     - +.odnoklassniki.am
@@ -533,88 +576,37 @@ payload:
     - +.ok.ru
     - +.okl.lt
     - +.oktech.ru
-    - +.vkuservideo.ru
-    - +.vkuservideo.net
-    - +.vkuservideo.com
-    - +.vkuserlive.net
+    - +.twimg.com
+    - +.threads.com
+    - +.threads.net
     - +.cms-twdigitalassets.com
     - +.periscope.tv
     - +.pscp.tv
     - +.t.co
     - +.tellapart.com
     - +.tweetdeck.com
-    - +.twimg.com
-    - +.twitpic.com
-    - +.twitter.biz
-    - +.twitter.com
-    - +.twitter.jp
-    - +.twittercommunity.com
-    - +.twitterflightschool.com
-    - +.twitterinc.com
-    - +.twitteroauth.com
-    - +.twitterstat.us
-    - +.twtrdns.net
-    - +.twttr.com
-    - +.twttr.net
-    - +.twvid.com
-    - +.vine.co
-    - +.x.com
-    - +.vkuserlive.com
-    - +.mvk.com
-    - +.vk.cc
-    - +.vk.com
-    - +.vk.design
-    - +.vk.link
-    - +.vk.ru
-    - +.vkontakte.com
-    - +.vkontakte.ru
-    - +.cdn-vk.net
-    - +.cdn-vk.ru
-    - +.userapi.com
-    - +.userapi.ru
-    - +.vk-cdn.me
-    - +.vk-cdn.net
-    - +.vk-portal.net
-    - +.vkcache.com
-    - +.vkcdnservice.com
-    - +.vkcloud-static.ru
-    - +.vktech-static.ru
-    - +.vkuser.net
-    - +.vkusercdn.ru
-    - +.vkuserphoto.ru
-    - +.vkuseraudio.com
-    - +.vkuseraudio.net
-    - +.vkuseraudio.ru
-    - +.mi.kochudaho.me
-    - +.l-0005.l-msedge.net
-    - +.mk.shrimpia.network
-    - +.mk.yopo.work
     - +.mi.mashiro.site
+    - +.mixi.co.jp
+    - +.misskey.yukineko.me
+    - +.mk.shrimpia.network
     - +.mi.nakn.jp
     - +.misskey.04.si
-    - +.msk.ilnk.info
-    - +.mixi.co.jp
-    - +.mof.kemomi.me
     - +.msk.kitazawa.me
-    - +.labo.wovs.tk
-    - +.misskey.yukineko.me
+    - +.odnoklassniki.co.ee
+    - +.l-0005.dc-msedge.net
+    - +.mk.yopo.work
+    - +.msk.ilnk.info
+    - +.mi.kochudaho.me
     - +.misskey.always-we-need.games
     - +.misskey.ranranhome.info
     - +.misskey.noellabo.jp
     - +.misskey.gamelore.fun
-    - +.odnoklassniki.co.ee
-    - +.l-0005.dc-msedge.net
+    - +.mof.kemomi.me
+    - +.labo.wovs.tk
+    - +.l-0005.l-msedge.net
     - +.twitter.map.fastly.net
-    - +.analytics.facebook.com
-    - +.facebookads.com
-    - +.pixel.facebook.com
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
     - +.licdn.cn
     - +.linkedin.cn
-    - +.ads-twitter.com
-    - ads-api.twitter.com
-    - o30969.ingest.us.sentry.io
     - +.adv.vk.com
     - +.analytics.vk.com
     - +.ms.vk.com
@@ -630,3 +622,11 @@ payload:
     - analytics.vk.ru
     - stats.vk-portal.net
     - target.vk.com
+    - +.analytics.facebook.com
+    - +.facebookads.com
+    - +.pixel.facebook.com
+    - +.graph.instagram.com
+    - +.graph-fallback.instagram.com
+    - +.ads-twitter.com
+    - ads-api.twitter.com
+    - o30969.ingest.us.sentry.io

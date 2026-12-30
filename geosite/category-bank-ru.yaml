@@ -1,8 +1,8 @@
 payload:
     - edu.tinkoff.ru
     - education.tbank.ru
-    - +.novikom.ru
-    - +.gosdolgi.ru
+    - +.norvikbank.ru
+    - +.babki.ru
     - +.alfabank.sale
     - +.alfabank.st
     - +.alfadirect.ru
@@ -41,7 +41,7 @@ payload:
     - +.nsd.ru
     - +.mspbank.ru
     - +.smbfin.ru
-    - +.dbo-dengi.online
+    - +.novobank.ru
     - +.mtsbank.ru
     - +.mtsdengi.ru
     - +.otpbank.ru
@@ -79,6 +79,7 @@ payload:
     - +.pochtabank.ru
     - +.rncb.ru
     - +.sbpvtb.ru
+    - +.vneshtbank.ru
     - +.vtb-direct.com
     - +.vtb.com
     - +.vtb.ru
@@ -153,7 +154,7 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.spasibosberbank.ru
+    - +.tinkoff-edu.ru
     - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
@@ -178,10 +179,10 @@ payload:
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
-    - +.norvikbank.ru
-    - +.t-tech.ru
+    - +.jfn.su
     - +.alfabank.ru
-    - +.vlbb.ru
+    - +.dbo-dengi.online
+    - +.ns-bank.ru
     - +.nskbl.ru
     - +.okbank.ru
     - +.orbank.ru
@@ -197,9 +198,9 @@ payload:
     - +.resocreditbank.ru
     - +.rsb.ru
     - +.rshb.ru
-    - +.spasibosb.ru
-    - +.spasibobonus.ru
-    - +.spasibo.market
+    - +.prodcontest.com
+    - +.cu.ru
+    - +.centraluniversity.ru
     - +.sbibankllc.ru
     - +.sdm.ru
     - +.seb.ru
@@ -212,7 +213,7 @@ payload:
     - +.smbcr-bank.ru
     - +.sngb.ru
     - +.socium-bank.ru
-    - +.spasibo.digital
+    - +.xn--h1ao.site
     - +.svoi.ru
     - +.tagbank.ru
     - +.tatsotsbank.ru
@@ -228,9 +229,24 @@ payload:
     - +.venets-bank.ru
     - +.vfbank.ru
     - +.vlb100.ru
-    - +.ns-bank.ru
+    - +.vlbb.ru
     - +.wb-bank.ru
     - +.ziraatbank.ru
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sber.ru
+    - +.sberbank.com
+    - +.sberbank.ru
+    - +.sbrf.ru
+    - +.yookassa.ru
+    - +.yoomoney.ru
+    - +.cplsb.ru
+    - +.sberspasibo.ru
+    - +.spasibo.digital
+    - +.spasibo.market
+    - +.spasibobonus.ru
+    - +.spasibosb.ru
+    - +.spasibosberbank.ru
     - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----8sbkfzespdwig.xn--p1ai
     - +.xn----8sbwjbxyd.xn--p1ai
@@ -240,7 +256,7 @@ payload:
     - +.4epenaxa.com
     - +.atomyze.ru
     - +.atomyze.tech
-    - +.babki.ru
+    - +.novikom.ru
     - +.bankline.ru
     - +.booking-tec.ru
     - +.capitalt.ru
@@ -257,11 +273,11 @@ payload:
     - +.era-invest.ru
     - +.etna.ai
     - +.gainstech.ru
-    - +.novobank.ru
+    - +.gosdolgi.ru
     - +.it-katok.ru
     - +.it-picnic.ru
     - +.it-piknik.ru
-    - +.jfn.su
+    - +.alfa.me
     - +.jira-tcsbank.ru
     - +.jump.taxi
     - +.jumpwork.ru
@@ -308,7 +324,7 @@ payload:
     - +.t-static.ru
     - +.t-stekovka.ru
     - +.t-tech.dev
-    - +.alfa.me
+    - +.t-tech.ru
     - +.t-tech.team
     - +.t-technologies.ru
     - +.t-tolk.ru
@@ -338,21 +354,6 @@ payload:
     - +.xn--90aifd0az.shop
     - +.xn--b1aechhj6bof8g5a.site
     - +.xn--d1abkf4ap.fun
-    - +.xn--h1ao.site
-    - +.centraluniversity.ru
-    - +.cu.ru
-    - +.prodcontest.com
-    - +.tinkoff-edu.ru
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sber.ru
-    - +.sberbank.com
-    - +.sberbank.ru
-    - +.sbrf.ru
-    - +.yookassa.ru
-    - +.yoomoney.ru
-    - +.cplsb.ru
-    - +.sberspasibo.ru
     - +.ssb.msk.ru
     - +.ru.ccb.com
     - +.finance.ozon.ru

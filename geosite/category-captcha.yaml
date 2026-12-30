@@ -10,24 +10,24 @@ payload:
     - +.funcaptcha.com
     - +.captcha.at
     - +.captcha.eu
-    - +.hcaptchastatus.com
+    - +.vaptcha.net
     - +.cybersiara.com
     - +.mycybersiara.com
     - +.frcapi.com
     - +.friendlycaptcha.com
     - +.friendlycaptcha.eu
+    - +.hcaptchastatus.com
+    - +.hcaptcha.com
     - +.botstop.com
-    - +.gsensebot.com
-    - +.geevisit.com
     - +.trustcomponent.com
     - +.fengkongcloud.cn
     - +.fengkongcloud.com
-    - +.vaptcha.net
-    - +.vaptcha.com
+    - +.geevisit.com
+    - +.geetest.com
     - +.prosopo.io
     - +.tycaptcha.com
-    - +.hcaptcha.com
-    - +.geetest.com
+    - +.vaptcha.com
+    - +.gsensebot.com
     - +.privatecaptcha.com
     - +.awswaf.com
     - +.captcha-delivery.com
