@@ -1,7 +1,39 @@
 payload:
     - discord-attachments-uploads-prd.storage.googleapis.com
     - hammerandchisel.ssl.zendesk.com
-    - +.botim.me
+    - +.clubhouseapi.com
+    - +.discord.new
+    - +.keybaseapi.com
+    - +.cinny.in
+    - +.ui-portal.de
+    - +.uicdn.com
+    - +.uimserv.net
+    - +.fbmessenger.com
+    - +.m.me
+    - +.messenger.com
+    - +.nbabot.net
+    - +.cdn-telegram.org
+    - +.comments.app
+    - +.contest.com
+    - +.fragment.com
+    - +.graph.org
+    - +.quiz.directory
+    - +.stel.com
+    - +.t.me
+    - +.tdesktop.com
+    - +.telega.one
+    - +.fluxerusercontent.com
+    - +.telegram-cdn.org
+    - +.telegram.dog
+    - +.telegram.me
+    - +.telegram.org
+    - +.telegram.space
+    - +.telesco.pe
+    - +.tg.dev
+    - +.ton.org
+    - +.toncenter.com
+    - +.tx.me
+    - +.usercontent.dev
     - +.dis.gd
     - +.discord.co
     - +.discord.com
@@ -11,7 +43,7 @@ payload:
     - +.discord.gift
     - +.discord.gifts
     - +.discord.media
-    - +.discord.new
+    - +.arewereadyyet.com
     - +.discord.store
     - +.discord.tools
     - +.discord-activities.com
@@ -28,39 +60,6 @@ payload:
     - +.watchanimeattheoffice.com
     - +.discordapp.io
     - +.discordcdn.com
-    - +.fluxer.app
-    - +.fluxer.com
-    - +.fluxer.dev
-    - +.fluxer.gg
-    - +.fluxer.gift
-    - +.fluxer.media
-    - +.fluxer.tools
-    - +.fluxerapp.com
-    - +.fluxerstatus.com
-    - +.fluxerstatic.com
-    - +.fluxerusercontent.com
-    - +.intercom.com
-    - +.intercom.io
-    - +.intercomassets.com
-    - +.intercomcdn.com
-    - +.slack-core.com
-    - +.slack-edge.com
-    - +.slack-files.com
-    - +.slack-imgs.com
-    - +.slack-msgs.com
-    - +.slack-redir.net
-    - +.slack.com
-    - +.slackb.com
-    - +.slackcertified.com
-    - +.slackdemo.com
-    - +.slackhq.com
-    - +.temp-mail.org
-    - +.viber.com
-    - +.viber.co
-    - +.viber.me
-    - +.vbcdn.com
-    - +.vbcdn.net
-    - +.freenode.net
     - +.linemobile.com
     - +.lineshoppingseller.com
     - +.line-apps-beta.com
@@ -79,15 +78,19 @@ payload:
     - +.gcld-line.com
     - +.linemyshop.com
     - +.line.me
-    - +.mail.com
-    - +.ui-portal.de
-    - +.uicdn.com
-    - +.uimserv.net
-    - +.clubhouse.com
-    - +.clubhouseapi.com
-    - +.joinclubhouse.com
+    - +.fluxerstatic.com
+    - +.telegra.ph
     - +.keybase.io
-    - +.keybaseapi.com
+    - +.mail.com
+    - +.element.io
+    - +.fluffychat.im
+    - +.matrix.org
+    - +.matrix.to
+    - +.modular.im
+    - +.riot.im
+    - +.vector.im
+    - +.nicegram.app
+    - +.nicegram.cloud
     - +.signal.art
     - +.signal.group
     - +.signal.link
@@ -96,6 +99,13 @@ payload:
     - +.signal.org
     - +.signalusers.org
     - +.whispersystems.org
+    - +.temp-mail.org
+    - +.viber.com
+    - +.viber.co
+    - +.viber.me
+    - +.vbcdn.com
+    - +.vbcdn.net
+    - +.fluxerstatus.com
     - +.wa.me
     - +.whatsapp-plus.info
     - +.whatsapp-plus.me
@@ -107,21 +117,20 @@ payload:
     - +.whatsapp.org
     - +.whatsapp.tv
     - +.whatsappbrand.com
-    - +.arewereadyyet.com
-    - +.cinny.in
-    - +.element.io
-    - +.fluffychat.im
-    - +.matrix.org
-    - +.matrix.to
-    - +.modular.im
-    - +.riot.im
-    - +.vector.im
-    - +.fbmessenger.com
-    - +.m.me
-    - +.messenger.com
-    - +.nbabot.net
-    - +.nicegram.app
-    - +.nicegram.cloud
+    - +.clubhouse.com
+    - +.botim.me
+    - +.joinclubhouse.com
+    - +.slack-core.com
+    - +.slack-edge.com
+    - +.slack-files.com
+    - +.slack-imgs.com
+    - +.slack-msgs.com
+    - +.slack-redir.net
+    - +.slack.com
+    - +.slackb.com
+    - +.slackcertified.com
+    - +.slackdemo.com
+    - +.slackhq.com
     - +.pm.me
     - +.proton.me
     - +.protonmail.ch
@@ -131,31 +140,22 @@ payload:
     - +.protonvpn.ch
     - +.protonvpn.com
     - +.protonweb.com
+    - +.freenode.net
+    - +.intercom.com
+    - +.intercom.io
+    - +.intercomassets.com
+    - +.intercomcdn.com
     - +.myteamspeak.com
     - +.teamspeak.com
     - +.teamspeak-services.com
-    - +.cdn-telegram.org
-    - +.comments.app
-    - +.contest.com
-    - +.fragment.com
-    - +.graph.org
-    - +.quiz.directory
-    - +.stel.com
-    - +.t.me
-    - +.tdesktop.com
-    - +.telega.one
-    - +.telegra.ph
-    - +.telegram-cdn.org
-    - +.telegram.dog
-    - +.telegram.me
-    - +.telegram.org
-    - +.telegram.space
-    - +.telesco.pe
-    - +.tg.dev
-    - +.ton.org
-    - +.toncenter.com
-    - +.tx.me
-    - +.usercontent.dev
+    - +.fluxer.app
+    - +.fluxer.com
+    - +.fluxer.dev
+    - +.fluxer.gg
+    - +.fluxer.gift
+    - +.fluxer.media
+    - +.fluxer.tools
+    - +.fluxerapp.com
     - +.linefriends.com.tw
     - +.line.naver.jp
     - +.s-bid.rmp.rakuten.com

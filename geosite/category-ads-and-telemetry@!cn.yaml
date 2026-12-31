@@ -1,9 +1,9 @@
 payload:
+    - +.dt.dbankcloud.ru
+    - +.htrace.wetvinfo.com
     - +.ads-api.tiktok.com
     - +.ads-sg.tiktok.com
     - +.ads.tiktok.com
-    - +.dt.dbankcloud.ru
-    - +.htrace.wetvinfo.com
-    - +.htrace.wetvinfo.com
     - +.analytics-sg.tiktok.com
     - +.analytics.tiktok.com
+    - +.htrace.wetvinfo.com

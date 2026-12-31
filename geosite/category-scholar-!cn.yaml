@@ -12,7 +12,6 @@ payload:
     - t21ipau.nikkei.co.jp
     - ulrichsweb.serialssolutions.com
     - wrds-www.wharton.upenn.edu
-    - imperial.insendi.com
     - scholar.google.ae
     - scholar.google.at
     - scholar.google.be
@@ -89,9 +88,10 @@ payload:
     - scholar.google.sk
     - scholar.googleusercontent.com
     - scholar.l.google.com
+    - imperial.insendi.com
     - +.mit
-    - +.oxfordhandbooks.com
-    - +.sci-hub.st
+    - +.cell.com
+    - +.oup.com
     - +.acs.org
     - +.agu.org
     - +.aiaa.org
@@ -131,7 +131,7 @@ payload:
     - +.brill.com
     - +.bvdinfo.com
     - +.cairn.info
-    - +.omscr.com
+    - +.clinicalkey.com
     - +.cas.org
     - +.ceicdata.com
     - +.chemnetbase.com
@@ -165,14 +165,14 @@ payload:
     - +.hindawi.com
     - +.hotcrp.com
     - +.icevirtuallibrary.com
-    - +.wkap.nl
-    - +.springernature.com
-    - +.springerlink.com
-    - +.springer.com
+    - +.isiknowledge.com
+    - +.newisiknowledge.com
+    - +.webofscience.com
+    - +.webofknowledge.com
     - +.igi-global.com
     - +.igpublish.com
-    - +.apress.com
-    - +.oup.com
+    - +.clarivate.com
+    - +.els-cdn.com
     - +.informs.org
     - +.ioinformatics.org
     - +.iop.org
@@ -184,11 +184,11 @@ payload:
     - +.jmlr.org
     - +.jneurosci.org
     - +.jove.com
-    - +.sci-hub.ee
+    - +.cambridgeschoolshakespeare.com
     - +.jstor.org
     - +.karger.com
     - +.kuke.com
-    - +.sci-hub.se
+    - +.cambridge.org
     - +.lexisnexis.com
     - +.literatumonline.com
     - +.mdpi.com
@@ -196,11 +196,11 @@ payload:
     - +.morganclaypool.com
     - +.nature.com
     - +.naturemag.org
-    - +.vtsociety.org
-    - +.technologyandsociety.org
+    - +.cambridgedigital.net
+    - +.cambridgemaths.org
     - +.nejm.org
     - +.neurology.org
-    - +.signalprocessingsociety.org
+    - +.opac-project.eu
     - +.oecd-ilibrary.org
     - +.openreview.net
     - +.optica.org
@@ -250,10 +250,45 @@ payload:
     - +.worldscientific.com
     - +.yale.edu
     - +.zenodo.org
-    - +.cell.com
-    - +.clinicalkey.com
-    - +.els-cdn.com
-    - +.elsevier-ae.com
+    - +.xn--fiq80y3xbiwrs0kiu9d.hk
+    - +.hku.hk
+    - +.polyu.hk
+    - +.edu.hk
+    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
+    - +.xn--pssu7ci2j23mp9ny48b.hk
+    - +.hkust.hk
+    - +.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
+    - +.xn--uis44a.xn--j6w193g
+    - +.xn--pssu7cv61af44b.xn--j6w193g
+    - +.xn--pssu7cv61af44b.hk
+    - +.cuhk.hk
+    - +.xn--fiq80y.hk
+    - +.xn--wcvs22d.xn--j6w193g
+    - +.xn--fiq80y3xbiwr.hk
+    - +.xn--fiq80y3xbiwr.xn--j6w193g
+    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
+    - +.cityu.hk
+    - +.xn--fiq80y.xn--j6w193g
+    - +.eduhk.hk
+    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
+    - +.hkbu.hk
+    - +.livinno.org
+    - +.imperialbusiness.school
+    - +.universitypressscholarship.com
+    - +.ukwhoswho.com
+    - +.sipriyearbook.org
+    - +.oxfordwesternmusic.com
+    - +.oxfordscholarship.com
+    - +.anb.org
+    - +.oxfordlawtrove.com
+    - +.oxfordfirstsource.com
+    - +.oxfordaasc.com
+    - +.doi.org
+    - +.doi.info
+    - +.aacrjournals.org
+    - +.capitaliq.com
+    - +.oxfordmusiconline.com
+    - +.acm.org
     - +.elsevier.com
     - +.elsevier.io
     - +.engineeringvillage.com
@@ -264,75 +299,60 @@ payload:
     - +.reaxys.com
     - +.scival.com
     - +.scopus.com
-    - +.aclweb.org
-    - +.mit.edu
-    - +.mit.net
-    - +.mitpressjournals.org
-    - +.sciencedirect.com
-    - +.sciencedirectassets.com
-    - +.oxfordlawtrove.com
-    - +.cambridgedigital.net
-    - +.cambridgeschoolshakespeare.com
-    - +.oxfordartonline.com
-    - +.cambridgemaths.org
-    - +.opac-project.eu
-    - +.livinno.org
-    - +.universitypressscholarship.com
-    - +.imperialbusiness.school
-    - +.ukwhoswho.com
-    - +.oxfordaasc.com
-    - +.oxfordfirstsource.com
-    - +.ac.uk
-    - +.amamanualofstyle.com
-    - +.epigeum.com
-    - +.aacrjournals.org
-    - +.capitaliq.com
-    - +.acm.org
+    - +.ieee.org
+    - +.ieee.tv
+    - +.tryengineering.org
+    - +.ieee-ccnc.org
+    - +.ieee-ecce.org
+    - +.ieeemce.org
+    - +.standardsuniversity.org
+    - +.ieee-region6.org
+    - +.ieee.ca
+    - +.ieeer10.org
+    - +.ieeer5.org
+    - +.ieeer8.org
+    - +.ieeeusa.org
+    - +.ieeefoundation.org
+    - +.ieee-into-focus.org
+    - +.ieee-vics.org
+    - +.ieeeday.org
+    - +.datasheets360.com
+    - +.globalspec.com
+    - +.ieee-isto.org
+    - +.techstreet.com
+    - +.computer.org
+    - +.comsoc.org
     - +.embs.org
-    - +.veryshortintroductions.com
-    - +.sipriyearbook.org
-    - +.cambridge.org
-    - +.oxfordscholarlyeditions.com
-    - +.oxfordclinicalpsych.com
-    - +.oxforddnb.com
-    - +.blackstonespoliceservice.com
-    - +.oed.com
-    - +.oxfordbibliographies.com
-    - +.oxfordmedicine.com
-    - +.oxfordmusiconline.com
-    - +.oxfordpoliticstrove.com
-    - +.oxfordre.com
-    - +.oxfordreference.com
-    - +.anb.org
-    - +.oxfordscholarship.com
-    - +.oxfordwesternmusic.com
-    - +.photonicssociety.org
-    - +.mtt.org
-    - +.itsoc.org
-    - +.ieeesystemscouncil.org
-    - +.ieeesmc.org
-    - +.ieeeoes.org
-    - +.ieeenano.org
-    - +.ieeemagnetics.org
-    - +.doi.org
-    - +.doi.info
-    - +.serialssolutions.com
-    - +.proquest.com
-    - +.tandfonline.com
-    - +.taylorandfrancis.com
-    - +.taylorfrancis.com
-    - +.ieeedeis.org
-    - +.ac.ir
-    - +.edu.ir
-    - +.iranlms.ir
-    - +.jtt.ir
-    - +.sanjesh.org
-    - +.sharif.edu
-    - +.sharif.ir
-    - +.srttu.edu
+    - +.emcs.org
+    - +.grss-ieee.org
+    - +.ieee-aess.org
+    - +.ieee-cas.org
+    - +.ieee-ceda.org
+    - +.ieee-edusociety.org
+    - +.ieee-ies.org
+    - +.ieee-ims.org
+    - +.ieee-npss.org
+    - +.ieee-pels.org
+    - +.ieee-pes.org
+    - +.ieee-ras.org
+    - +.ieee-sensors.org
+    - +.ieee-tems.org
+    - +.ieee-uffc.org
+    - +.ieeeaps.org
+    - +.ieeecsc.org
     - +.ieeecss.org
-    - +.apa.org
-    - +.psyccareers.com
+    - +.ieeedeis.org
+    - +.ieeemagnetics.org
+    - +.ieeenano.org
+    - +.ieeeoes.org
+    - +.ieeesmc.org
+    - +.ieeesystemscouncil.org
+    - +.itsoc.org
+    - +.mtt.org
+    - +.photonicssociety.org
+    - +.signalprocessingsociety.org
+    - +.technologyandsociety.org
+    - +.vtsociety.org
     - +.bookshome.info
     - +.z-lib.org
     - +.1lib.domains
@@ -380,87 +400,67 @@ payload:
     - +.z-library.se
     - +.zlib.life
     - +.zlibcdn.com
-    - +.ieeecsc.org
-    - +.xn--pssu7ci2j23mp9ny48b.hk
-    - +.hkbu.hk
-    - +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
-    - +.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
-    - +.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
-    - +.hku.hk
-    - +.xn--pssu7cv61af44b.hk
-    - +.xn--pssu7cv61af44b.xn--j6w193g
-    - +.eduhk.hk
-    - +.hkust.hk
-    - +.xn--fiq80y.hk
-    - +.xn--wcvs22d.xn--j6w193g
-    - +.edu.hk
-    - +.polyu.hk
-    - +.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
-    - +.xn--fiq80y3xbiwrs0kiu9d.hk
-    - +.xn--fiq80y3xbiwr.xn--j6w193g
-    - +.xn--fiq80y3xbiwr.hk
-    - +.cityu.hk
-    - +.xn--uis44a.xn--j6w193g
-    - +.xn--fiq80y.xn--j6w193g
-    - +.cuhk.hk
-    - +.ieeeaps.org
-    - +.ieee-uffc.org
-    - +.ieee-tems.org
-    - +.ieee-sensors.org
-    - +.ieee-ras.org
-    - +.ieee-pes.org
-    - +.ieee-pels.org
-    - +.ieee-npss.org
-    - +.ieee-ims.org
-    - +.ieee-ies.org
-    - +.ieee-edusociety.org
-    - +.clarivate.com
-    - +.webofknowledge.com
-    - +.webofscience.com
-    - +.newisiknowledge.com
-    - +.isiknowledge.com
-    - +.ieee.org
-    - +.ieee.tv
-    - +.tryengineering.org
-    - +.ieee-ccnc.org
-    - +.ieee-ecce.org
-    - +.ieeemce.org
-    - +.standardsuniversity.org
-    - +.ieee-region6.org
-    - +.ieee.ca
-    - +.ieeer10.org
-    - +.ieeer5.org
-    - +.ieeer8.org
-    - +.ieeeusa.org
-    - +.ieeefoundation.org
-    - +.ieee-into-focus.org
-    - +.ieee-vics.org
-    - +.ieeeday.org
-    - +.datasheets360.com
-    - +.globalspec.com
-    - +.ieee-isto.org
-    - +.techstreet.com
-    - +.computer.org
-    - +.comsoc.org
+    - +.oxfordmedicine.com
+    - +.ac.ir
+    - +.edu.ir
+    - +.iranlms.ir
+    - +.jtt.ir
+    - +.sanjesh.org
+    - +.sharif.edu
+    - +.sharif.ir
+    - +.srttu.edu
+    - +.oxfordbibliographies.com
+    - +.apa.org
+    - +.psyccareers.com
+    - +.aclweb.org
+    - +.mit.edu
+    - +.mit.net
+    - +.mitpressjournals.org
+    - +.sci-hub.se
+    - +.sci-hub.ee
+    - +.sci-hub.st
+    - +.oed.com
+    - +.blackstonespoliceservice.com
+    - +.oxforddnb.com
+    - +.sciencedirect.com
+    - +.sciencedirectassets.com
+    - +.serialssolutions.com
+    - +.proquest.com
+    - +.apress.com
+    - +.springer.com
+    - +.springerlink.com
+    - +.springernature.com
+    - +.wkap.nl
+    - +.tandfonline.com
+    - +.taylorandfrancis.com
+    - +.taylorfrancis.com
+    - +.oxfordclinicalpsych.com
+    - +.oxfordreference.com
+    - +.amamanualofstyle.com
+    - +.oxfordscholarlyeditions.com
+    - +.oxfordre.com
+    - +.epigeum.com
+    - +.oxfordhandbooks.com
+    - +.omscr.com
+    - +.elsevier-ae.com
     - +.ouplaw.com
-    - +.emcs.org
-    - +.grss-ieee.org
-    - +.ieee-aess.org
-    - +.ieee-cas.org
-    - +.ieee-ceda.org
+    - +.veryshortintroductions.com
+    - +.oxfordpoliticstrove.com
+    - +.oxfordartonline.com
+    - +.ac.uk
     - +.acaric.co.jp
-    - +.dln1.ncdn.ec
-    - +.tandf.co.uk
-    - +.academic.eb.com
-    - +.nii.ac.jp
-    - +.ncl.edu.tw
-    - +.dlib.eastview.com
-    - +.lawdata.com.tw
-    - +.amdigital.co.uk
-    - +.infolinker.com.tw
     - +.sci-hub.it.nf
     - +.sci-hub.mksa.top
+    - +.dln1.ncdn.ec
+    - +.tandf.co.uk
     - +.sci.hubg.org
+    - +.academic.eb.com
+    - +.ncl.edu.tw
+    - +.lawdata.com.tw
+    - +.nii.ac.jp
+    - +.dlib.eastview.com
+    - +.infolinker.com.tw
+    - +.amdigital.co.uk
     - +.hanzhen.xmulib.org
     - +.icsd.fiz-karlsruhe.de
     - +.jstage.jst.go.jp
