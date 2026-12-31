@@ -1,8 +1,14 @@
 payload:
     - dropbox.zendesk.com
     - paper-attachments.s3.amazonaws.com
-    - +.dropboxusercontent.com
-    - +.megaad.nz
+    - +.mypikpak.com
+    - +.mypikpak.net
+    - +.pickpackapp.com
+    - +.pikpak.io
+    - +.pikpak.me
+    - +.pikpakdrive.com
+    - +.1024terabox.com
+    - +.bestclouddrive.com
     - +.freeterabox.com
     - +.nephobox.com
     - +.terabox.com
@@ -28,14 +34,14 @@ payload:
     - +.dropboxmail.com
     - +.dropboxpartners.com
     - +.dropboxstatic.com
-    - +.pikpakdrive.com
-    - +.bestclouddrive.com
+    - +.dropboxteam.com
+    - +.dropboxusercontent.com
     - +.getdropbox.com
     - +.hellofax.com
     - +.hellosign.com
     - +.mega.io
     - +.mega.nz
-    - +.1024terabox.com
+    - +.megaad.nz
     - +.megapay.nz
     - +.megas4.com
     - +.transfer.it
@@ -47,12 +53,6 @@ payload:
     - +.onedrive.eu
     - +.onedrive.net
     - +.onedrive.org
-    - +.mypikpak.com
-    - +.mypikpak.net
-    - +.pickpackapp.com
-    - +.pikpak.io
-    - +.pikpak.me
-    - +.dropboxteam.com
     - +.mega.co.nz
     - +.onedrive.co.uk
     - +.onedrive.live.com

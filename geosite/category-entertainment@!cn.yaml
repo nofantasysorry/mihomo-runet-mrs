@@ -1,5 +1,4 @@
 payload:
-    - +.webnovel.com
     - +.bytedapm.com
     - +.muscdn.com
     - +.musical.ly
@@ -44,3 +43,4 @@ payload:
     - +.ads.tiktok.com
     - +.analytics-sg.tiktok.com
     - +.analytics.tiktok.com
+    - +.webnovel.com

@@ -2,8 +2,9 @@ payload:
     - +.sina
     - +.weibo
     - +.xn--9krt00a
-    - +.sinaimg.cn
-    - +.sinajs.cn
+    - +.sinaimg.com
+    - +.sinajs.com
+    - +.krcom.cn
     - +.picself.cn
     - +.sina.cn
     - +.sina.com
@@ -11,10 +12,10 @@ payload:
     - +.sina.net
     - +.sinaapp.com
     - +.sinaedge.com
+    - +.sinaimg.cn
     - +.97973.com
-    - +.sinaimg.com
-    - +.krcom.cn
-    - +.sinajs.com
+    - +.sinajs.cn
+    - +.hstong.com
     - +.t.cn
     - +.videoself.cn
     - +.wbimg.cn

@@ -1,4 +1,5 @@
 payload:
+    - +.ifastps.com.cn
     - +.mastercard.cn
     - +.mastercard.com.cn
     - +.priceless.com.cn
@@ -26,4 +27,3 @@ payload:
     - +.visapay.cn
     - +.visaplatinum.cn
     - +.visaplatinum.com.cn
-    - +.ifastps.com.cn

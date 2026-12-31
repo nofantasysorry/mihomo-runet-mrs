@@ -1,71 +1,37 @@
 payload:
-    - +.lanzou.com
+    - +.wss.zone
     - +.123pan.cn
     - +.123278.com
     - +.123294.com
-    - +.115cloud.com
+    - +.lanzouo.com
     - +.123641.com
     - +.123842.com
     - +.123860.com
     - +.123912.com
     - +.123952.com
     - +.123957.com
-    - +.115img.com
+    - +.lanzouq.com
     - +.123pan.com
     - +.123panpay.com
     - +.guangyacdn.com
     - +.guangyapan.com
-    - +.woozooo.com
+    - +.cowtransfer.com
     - +.ctfile.com
     - +.feimaoyun.com
     - +.filez.com
     - +.jianguoyun.com
-    - +.lanzov.com
-    - +.lanzouy.com
-    - +.115cloud.net
+    - +.cowcs.com
+    - +.c-t.work
+    - +.lanzoup.com
     - +.share123.top
     - +.weiyun.com
-    - +.lanzoux.com
-    - +.yunpan.com
-    - +.wenshushu.cn
-    - +.wenshushu.com
-    - +.wenxiaozhan.cn
-    - +.wenxiaozhan.com
-    - +.wenxiaozhan.net
-    - +.wss.cc
-    - +.wss.email
-    - +.wss.ink
-    - +.wss.pet
-    - +.wss.show
-    - +.wss.zone
-    - +.wss1.cn
-    - +.115.com
-    - +.115cdn.com
-    - +.115cdn.net
-    - +.115cloud.cn
-    - +.123624.com
-    - +.lanzouw.com
-    - +.123254.com
-    - +.115meta.com
-    - +.115vod.com
-    - +.116cd.cn
-    - +.116cd.com
-    - +.116cd.net
-    - +.anxia.com
-    - +.sq.cc
-    - +.alipan.com
-    - +.aliyundrive.cloud
-    - +.aliyundrive.com
     - +.aliyundrive.net
-    - +.lanzouv.com
-    - +.c-t.work
-    - +.cowcs.com
-    - +.cowtransfer.com
+    - +.yunpan.com
     - +.baidupan.com
     - +.ilanzou.com
     - +.lanosso.com
     - +.lanrar.com
-    - +.123245.com
+    - +.lanzou.com
     - +.lanzoub.com
     - +.lanzouc.com
     - +.lanzoue.com
@@ -77,15 +43,49 @@ payload:
     - +.lanzouk.com
     - +.lanzoul.com
     - +.lanzoum.com
-    - +.lanzouo.com
-    - +.lanzoup.com
-    - +.lanzouq.com
+    - +.123624.com
+    - +.aliyundrive.com
+    - +.123254.com
     - +.lanzous.com
     - +.lanzout.com
     - +.lanzouu.com
-    - +.yunpan.aliyun.com
+    - +.lanzouv.com
+    - +.lanzouw.com
+    - +.lanzoux.com
+    - +.lanzouy.com
+    - +.lanzov.com
+    - +.woozooo.com
+    - +.wenshushu.cn
+    - +.wenshushu.com
+    - +.wenxiaozhan.cn
+    - +.wenxiaozhan.com
+    - +.wenxiaozhan.net
+    - +.wss.cc
+    - +.wss.email
+    - +.wss.ink
+    - +.wss.pet
+    - +.wss.show
+    - +.123245.com
+    - +.wss1.cn
+    - +.115.com
+    - +.115cdn.com
+    - +.115cdn.net
+    - +.115cloud.cn
+    - +.115cloud.com
+    - +.115cloud.net
+    - +.115img.com
+    - +.115meta.com
+    - +.115vod.com
+    - +.116cd.cn
+    - +.116cd.com
+    - +.116cd.net
+    - +.anxia.com
+    - +.sq.cc
+    - +.alipan.com
+    - +.aliyundrive.cloud
     - +.pan.xunlei.com
     - +.yun.139.com
+    - +.yunpan.aliyun.com
     - +.pan.quark.cn
     - +.pan.baidu.com
     - +.cloud.189.cn

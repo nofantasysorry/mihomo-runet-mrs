@@ -1090,6 +1090,7 @@ Generated automatically from the latest conversion output.
 - `kindle.mrs`
 - `kindle4rss.mrs`
 - `kindle@cn.mrs`
+- `kingdee.mrs`
 - `kingkonglive.mrs`
 - `kingsoft.mrs`
 - `kinopoisk.mrs`
@@ -1325,6 +1326,7 @@ Generated automatically from the latest conversion output.
 - `nexo.mrs`
 - `nexon.mrs`
 - `nexusmods.mrs`
+- `nfnews.mrs`
 - `nga.mrs`
 - `nginx.mrs`
 - `ngrok.mrs`
@@ -1983,6 +1985,7 @@ Generated automatically from the latest conversion output.
 - `ximalaya@ads.mrs`
 - `xingkongwuxianmedia.mrs`
 - `xingrz.mrs`
+- `xinhua.mrs`
 - `xnxx.mrs`
 - `xtom.mrs`
 - `xueersi.mrs`

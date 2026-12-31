@@ -6,42 +6,10 @@ payload:
     - standchartbank.tt.omtrdc.net
     - +.softbank
     - +.hsbc
-    - +.derzhava.ru
-    - +.rf-sim-mobile.ru
+    - +.rdb.ru
+    - +.paypalbenefits.com
     - +.mql5.com
     - +.tradingview.com
-    - +.agri-bank.com
-    - +.ansarbank.com
-    - +.bank-maskan.ir
-    - +.bankmellat.ir
-    - +.banksepah.ir
-    - +.bim.ir
-    - +.blubank.com
-    - +.bmi.ir
-    - +.bpi.ir
-    - +.bsi.ir
-    - +.cbi.ir
-    - +.day24.ir
-    - +.edbi.ir
-    - +.enbank.ir
-    - +.ghbi.ir
-    - +.hibank24.com
-    - +.izbank.ir
-    - +.karafarinbank.ir
-    - +.mebank.ir
-    - +.mresalat.ir
-    - +.parsian-bank.com
-    - +.postbank.ir
-    - +.qmb.ir
-    - +.rb24.ir
-    - +.refah-bank.ir
-    - +.rqbank.ir
-    - +.sb24.com
-    - +.sbank.ir
-    - +.shahr-bank.ir
-    - +.shaparak.ir
-    - +.sinabank.ir
-    - +.tejaratbank.ir
     - +.interactivebrokers.com
     - +.ibkr.com
     - +.ibllc.com
@@ -52,17 +20,35 @@ payload:
     - +.ibkr.eu
     - +.ibkr.ie
     - +.ibkrguides.com
+    - +.ifastgp.com
+    - +.fundsupermart.com
+    - +.ifastcorp.com
+    - +.ifastgb.com
+    - +.fsmone.com
+    - +.visa.sk
+    - +.visa.se
+    - +.visa.ro
+    - +.visa.pt
+    - +.visa.pl
+    - +.visa.no
+    - +.ifastnetwork.com
+    - +.ifasttv.com
+    - +.visa.nl
+    - +.visa.mq
+    - +.visa.mn
+    - +.visa.lv
+    - +.visa.lt
+    - +.visasoutheasteurope.com
+    - +.visa.so
+    - +.visabusinessinsights.com
+    - +.visa.hu
+    - +.visa.hk
+    - +.visa.gr
     - +.mastercard.lu
     - +.mastercard.gr
     - +.mastercard.az
     - +.mastercard.ba
     - +.mastercard.be
-    - +.tech26.de
-    - +.number26.de
-    - +.n26.com
-    - +.wbrks.com
-    - +.lbkrs.com
-    - +.lbctrl.com
     - +.mastercard.bg
     - +.mastercard.by
     - +.mastercard.ca
@@ -184,63 +170,158 @@ payload:
     - +.corporatecashpassport.com
     - +.mastercardbiz.ca
     - +.shinhangmc.com
-    - +.longportapp.com
-    - +.longbridgehk.com
-    - +.longbridgeapp.com
-    - +.longbridge.sg
-    - +.longbridge.hk
-    - +.longbridge.global
-    - +.longbridge.com
-    - +.longbridge.cn
-    - +.longbridge.cloud
-    - +.ifasttv.com
-    - +.ifastnetwork.com
-    - +.fsmone.com
-    - +.ifastgb.com
-    - +.ifastcorp.com
-    - +.fundsupermart.com
-    - +.ifastgp.com
-    - +.vv1865.com
-    - +.hsbc-transactionservices.de
-    - +.hsbc.uk
-    - +.hsbc-zertifikate.de
-    - +.hsbc.lk
-    - +.hsbc.ca
-    - +.hsbc.com
-    - +.hsbc.de
-    - +.hsbc.net
-    - +.hsbc-alternatives.de
-    - +.hsbc.bm
-    - +.hsbc.am
-    - +.hsbc.ae
-    - +.hsbcprivatebank.com
-    - +.hsbc.fr
-    - +.hsbctrinkaus.de
-    - +.hsbcinnovationbanking.com
-    - +.hsbcnet.com
-    - +.firstrade.com
-    - +.myfin.bg
-    - +.meawallet.app
-    - +.fibank.bg
-    - +.standardchartered.com
-    - +.sc.com
-    - +.softbankworld.com
-    - +.softbankventuresasia.com
-    - +.softbankusa.net
-    - +.softbanktelecom.com
-    - +.softbankrobotics.com
-    - +.softbankmobile.net
-    - +.softbankhawksstore.jp
-    - +.softbankci.com
-    - +.softbankbb.net
-    - +.softbankbb.com
-    - +.softbank.tv
-    - +.softbank.jp
-    - +.softbank-telecom.net
-    - +.softbank-telecom.com
-    - +.softbank-robotics.com
-    - +.softbank-jp.com
-    - +.softbank-ipo.com
+    - +.visa.gp
+    - +.visa.gd
+    - +.visa.fr
+    - +.visa.fi
+    - +.visa.es
+    - +.visa.dk
+    - +.visa.de
+    - +.visa.cz
+    - +.visa.sx
+    - +.visa.tc
+    - +.visabg.com
+    - +.visaeurope.at
+    - +.visaeurope.ch
+    - +.visaeurope.lu
+    - +.visa.is
+    - +.visaeurope.si
+    - +.visaitalia.com
+    - +.visakorea.com
+    - +.visamiddleeast.com
+    - +.visa.ky
+    - +.finlitsummit.org
+    - +.myvisaluxuryhotels.com
+    - +.visainfinite.ca
+    - +.visainfiniteluxuryhotels.ca
+    - +.visaluxuryhotelcollection.com
+    - +.visaluxuryhotels.com
+    - +.visasignaturehotels.com
+    - +.connaissancesfinancierespratiques.ca
+    - +.visa.be
+    - +.visa.ca
+    - +.financialsoccer.ca
+    - +.lightbridge.com
+    - +.miamifintechfestival.com
+    - +.mhshosting.com
+    - +.practicalbusinessskills.com
+    - +.practicalmoneyskills.ca
+    - +.practicalmoneyskills.jp
+    - +.soccerfinancier.ca
+    - +.torcidadeouro.com
+    - +.vaultify.com
+    - +.vaultify.info
+    - +.vaultify.net
+    - +.visa-atm.com
+    - +.visa-news.jp
+    - +.visabank.org
+    - +.visa.ie
+    - +.visaca.com
+    - +.visacarddesignlab.com
+    - +.visacards.com
+    - +.visacheckout.net
+    - +.visacheckout.org
+    - +.visaconciergelac.com
+    - +.aboutschwab.com
+    - +.schwab.com
+    - +.schwabassetmanagement.com
+    - +.schwabcdn.com
+    - +.schwabplan.com
+    - +.thinkorswim.com
+    - +.visadigital.com
+    - +.visadigitalconcierge.com
+    - +.visa.com
+    - +.link.com
+    - +.stripe-terminal-local-reader.net
+    - +.stripe.com
+    - +.stripe.dev
+    - +.stripe.events
+    - +.stripe.global
+    - +.stripe.network
+    - +.stripecdn.com
+    - +.agri-bank.com
+    - +.ansarbank.com
+    - +.bank-maskan.ir
+    - +.bankmellat.ir
+    - +.banksepah.ir
+    - +.bim.ir
+    - +.blubank.com
+    - +.bmi.ir
+    - +.bpi.ir
+    - +.bsi.ir
+    - +.cbi.ir
+    - +.day24.ir
+    - +.edbi.ir
+    - +.enbank.ir
+    - +.ghbi.ir
+    - +.hibank24.com
+    - +.izbank.ir
+    - +.karafarinbank.ir
+    - +.mebank.ir
+    - +.mresalat.ir
+    - +.parsian-bank.com
+    - +.postbank.ir
+    - +.qmb.ir
+    - +.rb24.ir
+    - +.refah-bank.ir
+    - +.rqbank.ir
+    - +.sb24.com
+    - +.sbank.ir
+    - +.shahr-bank.ir
+    - +.shaparak.ir
+    - +.sinabank.ir
+    - +.tejaratbank.ir
+    - +.tuncommercialbank.com
+    - +.nptsibinbank.com
+    - +.agdbank.com
+    - +.ayabank.com
+    - +.ysx-mm.com
+    - +.yomabank.com
+    - +.ablmm.com
+    - +.shwebank.com
+    - +.mmtourismbank.com
+    - +.kbzbank.com
+    - +.kbzpay.com
+    - +.mabbank.com
+    - +.mwdbank.com
+    - +.mdbankpublic.com
+    - +.mobmyanmar.com
+    - +.visadns.com
+    - +.visadpsonline.us
+    - +.visaeverywhereshop.com
+    - +.visafintechfasttrack.com
+    - +.visafulfillment.com
+    - +.visagiftcard.us
+    - +.visaglobalfinance.com
+    - +.visaicsdirect.com
+    - +.visanet.net
+    - +.visapcsdirect.com
+    - +.visaplus.com
+    - +.visasavingsedge.ca
+    - +.visb.org
+    - +.visa.cl
+    - +.eubluecardvisa.com
+    - +.futu.cn
+    - +.futu.link
+    - +.futu5.com
+    - +.futuau.com
+    - +.futuesop.com
+    - +.futufin.com
+    - +.futuhk.com
+    - +.futuhk1.com
+    - +.futuhk2.com
+    - +.futuhkapp.com
+    - +.futuhn.com
+    - +.futuholdings.com
+    - +.futuniuniu.com
+    - +.futunn.com
+    - +.futuoa.com
+    - +.futusg.com
+    - +.futustatic.com
+    - +.fututrade.com
+    - +.moomoo.com
+    - +.moomooequity.com
+    - +.moomootrustee.com
     - +.account-paypal.info
     - +.account-paypal.net
     - +.account-paypal.org
@@ -291,7 +372,7 @@ payload:
     - +.paypal-center.com
     - +.paypal-center.info
     - +.paypal-center.net
-    - +.paypal-center.org
+    - +.spbexchange.ru
     - +.paypal-communication.com
     - +.paypal-communications.com
     - +.paypal-communications.net
@@ -378,7 +459,7 @@ payload:
     - +.paypal.me
     - +.paypal.so
     - +.paypal.us
-    - +.paypalbenefits.com
+    - +.rosdorbank.ru
     - +.paypalbrasil.com
     - +.paypalcommunity.com
     - +.paypalcommunity.net
@@ -431,7 +512,7 @@ payload:
     - +.thepaypalshop.com
     - +.theshoppingexpresslane.net
     - +.www-paypal.info
-    - +.emb.ru
+    - +.www-paypal.us
     - +.braintreegateway.com
     - +.braintreegateway.tv
     - +.braintreepayments.com
@@ -470,21 +551,32 @@ payload:
     - +.xoom.io
     - +.xoom.us
     - +.xoomcom.com
-    - +.sb-telecom.net
-    - +.sb-mobile.jp
-    - +.aboutschwab.com
-    - +.schwab.com
-    - +.schwabassetmanagement.com
-    - +.schwabcdn.com
-    - +.schwabplan.com
-    - +.thinkorswim.com
+    - +.dnsvisa.com
+    - +.standardchartered.com
     - +.fxcorporate.com
-    - +.xiaohu8.com
-    - +.tigerbbs.com
+    - +.sb-mobile.jp
+    - +.sb-telecom.net
+    - +.softbank-ipo.com
+    - +.softbank-jp.com
+    - +.softbank-robotics.com
+    - +.softbank-telecom.com
+    - +.softbank-telecom.net
+    - +.softbank.jp
+    - +.softbank.tv
+    - +.softbankbb.com
+    - +.softbankbb.net
+    - +.softbankci.com
+    - +.softbankhawksstore.jp
+    - +.softbankmobile.net
+    - +.softbankrobotics.com
+    - +.softbanktelecom.com
+    - +.softbankusa.net
+    - +.softbankventuresasia.com
+    - +.softbankworld.com
     - +.norvikbank.ru
-    - +.etna.ai
+    - +.atomyze.tech
     - +.alfabank.sale
-    - +.alfabank.st
+    - +.novobank.ru
     - +.alfadirect.ru
     - +.myapelsin.ru
     - +.payzonaecom.com
@@ -492,7 +584,7 @@ payload:
     - +.bank131.ru
     - +.isnbank.ru
     - +.snbank.ru
-    - +.bcs-bank.ru
+    - +.alfa.me
     - +.bcs.ru
     - +.broker.ru
     - +.chelinvest.ru
@@ -521,7 +613,7 @@ payload:
     - +.nsd.ru
     - +.mspbank.ru
     - +.smbfin.ru
-    - +.novobank.ru
+    - +.dbo-dengi.online
     - +.mtsbank.ru
     - +.mtsdengi.ru
     - +.otpbank.ru
@@ -532,9 +624,9 @@ payload:
     - +.psb-ocenka.ru
     - +.psb.ru
     - +.psbank.ru
-    - +.rdb.ru
-    - +.rosdorbank.ru
-    - +.spbexchange.ru
+    - +.sibsoc.ru
+    - +.jivara.global
+    - +.paypal-center.org
     - +.spvb.ru
     - +.solid.ru
     - +.solidbank.ru
@@ -624,9 +716,9 @@ payload:
     - +.crediteurope.ru
     - +.databank.ru
     - +.dcapital.ru
-    - +.tmiaf.ru
-    - +.jivara.global
-    - +.www-paypal.us
+    - +.derzhava.ru
+    - +.domrfbank.ru
+    - +.emb.ru
     - +.energobank.ru
     - +.energotransbank.com
     - +.eximbank.ru
@@ -634,7 +726,7 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.spasibosberbank.ru
+    - +.tinkoff-edu.ru
     - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
@@ -659,9 +751,9 @@ payload:
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
-    - +.rbcredit.ru
+    - +.bcs-bank.ru
     - +.alfabank.ru
-    - +.dbo-dengi.online
+    - +.alfabank.st
     - +.ns-bank.ru
     - +.nskbl.ru
     - +.okbank.ru
@@ -678,22 +770,22 @@ payload:
     - +.resocreditbank.ru
     - +.rsb.ru
     - +.rshb.ru
-    - +.spasibosb.ru
-    - +.spasibobonus.ru
-    - +.spasibo.market
+    - +.prodcontest.com
+    - +.cu.ru
+    - +.centraluniversity.ru
     - +.sbibankllc.ru
     - +.sdm.ru
     - +.seb.ru
     - +.selkombank.ru
     - +.sevnb.ru
-    - +.sibsoc.ru
+    - +.app-pay.jp
     - +.sinara.ru
     - +.slavbank.ru
     - +.slbank.ru
     - +.smbcr-bank.ru
     - +.sngb.ru
     - +.socium-bank.ru
-    - +.spasibo.digital
+    - +.xn--h1ao.site
     - +.svoi.ru
     - +.tagbank.ru
     - +.tatsotsbank.ru
@@ -712,6 +804,21 @@ payload:
     - +.vlbb.ru
     - +.wb-bank.ru
     - +.ziraatbank.ru
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sber.ru
+    - +.sberbank.com
+    - +.sberbank.ru
+    - +.sbrf.ru
+    - +.yookassa.ru
+    - +.yoomoney.ru
+    - +.cplsb.ru
+    - +.sberspasibo.ru
+    - +.spasibo.digital
+    - +.spasibo.market
+    - +.spasibobonus.ru
+    - +.spasibosb.ru
+    - +.spasibosberbank.ru
     - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----8sbkfzespdwig.xn--p1ai
     - +.xn----8sbwjbxyd.xn--p1ai
@@ -720,7 +827,7 @@ payload:
     - +.4c.ru
     - +.4epenaxa.com
     - +.atomyze.ru
-    - +.atomyze.tech
+    - +.novikom.ru
     - +.babki.ru
     - +.bankline.ru
     - +.booking-tec.ru
@@ -736,7 +843,7 @@ payload:
     - +.electronicsignature.ru
     - +.enterly.ru
     - +.era-invest.ru
-    - +.novikom.ru
+    - +.etna.ai
     - +.gainstech.ru
     - +.gosdolgi.ru
     - +.it-katok.ru
@@ -757,8 +864,8 @@ payload:
     - +.phoenix-ca.ru
     - +.private-banking.ru
     - +.rbcollect.ru
-    - +.alfa.me
-    - +.domrfbank.ru
+    - +.rbcredit.ru
+    - +.rf-sim-mobile.ru
     - +.rosbank-auto.ru
     - +.rosbank-capital.ru
     - +.rosbank-credit.com
@@ -812,238 +919,68 @@ payload:
     - +.tinkoffmobile.com
     - +.tinsurance.ru
     - +.tinsurancefuture.ru
-    - +.app-pay.jp
+    - +.tmiaf.ru
     - +.tpension.ru
     - +.travel-tec.ru
+    - +.tt.ru
     - +.unidraw.io
     - +.xn--90aifd0az.shop
     - +.xn--b1aechhj6bof8g5a.site
     - +.xn--d1abkf4ap.fun
-    - +.xn--h1ao.site
-    - +.centraluniversity.ru
-    - +.cu.ru
-    - +.prodcontest.com
-    - +.tinkoff-edu.ru
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sber.ru
-    - +.sberbank.com
-    - +.sberbank.ru
-    - +.sbrf.ru
-    - +.yookassa.ru
-    - +.yoomoney.ru
-    - +.cplsb.ru
-    - +.sberspasibo.ru
-    - +.tigerbbs.cn
-    - +.skytigris.cn
-    - +.laohu8.com
-    - +.itigerup.com
-    - +.itigergrowtha.com
-    - +.futu.cn
-    - +.futu.link
-    - +.futu5.com
-    - +.futuau.com
-    - +.futuesop.com
-    - +.futufin.com
-    - +.futuhk.com
-    - +.futuhk1.com
-    - +.futuhk2.com
-    - +.futuhkapp.com
-    - +.futuhn.com
-    - +.futuholdings.com
-    - +.futuniuniu.com
-    - +.futunn.com
-    - +.futuoa.com
-    - +.futusg.com
-    - +.futustatic.com
-    - +.fututrade.com
-    - +.moomoo.com
-    - +.moomooequity.com
-    - +.moomootrustee.com
-    - +.link.com
-    - +.stripe-terminal-local-reader.net
-    - +.stripe.com
-    - +.stripe.dev
-    - +.stripe.events
-    - +.stripe.global
-    - +.stripe.network
-    - +.stripecdn.com
-    - +.dnsvisa.com
-    - +.eubluecardvisa.com
-    - +.visa.cl
-    - +.visb.org
-    - +.visasavingsedge.ca
-    - +.visaplus.com
-    - +.visapcsdirect.com
-    - +.visanet.net
-    - +.visaicsdirect.com
-    - +.visaglobalfinance.com
-    - +.visagiftcard.us
-    - +.visafulfillment.com
-    - +.visafintechfasttrack.com
-    - +.visaeverywhereshop.com
-    - +.visadpsonline.us
-    - +.visadns.com
-    - +.visa.com
-    - +.visadigitalconcierge.com
-    - +.visadigital.com
-    - +.visaconciergelac.com
-    - +.visacheckout.org
-    - +.visacheckout.net
-    - +.visacards.com
-    - +.visacarddesignlab.com
-    - +.visaca.com
-    - +.visa.ie
-    - +.visabank.org
-    - +.visa-news.jp
-    - +.visa-atm.com
-    - +.vaultify.net
-    - +.vaultify.info
-    - +.vaultify.com
-    - +.torcidadeouro.com
-    - +.soccerfinancier.ca
-    - +.practicalmoneyskills.jp
-    - +.practicalmoneyskills.ca
-    - +.practicalbusinessskills.com
-    - +.mhshosting.com
-    - +.miamifintechfestival.com
-    - +.lightbridge.com
-    - +.financialsoccer.ca
-    - +.visa.ca
-    - +.visa.be
-    - +.connaissancesfinancierespratiques.ca
-    - +.visasignaturehotels.com
-    - +.visaluxuryhotels.com
-    - +.visaluxuryhotelcollection.com
-    - +.visainfiniteluxuryhotels.ca
-    - +.visainfinite.ca
-    - +.myvisaluxuryhotels.com
-    - +.finlitsummit.org
-    - +.visa.ky
-    - +.visamiddleeast.com
-    - +.visakorea.com
-    - +.visaitalia.com
-    - +.visaeurope.si
-    - +.visa.is
-    - +.visaeurope.lu
-    - +.visaeurope.ch
-    - +.visaeurope.at
-    - +.visabg.com
-    - +.visa.tc
-    - +.visa.sx
-    - +.visa.cz
-    - +.visa.de
-    - +.visa.dk
-    - +.visa.es
-    - +.visa.fi
-    - +.visa.fr
-    - +.visa.gd
-    - +.visa.gp
-    - +.visa.gr
-    - +.visa.hk
-    - +.visa.hu
-    - +.visabusinessinsights.com
-    - +.visa.so
-    - +.visasoutheasteurope.com
-    - +.visa.lt
-    - +.visa.lv
-    - +.visa.mn
-    - +.visa.mq
-    - +.visa.nl
-    - +.visa.no
-    - +.visa.pl
-    - +.visa.pt
-    - +.visa.ro
-    - +.visa.se
-    - +.visa.sk
-    - +.itigergrowth.com
+    - +.sc.com
+    - +.vv1865.com
+    - +.hsbc-transactionservices.de
+    - +.hsbc.uk
+    - +.hsbc-zertifikate.de
     - +.itiger.com
-    - +.mobmyanmar.com
-    - +.mdbankpublic.com
-    - +.mwdbank.com
-    - +.mabbank.com
-    - +.kbzpay.com
-    - +.kbzbank.com
-    - +.mmtourismbank.com
-    - +.shwebank.com
-    - +.ablmm.com
-    - +.yomabank.com
-    - +.ysx-mm.com
-    - +.ayabank.com
-    - +.agdbank.com
-    - +.nptsibinbank.com
-    - +.tuncommercialbank.com
-    - +.sonybank.jp
-    - +.smtb.jp
-    - +.a-bank.jp
-    - +.wise.com
+    - +.itigergrowth.com
+    - +.itigergrowtha.com
+    - +.itigerup.com
+    - +.laohu8.com
+    - +.skytigris.cn
+    - +.tigerbbs.cn
+    - +.tigerbbs.com
+    - +.xiaohu8.com
+    - +.longbridge.cloud
+    - +.longbridge.cn
+    - +.longbridge.com
+    - +.longbridge.global
+    - +.longbridge.hk
+    - +.longbridge.sg
+    - +.longbridgeapp.com
+    - +.longbridgehk.com
+    - +.longportapp.com
+    - +.lbctrl.com
+    - +.lbkrs.com
+    - +.wbrks.com
+    - +.n26.com
+    - +.number26.de
+    - +.tech26.de
     - +.transferwise.com
-    - +.visa.com.dm
-    - +.visa.com.bz
-    - +.visa.com.lc
-    - +.visa.com.kz
-    - +.visa.com.kn
-    - +.visa.com.kh
-    - +.visa.com.jm
-    - +.visa.co.cr
-    - +.visa.com.tt
-    - +.visa.com.vn
-    - +.visa.com.ph
-    - +.visa.com.gt
-    - +.visa.com.ge
-    - +.visa.com.ec
-    - +.visa.com.do
-    - +.visa.com.py
-    - +.visa.com.cy
-    - +.visa.com.co
-    - +.saitama-resona.co.jp
-    - +.visa.com.bs
-    - +.visa.com.br
-    - +.visa.com.bo
-    - +.visa.com.az
-    - +.visa.com.au
-    - +.visa.com.ar
-    - +.visa.com.ai
-    - +.visa.com.ag
-    - +.visa.co.za
-    - +.visa.co.ve
-    - +.visa.co.uk
-    - +.visa.co.th
-    - +.visa.co.nz
-    - +.visa.co.ni
-    - +.visa.co.ke
-    - +.visa.co.jp
-    - +.visa.co.in
-    - +.visa.com.hn
-    - +.visa.co.id
-    - +.visa.com.sg
-    - +.visasignature.co.kr
-    - +.visa.co.ao
-    - +.visa.com.mx
-    - +.visaluxuryhotels.com.ar
-    - +.visa.com.my
-    - +.visaluxuryhotelcollection.com.mx
-    - +.visaluxuryhotelcollection.com.br
-    - +.114bank.co.jp
-    - +.77bank.co.jp
-    - +.82bank.co.jp
-    - +.akita-bank.co.jp
-    - +.aozorabank.co.jp
-    - +.ashikagabank.co.jp
-    - +.awabank.co.jp
-    - +.bk.mufg.jp
-    - +.boj.or.jp
-    - +.chibabank.co.jp
-    - +.chibakogyo-bank.co.jp
-    - +.chikubank.co.jp
-    - +.chugokubank.co.jp
-    - +.citibank.co.jp
-    - +.daiichibank.co.jp
-    - +.fukuibank.co.jp
-    - +.fukuokabank.co.jp
-    - +.gunmabank.co.jp
-    - +.higobank.co.jp
-    - +.hiroshimabank.co.jp
+    - +.wise.com
+    - +.a-bank.jp
+    - +.smtb.jp
+    - +.sonybank.jp
+    - +.hsbc.lk
+    - +.hsbc.ca
+    - +.hsbc.com
+    - +.hsbc.de
+    - +.hsbc.net
+    - +.hsbc-alternatives.de
+    - +.hsbc.bm
+    - +.hsbc.am
+    - +.hsbc.ae
+    - +.hsbcprivatebank.com
+    - +.hsbc.fr
+    - +.hsbctrinkaus.de
+    - +.hsbcinnovationbanking.com
+    - +.hsbcnet.com
+    - +.firstrade.com
+    - +.myfin.bg
+    - +.meawallet.app
+    - +.fibank.bg
+    - +.juroku.co.jp
+    - +.kitakyushubank.co.jp
     - +.hokkoku.co.jp
     - +.hokuetsubank.co.jp
     - +.hokutobank.co.jp
@@ -1057,10 +994,10 @@ payload:
     - +.joyobank.co.jp
     - +.jp-bank.japanpost.jp
     - +.juhachibank.co.jp
-    - +.juroku.co.jp
+    - +.schwab.com.sg
     - +.kagobank.co.jp
     - +.kinki.co.jp
-    - +.kitakyushubank.co.jp
+    - +.hsbc.com.bd
     - +.kiyobank.co.jp
     - +.kyotobank.co.jp
     - +.michinokubank.co.jp
@@ -1069,7 +1006,7 @@ payload:
     - +.mizuhobank.co.jp
     - +.musashinobank.co.jp
     - +.nantobank.co.jp
-    - +.visa.com.ms
+    - +.nishinipponbank.co.jp
     - +.nochubank.or.jp
     - +.ogakikyoritsu.co.jp
     - +.oitabank.co.jp
@@ -1079,7 +1016,7 @@ payload:
     - +.resonabank.co.jp
     - +.ryukyubank.co.jp
     - +.sagabank.co.jp
-    - +.visa.com.ru
+    - +.saitama-resona.co.jp
     - +.saninbank.co.jp
     - +.sbishinseibank.co.jp
     - +.sevenbank.co.jp
@@ -1101,52 +1038,82 @@ payload:
     - +.tottoribank.co.jp
     - +.toyobank.co.jp
     - +.tsukubabank.co.jp
-    - +.visa.com.pr
+    - +.yamagatabank.co.jp
     - +.yamaguchibank.co.jp
     - +.yamanashibank.co.jp
     - +.yokohamabank.co.jp
-    - +.visa.com.ng
-    - +.visa.com.pa
-    - +.visa.com.pe
-    - +.visa.com.gy
-    - +.yamagatabank.co.jp
-    - +.nishinipponbank.co.jp
-    - +.visa.com.lk
-    - +.finance.ozon.ru
-    - +.visa.com.sv
-    - +.visa.com.tr
-    - +.visa.com.tw
-    - +.visa.com.ua
-    - +.visa.com.uy
-    - +.visa.com.vc
-    - +.visa.com.vi
-    - +.firstprivatebank.com.mm
-    - +.mmbbank.com.mm
-    - +.mmftb.gov.mm
-    - +.mminsurance.gov.mm
-    - +.micb.gov.mm
-    - +.meb.gov.mm
-    - +.mcb.com.mm
-    - +.gbank.com.mm
-    - +.abank.com.mm
-    - +.smedevelopmentbank.com.mm
-    - +.chid.com.mm
-    - +.uab.com.mm
-    - +.waveomoney.com.mm
-    - +.cbm.com.mm
-    - +.cbbank.com.mm
-    - +.visa.com.hr
-    - +.visa.co.il
+    - +.gunmabank.co.jp
+    - +.fukuokabank.co.jp
+    - +.fukuibank.co.jp
+    - +.daiichibank.co.jp
+    - +.citibank.co.jp
+    - +.chugokubank.co.jp
+    - +.chikubank.co.jp
+    - +.chibakogyo-bank.co.jp
+    - +.chibabank.co.jp
+    - +.boj.or.jp
+    - +.bk.mufg.jp
+    - +.awabank.co.jp
+    - +.ashikagabank.co.jp
+    - +.aozorabank.co.jp
+    - +.akita-bank.co.jp
+    - +.82bank.co.jp
+    - +.77bank.co.jp
+    - +.114bank.co.jp
     - +.vtb-grants.fut.ru
     - +.bank.yandex.ru
-    - +.visa.com.hk
+    - +.finance.ozon.ru
     - +.ru.ccb.com
-    - +.ssb.msk.ru
-    - +.schwab.com.sg
+    - +.hsbc.co.mu
+    - +.hsbc.com.vn
+    - +.hsbc.com.br
+    - +.hsbc.com.eg
+    - +.hsbc.com.hk
+    - +.hsbc.com.mo
+    - +.higobank.co.jp
+    - +.hsbc.com.mx
+    - +.hsbc.com.my
+    - +.hsbcamanah.com.my
+    - +.hsbc.com.ph
+    - +.hsbc.com.sg
+    - +.hsbc.com.tr
+    - +.hsbc.com.tw
+    - +.hsbc.com.uy
+    - +.hsbc.com.bh
     - +.schwab.com.hk
-    - +.schwab.co.uk
+    - +.hsbc.com.au
+    - +.hsbc.com.ar
+    - +.hsbc.co.uk
+    - +.hsbc.co.th
+    - +.hsbc.co.nz
+    - +.hsbc.co.jp
+    - +.hsbc.co.kr
+    - +.hsbc.co.in
+    - +.hsbc.co.id
+    - +.hsbc.com.cn
+    - +.hsbcqh.com.cn
+    - +.hsbcinsurance.com.cn
+    - +.ssb.msk.ru
     - +.paypal.com.sg
     - +.paypal.com.hk
+    - +.cbbank.com.mm
+    - +.cbm.com.mm
+    - +.waveomoney.com.mm
+    - +.uab.com.mm
+    - +.chid.com.mm
+    - +.smedevelopmentbank.com.mm
+    - +.firstprivatebank.com.mm
+    - +.gbank.com.mm
+    - +.mcb.com.mm
+    - +.meb.gov.mm
+    - +.micb.gov.mm
+    - +.mminsurance.gov.mm
+    - +.mmftb.gov.mm
+    - +.mmbbank.com.mm
+    - +.abank.com.mm
+    - +.hsbc.com.mt
+    - +.hiroshimabank.co.jp
+    - +.mastercard.com.bz
     - +.worldcurrencycard.co.za
     - +.bidvestbank.co.za
     - +.mastercard.co.id
@@ -1173,7 +1140,7 @@ payload:
     - +.mastercard.com.au
     - +.mastercard.com.bh
     - +.mastercard.com.br
-    - +.mastercard.com.bz
+    - +.schwab.co.uk
     - +.mastercard.com.co
     - +.mastercard.com.cy
     - +.mastercard.com.eg
@@ -1188,35 +1155,6 @@ payload:
     - +.mastercard.com.pe
     - +.mastercard.com.ph
     - +.mastercard.com.sa
-    - +.hsbc.co.mu
-    - +.hsbc.com.vn
-    - +.hsbc.com.br
-    - +.hsbc.com.eg
-    - +.hsbc.com.hk
-    - +.hsbc.com.mo
-    - +.hsbc.com.mt
-    - +.hsbc.com.mx
-    - +.hsbc.com.my
-    - +.hsbcamanah.com.my
-    - +.hsbc.com.ph
-    - +.hsbc.com.sg
-    - +.hsbc.com.tr
-    - +.hsbc.com.tw
-    - +.hsbc.com.uy
-    - +.hsbc.com.bh
-    - +.hsbc.com.bd
-    - +.hsbc.com.au
-    - +.hsbc.com.ar
-    - +.hsbc.co.uk
-    - +.hsbc.co.th
-    - +.hsbc.co.nz
-    - +.hsbc.co.jp
-    - +.hsbc.co.kr
-    - +.hsbc.co.in
-    - +.hsbc.co.id
-    - +.hsbc.com.cn
-    - +.hsbcqh.com.cn
-    - +.hsbcinsurance.com.cn
     - +.mastercard.com.sg
     - +.mastercard.com.tr
     - +.mastercard.com.tw
@@ -1224,16 +1162,16 @@ payload:
     - +.nabtravellercard.com.au
     - +.nab.com.au
     - +.cashpassport.co.za
-    - +.fsmone.com.hk
-    - +.fsmone.com.my
-    - +.ifastcapital.com.my
-    - +.ifastfinancial.com.hk
-    - +.ifastfinancial.co.in
-    - +.ifastgp.com.hk
     - +.cashpassport.com.br
     - +.icashpassport.com.mx
     - +.intercamcashpassport.com.mx
     - +.mastercard.com.ve
+    - +.ifastgp.com.hk
+    - +.ifastfinancial.co.in
+    - +.ifastfinancial.com.hk
+    - +.ifastcapital.com.my
+    - +.fsmone.com.my
+    - +.fsmone.com.hk
     - +.interactivebrokers.co.in
     - +.ibkr.com.hk
     - +.interactivebrokers.com.sg
@@ -1245,6 +1183,70 @@ payload:
     - +.ibkr.co.uk
     - +.ibkr.co.in
     - +.ibkr.com.au
+    - +.visa.co.il
+    - +.visa.com.hr
+    - +.visa.com.vi
+    - +.visa.com.vc
+    - +.visa.com.uy
+    - +.visa.com.ua
+    - +.visa.com.tw
+    - +.visa.com.tr
+    - +.visa.com.sv
+    - +.visa.com.hk
+    - +.visa.com.ru
+    - +.visa.com.py
+    - +.visa.com.pr
+    - +.visa.com.gy
+    - +.visa.com.pe
+    - +.visa.com.pa
+    - +.visa.com.ng
+    - +.visaluxuryhotelcollection.com.br
+    - +.visaluxuryhotelcollection.com.mx
+    - +.visa.com.my
+    - +.visaluxuryhotels.com.ar
+    - +.visa.com.mx
+    - +.visa.com.ms
+    - +.visa.com.lk
+    - +.visa.com.lc
+    - +.visa.com.kz
+    - +.visa.com.kn
+    - +.visa.com.kh
+    - +.visa.com.jm
+    - +.visa.co.cr
+    - +.visa.com.tt
+    - +.visa.com.vn
+    - +.visa.com.ph
+    - +.visa.com.gt
+    - +.visa.com.ge
+    - +.visa.com.ec
+    - +.visa.com.do
+    - +.visa.com.dm
+    - +.visa.com.cy
+    - +.visa.com.co
+    - +.visa.com.bz
+    - +.visa.com.bs
+    - +.visa.com.br
+    - +.visa.com.bo
+    - +.visa.com.az
+    - +.visa.com.au
+    - +.visa.com.ar
+    - +.visa.com.ai
+    - +.visa.com.ag
+    - +.visa.co.za
+    - +.visa.co.ve
+    - +.visa.co.uk
+    - +.visa.co.th
+    - +.visa.co.nz
+    - +.visa.co.ni
+    - +.visa.co.ke
+    - +.visa.co.jp
+    - +.visa.co.in
+    - +.visa.com.hn
+    - +.visa.co.id
+    - +.visa.com.sg
+    - +.visasignature.co.kr
+    - +.visa.co.ao
+    - +.ifastps.com.cn
     - +.mastercard.cn
     - +.mastercard.com.cn
     - +.priceless.com.cn
@@ -1276,4 +1278,3 @@ payload:
     - +.visapay.cn
     - +.visaplatinum.cn
     - +.visaplatinum.com.cn
-    - +.ifastps.com.cn

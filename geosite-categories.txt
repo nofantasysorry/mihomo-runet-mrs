@@ -1084,6 +1084,7 @@ kick.mrs
 kindle.mrs
 kindle4rss.mrs
 kindle@cn.mrs
+kingdee.mrs
 kingkonglive.mrs
 kingsoft.mrs
 kinopoisk.mrs
@@ -1319,6 +1320,7 @@ nexitally.mrs
 nexo.mrs
 nexon.mrs
 nexusmods.mrs
+nfnews.mrs
 nga.mrs
 nginx.mrs
 ngrok.mrs
@@ -1977,6 +1979,7 @@ ximalaya.mrs
 ximalaya@ads.mrs
 xingkongwuxianmedia.mrs
 xingrz.mrs
+xinhua.mrs
 xnxx.mrs
 xtom.mrs
 xueersi.mrs

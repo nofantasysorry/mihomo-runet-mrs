@@ -1,4 +1,5 @@
 payload:
+    - DOMAIN-SUFFIX,ifastps.com.cn
     - DOMAIN-SUFFIX,mastercard.cn
     - DOMAIN-SUFFIX,mastercard.com.cn
     - DOMAIN-SUFFIX,priceless.com.cn
@@ -26,4 +27,3 @@ payload:
     - DOMAIN-SUFFIX,visapay.cn
     - DOMAIN-SUFFIX,visaplatinum.cn
     - DOMAIN-SUFFIX,visaplatinum.com.cn
-    - DOMAIN-SUFFIX,ifastps.com.cn
