@@ -28,9 +28,6 @@ payload:
     - +.zastatic.com
     - +.zhenai.com
     - +.zsxq.com
-    - +.ivwen.com
-    - +.meipian.cn
-    - +.meipian.me
     - +.zhihu.com
     - +.zhimg.com
     - +.laiyagushi.com
@@ -44,6 +41,9 @@ payload:
     - +.hupucdn.com
     - +.shihuo.cn
     - +.shihuocdn.cn
+    - +.ivwen.com
+    - +.meipian.cn
+    - +.meipian.me
     - +.jike.city
     - +.jikecdn.com
     - +.okjike.com

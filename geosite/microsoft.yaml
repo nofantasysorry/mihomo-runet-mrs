@@ -7,6 +7,7 @@ payload:
     - statics-marketingsites-eas-ms-com.akamaized.net
     - statics-marketingsites-eus-ms-com.akamaized.net
     - statics-marketingsites-wcus-ms-com.akamaized.net
+    - location.microsoft.com
     - github-api.arkoselabs.com
     - github-cloud.s3.amazonaws.com
     - github-production-release-asset-2e65be.s3.amazonaws.com
@@ -44,16 +45,15 @@ payload:
     - prodforza.blob.core.windows.net
     - azure.microsoft.com
     - azuremarketplace.microsoft.com
-    - location.microsoft.com
-    - +.microsoft
+    - +.bing
     - +.hotmail
     - +.office
     - +.skype
     - +.windows
-    - +.bing
     - +.azure
     - +.xbox
-    - +.dependabot.com
+    - +.microsoft
+    - +.flipwithsurface.com
     - +.microsoft-falcon.io
     - +.microsoft.ch
     - +.microsoft.cl
@@ -146,7 +146,7 @@ payload:
     - +.l-msedge.net
     - +.latampartneruniversity.com
     - +.live.com
-    - +.copilot.com
+    - +.azure-dns.org
     - +.live.eu
     - +.live.net
     - +.livingyourambition.com
@@ -156,7 +156,7 @@ payload:
     - +.meetyourdevices.com
     - +.mepn.com
     - +.microsoftedgeinsider.com
-    - +.git.io
+    - +.bingapis.com
     - +.microsoft-int.com
     - +.microsoft-ppe.com
     - +.microsoft-sap-events.com
@@ -183,7 +183,7 @@ payload:
     - +.microsoftready.com
     - +.microsoftsiteselection.com
     - +.microsoftstore.com
-    - +.copilot-stg.com
+    - +.azure-dns.net
     - +.microsoftstream.com
     - +.microsoftteams.com
     - +.microsofttradein.com
@@ -205,11 +205,11 @@ payload:
     - +.msftconnecttest.com
     - +.msfteducation.ca
     - +.msftncsi.com
-    - +.github.ai
+    - +.bingapistatistics.com
     - +.msftstatic.com
     - +.msgamesresearch.com
     - +.msgamestudios.com
-    - +.ghe.com
+    - +.bingagencyawards.com
     - +.msidentity.com
     - +.msocdn.com
     - +.msturing.org
@@ -289,15 +289,46 @@ payload:
     - +.winhec.com
     - +.winhec.net
     - +.yammer.com
-    - +.sprinklesapp.com
-    - +.renovacionoffice.com
-    - +.atom.io
+    - +.azure-dns.info
+    - +.azure-dns.com
     - +.microsoft.ca
-    - +.gh.io
-    - +.ghcr.io
+    - +.microsoft.by
+    - +.bing123.com
+    - +.microsoft-give.com
     - +.mshome.net
     - +.microsoft.cat
     - +.msftnet.org
+    - +.bingparachute.com
+    - +.bingsandbox.com
+    - +.bingstatic.com
+    - +.bingvisualsearch.com
+    - +.bingworld.com
+    - +.bluehatnights.com
+    - +.dictate.ms
+    - +.bing.com
+    - +.masalladeloslimites.com
+    - +.bing.net
+    - +.microsoftcloudsummit.com
+    - +.microsoftdiplomados.com
+    - +.microsoftlatamholiday.com
+    - +.microsoftmxfilantropia.com
+    - +.microsoftpartnersolutions.com
+    - +.msunlimitedcloudsummit.com
+    - +.office365love.com
+    - +.office365tw.com
+    - +.renovacionoffice.com
+    - +.sprinklesapp.com
+    - +.copilot-stg.com
+    - +.copilot.com
+    - +.windowsazure.com
+    - +.tryfunctions.com
+    - +.atom.io
+    - +.dependabot.com
+    - +.gh.io
+    - +.ghcr.io
+    - +.ghe.com
+    - +.git.io
+    - +.github.ai
     - +.github.blog
     - +.github.career
     - +.github.com
@@ -376,7 +407,7 @@ payload:
     - +.vscodeedu.app
     - +.vscodeedu.com
     - +.xamarin.com
-    - +.office365tw.com
+    - +.trafficmanager.net
     - +.msocsp.com
     - +.microsoftnews.cc
     - +.microsoftnews.com
@@ -403,10 +434,10 @@ payload:
     - +.onedrive.eu
     - +.onedrive.net
     - +.onedrive.org
-    - +.office365love.com
-    - +.msunlimitedcloudsummit.com
-    - +.microsoftpartnersolutions.com
-    - +.microsoft.by
+    - +.serverlesslibrary.net
+    - +.playfabapi.com
+    - +.playfab.com
+    - +.microsoft.be
     - +.gamepass.com
     - +.orithegame.com
     - +.renovacionxboxlive.com
@@ -430,6 +461,12 @@ payload:
     - +.xboxservices.com
     - +.xboxstudios.com
     - +.xbx.lv
+    - +.callersbane.com
+    - +.minecraft-services.net
+    - +.minecraft.net
+    - +.minecraftservices.com
+    - +.minecraftshop.com
+    - +.mojang.com
     - +.beth.games
     - +.bethesda.net
     - +.bethesdagamestudios.com
@@ -440,13 +477,7 @@ payload:
     - +.forzamotorsport.net
     - +.forzaracingchampionship.com
     - +.forzarc.com
-    - +.callersbane.com
-    - +.minecraft-services.net
-    - +.minecraft.net
-    - +.minecraftservices.com
-    - +.minecraftshop.com
-    - +.mojang.com
-    - +.microsoft.be
+    - +.microsoft.az
     - +.aadrm.com
     - +.azure-api.net
     - +.azure-devices-int.net
@@ -497,37 +528,6 @@ payload:
     - +.microsofteca.com
     - +.microsoftiotcentral.com
     - +.msn.net
-    - +.playfab.com
-    - +.playfabapi.com
-    - +.serverlesslibrary.net
-    - +.trafficmanager.net
-    - +.tryfunctions.com
-    - +.windowsazure.com
-    - +.azure-dns.com
-    - +.azure-dns.info
-    - +.azure-dns.net
-    - +.azure-dns.org
-    - +.microsoft.az
-    - +.flipwithsurface.com
-    - +.bing123.com
-    - +.microsoft-give.com
-    - +.bingagencyawards.com
-    - +.bingapis.com
-    - +.bingapistatistics.com
-    - +.bingparachute.com
-    - +.bingsandbox.com
-    - +.bingstatic.com
-    - +.bingvisualsearch.com
-    - +.bingworld.com
-    - +.bluehatnights.com
-    - +.dictate.ms
-    - +.bing.com
-    - +.masalladeloslimites.com
-    - +.bing.net
-    - +.microsoftcloudsummit.com
-    - +.microsoftdiplomados.com
-    - +.microsoftlatamholiday.com
-    - +.microsoftmxfilantropia.com
     - +.onedrive.co.uk
     - +.visualstudio.co.uk
     - +.skypedata.akadns.net
@@ -627,6 +627,15 @@ payload:
     - volic.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
+    - +.bing.com.cn
+    - +.bingads.com
+    - +.cn.bing.com
+    - +.cn.bing.net
+    - +.cn.mm.bing.net
+    - +.ditu.live.com
+    - +.r.bing.com
+    - +.th.bing.com
+    - bj1.api.bing.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
@@ -733,12 +742,3 @@ payload:
     - +.azure-dns-9.cn
     - +.azure-dns-10.cn
     - +.applicationinsights.azure.com
-    - +.bing.com.cn
-    - +.bingads.com
-    - +.cn.bing.com
-    - +.cn.bing.net
-    - +.cn.mm.bing.net
-    - +.ditu.live.com
-    - +.r.bing.com
-    - +.th.bing.com
-    - bj1.api.bing.com

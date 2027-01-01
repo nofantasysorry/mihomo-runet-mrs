@@ -1,11 +1,5 @@
 payload:
     - +.ifastps.com.cn
-    - +.mastercard.cn
-    - +.mastercard.com.cn
-    - +.priceless.com.cn
-    - +.pricelessbeijing.cn
-    - +.pricelessbeijing.com.cn
-    - +.travelex.com.cn
     - +.anfutong.cn
     - +.anfutong.com.cn
     - +.beibao.cn
@@ -27,3 +21,9 @@ payload:
     - +.visapay.cn
     - +.visaplatinum.cn
     - +.visaplatinum.com.cn
+    - +.mastercard.cn
+    - +.mastercard.com.cn
+    - +.priceless.com.cn
+    - +.pricelessbeijing.cn
+    - +.pricelessbeijing.com.cn
+    - +.travelex.com.cn

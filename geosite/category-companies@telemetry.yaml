@@ -1,4 +1,16 @@
 payload:
+    - +.adobestats.io
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
+    - sentry.hetzner.company
+    - sentry.iptv.rt.ru
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -14,29 +26,6 @@ payload:
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.com
     - +.applicationinsights.azure.com
-    - +.adobestats.io
-    - +.apptracer.ru
-    - +.metrics.viqeo.tv
-    - sentry-ng.g.smailru.net
-    - srch-telemeter10.g.smailru.net
-    - sentry.dev-my.com
-    - sentry.dev-my.games
-    - sentry.rustore.ru
-    - sentry.viqeo.tv
-    - stats.dahlmessenger.com
-    - stats.dev.telega.info
-    - stats.rustore.ru
-    - stats.telega.info
-    - stats.vk-portal.net
-    - +.log.dzen.ru
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
-    - sentry.iptv.rt.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -55,8 +44,19 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - sentry.hetzner.company
+    - +.apptracer.ru
+    - +.metrics.viqeo.tv
+    - sentry-ng.g.smailru.net
+    - srch-telemeter10.g.smailru.net
+    - sentry.dev-my.com
+    - sentry.dev-my.games
+    - sentry.rustore.ru
+    - sentry.viqeo.tv
+    - stats.dahlmessenger.com
+    - stats.dev.telega.info
+    - stats.rustore.ru
+    - stats.telega.info
+    - +.log.dzen.ru
+    - stats.vk-portal.net
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru

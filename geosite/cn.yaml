@@ -1,9 +1,17 @@
 payload:
     - api.blipsandchitz.me
+    - geetest.datasink.sensorsdata.cn
+    - cueme-api.quark.cn
+    - ai.zhaomi.cn
     - hellofontpreview.oss-cn-beijing.aliyuncs.com
     - hellowebfonts.oss-cn-beijing.aliyuncs.com
-    - app.moegirl.org.cn
-    - storage.moegirl.org.cn
+    - end-api.shallow.ink
+    - end.shallow.ink
+    - p3-novel.byteimg.com
+    - p6-novel.byteimg.com
+    - moocs.unipus.cn
+    - opencourse.pku.edu.cn
+    - study.163.com
     - p1-juejin.byteimg.com
     - p2-juejin.byteimg.com
     - p3-juejin.byteimg.com
@@ -13,106 +21,61 @@ payload:
     - p7-juejin.byteimg.com
     - p8-juejin.byteimg.com
     - p9-juejin.byteimg.com
-    - moocs.unipus.cn
-    - opencourse.pku.edu.cn
-    - study.163.com
-    - p3-novel.byteimg.com
-    - p6-novel.byteimg.com
-    - end-api.shallow.ink
-    - end.shallow.ink
     - hospital.pku.edu.cn
     - ss.bjmu.edu.cn
-    - cueme-api.quark.cn
-    - ai.zhaomi.cn
-    - geetest.datasink.sensorsdata.cn
     - ctdsb.clouddiffuse.xyz
+    - app.moegirl.org.cn
+    - storage.moegirl.org.cn
+    - +.baidu
+    - +.sohu
+    - +.yun
+    - +.shouji
+    - +.anquan
     - +.alibaba
     - +.alipay
-    - +.anquan
-    - +.baidu
     - +.citic
-    - +.cn
-    - +.icbc
-    - +.shouji
-    - +.sina
-    - +.sohu
-    - +.taobao
-    - +.tmall
-    - +.unicom
-    - +.weibo
-    - +.yun
-    - +.xn--9krt00a
-    - +.xn--fiqs8s
-    - +.xn--fiqz9s
-    - +.xn--zfr164b
-    - +.xn--55qw42g
-    - +.xn--55qx5d
-    - +.xn--io0a7i
-    - +.xn--ses554g
-    - +.xn--czru2d
-    - +.xn--hxt814e
-    - +.xn--fiq64b
-    - +.xn--czr694b
-    - +.xn--xhq521b
-    - +.xn--1qqw23a
-    - +.xn--vuq861b
-    - +.xn--kput3i
-    - +.xn--3ds443g
-    - +.xn--fiq228c5hs
-    - +.xn--3bst00m
-    - +.xn--6qq986b3xl
-    - +.xn--czrs0t
-    - +.xn--vhquv
-    - +.xn--fjq720a
-    - +.xn--unup4y
-    - +.xn--g2xx48c
-    - +.xn--imr513n
-    - +.xn--otu796d
-    - +.xn--9et52u
-    - +.xn--6frz82g
-    - +.xn--5tzm5g
-    - +.xn--8y0a063a
-    - +.xn--rhqv96g
     - +.xn--nyqy26a
-    - +.yiigle.com
-    - +.chinatranslation.net
-    - +.tingyun.com
-    - +.cpiccdn.com
-    - +.baicaf.com
-    - +.chanpay.com
-    - +.cloudpnr.com
-    - +.huifu.com
-    - +.cpicfunds.com
-    - +.daikuan.com
-    - +.dinpay.com
-    - +.dulupay.com
-    - +.heepay.com
-    - +.helipay.com
-    - +.hmhpay.com
-    - +.hnapay.com
-    - +.hsqh.net
-    - +.iboxpay.com
-    - +.joinpay.com
-    - +.keruyun.com
-    - +.lehuipay.com
-    - +.lianlian.com
-    - +.lianlianpay.com
-    - +.mucfc.com
-    - +.qudian.com
-    - +.rong360.com
-    - +.shengpay.com
-    - +.shfft.com
-    - +.shouqianba.com
-    - +.wosaimg.com
-    - +.umfintech.com
-    - +.umpay.com
-    - +.yeepay.com
-    - +.yohipay.com
-    - +.ysepay.com
-    - +.100ycdn.com
-    - +.admincdn.com
-    - +.cravatar.com
-    - +.wenpai.org
+    - +.xn--rhqv96g
+    - +.xn--8y0a063a
+    - +.xn--5tzm5g
+    - +.xn--6frz82g
+    - +.xn--9et52u
+    - +.xn--otu796d
+    - +.xn--imr513n
+    - +.xn--g2xx48c
+    - +.xn--unup4y
+    - +.xn--fjq720a
+    - +.xn--vhquv
+    - +.xn--czrs0t
+    - +.xn--6qq986b3xl
+    - +.xn--3bst00m
+    - +.xn--fiq228c5hs
+    - +.xn--3ds443g
+    - +.xn--kput3i
+    - +.xn--vuq861b
+    - +.xn--1qqw23a
+    - +.xn--xhq521b
+    - +.xn--czr694b
+    - +.xn--fiq64b
+    - +.xn--hxt814e
+    - +.xn--czru2d
+    - +.xn--ses554g
+    - +.xn--io0a7i
+    - +.xn--55qx5d
+    - +.xn--55qw42g
+    - +.xn--zfr164b
+    - +.xn--fiqz9s
+    - +.xn--fiqs8s
+    - +.xn--9krt00a
+    - +.weibo
+    - +.unicom
+    - +.tmall
+    - +.taobao
+    - +.sina
+    - +.icbc
+    - +.cn
+    - +.yundasys.com
+    - +.cybtc.com
     - +.windfonts.com
     - +.wpcy.com
     - +.baijiayun.com
@@ -120,15 +83,15 @@ payload:
     - +.fdcyun.com
     - +.mingyuanyun.com
     - +.mypaas.com
-    - +.sl916.com
-    - +.bluepoch.com
-    - +.nowcoder.org
-    - +.nowcoder.net
+    - +.sdgdwljt.com
+    - +.isxtv.com
+    - +.sc96655.com
+    - +.cqccn.com
     - +.myypark.com
     - +.jikeiot.cloud
     - +.jsdmirror.com
     - +.kaipuyun.com
-    - +.nowcoder.com
+    - +.ahitv.com
     - +.kaipuyun.net
     - +.pkoplink.com
     - +.suufun.com
@@ -157,7 +120,6 @@ payload:
     - +.vip.com
     - +.vipstatic.com
     - +.azz.net
-    - +.newcoder.com
     - +.btghotels.com
     - +.bthhotels.com
     - +.homeinns.com
@@ -175,11 +137,10 @@ payload:
     - +.saasfz.com
     - +.fang.com
     - +.soufun.com
-    - +.lgstatic.com
+    - +.growingio.com
     - +.soufunimg.com
     - +.feiniu.com
     - +.fn-mart.com
-    - +.lagou.com
     - +.findlawimg.com
     - +.geilicdn.com
     - +.weidian.com
@@ -193,7 +154,6 @@ payload:
     - +.jdzj.com
     - +.jia.com
     - +.jinjiang.com
-    - +.wjx.top
     - +.jinjiangonline.net
     - +.jjtravel.com
     - +.jmstatic.com
@@ -201,7 +161,7 @@ payload:
     - +.kongfz.com
     - +.kfzimg.com
     - +.kujiale.com
-    - +.wjx.com
+    - +.giocdn.com
     - +.linkheer.com
     - +.lawtimeimg.com
     - +.lbdj.com
@@ -254,6 +214,7 @@ payload:
     - +.mcbbs.net
     - +.netbig.top
     - +.pcbeta.com
+    - +.gio.ren
     - +.tianya.net
     - +.touying.com
     - +.txrjy.com
@@ -285,7 +246,6 @@ payload:
     - +.chunyu.mobi
     - +.chunyuyisheng.com
     - +.xinli001.com
-    - +.sojump.com
     - +.haodf.com
     - +.hdfimg.com
     - +.jianke.com
@@ -313,20 +273,19 @@ payload:
     - +.acftu.org
     - +.bigdatacq.com
     - +.cddyjy.com
-    - +.lietou-static.com
-    - +.lietou.com
+    - +.zhubajie.com
+    - +.zbjimg.com
     - +.cqdcg.com
-    - +.liepin.com
+    - +.zbjdev.com
     - +.cqyyxc.com
-    - +.et-api.com
+    - +.zbj.com
     - +.digitalcnzz.com
     - +.fnrrc.com
     - +.nucc.com
-    - +.et001.com
-    - +.oojsq.com
-    - +.lorhf.com
+    - +.tianpeng.com
+    - +.mafengwo.net
+    - +.mafengwo.com
     - +.sqqmtj.com
-    - +.fnjiasu.com
     - +.airchangan.com
     - +.airguilin.com
     - +.ceair.com
@@ -337,14 +296,14 @@ payload:
     - +.csair.com
     - +.flycua.com
     - +.gxairlines.com
-    - +.3dmjiasu.com
+    - +.zdic.net
     - +.jdair.net
     - +.juneyaoair.com
     - +.luckyair.net
     - +.shenzhenair.com
     - +.sichuanair.com
     - +.tianjin-air.com
-    - +.kk1.vip
+    - +.qiuwen.wiki
     - +.urumqi-air.com
     - +.xiamenair.com
     - +.bjsubway.com
@@ -355,39 +314,38 @@ payload:
     - +.gzmtrticket.com
     - +.yoyoticket.com
     - +.hzmetro.com
-    - +.gijsq.com
     - +.hzmetro.net
     - +.xn--ces58mzziik1c.com
     - +.i-amtr.com
-    - +.yuelun.com
+    - +.pwsannong.com
     - +.xmgdjt.net
-    - +.ggkuai.com
-    - +.lxjiasu.com
+    - +.huijiwiki.com
+    - +.huijistatic.com
     - +.shmetro.com
     - +.shenzhenmc.com
     - +.szmc.net
     - +.szlhtram.com
-    - +.liuxing.com
-    - +.yebaojiasu.com
+    - +.chaz.fun
+    - +.shidianbaike.com
     - +.cyctapp.com
     - +.gzyct.com
-    - +.akspeedy.com
+    - +.sec-wiki.com
     - +.gdpass.com
     - +.lingnanpass.com
     - +.ruubypay.com
     - +.sctcd.com
-    - +.fhyx.com
+    - +.mbalib.com
     - +.sptcc.com
     - +.shenzhentong.com
     - +.xmecard.com
     - +.snowballtech.com
-    - +.htjsq.mobi
-    - +.htjsq.com
+    - +.fgo.wiki
+    - +.allhistory.com
     - +.umetrip.com
-    - +.golinkcn.com
-    - +.gangwan.com
+    - +.youzanyun.com
     - +.variflight.com
     - +.ccrgt.com
+    - +.youzan.com
     - +.gtgjtrip.com
     - +.kuajing84.com
     - +.mygolbs.com
@@ -413,7 +371,7 @@ payload:
     - +.appchina.com
     - +.yingyonghui.com
     - +.asklib.com
-    - +.benfuip.com
+    - +.xinlingshou.com
     - +.bblmw.com
     - +.bestcem.com
     - +.idiaoyan.com
@@ -433,7 +391,6 @@ payload:
     - +.dangbei.com
     - +.dangbei.net
     - +.dcloud.io
-    - +.steam302.xyz
     - +.deepepg.com
     - +.kookong.com
     - +.dida365.com
@@ -444,10 +401,10 @@ payload:
     - +.droitong.com
     - +.duanshu.com
     - +.dui88.com
-    - +.rmbgame.net
+    - +.koudaitong.com
     - +.easyliao.com
     - +.faceid.com
-    - +.steampp.net
+    - +.daogou.ai
     - +.megvii.com
     - +.filmorigin.com
     - +.finclip.com
@@ -460,12 +417,13 @@ payload:
     - +.gongxiangjizhang.com
     - +.hapjs.org
     - +.lbtp.com
+    - +.imaicai.mobi
     - +.lebo.top
     - +.hunliji.com
     - +.hwwlyz.com
     - +.i8tq.com
-    - +.golinkapi.com
-    - +.golink.com
+    - +.ddxq.mobi
+    - +.dduser.mobi
     - +.weatherdt.com
     - +.ichemsafe.com
     - +.iguopin.com
@@ -490,7 +448,7 @@ payload:
     - +.ntalker.com
     - +.paidui.com
     - +.redocn.com
-    - +.biubiu001.com
+    - +.ddmc.mobi
     - +.sekorm.com
     - +.sencdn.com
     - +.seniverse.com
@@ -528,12 +486,12 @@ payload:
     - +.webterren.com
     - +.95598pay.com
     - +.echargenet.com
-    - +.bohejiasuqi.com
-    - +.xunyou.mobi
-    - +.xunyou.com
+    - +.ddmaicai.net
+    - +.ddimg.mobi
+    - +.ddfresh.net
     - +.poweremarket.com
     - +.crecg.com
-    - +.99jiasu.net
+    - +.ddcorp.net
     - +.winxuan.com
     - +.winxuancdn.com
     - +.xhmedia.com
@@ -543,20 +501,20 @@ payload:
     - +.51togic.com
     - +.avlyun.com
     - +.dreame.tech
-    - +.tmjiasuqi.com
+    - +.100.me
     - +.ibaotu.com
     - +.insta360.com
     - +.jamcz.com
     - +.jmgo.com
     - +.lockin.com
     - +.mediastory.cc
-    - +.waifushangcheng.com
+    - +.sankuai.com
     - +.roborock.com
-    - +.nn.com
+    - +.qiandai.com
     - +.shipin520.com
     - +.socpk.com
     - +.suzuki-china.com
-    - +.nnbooster.com
+    - +.mtyun.com
     - +.yeelight.com
     - +.ysjf.com
     - +.yunxi.tv
@@ -569,7 +527,6 @@ payload:
     - +.yunaq.com
     - +.bangcle.com
     - +.everisker.com
-    - +.leigod.com
     - +.ishijue.com
     - +.vcg.com
     - +.vcgapi.com
@@ -597,7 +554,7 @@ payload:
     - +.dancf.com
     - +.hlgdata.com
     - +.huanleguang.com
-    - +.xxghh.biz
+    - +.meituan.net
     - +.juziwulian.com
     - +.kaadas.com
     - +.konka.com
@@ -882,7 +839,7 @@ payload:
     - +.chinapp.net
     - +.chinapubmed.net
     - +.chinasspp.com
-    - +.superlib.net
+    - +.ytokj.net
     - +.chinaunix.net
     - +.chinaweiyu.com
     - +.chinawutong.com
@@ -925,7 +882,7 @@ payload:
     - +.cubead.com
     - +.cwxzx.com
     - +.cyagen.com
-    - +.cybtc.com
+    - +.fcbox.com
     - +.cydiabc.top
     - +.cyts.com
     - +.dadajiasu.com
@@ -1346,11 +1303,10 @@ payload:
     - +.ourschool.cc
     - +.p2peye.com
     - +.p5w.net
-    - +.sslibrary.com
     - +.paopaoche.net
     - +.paperang.com
     - +.pc6.com
-    - +.leigodjsq.com
+    - +.meituan.com
     - +.pcwatch.com
     - +.peccn.com
     - +.pgzs.com
@@ -1389,7 +1345,7 @@ payload:
     - +.qqddc.com
     - +.qqgexingqianming.com
     - +.qqrizhi.com
-    - +.qqshuoshuo.com
+    - +.fcboxmall.com
     - +.qschou.com
     - +.qtmojo.com
     - +.qudong.com
@@ -1739,400 +1695,63 @@ payload:
     - +.taichuan.net
     - +.vhengdata.com
     - +.vxhcm.com
-    - +.guaiku.com
+    - +.maoyan.com
     - +.yebinnet.com
     - +.sjfls6.com
-    - +.uonline-sh.com
-    - +.17u.net
-    - +.17usoft.com
-    - +.17usoft.net
-    - +.elong.com
-    - +.elongstatic.com
-    - +.ly.com
-    - +.51job.com
-    - +.51jobcdn.com
-    - +.yingjiesheng.com
-    - +.yingjiesheng.net
-    - +.funjsq.com
-    - +.hanyi.com
-    - +.hellowebfont.com
-    - +.guokr.net
-    - +.guokr.com
-    - +.gree.com
-    - +.greeyun.com
-    - +.kinghomechina.com
-    - +.zhlyen.com
-    - +.youzanyun.com
-    - +.jutongbao.online
-    - +.jutongbao.top
-    - +.deppon.com
-    - +.mykuaidi.com
-    - +.bestincapi.com
-    - +.800best.net
-    - +.56laile.com
-    - +.youyiwms.com
-    - +.800bestapi.com
-    - +.800bestapp.com
-    - +.baishinetwork.com
-    - +.best-inc.com
-    - +.bestincapp.com
-    - +.bestdataclub.com
-    - +.800best.com
-    - +.bestcrossborder.com
-    - +.linliyz.com
-    - +.qiancangwms.com
-    - +.qianyierp.com
-    - +.t1tms.com
-    - +.t8tms.com
-    - +.t9tms.com
-    - +.tnettms.com
-    - +.wangniuwms.com
-    - +.xinyuanfin.com
-    - +.youyierp.com
-    - +.youyitms.com
-    - +.56xiniao.com
-    - +.cainiao-inc.com
-    - +.cainiao.com
-    - +.cainiaoyizhan.com
-    - +.danniao.com
-    - +.dianwoda.com
-    - +.guoguo-app.com
-    - +.jtfulfillment.com
-    - +.dpma.cc
-    - +.sto-express.com
-    - +.stointl.com
-    - +.stosolution.com
-    - +.ytokj.net
     - +.ytoholding.com
-    - +.ytoexpress.com
-    - +.jtjms-ae.com
-    - +.yundaex.com
-    - +.yundasys.com
-    - +.yunda56.com
-    - +.yundalog.com
-    - +.yundaltl.com
-    - +.udalogistic.com
-    - +.ztoapp.com
-    - +.izto.com
-    - +.tuxi.com
-    - +.zt-express.com
-    - +.zto.com
-    - +.zto.net
-    - +.95311.com
-    - +.ztoglobal.com
-    - +.ztogroup.com
-    - +.ztoyh.com
-    - +.ytocargo.com
-    - +.fcbox.com
-    - +.fcboxmall.com
-    - +.jtexpress.com
-    - +.upfos.com
-    - +.mamayz.com
-    - +.kuaidi.com
-    - +.jtjms-br.com
-    - +.jtjms-eg.com
-    - +.cr-cts.com
-    - +.jtjms-sa.com
-    - +.yl-scm.com
-    - +.jtjms-mx.com
-    - +.crscm.com
-    - +.jet-ego.com
-    - +.jet-logistics.com
-    - +.jetlogistic.com
-    - +.jtg2g.com
-    - +.jtexpress.top
-    - +.yto56test.com
-    - +.ytoluohan.com
-    - +.ytoluohan.net
-    - +.ckd.im
-    - +.kd100.com
-    - +.kuaidi100.com
-    - +.kuaidilab.com
-    - +.sf-financial.com
-    - +.sf-saas.com
-    - +.rongechain.com
-    - +.sf-airlines.com
-    - +.sf-cityrush.com
+    - +.cdndo.com
+    - +.clk1.top
+    - +.ecloud-gdu.com
+    - +.iprdp.net
+    - +.ipssh.net
+    - +.me1.ltd
+    - +.slk1.net
+    - +.u-cdn.net
+    - +.ucgslb.com
+    - +.ucgslb.info
+    - +.ucgslb.net
+    - +.ucgslb.top
+    - +.ucloud-edm.com
+    - +.ucloud365.com
+    - +.ucloudadmin.com
+    - +.ucloudapi.com
+    - +.ucloudgda.com
+    - +.ucloudnaming.com
+    - +.ucloudnaming.info
+    - +.ucloudnaming.net
+    - +.ucloudoss.com
+    - +.ucloudstack.com
+    - +.ucloudstack.net
+    - +.ucloudstor.com
+    - +.ucloudufile.com
+    - +.ucnaming.com
+    - +.ucnaming.info
+    - +.ucnaming.net
+    - +.uewaf.com
+    - +.ufileos.com
+    - +.ugslb.com
+    - +.ugslb.info
     - +.sf-express.com
-    - +.ibobscs.com
-    - +.sf-international.com
-    - +.feng1.com
-    - +.sfgy.org
-    - +.sfbuy.com
-    - +.sfcar.hk
-    - +.yto.xin
-    - +.yt0.cc
-    - +.yuantongyizhan.com
-    - +.kjwugx.com
-    - +.ytokj.com
-    - +.guoocang.com
-    - +.mumbuy365.com
-    - +.yto-jsd.com
-    - +.nellit.info
-    - +.nellit.net
-    - +.nellit.xyz
-    - +.yto-lgs.com
-    - +.tianxiajiameng.com
-    - +.gpall.net
-    - +.yto-lgs.net
-    - +.ytoluohan.xin
-    - +.yto.top
-    - +.yto.vip
-    - +.youzan.com
-    - +.xinlingshou.com
-    - +.koudaitong.com
-    - +.daogou.ai
-    - +.ctzcdn.com
-    - +.anmo.com
-    - +.djdjapp.com
-    - +.dongjiao.cc
-    - +.dongjiaoapp.com
-    - +.allhistory.com
-    - +.fgo.wiki
-    - +.mbalib.com
-    - +.sec-wiki.com
-    - +.shidianbaike.com
-    - +.chaz.fun
-    - +.huijistatic.com
-    - +.huijiwiki.com
-    - +.pwsannong.com
-    - +.qiuwen.wiki
-    - +.zdic.net
-    - +.bjyouth.net
-    - +.sqqnh.org
-    - +.ctyunwaf1.com
-    - +.asklink.com
-    - +.feihengip.com
-    - +.oray.com
-    - +.oray.net
-    - +.orayer.com
-    - +.orayimg.com
-    - +.sunlogin.net
-    - +.privateapi.xyz
-    - +.todesk.com
-    - +.nlark.com
-    - +.yuque.com
-    - +.shimo.im
-    - +.shimonote.com
-    - +.tower.im
-    - +.tritoninfo.net
-    - +.xiumi.us
-    - +.xiumius.com
-    - +.worktile.com
-    - +.xedge.cc
-    - +.glxcc.net
-    - +.xn0.cc
-    - +.ganjiangvpn.com
-    - +.afdian.com
-    - +.afdian.net
-    - +.afdiancdn.com
-    - +.ifdian.net
-    - +.polyv.net
-    - +.videocc.net
-    - +.hecdn.net
-    - +.heweather.net
-    - +.qweather.com
-    - +.qweather.net
-    - +.qweatherapi.com
-    - +.95504.net
-    - +.95504test.com
-    - +.ctyunwaf.com
-    - +.sinopec-usa.com
-    - +.sinopec.com
-    - +.sinopecgroup.com
-    - +.sinopecsales.com
-    - +.cnsuning.com
-    - +.suning.com
-    - +.suningcloud.com
-    - +.suningestate.com
-    - +.suningholdings.com
-    - +.kechuang.org
-    - +.kexinshe.com
-    - +.xinchacha.com
-    - +.aiqicha.com
-    - +.x315.com
-    - +.qizhidao.com
-    - +.qichamao.com
-    - +.tianyancha.com
-    - +.qcc.com
-    - +.qichacha.com
-    - +.qixin.com
-    - +.jindidata.com
-    - +.ctyuninner.com
-    - +.aidaxue.com
-    - +.aifuwus.com
-    - +.iflydocs.com
-    - +.iflyhealth.com
-    - +.iflyink.com
-    - +.iflynote.com
-    - +.iflypix.com
-    - +.iflyrec.com
-    - +.iflyresearch.com
-    - +.iflysec.com
-    - +.iflytek.com
-    - +.xfinfr.com
-    - +.xfyousheng.com
-    - +.xf-yun.com
-    - +.xunfeihealthcare.com
-    - +.ets100.com
-    - +.zhixue.com
-    - +.changyan.com
-    - +.xunfeixxj.com
-    - +.ishumei.com
-    - +.fengkongbao.com
-    - +.fengkongcloud.com
-    - +.tebiefuza.cloud
-    - +.tclai.top
-    - +.tcl.com
-    - +.tcltech.com
-    - +.leiniao.com
-    - +.my7v.com
-    - +.wch-ic.com
-    - +.boe.com
-    - +.bouffalolab.com
-    - +.cambricon.com
-    - +.cxmt.com
-    - +.elecfans.com
-    - +.hqchip.com
-    - +.hqdoc.com
-    - +.hqpcb.com
-    - +.gosinoic.com
-    - +.h3c.com
-    - +.moedu.com
-    - +.thunis.com
-    - +.tsinghuaic.com
-    - +.tsingtengms.com
-    - +.unicloud.com
-    - +.fa-part.com
-    - +.unisdigital.com
-    - +.unisemicon.com
-    - +.unisoc.com
-    - +.unispc.com
-    - +.uniswdc.com
-    - +.iotronic.tech
-    - +.listenai.com
-    - +.allwinnertech.com
-    - +.nanocorechip.com
-    - +.rock-chips.com
-    - +.seeed.cc
-    - +.ymtc.com
-    - +.zxhgroup.com
-    - +.zs-jlc.com
-    - +.szlcsc.com
-    - +.sipeed.com
-    - +.maixhub.com
-    - +.southchip.com
-    - +.mthreads.com
-    - +.analog.com
-    - +.jlc-bbs.com
-    - +.jlc-3dp.com
-    - +.forface3d.com
-    - +.jlc-cad.com
-    - +.jlc-cam.com
-    - +.jlc-cnc.com
-    - +.jlc-dfm.com
-    - +.jlc-drm.com
-    - +.jlc-ecad.com
-    - +.jlc-erp.com
-    - +.jlc-fpc.com
-    - +.jlc-gw.com
-    - +.jlc-jh.com
-    - +.jlc-layout.com
-    - +.jlc-pcb.com
-    - +.jlc-smt.com
-    - +.jlc-zh.com
-    - +.jlc.com
-    - +.jlccad.com
-    - +.jlccam.com
-    - +.jlccnc.com
-    - +.jlcdfm.com
-    - +.jlcecad.com
-    - +.jlceda.com
-    - +.jlcerp.com
-    - +.jlcfa.com
-    - +.jlcops.com
-    - +.jlcsj.com
-    - +.jlcsmt.com
-    - +.lckfb.com
-    - +.oshwhub.com
-    - +.sanweihou.com
-    - +.sz-jlc.com
-    - +.5566ua.com
-    - +.easytomessage.com
-    - +.jchat.io
-    - +.jmlk.co
-    - +.jpush.io
-    - +.jpushoa.com
-    - +.pushcfg.com
-    - +.daojia.com
-    - +.kaoshibao.com
-    - +.5858.com
-    - +.58antenna.com
-    - +.ganjistatic1.com
-    - +.58che.com
-    - +.58corp.com
-    - +.58dns.org
-    - +.58lovepet.com
-    - +.58uxd.com
-    - +.58.com
-    - +.58xinghuo.com
-    - +.58xueche.com
-    - +.ajkimg.com
-    - +.anjuke.com
-    - +.anjukestatic.com
-    - +.chinahr.com
-    - +.chrstatic.com
-    - +.ganji.com
-    - +.58ganji-corp.com
-    - +.jxksw.net
-    - +.jxedt.com
-    - +.58ganji.com
-    - +.xinchong.com
-    - +.xueche.com
-    - +.zhuancorp.com
-    - +.zhuaninc.com
-    - +.zhuanspirit.com
-    - +.zhuanstatic.com
-    - +.zhuanzhuan.com
-    - +.zhaoliangji.com
-    - +.zhaoliangjipc.com
-    - +.qpmcn.com
-    - +.diandao.org
-    - +.zaixiankaoshi.com
-    - +.cthcdn.com
-    - +.ctcdnov.net
-    - +.hihocoder.com
-    - +.yundouxueyuan.com
-    - +.lingkou.com
-    - +.51nod.com
-    - +.acwing.com
-    - +.adacpp.com
-    - +.lingkou.xyz
-    - +.leetcode-cn.com
-    - +.jisuanke.com
-    - +.kidsccshow.com
-    - +.oi-wiki.com
-    - +.uoj.ac
-    - +.vijos.org
-    - +.xmoj.tech
-    - +.ctxirang.com
-    - +.chinaso.com
-    - +.jianshu.com
-    - +.jianshu.io
-    - +.jianshuapi.com
-    - +.apusic.com
-    - +.bigdataxy.com
-    - +.cargeer.com
-    - +.guanyiyun.com
-    - +.jdy.com
-    - +.kdfpy.com
-    - +.kdzwy.com
-    - +.kingdee.com
-    - +.kingdeect.com
-    - +.kingdeepay.com
-    - +.wojiacloud.com
-    - +.yundeeiot.com
-    - +.yunzhijia.com
+    - +.ugslb.top
+    - +.ugslb2.net
+    - +.uhasadmin.com
+    - +.unaming.info
+    - +.unaming.net
+    - +.uslk.net
+    - +.uucl.vip
+    - +.dpfile.com
+    - +.dianping.com
+    - +.lagou.com
+    - +.lgstatic.com
+    - +.meitu.com
+    - +.meitudata.com
+    - +.kaipai.com
+    - +.meipai.com
+    - +.meituxiuxiu.com
+    - +.meiyan.com
+    - +.miraclevision.com
+    - +.roboneo.com
+    - +.whee.com
     - +.kingsoft-office-service.com
     - +.kingsoft.com
     - +.ks-live.com
@@ -2169,69 +1788,142 @@ payload:
     - +.docer.com
     - +.wpsmail.net
     - +.papocket.com
+    - +.szbdyd.com
+    - +.snodehome.com
+    - +.bluepoch.com
+    - +.sl916.com
+    - +.wolai.com
+    - +.wol.tv
+    - +.jinshuju.net
+    - +.jinshujucdn.com
+    - +.jsj.top
     - +.dangdang.com
-    - +.miaomiaoz.com
-    - +.miaomiaozhe.com
-    - +.calorietech.com
-    - +.gotokeep.com
-    - +.keep.com
-    - +.keepcdn.com
-    - +.51ssl.com
-    - +.litessl.com
-    - +.myssl-uri.com
-    - +.myssl.com
-    - +.trustasia.com
-    - +.trustasia.net
-    - +.ctxcdn.net
-    - +.junlebaoruye.com
-    - +.haidilao.com
-    - +.hdlcdns.com
-    - +.kiwa-tech.com
-    - +.heytea.com
-    - +.yyds.co
-    - +.imcoming.com
-    - +.imcome.net
-    - +.meican.com
-    - +.meicanstatic.com
-    - +.nongfuspring.com
-    - +.luckincoffeecdn.com
-    - +.lkcoffee.com
-    - +.whhhealth.com
-    - +.shuxinyc.com
-    - +.mxbc.com
-    - +.mxbc.net
-    - +.lppzimg.com
-    - +.lppz.com
-    - +.hwwt8.com
-    - +.517lppz.com
-    - +.yumchina.com
-    - +.qmai.com
-    - +.zymls.com
-    - +.anlaiye.com
-    - +.vipbcw.com
-    - +.cofco.com
-    - +.hnlshm.com
-    - +.chinabdh.com
-    - +.4008117117.com
-    - +.brightdairy.com
-    - +.brighticecream.com
-    - +.chinacow.com
-    - +.yili.com
-    - +.busyming.com
-    - +.telunsu.net
-    - +.3songshu.com
-    - +.qiaqiafood.com
-    - +.shuanghui.net
-    - +.micun.com
-    - +.ctxcdn.com
-    - +.ctrender.com
-    - +.ctovcdn.com
-    - +.ctlcdn.net
-    - +.ctlcdn.com
-    - +.cthcdn.net
-    - +.linakesi.com
-    - +.lazycat.cloud
-    - +.heiyu.space
+    - +.funjsq.com
+    - +.guaiku.com
+    - +.leigodjsq.com
+    - +.xxghh.biz
+    - +.leigod.com
+    - +.nnbooster.com
+    - +.nn.com
+    - +.waifushangcheng.com
+    - +.tmjiasuqi.com
+    - +.99jiasu.net
+    - +.xunyou.com
+    - +.xunyou.mobi
+    - +.bohejiasuqi.com
+    - +.biubiu001.com
+    - +.golink.com
+    - +.golinkapi.com
+    - +.steampp.net
+    - +.rmbgame.net
+    - +.steam302.xyz
+    - +.benfuip.com
+    - +.gangwan.com
+    - +.golinkcn.com
+    - +.htjsq.com
+    - +.htjsq.mobi
+    - +.fhyx.com
+    - +.akspeedy.com
+    - +.yebaojiasu.com
+    - +.liuxing.com
+    - +.lxjiasu.com
+    - +.ggkuai.com
+    - +.yuelun.com
+    - +.gijsq.com
+    - +.kk1.vip
+    - +.3dmjiasu.com
+    - +.fnjiasu.com
+    - +.lorhf.com
+    - +.oojsq.com
+    - +.et001.com
+    - +.et-api.com
+    - +.51ping.com
+    - +.sinopec-usa.com
+    - +.sinopec.com
+    - +.sinopecgroup.com
+    - +.sinopecsales.com
+    - +.beisen.com
+    - +.beisenapp.com
+    - +.beisencloud.com
+    - +.beisenpaas.com
+    - +.bsurl.cc
+    - +.zhiye.com
+    - +.tieba.com
+    - +.baihe.com
+    - +.vipbaihe.com
+    - +.dandan818.com
+    - +.dandanvoice.com
+    - +.duoduo.link
+    - +.uboxs.com
+    - +.fanfou.com
+    - +.immomo.com
+    - +.momocdn.com
+    - +.izuiyou.com
+    - +.zuiyou.tv
+    - +.jiayuan.com
+    - +.jyimg.com
+    - +.taou.com
+    - +.qianliaowang.com
+    - +.qlchat.com
+    - +.tancdn.com
+    - +.tantanapp.com
+    - +.uneed.com
+    - +.uneedx.com
+    - +.zastatic.com
+    - +.zhenai.com
+    - +.zsxq.com
+    - +.zhihu.com
+    - +.zhimg.com
+    - +.laiyagushi.com
+    - +.vzuu.com
+    - +.douban.com
+    - +.douban.fm
+    - +.doubanio.com
+    - +.gracg.com
+    - +.hupu.com
+    - +.hupucdn.com
+    - +.ivwen.com
+    - +.meipian.me
+    - +.jike.city
+    - +.jikecdn.com
+    - +.okjike.com
+    - +.okjk.co
+    - +.ruguoapp.com
+    - +.coolapk.com
+    - +.coolapkmarket.com
+    - +.coolapkmarket.net
+    - +.1ppt.com
+    - +.360doc.com
+    - +.51pptmoban.com
+    - +.51wendang.com
+    - +.52ppt.com
+    - +.777ppt.com
+    - +.badou.com
+    - +.book118.com
+    - +.daodoc.com
+    - +.doc88.com
+    - +.docin.com
+    - +.goldhoe.com
+    - +.haohaodoc.com
+    - +.jinchutou.com
+    - +.lazyer.net
+    - +.lfppt.com
+    - +.renrendoc.com
+    - +.safewk.com
+    - +.taodocs.com
+    - +.tukuppt.com
+    - +.wenkeju.com
+    - +.wenkub.com
+    - +.wykw.com
+    - +.ypppt.com
+    - +.zhijidoc.com
+    - +.geetest.com
+    - +.geevisit.com
+    - +.gsensebot.com
+    - +.newcoder.com
+    - +.nowcoder.com
+    - +.nowcoder.net
+    - +.nowcoder.org
     - +.91.com
     - +.aipage.com
     - +.antpcdn.com
@@ -2282,7 +1974,6 @@ payload:
     - +.nuomi.com
     - +.quyaoya.com
     - +.shifen.com
-    - +.tieba.com
     - +.tiebaimg.com
     - +.xdrtc.com
     - +.xianfae.com
@@ -2304,208 +1995,73 @@ payload:
     - +.dxmstatic.com
     - +.dxmyqh.com
     - +.paydxm.com
-    - +.dingdachuxing.com
-    - +.dingdatech.com
-    - +.jintdev.com
-    - +.xiangbababus.com
-    - +.casarte.com
-    - +.ehaier.com
-    - +.haier.com
-    - +.haier.net
-    - +.haiercash.com
-    - +.haiersmarthomes.com
-    - +.laoban100.com
-    - +.shengyi.ai
-    - +.shengyizhuanjia.com
-    - +.yuanbei.biz
-    - +.baihe.com
-    - +.vipbaihe.com
-    - +.dandan818.com
-    - +.dandanvoice.com
-    - +.duoduo.link
-    - +.uboxs.com
-    - +.fanfou.com
-    - +.immomo.com
-    - +.momocdn.com
-    - +.izuiyou.com
-    - +.zuiyou.tv
-    - +.jiayuan.com
-    - +.jyimg.com
-    - +.taou.com
-    - +.qianliaowang.com
-    - +.qlchat.com
-    - +.tancdn.com
-    - +.tantanapp.com
-    - +.uneed.com
-    - +.uneedx.com
-    - +.zastatic.com
-    - +.zhenai.com
-    - +.zsxq.com
-    - +.ivwen.com
-    - +.meipian.me
-    - +.zhihu.com
-    - +.zhimg.com
-    - +.laiyagushi.com
-    - +.vzuu.com
-    - +.douban.com
-    - +.douban.fm
-    - +.doubanio.com
-    - +.gracg.com
-    - +.hupu.com
-    - +.hupucdn.com
-    - +.jike.city
-    - +.jikecdn.com
-    - +.okjike.com
-    - +.okjk.co
-    - +.ruguoapp.com
-    - +.coolapk.com
-    - +.coolapkmarket.com
-    - +.coolapkmarket.net
-    - +.ctgcdn.com
-    - +.frontwize.com
-    - +.qingcache.com
-    - +.qingcloud.com
-    - +.qingstor.com
-    - +.routewize.com
-    - +.yunify.com
-    - +.b3log.org
-    - +.b3logfile.com
-    - +.hacpai.com
-    - +.ld246.com
-    - +.saraba1st.com
-    - +.stage1st.com
-    - +.intsig.com
-    - +.intsig.net
-    - +.camscanner.com
-    - +.camcard.com
-    - +.tendcloud.com
-    - +.talkingdata.com
-    - +.talkinggame.com
-    - +.cpatrk.net
-    - +.openinstall.io
-    - +.openinstall.com
-    - +.linkflowtech.com
-    - +.360.com
-    - +.360.net
-    - +.360-jr.com
-    - +.360chou.com
-    - +.360daikuan.com
-    - +.360dlcdn.com
-    - +.360huzhubao.com
-    - +.360jie.com
-    - +.360jinrong.net
-    - +.360kan.com
-    - +.360kuai.com
-    - +.360os.com
-    - +.360qhcdn.com
-    - +.360safe.com
-    - +.360scdn.com
-    - +.360shouji.com
-    - +.360so.com
-    - +.360sou.com
-    - +.360sou.net
-    - +.360taojin.com
-    - +.360totalsecurity.com
-    - +.360tpcdn.com
-    - +.360tres.com
-    - +.360webcache.com
-    - +.360zqaq.com
-    - +.anquanke.com
-    - +.appjiagu.com
-    - +.baomitu.com
-    - +.dhrest.com
-    - +.haoso.com
-    - +.haosou.com
-    - +.haosou.net
-    - +.i360mall.com
-    - +.ludashi.com
-    - +.namiso.com
-    - +.nicaifu.com
-    - +.nzwgs.com
-    - +.qh-cdn.com
-    - +.qhcdn.com
-    - +.qhimg.com
-    - +.qhimgs0.com
-    - +.qhimgs1.com
-    - +.qhimgs2.com
-    - +.qhimgs3.com
-    - +.qhimgs4.com
-    - +.qhimgs5.com
-    - +.qhimgs6.com
-    - +.qhmsg.com
-    - +.qhres.com
-    - +.qhres2.com
-    - +.qhstatic.com
-    - +.qihoo.com
-    - +.qihoo.net
-    - +.qihucdn.com
-    - +.so.com
-    - +.sou.com
-    - +.xiaoluyouxuan.com
-    - +.xiaoluzhidian.com
-    - +.youhua.com
-    - +.360shuke.com
-    - +.qifu.com
-    - +.qifu.tech
-    - +.xjietiao.com
-    - +.zhaomishijie.com
-    - +.360-game.net
-    - +.qikoo.com
-    - +.qiku.com
-    - +.qikucdn.com
-    - +.starworldgames.com
-    - +.360-g.net
-    - +.yiwanzhushou.com
-    - +.woxihuan.com
-    - +.wztsy.com
-    - +.ctdns.net
-    - +.emoriko.com
-    - +.hupun.com
-    - +.newniu.com
-    - +.wanliniu.com
-    - +.ctdcdn.com
-    - +.51ping.com
-    - +.dianping.com
-    - +.dpfile.com
-    - +.maoyan.com
-    - +.meituan.com
-    - +.meituan.net
-    - +.mtyun.com
-    - +.qiandai.com
-    - +.sankuai.com
-    - +.100.me
-    - +.ddcorp.net
-    - +.ddfresh.net
-    - +.ddimg.mobi
-    - +.ddmaicai.net
-    - +.ddmc.mobi
-    - +.dduser.mobi
-    - +.ddxq.mobi
-    - +.imaicai.mobi
-    - +.hf-aw.com
-    - +.huafengaw.com
-    - +.weathercn.com
-    - +.mob.com
-    - +.dutils.com
-    - +.hiaiabc.com
-    - +.mobsdks.com
-    - +.tec73.com
-    - +.yksdks.com
-    - +.315dian.com
-    - +.doucang.com
-    - +.drp321.com
-    - +.erp321.com
-    - +.erp321.net
-    - +.jugongdan.com
-    - +.jushuitan.com
-    - +.jushuitan.net
-    - +.jushuitan-inc.com
-    - +.juxieyun.com
-    - +.scm121.com
-    - +.shopss.com
-    - +.shuiyaohuo.com
-    - +.surerp.com
-    - +.sursung.com
+    - +.focuschina.com
+    - +.made-in-china.com
+    - +.micstatic.com
+    - +.trademessenger.com
+    - +.vemic.com
+    - +.bydoceanauto.com
+    - +.catarc.tech
+    - +.dongchediapp.com
+    - +.dongchedi.com
+    - +.byd.com
+    - +.dcdapp.com
+    - +.sae-china.org
+    - +.12365auto.com
+    - +.autohome.com
+    - +.dcarvod.com
+    - +.autohome.tel
+    - +.dcarstatic.com
+    - +.d1ev.com
+    - +.touchev.com
+    - +.jiakaobaodian.com
+    - +.kakamobi.com
+    - +.maiche.com
+    - +.360che.com
+    - +.dcarlive.com
+    - +.xcarimg.com
+    - +.faw-vw.com
+    - +.geely.com
+    - +.dcarimg.com
+    - +.dcarapi.com
+    - +.lixiang.com
+    - +.xiaopeng.com
+    - +.bydglobal.com
+    - +.yccdn.com
+    - +.yiche.com
+    - +.cheyisou.com
+    - +.fangchengbao.com
+    - +.tengshiauto.com
+    - +.yangwangauto.com
+    - +.lynkco-test.com
+    - +.lynkco.com
+    - +.bitautoimg.com
+    - +.nio.com
+    - +.niohome.com
+    - +.zeekrgroup.com
+    - +.zeekrlife.com
+    - +.guazi.com
+    - +.guazistatic.com
+    - +.guazi.net
+    - +.izuche.com
+    - +.izuchebao.com
+    - +.wkzuche.com
+    - +.zuche.com
+    - +.zuchecdn.com
+    - +.bitauto.com
+    - +.ctzcdn.com
+    - +.ctyunwaf1.com
+    - +.ctyunwaf.com
+    - +.51ssl.com
+    - +.litessl.com
+    - +.myssl-uri.com
+    - +.myssl.com
+    - +.trustasia.com
+    - +.trustasia.net
+    - +.flyme.com
+    - +.flymeauto.com
+    - +.meizu.com
+    - +.mzres.com
     - +.twscholar.com
     - +.apabi.com
     - +.bjinfobank.com
@@ -2547,9 +2103,11 @@ payload:
     - +.chinaxiv.org
     - +.cqvip.com
     - +.xuexi365.com
-    - +.bayescom.com
+    - +.yiigle.com
     - +.uonline-sh.net
-    - +.paipaibang.com
+    - +.uonline-sh.com
+    - +.superlib.net
+    - +.sslibrary.com
     - +.chaoxing.cc
     - +.aichaoxing.com
     - +.chaoxing.com
@@ -2568,86 +2126,696 @@ payload:
     - +.zaifan.com
     - +.ylike.net
     - +.superlib.com
+    - +.ctyuninner.com
+    - +.cthcdn.com
+    - +.ctcdnov.net
+    - +.ctxirang.com
+    - +.ctxcdn.net
+    - +.chinaz.com
+    - +.chinaz.net
+    - +.casarte.com
+    - +.ehaier.com
+    - +.haier.com
+    - +.haier.net
+    - +.haiercash.com
+    - +.haiersmarthomes.com
+    - +.ctxcdn.com
+    - +.tclai.top
+    - +.tcl.com
+    - +.tcltech.com
+    - +.leiniao.com
+    - +.my7v.com
+    - +.hainanairlines.com
+    - +.hnacargo.com
+    - +.hnair.com
+    - +.capitalonline.net
+    - +.polyv.net
+    - +.videocc.net
+    - +.hecdn.net
+    - +.heweather.net
+    - +.qweather.com
+    - +.qweather.net
+    - +.qweatherapi.com
+    - +.coolab.top
+    - +.ctrender.com
+    - +.ctovcdn.com
+    - +.ctlcdn.net
+    - +.ctlcdn.com
+    - +.aocde.com
+    - +.chuangcache.com
+    - +.chuangcdn.com
+    - +.funcdn.com
+    - +.hydun.com
+    - +.jiashule.com
+    - +.jiasule.com
+    - +.bootcdn.net
+    - +.bootcss.com
+    - +.phpcomposer.com
+    - +.fastcdn.com
+    - +.bbbcdns.com
+    - +.dlgslb.net
+    - +.dwion.com
+    - +.acadn.com
+    - +.tlgslb.com
+    - +.flxdns.com
+    - +.qbox.me
+    - +.qiniu.com
+    - +.qiniucdn.com
+    - +.qiniudn.com
+    - +.qiniudns.com
+    - +.qiniup.com
+    - +.qnsdk.com
+    - +.qnssl.com
+    - +.staticfile.net
+    - +.staticfile.org
+    - +.aicdn.com
+    - +.upai.com
+    - +.upaiyun.com
+    - +.upcdn.net
+    - +.upyun.com
+    - +.oncdp.com
+    - +.51cdn.com
+    - +.8686c.com
+    - +.cdn20.com
+    - +.cdn30.org
+    - +.cdnmg.com
+    - +.chinanetcenter.com
+    - +.lxdns.com
+    - +.lxdns.info
+    - +.lxdns.net
+    - +.lxdns.org
+    - +.mwcdns.com
+    - +.mwcloudcdn.com
+    - +.npsv6.com
+    - +.ourdvsss.com
+    - +.qtlcdn.com
+    - +.qtlcdn.net
+    - +.speedws.info
+    - +.speedws.org
+    - +.wangsu.com
+    - +.wscdns.com
+    - +.wscdns.info
+    - +.wscdns.org
+    - +.wsdvs.com
+    - +.wsglb.com
+    - +.wsglb.net
+    - +.wswebcdn.com
+    - +.wswebpic.com
+    - +.baishan.com
+    - +.baishancloud.com
+    - +.qingcdn.com
+    - +.trpcdn.com
+    - +.trpcdn.net
+    - +.yundun.com
+    - +.saxyit.com
+    - +.cthcdn.net
+    - +.anmo.com
+    - +.djdjapp.com
+    - +.dongjiao.cc
+    - +.dongjiaoapp.com
+    - +.xiaohuanxiong.com
+    - +.meta.law
+    - +.liblib.tv
+    - +.rwkv.com
+    - +.tapnow.top
+    - +.diandianlife.top
+    - +.qianwen.com
+    - +.qianwenai.com
+    - +.qianwenaiapi.com
+    - +.askdiandian.com
+    - +.tongyi.com
+    - +.antafu.com
+    - +.antaq.com
+    - +.xiaomimimo.com
+    - +.xiaoaiassist.com
+    - +.miaibox.com
+    - +.appmiaoda.com
+    - +.faxingbao.com
+    - +.mcpworld.com
+    - +.z.ai
+    - +.zhipucn.com
+    - +.kimi.com
+    - +.hailuoai.com
+    - +.minimaxi.com
+    - +.xingyeai.com
+    - +.trae.guru
+    - +.liblib.art
+    - +.workbuddy.host
+    - +.tcwqqdy.guru
+    - +.mchost.guru
+    - +.baichuan-ai.com
+    - +.nia-teams.com
+    - +.namiso.com
+    - +.miaoyanai.com
+    - +.kechuangai.com
+    - +.kling-ai.com
+    - +.klingai.com
+    - +.tabbit.com
+    - +.clawhub-mirror.com
+    - +.xiezuocat.com
+    - +.aispeech.com
+    - +.dui.ai
+    - +.duiopen.com
+    - +.senseavatar.com
+    - +.sensetime.com
+    - +.chatterflycdn.com
+    - +.liblib.cloud
+    - +.zhiexa.com
+    - +.linka2a.net
+    - +.yzsgo.com
+    - +.shunjing.xin
+    - +.kakaxing.com
+    - +.favonis.cloud
+    - +.favonis.com
+    - +.favonis.space
+    - +.ai-indeed.com
+    - +.stepfun.com
+    - +.unisound.com
+    - +.deepseek.com
+    - +.deepseeksvc.com
+    - +.coze-dns-01.com
+    - +.coze.email
+    - +.coze.site
+    - +.cozeapp.net
+    - +.cozebuild.com
+    - +.cozecdn.com
+    - +.cozedeploy.com
+    - +.cozesdk.com
+    - +.dbbuilding.fun
+    - +.building.fun
+    - +.instreet.com
+    - +.doubao-dev.com
+    - +.doubao.com
+    - +.doubao.link
+    - +.doubaoapps.com
+    - +.doubaocdn.com
+    - +.maoxiangai.com
+    - +.myparallelstory.com
+    - +.oceancloudapi.com
+    - +.obriccloud.com
+    - +.obricclouddw.com
+    - +.pixeldance.com
+    - +.api-building.fun
+    - +.doudou.com
+    - +.mcbaas.work
+    - +.mcdemo.show
+    - +.ctgcdn.com
+    - +.ctdns.net
+    - +.ctdcdn.com
     - +.ctbcdn.com
+    - +.afdian.com
+    - +.afdian.net
+    - +.afdiancdn.com
+    - +.ifdian.net
+    - +.liepin.com
+    - +.lietou.com
+    - +.lietou-static.com
+    - +.aidaxue.com
+    - +.aifuwus.com
+    - +.iflydocs.com
+    - +.iflyhealth.com
+    - +.iflyink.com
+    - +.iflynote.com
+    - +.iflypix.com
+    - +.iflyrec.com
+    - +.iflyresearch.com
+    - +.iflysec.com
+    - +.iflytek.com
+    - +.xfinfr.com
+    - +.xfyousheng.com
+    - +.xf-yun.com
+    - +.xunfeihealthcare.com
+    - +.ets100.com
+    - +.zhixue.com
+    - +.changyan.com
+    - +.xunfeixxj.com
+    - +.taikang.com
+    - +.taikanglife.com
+    - +.taikangzhijia.com
+    - +.tkhealthcare.com
+    - +.jianshu.com
+    - +.jianshu.io
+    - +.jianshuapi.com
+    - +.openinstall.io
+    - +.openinstall.com
+    - +.linkflowtech.com
+    - +.360.com
+    - +.360.net
+    - +.360-jr.com
+    - +.360chou.com
+    - +.360daikuan.com
+    - +.360dlcdn.com
+    - +.360huzhubao.com
+    - +.360jie.com
+    - +.360jinrong.net
+    - +.360kan.com
+    - +.360kuai.com
+    - +.360os.com
+    - +.360qhcdn.com
+    - +.360safe.com
+    - +.360scdn.com
+    - +.360shouji.com
+    - +.360so.com
+    - +.360sou.com
+    - +.360sou.net
+    - +.360taojin.com
+    - +.360totalsecurity.com
+    - +.360tpcdn.com
+    - +.360tres.com
+    - +.360webcache.com
+    - +.360zqaq.com
+    - +.anquanke.com
+    - +.appjiagu.com
+    - +.baomitu.com
+    - +.dhrest.com
+    - +.haoso.com
+    - +.haosou.com
+    - +.haosou.net
+    - +.i360mall.com
+    - +.ludashi.com
+    - +.nicaifu.com
+    - +.nzwgs.com
+    - +.qh-cdn.com
+    - +.qhcdn.com
+    - +.qhimg.com
+    - +.qhimgs0.com
+    - +.qhimgs1.com
+    - +.qhimgs2.com
+    - +.qhimgs3.com
+    - +.qhimgs4.com
+    - +.qhimgs5.com
+    - +.qhimgs6.com
+    - +.qhmsg.com
+    - +.qhres.com
+    - +.qhres2.com
+    - +.qhstatic.com
+    - +.qihoo.com
+    - +.qihoo.net
+    - +.qihucdn.com
+    - +.so.com
+    - +.sou.com
+    - +.xiaoluyouxuan.com
+    - +.xiaoluzhidian.com
+    - +.youhua.com
+    - +.360shuke.com
+    - +.qifu.com
+    - +.qifu.tech
+    - +.xjietiao.com
+    - +.zhaomishijie.com
+    - +.360-game.net
+    - +.qikoo.com
+    - +.qiku.com
+    - +.qikucdn.com
+    - +.starworldgames.com
+    - +.360-g.net
+    - +.yiwanzhushou.com
+    - +.woxihuan.com
+    - +.wztsy.com
     - +.ctycdn.net
-    - +.3elife.net
-    - +.zuihuimai.com
-    - +.win8china.com
+    - +.laohu.com
+    - +.pwrd.com
+    - +.wanmei.com
+    - +.wmupd.com
+    - +.perfectlingo.com
+    - +.pwcinema.com
+    - +.111.com
+    - +.88.com
+    - +.jtjms-ae.com
+    - +.mamayz.com
+    - +.mykuaidi.com
+    - +.bestincapi.com
+    - +.800best.net
+    - +.56laile.com
+    - +.youyiwms.com
+    - +.800bestapi.com
+    - +.800bestapp.com
+    - +.baishinetwork.com
+    - +.best-inc.com
+    - +.bestincapp.com
+    - +.bestdataclub.com
+    - +.800best.com
+    - +.bestcrossborder.com
+    - +.linliyz.com
+    - +.qiancangwms.com
+    - +.qianyierp.com
+    - +.t1tms.com
+    - +.t8tms.com
+    - +.t9tms.com
+    - +.tnettms.com
+    - +.wangniuwms.com
+    - +.xinyuanfin.com
+    - +.youyierp.com
+    - +.youyitms.com
+    - +.stosolution.com
+    - +.deppon.com
+    - +.dpma.cc
+    - +.stointl.com
+    - +.yt0.cc
+    - +.yuantongyizhan.com
+    - +.kjwugx.com
+    - +.ytokj.com
+    - +.mumbuy365.com
+    - +.yto-jsd.com
+    - +.nellit.info
+    - +.nellit.net
+    - +.nellit.xyz
+    - +.yto-lgs.com
+    - +.gpall.net
+    - +.yto-lgs.net
+    - +.ytoluohan.xin
+    - +.yto.top
+    - +.yto.vip
+    - +.yto.xin
+    - +.ytoluohan.net
+    - +.ytoluohan.com
+    - +.yto56test.com
+    - +.bayescom.com
+    - +.ytoexpress.com
+    - +.apimkt.net
+    - +.paipaibang.com
+    - +.sto-express.com
+    - +.sfcar.hk
+    - +.sfbuy.com
+    - +.sfgy.org
+    - +.feng1.com
+    - +.cr-cts.com
+    - +.kuaidi.com
+    - +.tianxiajiameng.com
+    - +.yundaex.com
+    - +.cravatar.com
+    - +.yunda56.com
+    - +.yundalog.com
+    - +.yundaltl.com
+    - +.udalogistic.com
+    - +.ztoapp.com
+    - +.izto.com
+    - +.tuxi.com
+    - +.zt-express.com
+    - +.zto.com
+    - +.zto.net
+    - +.95311.com
+    - +.ztoglobal.com
+    - +.ztogroup.com
+    - +.ztoyh.com
+    - +.sf-international.com
+    - +.ibobscs.com
+    - +.56xiniao.com
+    - +.cainiao-inc.com
+    - +.cainiao.com
+    - +.cainiaoyizhan.com
+    - +.danniao.com
+    - +.dianwoda.com
+    - +.guoguo-app.com
+    - +.ugslb.net
+    - +.wenpai.org
+    - +.qqshuoshuo.com
+    - +.jtexpress.com
+    - +.upfos.com
+    - +.jtfulfillment.com
+    - +.guoocang.com
+    - +.jtjms-br.com
+    - +.jtjms-eg.com
+    - +.sf-cityrush.com
+    - +.jtjms-sa.com
+    - +.yl-scm.com
+    - +.jtjms-mx.com
+    - +.crscm.com
+    - +.jet-ego.com
+    - +.jet-logistics.com
+    - +.jetlogistic.com
+    - +.jtg2g.com
+    - +.jtexpress.top
+    - +.sf-airlines.com
+    - +.rongechain.com
+    - +.sf-saas.com
+    - +.ckd.im
+    - +.kd100.com
+    - +.kuaidi100.com
+    - +.kuaidilab.com
+    - +.sf-financial.com
     - +.win7china.com
     - +.saayaa.com
     - +.ruanmei.com
-    - +.mihuashi.com
-    - +.tianpeng.com
-    - +.zbj.com
-    - +.zbjdev.com
-    - +.zbjimg.com
-    - +.zhubajie.com
-    - +.narwal.com
-    - +.narwaltech.com
-    - +.tongfangpc.com
-    - +.mechrevo.com
     - +.lapin365.com
-    - +.jinshuju.net
-    - +.jinshujucdn.com
-    - +.jsj.top
+    - +.ithome.com
+    - +.cooldock.com
+    - +.6655.com
+    - +.win8china.com
+    - +.zuihuimai.com
+    - +.xinmeng.info
+    - +.jwview.com
+    - +.cnsimg.net
+    - +.chinaqw.com
+    - +.chinanews.com
+    - +.xinhuazhiyun.com
+    - +.xinhuaxmt.com
+    - +.xinhuanet.com
+    - +.shuwen.com
+    - +.renren.com
+    - +.renren-inc.com
     - +.8btc.com
     - +.bystack.com
     - +.chainnode.com
     - +.matpool.com
     - +.matpool.net
+    - +.hanyi.com
+    - +.hellowebfont.com
+    - +.hihocoder.com
+    - +.yundouxueyuan.com
+    - +.lingkou.com
+    - +.51nod.com
+    - +.acwing.com
+    - +.adacpp.com
+    - +.lingkou.xyz
+    - +.leetcode-cn.com
+    - +.jisuanke.com
+    - +.kidsccshow.com
+    - +.oi-wiki.com
+    - +.uoj.ac
+    - +.vijos.org
+    - +.xmoj.tech
+    - +.newssc.org
+    - +.intsig.com
+    - +.intsig.net
+    - +.camscanner.com
+    - +.camcard.com
+    - +.qixin.com
+    - +.tendcloud.com
+    - +.talkingdata.com
+    - +.talkinggame.com
+    - +.cpatrk.net
+    - +.ebtrust.com
+    - +.ebfortune.com
+    - +.eb-ind.com
+    - +.ebasset.com
+    - +.ebchina.com
+    - +.ebchinaintl.com
+    - +.ceblease.com
+    - +.ebfcn.com
+    - +.sunlife-everbright.com
+    - +.cebbank.com
+    - +.ebscn-am.com
+    - +.ebscn.com
+    - +.everbright.com
+    - +.secec.com
+    - +.bjyouth.net
+    - +.sqqnh.org
+    - +.cnfin.com
+    - +.315dian.com
+    - +.doucang.com
+    - +.drp321.com
+    - +.erp321.com
+    - +.erp321.net
+    - +.jugongdan.com
+    - +.jushuitan.com
+    - +.jushuitan.net
+    - +.jushuitan-inc.com
+    - +.juxieyun.com
+    - +.scm121.com
+    - +.shopss.com
+    - +.shuiyaohuo.com
+    - +.surerp.com
+    - +.sursung.com
+    - +.aitcfw.com
+    - +.aizgtc.com
+    - +.hangzhouyq.com
+    - +.zgxytc.com
+    - +.zgzsa.com
+    - +.zhonshian.com
+    - +.zjzsa.com
+    - +.yeyoucdn.com
     - +.jbcz.tv
     - +.jibencaozuo.com
-    - +.ithome.com
-    - +.ziroom.com
-    - +.ziroomapartment.com
-    - +.vaptcha.com
-    - +.vaptcha.net
-    - +.midea.com
-    - +.irsnp.com
-    - +.littleswan.com
-    - +.meizgd.com
-    - +.mideaepayuat.com
-    - +.msmartlife.com
-    - +.smartmidea.net
-    - +.xiaomaigui.com
-    - +.cooldock.com
-    - +.6655.com
-    - +.moonvy.com
-    - +.moonvy.cool
-    - +.114blog.com
-    - +.4thworkshop.com
-    - +.aloys233.top
-    - +.fanmingming.com
-    - +.huangyuhui.net
-    - +.gmya.net
-    - +.lg3000.top
-    - +.lovestu.com
-    - +.misaka-net.top
-    - +.moliranran.com
-    - +.mryys.com
-    - +.mysqil.com
-    - +.mystery0.vip
-    - +.pljzy.top
-    - +.runningcheese.com
-    - +.soulteary.com
-    - +.tianhw.top
-    - +.topwd.top
-    - +.vtdd.vip
-    - +.zway.top
-    - +.hisense-home.com
-    - +.hisense.com
-    - +.hisensehitachi.com
-    - +.hisensekf.com
-    - +.hismarttv.com
-    - +.juhaokan.org
-    - +.vidda.tv
-    - +.ifengweekly.com
-    - +.hihonor.com
-    - +.hihonorcdn.com
-    - +.hihonorcloud.com
-    - +.honor.com
-    - +.honorfile.com
-    - +.fengedu.com
+    - +.yeyou.com
+    - +.junlebaoruye.com
+    - +.haidilao.com
+    - +.hdlcdns.com
+    - +.kiwa-tech.com
+    - +.heytea.com
+    - +.lppzimg.com
+    - +.imcoming.com
+    - +.imcome.net
+    - +.meican.com
+    - +.meicanstatic.com
+    - +.nongfuspring.com
+    - +.lppz.com
+    - +.517lppz.com
+    - +.whhhealth.com
+    - +.shuxinyc.com
+    - +.mxbc.com
+    - +.mxbc.net
+    - +.yyds.co
+    - +.luckincoffeecdn.com
+    - +.hwwt8.com
+    - +.lkcoffee.com
+    - +.yumchina.com
+    - +.qmai.com
+    - +.zymls.com
+    - +.anlaiye.com
+    - +.vipbcw.com
+    - +.cofco.com
+    - +.hnlshm.com
+    - +.chinabdh.com
+    - +.4008117117.com
+    - +.brightdairy.com
+    - +.brighticecream.com
+    - +.chinacow.com
+    - +.yili.com
+    - +.busyming.com
+    - +.telunsu.net
+    - +.3songshu.com
+    - +.qiaqiafood.com
+    - +.shuanghui.net
+    - +.micun.com
+    - +.playcool.com
+    - +.cy.com
+    - +.changyou.com
+    - +.1ycdn.com
+    - +.1y.com
+    - +.17173cdn.com
+    - +.17173.com
+    - +.kuaizhan.com
+    - +.56img.com
+    - +.56.com
+    - +.caiyunai.com
+    - +.caiyunapp.com
+    - +.caiyuncdn.com
+    - +.colorfulclouds.com
+    - +.colorfulclouds.net
+    - +.xiaomengai.com
+    - +.mob.com
+    - +.dutils.com
+    - +.hiaiabc.com
+    - +.mobsdks.com
+    - +.tec73.com
+    - +.yksdks.com
+    - +.china-tower.com
+    - +.tower0788.com
+    - +.sohucs.com
+    - +.123278.com
+    - +.123294.com
+    - +.lanzouf.com
+    - +.123641.com
+    - +.123842.com
+    - +.123860.com
+    - +.123912.com
+    - +.123952.com
+    - +.123957.com
+    - +.lanzouh.com
+    - +.123pan.com
+    - +.123panpay.com
+    - +.guangyacdn.com
+    - +.guangyapan.com
+    - +.sq.cc
+    - +.ctfile.com
+    - +.feimaoyun.com
+    - +.filez.com
+    - +.jianguoyun.com
+    - +.anxia.com
+    - +.116cd.net
+    - +.lanzoug.com
+    - +.share123.top
+    - +.weiyun.com
+    - +.116cd.com
+    - +.yunpan.com
+    - +.alipan.com
+    - +.aliyundrive.cloud
+    - +.aliyundrive.com
+    - +.aliyundrive.net
+    - +.c-t.work
+    - +.cowcs.com
+    - +.cowtransfer.com
+    - +.baidupan.com
+    - +.ilanzou.com
+    - +.lanosso.com
+    - +.lanrar.com
+    - +.lanzou.com
+    - +.lanzoub.com
+    - +.lanzouc.com
+    - +.lanzoue.com
+    - +.123624.com
+    - +.115vod.com
+    - +.123254.com
+    - +.lanzoui.com
+    - +.lanzouj.com
+    - +.lanzouk.com
+    - +.lanzoul.com
+    - +.lanzoum.com
+    - +.lanzouo.com
+    - +.lanzoup.com
+    - +.lanzouq.com
+    - +.lanzous.com
+    - +.lanzout.com
+    - +.lanzouu.com
+    - +.lanzouv.com
+    - +.lanzouw.com
+    - +.lanzoux.com
+    - +.lanzouy.com
+    - +.lanzov.com
+    - +.woozooo.com
+    - +.wenshushu.com
+    - +.123245.com
+    - +.wenxiaozhan.com
+    - +.wenxiaozhan.net
+    - +.wss.cc
+    - +.wss.email
+    - +.wss.ink
+    - +.wss.pet
+    - +.wss.show
+    - +.wss.zone
+    - +.115.com
+    - +.115cdn.com
+    - +.115cdn.net
+    - +.115cloud.com
+    - +.115cloud.net
+    - +.115img.com
+    - +.115meta.com
+    - +.sohu.com
+    - +.3elife.net
+    - +.wsoso.com
+    - +.xinchacha.com
+    - +.aiqicha.com
+    - +.x315.com
+    - +.qizhidao.com
+    - +.qichamao.com
+    - +.tianyancha.com
+    - +.qcc.com
+    - +.qichacha.com
+    - +.jindidata.com
+    - +.21jingji.com
+    - +.gree.com
+    - +.greeyun.com
+    - +.kinghomechina.com
+    - +.zhlyen.com
+    - +.landian.xyz
+    - +.landian.vip
+    - +.jzfz.net
+    - +.sumkoo.com
+    - +.sumkoo.net
+    - +.veeqi.net
+    - +.wenmingban.com
+    - +.landiannews.com
+    - +.lancdn.com
     - +.kanimg.com
     - +.sandai.net
     - +.thunderurl.com
@@ -2658,8 +2826,6 @@ payload:
     - +.thundercdn.com
     - +.xycloud.com
     - +.xycdn.com
-    - +.guangyacdn.com
-    - +.guangyapan.com
     - +.shgsec.com
     - +.guodu.com
     - +.chinahtz.com
@@ -2749,330 +2915,41 @@ payload:
     - +.ztfsec.com
     - +.99fund.com
     - +.abc-ca.com
+    - +.landian.news
+    - +.tmtpost.com
+    - +.lanjinger.com
+    - +.jingpt.com
+    - +.jiemian.com
+    - +.cailianpress.com
+    - +.chaindd.com
+    - +.ynet.com
+    - +.wfdata.club
+    - +.weiphone.net
+    - +.fengimg.com
+    - +.feng.com
+    - +.ifengweekly.com
+    - +.fengedu.com
     - +.ifengimg.com
     - +.ifeng.com
     - +.fengcx.com
-    - +.xinhuazhiyun.com
-    - +.xinhuaxmt.com
-    - +.xinhuanet.com
-    - +.shuwen.com
-    - +.newssc.org
-    - +.cnfin.com
-    - +.sohu.com
-    - +.sohucs.com
-    - +.56.com
-    - +.56img.com
-    - +.kuaizhan.com
-    - +.17173.com
-    - +.17173cdn.com
-    - +.1y.com
-    - +.1ycdn.com
-    - +.changyou.com
-    - +.cy.com
-    - +.playcool.com
-    - +.yeyou.com
-    - +.livechina.com
-    - +.21jingji.com
-    - +.ottcn.com
-    - +.ipanda.com
-    - +.cctv.com
-    - +.icntvcdn.com
-    - +.cmgadx.com
-    - +.chinaott.com
-    - +.chinalive.com
-    - +.cctvpic.com
-    - +.cctv4g.com
-    - +.36krcnd.com
-    - +.skyworth.com
-    - +.skyworthbox.com
-    - +.skyworthdigital.com
-    - +.skyworthiot.com
-    - +.xiaopaitech.com
-    - +.coocaa.com
-    - +.coocaatv.com
-    - +.ahitv.com
-    - +.cqccn.com
-    - +.sc96655.com
-    - +.isxtv.com
-    - +.sdgdwljt.com
-    - +.36krcdn.com
-    - +.36kr.com
-    - +.36linkr.com
-    - +.ubuntukylin.com
-    - +.tjstats.com
-    - +.ejoy.com
-    - +.jinrishici.com
-    - +.kaihong.com
-    - +.oend.net
-    - +.openeuler.org
-    - +.openvela.com
-    - +.pingcode.com
-    - +.tipdm.org
-    - +.weboss.hk
-    - +.zuidaima.com
-    - +.hiascend.com
-    - +.teleows.com
-    - +.gneec.com
-    - +.hiclc.com
-    - +.gneec3.com
-    - +.gneec4.com
-    - +.gneec7.com
-    - +.harmonyos.com
-    - +.devui.design
-    - +.hikunpeng.com
-    - +.saasops.tech
-    - +.hikunpeng.net
-    - +.hisilicon.com
-    - +.owsgo.com
-    - +.huaweiapaas.com
-    - +.juejin.im
-    - +.xitu.io
-    - +.asktug.com
-    - +.pingcap.com
-    - +.tidb.ai
-    - +.tidb.net
-    - +.tidbcloud.com
-    - +.tikv.org
-    - +.openmidas.com
-    - +.qq.design
-    - +.qqgamedesign.com
-    - +.tencent-cloud.com
-    - +.tencent.design
-    - +.tencentcloud.com
-    - +.iteye.com
-    - +.wegamedeveloper.com
-    - +.weixinbridge.com
-    - +.weui.io
-    - +.cnb.cool
-    - +.cnb.space
-    - +.aardio.com
-    - +.coding.net
-    - +.openkylin.top
-    - +.coding.me
-    - +.cocos.com
-    - +.cnblogs.vip
-    - +.csdn.com
-    - +.csdn.net
-    - +.codechina.net
-    - +.kaifayun.com
-    - +.gitcode.com
-    - +.gitcode.net
-    - +.atomgit.com
-    - +.goproxy.io
-    - +.jinglingbiaozhu.com
-    - +.houyicaiji.com
-    - +.dengguobi.com
-    - +.baltamatica.com
-    - +.aixcoder.com
-    - +.nnthink.com
-    - +.apifox.com
-    - +.blogjava.net
-    - +.cnblogs.com
-    - +.csto.com
-    - +.cnitblog.com
-    - +.cnweblog.com
-    - +.cppblog.com
-    - +.phpweblog.net
-    - +.teachblog.net
-    - +.segmentfault.com
-    - +.sifou.com
-    - +.oschina.net
-    - +.gitee.com
-    - +.gitee.io
-    - +.giteeusercontent.com
-    - +.moark.com
-    - +.pgyer.com
-    - +.tracup.com
-    - +.frontjs.com
-    - +.ruby-china.org
-    - +.rubyconfchina.org
-    - +.sxlcdn.com
-    - +.apipost.net
-    - +.baltamatica.net
-    - +.36dianping.com
-    - +.yeyoucdn.com
-    - +.feng.com
-    - +.fengimg.com
+    - +.oeeee.com
+    - +.nfzmy.com
+    - +.nfpeople.com
+    - +.infzm.com
+    - +.southcn.com
+    - +.nfnews.com
+    - +.72whys.com
+    - +.checkzeit.com
+    - +.tivitv.com
     - +.zhiguf.com
-    - +.renren.com
-    - +.renren-inc.com
-    - +.95015.com
-    - +.qianxin.com
-    - +.qianxincdn.com
-    - +.seclab.online
-    - +.tianshucup.com
     - +.zhichanli.com
     - +.zgjtb.com
-    - +.taikang.com
-    - +.taikanglife.com
-    - +.taikangzhijia.com
-    - +.tkhealthcare.com
-    - +.keboyunxiao.com
-    - +.xkw.com
-    - +.yushiyan.net
-    - +.xuetangx.com
-    - +.chesicc.com
-    - +.chesicc.net
-    - +.rainclassroom.com
-    - +.yeshj.com
-    - +.hujiang.com
-    - +.liulishuo.com
-    - +.cctalk.com
-    - +.17zuoye.net
-    - +.17zuoye.com
-    - +.gfbzb.com
-    - +.pmphmooc.com
-    - +.openlearning.com
-    - +.gfbzb.net
-    - +.icourse163.org
-    - +.qgzb.net
-    - +.cnmooc.org
-    - +.zbbm.net
-    - +.chinesemooc.org
-    - +.kuaiduizuoye.com
-    - +.zybang.com
-    - +.diyifanwen.com
-    - +.zuowen8.com
-    - +.zuowenjun.com
-    - +.zuowenku.net
-    - +.zuowenwang.net
-    - +.zuoyebang.com
-    - +.21cnjy.com
-    - +.91yunxiao.com
-    - +.aiyunxiao.com
-    - +.haofenshu.com
-    - +.iyunxiao.com
-    - +.yunxiao.com
-    - +.baicizhan.com
-    - +.baicizhan.org
-    - +.bczcdn.com
-    - +.banxiaoer.com
-    - +.banxiaoer.net
-    - +.baoxuexiedu.com
-    - +.lxzwedu.com
-    - +.stzy.com
-    - +.beie.org
-    - +.biyehome.net
-    - +.burningvocabulary.com
-    - +.centuryenglish.com
-    - +.dcshfu.com
-    - +.dearedu.com
-    - +.dgjy.net
-    - +.duifene.com
-    - +.dxsbb.com
-    - +.eduei.com
-    - +.eoffcn.com
-    - +.jinrongren.net
-    - +.offcn.com
-    - +.zggqzp.com
-    - +.zgjsks.com
-    - +.zgsydw.com
-    - +.ezijing.com
-    - +.gaodun.com
-    - +.gwy.com
-    - +.gaotu100.com
-    - +.gsxcdn.com
-    - +.gsxtj.com
-    - +.gaojidata.com
-    - +.gk100.com
-    - +.guojibk.com
-    - +.gzasc.com
-    - +.hanyuguoxue.com
-    - +.huatu.com
-    - +.sydw8.com
-    - +.huijiaoyun.com
-    - +.ictbda.com
-    - +.zuoyebang.cc
-    - +.j-test.com
-    - +.nattest-china.com
-    - +.jyeoo.com
-    - +.jyeoo.net
-    - +.jzagile.com
-    - +.gaodunwangxiao.com
-    - +.hjapi.com
-    - +.llsapp.com
-    - +.llscdn.com
-    - +.llsserver.com
-    - +.magedu.com
-    - +.maimemo.com
-    - +.maimemostatus.com
-    - +.markji.com
-    - +.mddclass.com
-    - +.sksight.com
-    - +.neoscholar.com
-    - +.neoschool.com
-    - +.oldboyedu.com
-    - +.pigai.org
-    - +.qingtingai.net
-    - +.53inside.com
-    - +.53zaixian.com
-    - +.quyixian.com
-    - +.fenbilantian.com
-    - +.saduck.top
-    - +.szu.app
-    - +.szu.moe
-    - +.tesoon.com
-    - +.weilaiyunxiao.com
-    - +.winyoungreading.com
-    - +.wjwai.com
-    - +.zysn.net
-    - +.x-cloud.cc
-    - +.xiyouyingyu.com
-    - +.ketangpai.com
-    - +.zxxk.com
-    - +.yangcong345.com
-    - +.yangcongxueyuan.com
-    - +.yunzhuxue.com
-    - +.ystbds.com
-    - +.yooc.me
-    - +.zggx100.com
-    - +.zhan.com
-    - +.zhihuishu.com
-    - +.zjzs.net
-    - +.qianxuecloud.com
-    - +.qianxueyunke.com
-    - +.zhixingyunke.com
-    - +.applysquare.com
-    - +.applysquare.net
-    - +.hugecore.net
-    - +.shareintelli.com
-    - +.mojidict.com
-    - +.100tal.com
-    - +.aoshu.com
-    - +.eduu.com
-    - +.eduuu.com
-    - +.gaokao.com
-    - +.kmf.com
-    - +.speiyou.com
-    - +.tal.com
-    - +.xesimg.com
-    - +.xueersi.com
-    - +.youjiao.com
-    - +.zhongkao.com
-    - +.zuowen.com
-    - +.muchong.com
-    - +.xmcimg.com
-    - +.koocdn.com
-    - +.koolearn.com
-    - +.koopass.com
-    - +.schoopia.com
-    - +.tongxuepie.com
-    - +.baydn.com
-    - +.shanbay.com
-    - +.banmaaike.com
-    - +.xiaoyuankousuan.com
-    - +.ybccode.com
-    - +.yuanfudao.com
-    - +.yuansouti.com
-    - +.yuantiku.com
-    - +.fenbi.com
-    - +.fenbike.com
     - +.zealer.com
     - +.yemacaijing.com
     - +.ycwb.com
     - +.yzwb.net
     - +.yangtse.com
-    - +.weiphone.net
+    - +.tmtsmartlife.com
     - +.xilu.com
     - +.xhby.net
     - +.woshipm.com
@@ -3081,19 +2958,183 @@ payload:
     - +.upsort.com
     - +.toodaylab.com
     - +.tidesight.com
-    - +.wfdata.club
-    - +.meitu.com
-    - +.meitudata.com
-    - +.kaipai.com
-    - +.meipai.com
-    - +.meituxiuxiu.com
-    - +.meiyan.com
-    - +.miraclevision.com
-    - +.roboneo.com
-    - +.whee.com
-    - +.china-tower.com
-    - +.tower0788.com
+    - +.tmtsmartrun.com
+    - +.wxsbank.com
+    - +.psbc.com
+    - +.unionpaysecure.com
+    - +.bankcomm.com
+    - +.unionpay.com
+    - +.unionpay.net
+    - +.cdrcb.com
+    - +.cdrcbank.com
+    - +.webank.com
+    - +.95516.net
+    - +.unionpayintl.com
+    - +.chinaunionpay.com
+    - +.abchina.com
+    - +.chinaums.com
+    - +.ibangbank.com
+    - +.chinapay.com
+    - +.95516.com
+    - +.newupbank.com
+    - +.chinaunionpay.net
+    - +.suzhoubank.com
+    - +.whccb.com
+    - +.kcbebank.com
+    - +.shrbank.com
+    - +.webankcdn.net
+    - +.tctpwebankcdn.net
+    - +.xwbank.com
+    - +.95508.com
+    - +.csxbank.com
+    - +.fbank.com
+    - +.wbweilicai.com
+    - +.zgcbank.com
+    - +.yillionbank.com
+    - +.z-bank.com
+    - +.ymbank.com
+    - +.suningbank.com
+    - +.xa-bank.com
     - +.techwalker.com
+    - +.aiganggu.com
+    - +.takungpao.com
+    - +.szpgm.com
+    - +.sznews.com
+    - +.szhk.com
+    - +.stockstar.com
+    - +.sspai.com
+    - +.southmoney.com
+    - +.sootoo.com
+    - +.solidot.org
+    - +.snxw.com
+    - +.shedunews.net
+    - +.shangyexinzhi.com
+    - +.sfccn.com
+    - +.secrss.com
+    - +.miaomiaoz.com
+    - +.miaomiaozhe.com
+    - +.cnsuning.com
+    - +.suning.com
+    - +.suningcloud.com
+    - +.suningestate.com
+    - +.suningholdings.com
+    - +.feidee.com
+    - +.feidee.net
+    - +.ssjlicai.com
+    - +.sui.com
+    - +.95504.net
+    - +.95504test.com
+    - +.cnmstl.net
+    - +.fofa.so
+    - +.t00ls.cc
+    - +.t00ls.net
+    - +.tools.team
+    - +.b3log.org
+    - +.b3logfile.com
+    - +.hacpai.com
+    - +.ld246.com
+    - +.mihuashi.com
+    - +.emoriko.com
+    - +.airnut.com
+    - +.moji.com
+    - +.moji001.com
+    - +.moji002.com
+    - +.mojicdn.com
+    - +.mojichina.com
+    - +.pddcdn.com
+    - +.pddim.com
+    - +.pddpic.com
+    - +.pddugc.com
+    - +.pinduoduo.com
+    - +.pinduoduo.net
+    - +.yangkeduo.com
+    - +.ziroom.com
+    - +.ziroomapartment.com
+    - +.kechuang.org
+    - +.kexinshe.com
+    - +.chinaso.com
+    - +.moonvy.com
+    - +.moonvy.cool
+    - +.zdnscloud.biz
+    - +.zdnscloud.com
+    - +.zdnscloud.info
+    - +.zdnscloud.net
+    - +.sctv.com
+    - +.sctv-tf.com
+    - +.scgchc.com
+    - +.qzwb.com
+    - +.midea.com
+    - +.irsnp.com
+    - +.littleswan.com
+    - +.meizgd.com
+    - +.mideaepayuat.com
+    - +.msmartlife.com
+    - +.smartmidea.net
+    - +.xiaomaigui.com
+    - +.qingdaochina.org
+    - +.qianzhan.com
+    - +.51job.com
+    - +.51jobcdn.com
+    - +.yingjiesheng.com
+    - +.yingjiesheng.net
+    - +.qingdaonews.com
+    - +.agora.io
+    - +.agoralab.co
+    - +.easemob.com
+    - +.vaptcha.com
+    - +.vaptcha.net
+    - +.chnppmuseum.com
+    - +.ule.com
+    - +.ulecdn.com
+    - +.chinapost-life.com
+    - +.ctvpost.com
+    - +.youcash.com
+    - +.cnpsec.com
+    - +.ql1d.com
+    - +.qiluyidian.net
+    - +.qbitai.com
+    - +.przwt.com
+    - +.pingwest.com
+    - +.danjuanfunds.com
+    - +.jutongbao.online
+    - +.jutongbao.top
+    - +.daojia.com
+    - +.kaoshibao.com
+    - +.5858.com
+    - +.58antenna.com
+    - +.ganjistatic1.com
+    - +.58che.com
+    - +.58corp.com
+    - +.58dns.org
+    - +.58lovepet.com
+    - +.58uxd.com
+    - +.58.com
+    - +.58xinghuo.com
+    - +.58xueche.com
+    - +.ajkimg.com
+    - +.anjuke.com
+    - +.anjukestatic.com
+    - +.chinahr.com
+    - +.chrstatic.com
+    - +.ganji.com
+    - +.58ganji-corp.com
+    - +.jxksw.net
+    - +.jxedt.com
+    - +.58ganji.com
+    - +.xinchong.com
+    - +.xueche.com
+    - +.zhuancorp.com
+    - +.zhuaninc.com
+    - +.zhuanspirit.com
+    - +.zhuanstatic.com
+    - +.zhuanzhuan.com
+    - +.zhaoliangji.com
+    - +.zhaoliangjipc.com
+    - +.qpmcn.com
+    - +.diandao.org
+    - +.zaixiankaoshi.com
+    - +.peopleapp.com
+    - +.imedao.com
     - +.dji.com
     - +.dji.ink
     - +.dji.net
@@ -3104,103 +3145,63 @@ payload:
     - +.djiservice.org
     - +.skypixel.com
     - +.robomaster.com
-    - +.jzfz.net
-    - +.sumkoo.com
-    - +.sumkoo.net
-    - +.veeqi.net
-    - +.wenmingban.com
-    - +.cailianpress.com
-    - +.takungpao.com
-    - +.laohu.com
-    - +.pwrd.com
-    - +.wanmei.com
-    - +.wmupd.com
-    - +.perfectlingo.com
-    - +.pwcinema.com
-    - +.111.com
-    - +.88.com
-    - +.aitcfw.com
-    - +.aizgtc.com
-    - +.hangzhouyq.com
-    - +.zgxytc.com
-    - +.zgzsa.com
-    - +.zhonshian.com
-    - +.zjzsa.com
-    - +.szpgm.com
-    - +.apimkt.net
-    - +.cdndo.com
-    - +.clk1.top
-    - +.ecloud-gdu.com
-    - +.iprdp.net
-    - +.ipssh.net
-    - +.me1.ltd
-    - +.slk1.net
-    - +.u-cdn.net
-    - +.ucgslb.com
-    - +.ucgslb.info
-    - +.ucgslb.net
-    - +.ucgslb.top
-    - +.ucloud-edm.com
-    - +.ucloud365.com
-    - +.ucloudadmin.com
-    - +.ucloudapi.com
-    - +.ucloudgda.com
-    - +.ucloudnaming.com
-    - +.ucloudnaming.info
-    - +.ucloudnaming.net
-    - +.ucloudoss.com
-    - +.ucloudstack.com
-    - +.ucloudstack.net
-    - +.ucloudstor.com
-    - +.ucloudufile.com
-    - +.ucnaming.com
-    - +.ucnaming.info
-    - +.ucnaming.net
-    - +.uewaf.com
-    - +.ufileos.com
-    - +.ugslb.com
-    - +.ugslb.info
-    - +.ugslb.net
-    - +.ugslb.top
-    - +.ugslb2.net
-    - +.uhasadmin.com
-    - +.unaming.info
-    - +.unaming.net
-    - +.uslk.net
-    - +.uucl.vip
-    - +.sznews.com
-    - +.szhk.com
-    - +.chinaz.com
-    - +.chinaz.net
-    - +.zdnscloud.biz
-    - +.zdnscloud.com
-    - +.zdnscloud.info
-    - +.zdnscloud.net
-    - +.stockstar.com
-    - +.sspai.com
-    - +.southmoney.com
-    - +.sootoo.com
-    - +.beisen.com
-    - +.beisenapp.com
-    - +.beisencloud.com
-    - +.beisenpaas.com
-    - +.bsurl.cc
-    - +.zhiye.com
-    - +.hik-cloud.com
-    - +.hik-express.com
-    - +.hikiot.com
-    - +.hikmall.com
-    - +.hikvision.com
-    - +.eziot.com
-    - +.ezviz.com
-    - +.ys7.com
-    - +.nubia.com
-    - +.redmagic.com
-    - +.ztedevices.com
-    - +.ztemall.com
-    - +.ztems.com
-    - +.solidot.org
-    - +.inkwai.com
+    - +.saraba1st.com
+    - +.stage1st.com
+    - +.sojump.com
+    - +.wjx.com
+    - +.wjx.top
+    - +.hisense-home.com
+    - +.hisense.com
+    - +.hisensehitachi.com
+    - +.hisensekf.com
+    - +.hismarttv.com
+    - +.juhaokan.org
+    - +.vidda.tv
+    - +.pcpop.com
+    - +.narwal.com
+    - +.narwaltech.com
+    - +.apusic.com
+    - +.bigdataxy.com
+    - +.cargeer.com
+    - +.guanyiyun.com
+    - +.jdy.com
+    - +.kdfpy.com
+    - +.kdzwy.com
+    - +.kingdee.com
+    - +.kingdeect.com
+    - +.kingdeepay.com
+    - +.wojiacloud.com
+    - +.yundeeiot.com
+    - +.yunzhijia.com
+    - +.gepush.com
+    - +.getui.com
+    - +.getui.net
+    - +.igehuo.com
+    - +.igetui.com
+    - +.igexin.com
+    - +.asklink.com
+    - +.feihengip.com
+    - +.oray.com
+    - +.oray.net
+    - +.orayer.com
+    - +.orayimg.com
+    - +.sunlogin.net
+    - +.privateapi.xyz
+    - +.todesk.com
+    - +.nlark.com
+    - +.yuque.com
+    - +.shimo.im
+    - +.shimonote.com
+    - +.tower.im
+    - +.tritoninfo.net
+    - +.xiumi.us
+    - +.xiumius.com
+    - +.worktile.com
+    - +.xedge.cc
+    - +.glxcc.net
+    - +.xn0.cc
+    - +.ganjiangvpn.com
+    - +.douyinliving.com
     - +.yeshen.com
     - +.aisee.tv
     - +.atianqi.com
@@ -3302,32 +3303,173 @@ payload:
     - +.dataeye.com
     - +.gameres.com
     - +.gamewower.com
-    - +.msstatic.com
+    - +.aixifan.com
     - +.gcores.com
-    - +.huya.com
-    - +.vgtime.com
-    - +.taomee.com
+    - +.acfunchina.net
+    - +.acfunchina.com
     - +.juxia.com
     - +.nadianshi.com
-    - +.61.com
+    - +.acfun.net
     - +.sgamer.com
     - +.shoutanjjj.com
     - +.youxichaguan.com
     - +.youxiputao.com
     - +.youxituoluo.com
-    - +.douyu.com
-    - +.douyu.tv
-    - +.douyuscdn.com
-    - +.douyutv.com
-    - +.edgesrv.com
-    - +.kkmh.com
-    - +.kuaikanmanhua.com
-    - +.v3mh.com
-    - +.91q.com
-    - +.dmhmusic.com
-    - +.showstart.com
-    - +.taihe.com
-    - +.th-music.com
+    - +.xhlsgs.com
+    - +.123u.com
+    - +.37wanimg.com
+    - +.7k7k.com
+    - +.9xgame.com
+    - +.astral-vector.com
+    - +.66rpg.com
+    - +.cgyouxi.com
+    - +.duoyi.com
+    - +.duoyiwangluo.com
+    - +.ygduoyi.com
+    - +.feihuo.com
+    - +.forevernine.com
+    - +.fxt365.com
+    - +.gameabc.com
+    - +.gamemei.com
+    - +.happyelements.com
+    - +.leyuansu.com
+    - +.heavenlywind.cc
+    - +.sanguosha.com
+    - +.huanle.com
+    - +.hyhudong.com
+    - +.juwan.com
+    - +.ku25.com
+    - +.ledu.com
+    - +.lezi.com
+    - +.longtugame.com
+    - +.lovengame.com
+    - +.manjuu.com
+    - +.morefreegame.com
+    - +.tuyoo.com
+    - +.papegames.com
+    - +.sdo.com
+    - +.shengqugames.com
+    - +.zjshulong.com
+    - +.tanwan.com
+    - +.zx.com
+    - +.tgpro.top
+    - +.tgprocs.net
+    - +.wahlap.net
+    - +.7road.com
+    - +.wan.com
+    - +.yingxiong.com
+    - +.shyxhy.com
+    - +.heroesports.com
+    - +.winegame.net
+    - +.wo1wan.com
+    - +.ycgame.com
+    - +.zt-g.com
+    - +.ztgame.com
+    - +.mhystatic.com
+    - +.mihayo.com
+    - +.mihayou.com
+    - +.mihoyo.com
+    - +.mihoyocg.com
+    - +.mihoyogift.com
+    - +.mihoyomall.com
+    - +.miyoushe.com
+    - +.benghuai.com
+    - +.bh3.com
+    - +.bhsr.com
+    - +.themisweeps.com
+    - +.yuanshen.com
+    - +.juequling.com
+    - +.tiancity.com
+    - +.tiancitycdn.com
+    - +.vrzwk.com
+    - +.vrzwk.net
+    - +.vrzwk.top
+    - +.dobest.com
+    - +.langrenclub.com
+    - +.twyxh.com
+    - +.37wan.net
+    - +.xinwuji.com
+    - +.yokagames.com
+    - +.yokaverse.com
+    - +.zhuoyou.com
+    - +.3304399.com
+    - +.3304399.net
+    - +.3839.com
+    - +.3839apk.com
+    - +.3839app.com
+    - +.3839app.net
+    - +.3839img.com
+    - +.3839pay.com
+    - +.3839pic.com
+    - +.3839vc.com
+    - +.3839video.com
+    - +.4399.com
+    - +.4399.net
+    - +.4399api.com
+    - +.4399api.net
+    - +.4399biule.com
+    - +.4399dmw.com
+    - +.4399er.com
+    - +.4399hdhh.com
+    - +.4399hhh.com
+    - +.4399inc.com
+    - +.4399mail.com
+    - +.4399pk.com
+    - +.4399sj.com
+    - +.4399swf.com
+    - +.4399wanju.com
+    - +.4399youpai.com
+    - +.4399youxi.com
+    - +.4399yyy.com
+    - +.5054399.com
+    - +.5054399.net
+    - +.5wyxi.com
+    - +.71acg.com
+    - +.71acg.net
+    - +.abdf002.com
+    - +.appeeres.com
+    - +.buke999.com
+    - +.bx1k.com
+    - +.edu4399.com
+    - +.funnycore.com
+    - +.guoping123.com
+    - +.haohaowan.net
+    - +.i3839.com
+    - +.ihykb.com
+    - +.img4399.com
+    - +.mail4399.com
+    - +.maindown4399.com
+    - +.me4399.com
+    - +.my4399.com
+    - +.mysiteres.com
+    - +.nzsiteres.com
+    - +.qq163.com
+    - +.qq163.net
+    - +.tuer123.com
+    - +.wanwan4399.com
+    - +.we4399.com
+    - +.webgame163.com
+    - +.youba.com
+    - +.yxhapi.com
+    - +.yxhhdl.com
+    - +.yxhimg.com
+    - +.37.com
+    - +.aligames.com
+    - +.jiaoyimao.com
+    - +.lingxigames.com
+    - +.bilibiligame.co
+    - +.bilibiligame.net
+    - +.biligame.co
+    - +.biligame.com
+    - +.biligame.net
+    - +.cowlevel.net
+    - +.cdncl.net
+    - +.hero.com
+    - +.herogame.com
+    - +.ac.fun
+    - +.yximgs.com
+    - +.wsukwai.com
+    - +.wskwai.com
     - +.activity-wbsj.com
     - +.aihst8.com
     - +.amemv.com
@@ -3341,9 +3483,9 @@ payload:
     - +.douyin.com
     - +.douyinact.com
     - +.douyinact.net
-    - +.douyincdn.com
-    - +.douyinfe.com
-    - +.douyinliving.com
+    - +.tingmall.com
+    - +.lsplayer.com
+    - +.fqnovel-op.com
     - +.douyinmusicpromotion.com
     - +.douyinpic.com
     - +.douyinstatic.com
@@ -3388,71 +3530,22 @@ payload:
     - +.ulpay.com
     - +.lifexue.com
     - +.open-douyin.com
-    - +.sqreader.com
-    - +.shuqireader.com
-    - +.ciweimao.com
-    - +.hbooker.com
-    - +.kuangxiangit.com
-    - +.dtstatic.com
-    - +.duitang.com
-    - +.fspcdn.com
-    - +.fun.tv
-    - +.funshion.com
-    - +.funshion.net
-    - +.ibidian.com
-    - +.shuqiread.com
-    - +.1kkk.com
-    - +.cdndm5.com
-    - +.dm5.com
-    - +.dm9.com
-    - +.gmanhua.com
-    - +.hkmanga.com
-    - +.manben.com
-    - +.manbenapi.com
-    - +.manhuaren.com
-    - +.qingting.fm
-    - +.qingtingfm.com
-    - +.aamgame.net
-    - +.aamgame.com
-    - +.aamgame.mobi
-    - +.aamsmart.com
-    - +.singworld.net
-    - +.xyzfm.space
-    - +.xyzfm.link
-    - +.xyzcdn.net
-    - +.xiaoyuzhoufm.com
-    - +.podcast.xyz
-    - +.gitv.tv
-    - +.hifuntv.com
-    - +.hitv.com
-    - +.hnbntv.com
-    - +.hunaniptv.com
-    - +.hunantv.com
-    - +.imgo.tv
-    - +.mgtv.com
-    - +.hzdtv.tv
-    - +.hzman.net
-    - +.wasu.tv
-    - +.jiuyue919.com
-    - +.qimao.com
-    - +.qm989.com
-    - +.qmniu.com
-    - +.quehu.com
-    - +.wtzw.com
-    - +.kugou.com
+    - +.viviv.com
     - +.ktv.com
-    - +.ximalaya.com
-    - +.kugoo.com
+    - +.kgimg.com
+    - +.koowo.com
     - +.lrts.me
     - +.qqmusic.com
     - +.wting.info
     - +.97ting.com
-    - +.tingmall.com
-    - +.fanxingliveshow.com
-    - +.kgimg.com
+    - +.douyincdn.com
+    - +.ximalaya.com
     - +.xmcdn.com
+    - +.fanxingliveshow.com
     - +.tencentmusic.com
     - +.mting.info
+    - +.kugoo.com
+    - +.kugou.com
     - +.kugou.net
     - +.kugouaudio.com
     - +.kugouipv6.com
@@ -3463,74 +3556,56 @@ payload:
     - +.kugoustore.com
     - +.kugouvoice.com
     - +.kugouyouth.com
-    - +.koowo.com
-    - +.shuqiapi.com
-    - +.shuqi.com
-    - +.newstjk.com
-    - +.activity-zhendingtech.com
-    - +.changdunovel.com
-    - +.fanqiecopyright.com
-    - +.fanqienovel.com
-    - +.fanqieopen.com
-    - +.fanqieopenpic.com
-    - +.fanqieopenstatic.com
-    - +.fanqieopenvod.com
-    - +.fanqiesdk.com
-    - +.fanqiesdkpic.com
-    - +.fanqiesdkstatic.com
-    - +.fanqiesdkvod.com
-    - +.fqnovel-op.com
-    - +.fqnovel.com
-    - +.fqnovelim.com
-    - +.fqnovelop.com
-    - +.fqnovelpic.com
-    - +.fqnovelstatic.com
-    - +.fqnovelvod.com
-    - +.fqopenplatform.com
-    - +.ihaohaoxuexi.com
-    - +.muyewx.com
-    - +.novelfm.com
-    - +.novelfmpic.com
-    - +.novelfmstatic.com
-    - +.novelfmvod.com
-    - +.qznovel.com
-    - +.qznovelpic.com
-    - +.qznovelstatic.com
-    - +.qznovelvod.com
-    - +.gamersky.com
-    - +.ku6.com
-    - +.ku6cdn.com
-    - +.ku6img.com
-    - +.eckwai.com
-    - +.ecukwai.com
-    - +.frp-pen.com
-    - +.lsplayer.com
-    - +.cowlevel.net
-    - +.ksapisrv.com
-    - +.kskwai.com
-    - +.kspkg.com
-    - +.kuaishou.com
-    - +.kuaishouapps.com
-    - +.kuaishoupay.com
-    - +.kuaishouzt.com
-    - +.kwaicdn.com
-    - +.kwaishop.com
-    - +.kwaixiaodian.com
-    - +.kwaiying.com
-    - +.kwaizt.com
-    - +.kwimgs.com
     - +.mojidoc.com
-    - +.viviv.com
-    - +.wskwai.com
-    - +.wsukwai.com
-    - +.yximgs.com
-    - +.ac.fun
-    - +.acfun.net
-    - +.acfunchina.com
-    - +.acfunchina.net
-    - +.aixifan.com
-    - +.pplive.com
-    - +.pptv.com
+    - +.kwimgs.com
+    - +.kwaizt.com
+    - +.bestvcdn.com
+    - +.bestvcdn.net
+    - +.kwaiying.com
+    - +.kwaixiaodian.com
+    - +.vgtime.com
+    - +.biji.com
+    - +.ddmogo.com
+    - +.igetget.com
+    - +.luojilab.com
+    - +.mogoo.com
+    - +.saolife.com
+    - +.umiwi.com
+    - +.fspcdn.com
+    - +.fun.tv
+    - +.funshion.com
+    - +.funshion.net
+    - +.ibidian.com
+    - +.kwaishop.com
+    - +.61.com
+    - +.taomee.com
+    - +.accxiaoheihe.com
+    - +.chat.top
+    - +.max-c.com
+    - +.maxjia.com
+    - +.yy.com
+    - +.yystatic.com
+    - +.duowan.com
+    - +.dwstatic.com
+    - +.xyzfm.space
+    - +.xyzfm.link
+    - +.xyzcdn.net
+    - +.xiaoyuzhoufm.com
+    - +.podcast.xyz
+    - +.gitv.tv
+    - +.ciweimao.com
+    - +.hbooker.com
+    - +.kuangxiangit.com
+    - +.dtstatic.com
+    - +.duitang.com
+    - +.le.com
+    - +.leautolink.com
+    - +.lecloud.com
+    - +.lecloudapi.com
+    - +.lemall.com
+    - +.letv.com
+    - +.letvcdn.com
+    - +.letvimg.com
     - +.13a.com
     - +.natfrp.com
     - +.frp-air.com
@@ -3563,7 +3638,7 @@ payload:
     - +.frp-nut.com
     - +.frp-one.com
     - +.frp-own.com
-    - +.gifshow.com
+    - +.frp-pen.com
     - +.frp-rug.com
     - +.frp-run.com
     - +.frp-say.com
@@ -3589,722 +3664,172 @@ payload:
     - +.frp-sea.com
     - +.frp-six.com
     - +.frp-ski.com
-    - +.yy.com
-    - +.yystatic.com
-    - +.duowan.com
-    - +.dwstatic.com
-    - +.biji.com
-    - +.ddmogo.com
-    - +.igetget.com
-    - +.luojilab.com
-    - +.mogoo.com
-    - +.saolife.com
-    - +.umiwi.com
-    - +.le.com
-    - +.leautolink.com
-    - +.lecloud.com
-    - +.lecloudapi.com
-    - +.lemall.com
-    - +.letv.com
-    - +.letvcdn.com
-    - +.letvimg.com
+    - +.91q.com
+    - +.dmhmusic.com
+    - +.showstart.com
+    - +.taihe.com
+    - +.th-music.com
+    - +.hifuntv.com
+    - +.hitv.com
+    - +.hnbntv.com
+    - +.hunaniptv.com
+    - +.hunantv.com
+    - +.imgo.tv
+    - +.mgtv.com
+    - +.aamgame.net
+    - +.aamgame.com
+    - +.aamgame.mobi
+    - +.aamsmart.com
+    - +.singworld.net
+    - +.gamersky.com
+    - +.huya.com
+    - +.msstatic.com
+    - +.ku6.com
+    - +.ku6cdn.com
+    - +.ku6img.com
+    - +.1kkk.com
+    - +.cdndm5.com
+    - +.dm5.com
+    - +.dm9.com
+    - +.gmanhua.com
+    - +.hkmanga.com
+    - +.manben.com
+    - +.manbenapi.com
+    - +.manhuaren.com
+    - +.tgbus.com
+    - +.douyu.com
+    - +.douyu.tv
+    - +.douyinfe.com
+    - +.douyuscdn.com
+    - +.douyutv.com
+    - +.edgesrv.com
     - +.gzlzfm.com
     - +.lizhi.fm
     - +.lizhifm.com
     - +.lizhiinc.com
     - +.lz310.com
     - +.lzpipi.com
-    - +.tiancity.com
-    - +.123u.com
-    - +.37wanimg.com
-    - +.7k7k.com
-    - +.9xgame.com
-    - +.astral-vector.com
-    - +.66rpg.com
-    - +.cgyouxi.com
-    - +.duoyi.com
-    - +.duoyiwangluo.com
-    - +.ygduoyi.com
-    - +.feihuo.com
-    - +.forevernine.com
-    - +.fxt365.com
-    - +.gameabc.com
-    - +.gamemei.com
-    - +.happyelements.com
-    - +.leyuansu.com
-    - +.heavenlywind.cc
-    - +.huanle.com
-    - +.hyhudong.com
-    - +.juwan.com
-    - +.ku25.com
-    - +.ledu.com
-    - +.lezi.com
-    - +.longtugame.com
-    - +.lovengame.com
-    - +.manjuu.com
-    - +.morefreegame.com
-    - +.tuyoo.com
-    - +.papegames.com
-    - +.sdo.com
-    - +.shengqugames.com
-    - +.zjshulong.com
-    - +.tanwan.com
-    - +.zx.com
-    - +.tgpro.top
-    - +.tgprocs.net
-    - +.wahlap.net
-    - +.7road.com
-    - +.wan.com
-    - +.juequling.com
-    - +.yuanshen.com
-    - +.themisweeps.com
-    - +.winegame.net
-    - +.wo1wan.com
-    - +.ycgame.com
-    - +.zt-g.com
-    - +.ztgame.com
-    - +.aligames.com
-    - +.jiaoyimao.com
-    - +.lingxigames.com
-    - +.hero.com
-    - +.herogame.com
-    - +.heroesports.com
-    - +.shyxhy.com
-    - +.yingxiong.com
-    - +.vrzwk.com
-    - +.vrzwk.net
-    - +.vrzwk.top
-    - +.dobest.com
-    - +.langrenclub.com
-    - +.sanguosha.com
-    - +.xhlsgs.com
-    - +.xinwuji.com
-    - +.yokagames.com
-    - +.yokaverse.com
-    - +.zhuoyou.com
-    - +.twyxh.com
-    - +.37wan.net
-    - +.biligame.net
-    - +.tiancitycdn.com
-    - +.3304399.com
-    - +.3304399.net
-    - +.3839.com
-    - +.3839apk.com
-    - +.3839app.com
-    - +.3839app.net
-    - +.3839img.com
-    - +.3839pay.com
-    - +.3839pic.com
-    - +.3839vc.com
-    - +.3839video.com
-    - +.4399.com
-    - +.4399.net
-    - +.4399api.com
-    - +.4399api.net
-    - +.4399biule.com
-    - +.4399dmw.com
-    - +.4399er.com
-    - +.4399hdhh.com
-    - +.4399hhh.com
-    - +.4399inc.com
-    - +.4399mail.com
-    - +.4399pk.com
-    - +.inkuai.com
-    - +.4399sj.com
-    - +.4399swf.com
-    - +.4399wanju.com
-    - +.4399youpai.com
-    - +.4399youxi.com
-    - +.4399yyy.com
-    - +.5054399.com
-    - +.5054399.net
-    - +.5wyxi.com
-    - +.71acg.com
-    - +.71acg.net
-    - +.abdf002.com
-    - +.appeeres.com
-    - +.buke999.com
-    - +.bx1k.com
-    - +.edu4399.com
-    - +.funnycore.com
-    - +.guoping123.com
-    - +.haohaowan.net
-    - +.i3839.com
-    - +.ihykb.com
-    - +.img4399.com
-    - +.mail4399.com
-    - +.maindown4399.com
-    - +.me4399.com
-    - +.my4399.com
-    - +.mysiteres.com
-    - +.nzsiteres.com
-    - +.qq163.com
-    - +.qq163.net
-    - +.tuer123.com
-    - +.wanwan4399.com
-    - +.we4399.com
-    - +.webgame163.com
-    - +.youba.com
-    - +.yxhapi.com
-    - +.yxhhdl.com
-    - +.yxhimg.com
-    - +.bilibiligame.co
-    - +.bilibiligame.net
-    - +.biligame.co
-    - +.biligame.com
-    - +.37.com
-    - +.ldmnq.com
-    - +.cdncl.net
-    - +.mhystatic.com
-    - +.mihayo.com
-    - +.mihayou.com
-    - +.mihoyo.com
-    - +.mihoyocg.com
-    - +.mihoyogift.com
-    - +.mihoyomall.com
-    - +.miyoushe.com
-    - +.benghuai.com
-    - +.bh3.com
-    - +.bhsr.com
-    - +.ishuqi.com
+    - +.pplive.com
+    - +.pptv.com
+    - +.hzdtv.tv
+    - +.hzman.net
+    - +.wasu.tv
+    - +.kkmh.com
+    - +.kuaikanmanhua.com
+    - +.v3mh.com
+    - +.jiuyue919.com
+    - +.qimao.com
+    - +.qm989.com
+    - +.qmniu.com
+    - +.quehu.com
+    - +.wtzw.com
+    - +.qingting.fm
+    - +.qingtingfm.com
     - +.aliwx.net
-    - +.tgbus.com
-    - +.accxiaoheihe.com
-    - +.chat.top
-    - +.max-c.com
-    - +.maxjia.com
-    - +.bestvcdn.com
-    - +.bestvcdn.net
-    - +.snxw.com
-    - +.shedunews.net
-    - +.shangyexinzhi.com
-    - +.sfccn.com
-    - +.secrss.com
-    - +.sctv.com
-    - +.sctv-tf.com
-    - +.scgchc.com
-    - +.qzwb.com
-    - +.qingdaochina.org
-    - +.qianzhan.com
-    - +.qingdaonews.com
-    - +.ql1d.com
-    - +.qiluyidian.net
-    - +.wxsbank.com
-    - +.psbc.com
-    - +.unionpaysecure.com
-    - +.bankcomm.com
-    - +.unionpay.com
-    - +.unionpay.net
-    - +.cdrcb.com
-    - +.cdrcbank.com
-    - +.cebbank.com
-    - +.webank.com
-    - +.95516.net
-    - +.unionpayintl.com
-    - +.chinaunionpay.com
-    - +.abchina.com
-    - +.chinaums.com
-    - +.ibangbank.com
-    - +.chinapay.com
-    - +.95516.com
-    - +.newupbank.com
-    - +.chinaunionpay.net
-    - +.suzhoubank.com
-    - +.whccb.com
-    - +.kcbebank.com
-    - +.shrbank.com
-    - +.webankcdn.net
-    - +.tctpwebankcdn.net
-    - +.xwbank.com
-    - +.95508.com
-    - +.csxbank.com
-    - +.fbank.com
-    - +.wbweilicai.com
-    - +.zgcbank.com
-    - +.yillionbank.com
-    - +.z-bank.com
-    - +.ymbank.com
-    - +.suningbank.com
-    - +.xa-bank.com
-    - +.qbitai.com
-    - +.przwt.com
-    - +.pingwest.com
-    - +.peopleapp.com
-    - +.pcpop.com
-    - +.jiemian.com
-    - +.jingpt.com
-    - +.lanjinger.com
+    - +.ishuqi.com
+    - +.newstjk.com
+    - +.shuqi.com
+    - +.shuqiapi.com
+    - +.shuqiread.com
+    - +.shuqireader.com
+    - +.sqreader.com
+    - +.kwaicdn.com
+    - +.activity-zhendingtech.com
+    - +.changdunovel.com
+    - +.fanqiecopyright.com
+    - +.fanqienovel.com
+    - +.fanqieopen.com
+    - +.fanqieopenpic.com
+    - +.fanqieopenstatic.com
+    - +.fanqieopenvod.com
+    - +.fanqiesdk.com
+    - +.fanqiesdkpic.com
+    - +.fanqiesdkstatic.com
+    - +.fanqiesdkvod.com
+    - +.ldmnq.com
+    - +.fqnovel.com
+    - +.fqnovelim.com
+    - +.fqnovelop.com
+    - +.fqnovelpic.com
+    - +.fqnovelstatic.com
+    - +.fqnovelvod.com
+    - +.fqopenplatform.com
+    - +.ihaohaoxuexi.com
+    - +.muyewx.com
+    - +.novelfm.com
+    - +.novelfmpic.com
+    - +.novelfmstatic.com
+    - +.novelfmvod.com
+    - +.qznovel.com
+    - +.qznovelpic.com
+    - +.qznovelstatic.com
+    - +.qznovelvod.com
+    - +.eckwai.com
+    - +.ecukwai.com
+    - +.gifshow.com
+    - +.inkuai.com
+    - +.inkwai.com
+    - +.ksapisrv.com
+    - +.kskwai.com
+    - +.kspkg.com
+    - +.kuaishou.com
+    - +.kuaishouapps.com
+    - +.kuaishoupay.com
+    - +.kuaishouzt.com
+    - +.snowballsecurities.com
+    - +.xueqiu.com
+    - +.36dianping.com
     - +.3conline.com
     - +.pchpic.net
     - +.pchome.net
     - +.ourjiangsu.com
     - +.ofweek.com
     - +.71shi.net
-    - +.capitalonline.net
     - +.banyuetan.org
-    - +.caiyunai.com
-    - +.caiyunapp.com
-    - +.caiyuncdn.com
-    - +.colorfulclouds.com
-    - +.colorfulclouds.net
-    - +.xiaomengai.com
-    - +.focuschina.com
-    - +.made-in-china.com
-    - +.micstatic.com
-    - +.trademessenger.com
-    - +.vemic.com
-    - +.cnmstl.net
-    - +.fofa.so
-    - +.t00ls.cc
-    - +.t00ls.net
-    - +.tools.team
-    - +.lianjia.com
-    - +.ljcdn.com
-    - +.beckyroom.com
-    - +.bkzhibo.com
-    - +.ke.com
-    - +.fuwai.com
-    - +.yctdyy.com
-    - +.smuszh.com
-    - +.cd120.com
-    - +.cd120.info
-    - +.hnxzctec.com
-    - +.ba-hospital.com
     - +.nanyuenews.com
-    - +.agora.io
-    - +.agoralab.co
-    - +.easemob.com
-    - +.178.com
-    - +.ngabbs.com
-    - +.ngacn.cc
-    - +.1ppt.com
-    - +.360doc.com
-    - +.51pptmoban.com
-    - +.51wendang.com
-    - +.52ppt.com
-    - +.777ppt.com
-    - +.badou.com
-    - +.book118.com
-    - +.daodoc.com
-    - +.doc88.com
-    - +.docin.com
-    - +.goldhoe.com
-    - +.haohaodoc.com
-    - +.jinchutou.com
-    - +.lazyer.net
-    - +.lfppt.com
-    - +.renrendoc.com
-    - +.safewk.com
-    - +.taodocs.com
-    - +.tukuppt.com
-    - +.wenkeju.com
-    - +.wenkub.com
-    - +.wykw.com
-    - +.ypppt.com
-    - +.zhijidoc.com
-    - +.mafengwo.com
-    - +.mafengwo.net
-    - +.aocde.com
-    - +.chuangcache.com
-    - +.chuangcdn.com
-    - +.funcdn.com
-    - +.hydun.com
-    - +.jiashule.com
-    - +.jiasule.com
-    - +.fastcdn.com
-    - +.bbbcdns.com
-    - +.dlgslb.net
-    - +.dwion.com
-    - +.acadn.com
-    - +.tlgslb.com
-    - +.flxdns.com
-    - +.qbox.me
-    - +.qiniu.com
-    - +.qiniucdn.com
-    - +.qiniudn.com
-    - +.qiniudns.com
-    - +.qiniup.com
-    - +.qnsdk.com
-    - +.qnssl.com
-    - +.staticfile.net
-    - +.staticfile.org
-    - +.aicdn.com
-    - +.upai.com
-    - +.upaiyun.com
-    - +.upcdn.net
-    - +.upyun.com
-    - +.oncdp.com
-    - +.51cdn.com
-    - +.8686c.com
-    - +.cdn20.com
-    - +.cdn30.org
-    - +.cdnmg.com
-    - +.chinanetcenter.com
-    - +.lxdns.com
-    - +.lxdns.info
-    - +.lxdns.net
-    - +.lxdns.org
-    - +.mwcdns.com
-    - +.mwcloudcdn.com
-    - +.npsv6.com
-    - +.ourdvsss.com
-    - +.qtlcdn.com
-    - +.qtlcdn.net
-    - +.speedws.info
-    - +.speedws.org
-    - +.wangsu.com
-    - +.wscdns.com
-    - +.wscdns.info
-    - +.wscdns.org
-    - +.wsdvs.com
-    - +.wsglb.com
-    - +.wsglb.net
-    - +.wswebcdn.com
-    - +.wswebpic.com
-    - +.baishan.com
-    - +.baishancloud.com
-    - +.qingcdn.com
-    - +.trpcdn.com
-    - +.trpcdn.net
-    - +.yundun.com
-    - +.saxyit.com
-    - +.bootcdn.net
-    - +.bootcss.com
-    - +.phpcomposer.com
     - +.myzaker.com
-    - +.yfcache.com
-    - +.yfcalc.com
-    - +.yfcdn.net
-    - +.yfcloud.com
-    - +.yfdts.net
-    - +.yfp2p.net
-    - +.yfscdn.net
-    - +.yunfancdn.com
-    - +.xiaohuanxiong.com
-    - +.meta.law
-    - +.liblib.tv
-    - +.rwkv.com
-    - +.tapnow.top
-    - +.xiaomimimo.com
-    - +.qianwen.com
-    - +.qianwenai.com
-    - +.qianwenaiapi.com
-    - +.xiaoaiassist.com
-    - +.tongyi.com
-    - +.antafu.com
-    - +.antaq.com
-    - +.miaibox.com
-    - +.trae.guru
-    - +.appmiaoda.com
-    - +.faxingbao.com
-    - +.mcpworld.com
-    - +.z.ai
-    - +.zhipucn.com
-    - +.kimi.com
-    - +.hailuoai.com
-    - +.minimaxi.com
-    - +.xingyeai.com
-    - +.tcwqqdy.guru
-    - +.liblib.art
-    - +.workbuddy.host
-    - +.mchost.guru
-    - +.mcdemo.show
-    - +.mcbaas.work
-    - +.baichuan-ai.com
-    - +.nia-teams.com
-    - +.miaoyanai.com
-    - +.kechuangai.com
-    - +.kling-ai.com
-    - +.klingai.com
-    - +.tabbit.com
-    - +.clawhub-mirror.com
-    - +.xiezuocat.com
-    - +.aispeech.com
-    - +.dui.ai
-    - +.duiopen.com
-    - +.senseavatar.com
-    - +.sensetime.com
-    - +.chatterflycdn.com
-    - +.liblib.cloud
-    - +.cozecdn.com
-    - +.zhiexa.com
-    - +.linka2a.net
-    - +.yzsgo.com
-    - +.shunjing.xin
-    - +.kakaxing.com
-    - +.favonis.cloud
-    - +.favonis.com
-    - +.favonis.space
-    - +.ai-indeed.com
-    - +.stepfun.com
-    - +.unisound.com
-    - +.askdiandian.com
-    - +.diandianlife.top
-    - +.deepseek.com
-    - +.deepseeksvc.com
-    - +.coze-dns-01.com
-    - +.coze.email
-    - +.coze.site
-    - +.cozeapp.net
-    - +.cozebuild.com
-    - +.cozedeploy.com
-    - +.cozesdk.com
-    - +.dbbuilding.fun
-    - +.building.fun
-    - +.instreet.com
-    - +.doubao-dev.com
-    - +.doubao.com
-    - +.doubao.link
-    - +.doubaoapps.com
-    - +.doubaocdn.com
-    - +.maoxiangai.com
-    - +.myparallelstory.com
-    - +.oceancloudapi.com
-    - +.obriccloud.com
-    - +.obricclouddw.com
-    - +.pixeldance.com
-    - +.api-building.fun
-    - +.doudou.com
     - +.miercn.com
     - +.mengya.com
     - +.lmtw.com
     - +.sdxjpc.com
-    - +.leiphone.com
-    - +.leikeji.com
-    - +.latepost.com
-    - +.knewsmart.com
-    - +.mydrivers.com
-    - +.stdaily.com
-    - +.landian.news
-    - +.kanshangjie.com
-    - +.airnut.com
-    - +.moji.com
-    - +.moji001.com
-    - +.moji002.com
-    - +.mojicdn.com
-    - +.mojichina.com
-    - +.szbdyd.com
-    - +.snodehome.com
-    - +.smzdm.com
-    - +.smzdmimg.com
-    - +.zdmimg.com
-    - +.zhidemai.com
-    - +.hainanairlines.com
-    - +.hnacargo.com
-    - +.hnair.com
-    - +.geetest.com
-    - +.geevisit.com
-    - +.gsensebot.com
-    - +.coolab.top
-    - +.statickksmg.com
-    - +.kksmg.com
-    - +.kankannews.com
-    - +.kankanews.com
-    - +.jztvnews.com
-    - +.maoyun.com
-    - +.maoyuncloud.com
+    - +.36linkr.com
+    - +.frontwize.com
+    - +.qingcache.com
+    - +.qingcloud.com
+    - +.qingstor.com
+    - +.routewize.com
+    - +.yunify.com
+    - +.17u.net
+    - +.17usoft.com
+    - +.17usoft.net
+    - +.elong.com
+    - +.elongstatic.com
+    - +.ly.com
+    - +.114blog.com
+    - +.4thworkshop.com
+    - +.aloys233.top
+    - +.fanmingming.com
+    - +.huangyuhui.net
+    - +.gmya.net
+    - +.lg3000.top
+    - +.lovestu.com
+    - +.misaka-net.top
+    - +.moliranran.com
+    - +.mryys.com
+    - +.mysqil.com
+    - +.mystery0.vip
+    - +.pljzy.top
+    - +.runningcheese.com
+    - +.soulteary.com
+    - +.tianhw.top
+    - +.topwd.top
+    - +.vtdd.vip
+    - +.zway.top
     - +.mogu.com
     - +.mogucdn.com
     - +.mogujie.com
-    - +.ihuman.com
-    - +.hongen.com
-    - +.wamawama.com
-    - +.wiwide.com
-    - +.flyme.com
-    - +.flymeauto.com
-    - +.meizu.com
-    - +.mzres.com
-    - +.vancl.com
-    - +.vanclimg.com
-    - +.vcimg.com
-    - +.wss.zone
-    - +.123278.com
-    - +.123294.com
-    - +.lanzouo.com
-    - +.123641.com
-    - +.123842.com
-    - +.123860.com
-    - +.123912.com
-    - +.123952.com
-    - +.123957.com
-    - +.lanzouq.com
-    - +.123pan.com
-    - +.123panpay.com
-    - +.cowtransfer.com
-    - +.ctfile.com
-    - +.feimaoyun.com
-    - +.filez.com
-    - +.jianguoyun.com
-    - +.cowcs.com
-    - +.c-t.work
-    - +.lanzoup.com
-    - +.share123.top
-    - +.weiyun.com
-    - +.aliyundrive.net
-    - +.yunpan.com
-    - +.baidupan.com
-    - +.ilanzou.com
-    - +.lanosso.com
-    - +.lanrar.com
-    - +.lanzou.com
-    - +.lanzoub.com
-    - +.lanzouc.com
-    - +.lanzoue.com
-    - +.lanzouf.com
-    - +.lanzoug.com
-    - +.lanzouh.com
-    - +.lanzoui.com
-    - +.lanzouj.com
-    - +.lanzouk.com
-    - +.lanzoul.com
-    - +.lanzoum.com
-    - +.123624.com
-    - +.aliyundrive.com
-    - +.123254.com
-    - +.lanzous.com
-    - +.lanzout.com
-    - +.lanzouu.com
-    - +.lanzouv.com
-    - +.lanzouw.com
-    - +.lanzoux.com
-    - +.lanzouy.com
-    - +.lanzov.com
-    - +.woozooo.com
-    - +.wenshushu.com
-    - +.wenxiaozhan.com
-    - +.wenxiaozhan.net
-    - +.wss.cc
-    - +.wss.email
-    - +.wss.ink
-    - +.wss.pet
-    - +.wss.show
-    - +.123245.com
-    - +.115.com
-    - +.115cdn.com
-    - +.115cdn.net
-    - +.115cloud.com
-    - +.115cloud.net
-    - +.115img.com
-    - +.115meta.com
-    - +.115vod.com
-    - +.116cd.com
-    - +.116cd.net
-    - +.anxia.com
-    - +.sq.cc
-    - +.alipan.com
-    - +.aliyundrive.cloud
-    - +.jxpp.com
-    - +.lancdn.com
-    - +.jstv.com
-    - +.jsbc.com
-    - +.landiannews.com
-    - +.feidee.com
-    - +.feidee.net
-    - +.ssjlicai.com
-    - +.sui.com
-    - +.bydoceanauto.com
-    - +.catarc.tech
-    - +.dongchediapp.com
-    - +.dongchedi.com
-    - +.byd.com
-    - +.dcdapp.com
-    - +.sae-china.org
-    - +.12365auto.com
-    - +.autohome.com
-    - +.dcarvod.com
-    - +.autohome.tel
-    - +.dcarstatic.com
-    - +.d1ev.com
-    - +.touchev.com
-    - +.jiakaobaodian.com
-    - +.kakamobi.com
-    - +.maiche.com
-    - +.360che.com
-    - +.dcarlive.com
-    - +.xcarimg.com
-    - +.faw-vw.com
-    - +.geely.com
-    - +.dcarimg.com
-    - +.dcarapi.com
-    - +.lixiang.com
-    - +.xiaopeng.com
-    - +.bydglobal.com
-    - +.yccdn.com
-    - +.yiche.com
-    - +.cheyisou.com
-    - +.fangchengbao.com
-    - +.tengshiauto.com
-    - +.yangwangauto.com
-    - +.lynkco-test.com
-    - +.lynkco.com
-    - +.bitautoimg.com
-    - +.nio.com
-    - +.niohome.com
-    - +.zeekrgroup.com
-    - +.zeekrlife.com
-    - +.guazi.com
-    - +.guazistatic.com
-    - +.guazi.net
-    - +.izuche.com
-    - +.izuchebao.com
-    - +.wkzuche.com
-    - +.zuche.com
-    - +.zuchecdn.com
-    - +.bitauto.com
-    - +.jiqizhixin.com
-    - +.landian.vip
-    - +.jin10.com
-    - +.wallstreetcn.com
-    - +.wallstcn.com
-    - +.jianyuweb.com
-    - +.landian.xyz
-    - +.ourl.co
-    - +.jcrb.com
-    - +.it168.com
-    - +.pddcdn.com
-    - +.pddim.com
-    - +.pddpic.com
-    - +.pddugc.com
-    - +.pinduoduo.com
-    - +.pinduoduo.net
-    - +.yangkeduo.com
-    - +.wolai.com
-    - +.wol.tv
-    - +.gepush.com
-    - +.getui.com
-    - +.getui.net
-    - +.igehuo.com
-    - +.igetui.com
-    - +.igexin.com
-    - +.gio.ren
-    - +.giocdn.com
-    - +.growingio.com
-    - +.ebtrust.com
-    - +.ebfortune.com
-    - +.eb-ind.com
-    - +.ebasset.com
-    - +.ebchina.com
-    - +.ebchinaintl.com
-    - +.ceblease.com
-    - +.ebfcn.com
-    - +.sunlife-everbright.com
-    - +.ebscn-am.com
-    - +.ebscn.com
-    - +.everbright.com
-    - +.secec.com
-    - +.chnppmuseum.com
-    - +.ule.com
-    - +.ulecdn.com
-    - +.chinapost-life.com
-    - +.ctvpost.com
-    - +.youcash.com
-    - +.cnpsec.com
-    - +.iqilu.com
-    - +.ikanchai.com
-    - +.igao7.com
-    - +.idcquan.com
-    - +.icswb.com
-    - +.icpcw.com
+    - +.guokr.com
+    - +.guokr.net
     - +.lenovofile.com
     - +.lenovopoc.com
     - +.cftsupport.com
@@ -4338,75 +3863,523 @@ payload:
     - +.dayin8.com
     - +.lenovoimage.com
     - +.lenovoprinter.com
-    - +.wsoso.com
+    - +.leiphone.com
+    - +.leikeji.com
+    - +.latepost.com
+    - +.knewsmart.com
+    - +.mydrivers.com
+    - +.stdaily.com
+    - +.36kr.com
+    - +.kanshangjie.com
+    - +.statickksmg.com
+    - +.maoyun.com
+    - +.maoyuncloud.com
+    - +.5566ua.com
+    - +.easytomessage.com
+    - +.jchat.io
+    - +.jmlk.co
+    - +.jpush.io
+    - +.jpushoa.com
+    - +.pushcfg.com
+    - +.keboyunxiao.com
+    - +.xkw.com
+    - +.yushiyan.net
+    - +.xuetangx.com
+    - +.chesicc.com
+    - +.chesicc.net
+    - +.rainclassroom.com
+    - +.kuaiduizuoye.com
+    - +.zybang.com
+    - +.zuoyebang.com
+    - +.liulishuo.com
+    - +.fenbilantian.com
+    - +.fenbike.com
+    - +.gfbzb.com
+    - +.fenbi.com
+    - +.gfbzb.net
+    - +.yuantiku.com
+    - +.yuansouti.com
+    - +.yuanfudao.com
+    - +.qgzb.net
+    - +.ybccode.com
+    - +.zbbm.net
+    - +.xiaoyuankousuan.com
+    - +.banmaaike.com
+    - +.xmcimg.com
+    - +.diyifanwen.com
+    - +.zuowen8.com
+    - +.zuowenjun.com
+    - +.zuowenku.net
+    - +.zuowenwang.net
+    - +.muchong.com
+    - +.21cnjy.com
+    - +.91yunxiao.com
+    - +.aiyunxiao.com
+    - +.haofenshu.com
+    - +.iyunxiao.com
+    - +.yunxiao.com
+    - +.baicizhan.com
+    - +.baicizhan.org
+    - +.bczcdn.com
+    - +.banxiaoer.com
+    - +.banxiaoer.net
+    - +.baoxuexiedu.com
+    - +.lxzwedu.com
+    - +.stzy.com
+    - +.beie.org
+    - +.biyehome.net
+    - +.burningvocabulary.com
+    - +.centuryenglish.com
+    - +.dcshfu.com
+    - +.dearedu.com
+    - +.dgjy.net
+    - +.duifene.com
+    - +.dxsbb.com
+    - +.eduei.com
+    - +.eoffcn.com
+    - +.jinrongren.net
+    - +.offcn.com
+    - +.zggqzp.com
+    - +.zgjsks.com
+    - +.zgsydw.com
+    - +.ezijing.com
+    - +.gaodun.com
+    - +.gwy.com
+    - +.gaotu100.com
+    - +.gsxcdn.com
+    - +.gsxtj.com
+    - +.gaojidata.com
+    - +.gk100.com
+    - +.guojibk.com
+    - +.gzasc.com
+    - +.hanyuguoxue.com
+    - +.huatu.com
+    - +.sydw8.com
+    - +.huijiaoyun.com
+    - +.ictbda.com
+    - +.zuowen.com
+    - +.j-test.com
+    - +.nattest-china.com
+    - +.jyeoo.com
+    - +.jyeoo.net
+    - +.jzagile.com
+    - +.gaodunwangxiao.com
+    - +.zuoyebang.cc
+    - +.llsapp.com
+    - +.llscdn.com
+    - +.llsserver.com
+    - +.magedu.com
+    - +.maimemo.com
+    - +.maimemostatus.com
+    - +.markji.com
+    - +.mddclass.com
+    - +.sksight.com
+    - +.neoscholar.com
+    - +.neoschool.com
+    - +.oldboyedu.com
+    - +.pigai.org
+    - +.qingtingai.net
+    - +.53inside.com
+    - +.53zaixian.com
+    - +.quyixian.com
+    - +.zhongkao.com
+    - +.saduck.top
+    - +.szu.app
+    - +.szu.moe
+    - +.tesoon.com
+    - +.weilaiyunxiao.com
+    - +.winyoungreading.com
+    - +.wjwai.com
+    - +.zysn.net
+    - +.x-cloud.cc
+    - +.xiyouyingyu.com
+    - +.ketangpai.com
+    - +.zxxk.com
+    - +.yangcong345.com
+    - +.yangcongxueyuan.com
+    - +.yunzhuxue.com
+    - +.ystbds.com
+    - +.yooc.me
+    - +.zggx100.com
+    - +.zhan.com
+    - +.zhihuishu.com
+    - +.zjzs.net
+    - +.qianxuecloud.com
+    - +.qianxueyunke.com
+    - +.zhixingyunke.com
+    - +.chinesemooc.org
+    - +.cnmooc.org
+    - +.icourse163.org
+    - +.openlearning.com
+    - +.pmphmooc.com
+    - +.youjiao.com
+    - +.17zuoye.com
+    - +.17zuoye.net
+    - +.applysquare.com
+    - +.applysquare.net
+    - +.hugecore.net
+    - +.shareintelli.com
+    - +.mojidict.com
+    - +.cctalk.com
+    - +.hjapi.com
+    - +.hujiang.com
+    - +.yeshj.com
+    - +.baydn.com
+    - +.shanbay.com
+    - +.koocdn.com
+    - +.koolearn.com
+    - +.koopass.com
+    - +.schoopia.com
+    - +.tongxuepie.com
+    - +.100tal.com
+    - +.aoshu.com
+    - +.eduu.com
+    - +.eduuu.com
+    - +.gaokao.com
+    - +.kmf.com
+    - +.speiyou.com
+    - +.tal.com
+    - +.xesimg.com
+    - +.xueersi.com
+    - +.kksmg.com
+    - +.kankannews.com
+    - +.kankanews.com
+    - +.jztvnews.com
+    - +.jxpp.com
+    - +.36krcdn.com
+    - +.jstv.com
+    - +.jsbc.com
+    - +.36krcnd.com
+    - +.jiqizhixin.com
+    - +.jin10.com
+    - +.wallstreetcn.com
+    - +.wallstcn.com
+    - +.jianyuweb.com
+    - +.jcrb.com
+    - +.it168.com
+    - +.tongfangpc.com
+    - +.mechrevo.com
+    - +.wch-ic.com
+    - +.boe.com
+    - +.bouffalolab.com
+    - +.cambricon.com
+    - +.cxmt.com
+    - +.elecfans.com
+    - +.hqchip.com
+    - +.hqdoc.com
+    - +.hqpcb.com
+    - +.gosinoic.com
+    - +.h3c.com
+    - +.moedu.com
+    - +.thunis.com
+    - +.tsinghuaic.com
+    - +.tsingtengms.com
+    - +.unicloud.com
+    - +.fa-part.com
+    - +.unisdigital.com
+    - +.unisemicon.com
+    - +.unisoc.com
+    - +.unispc.com
+    - +.uniswdc.com
+    - +.iotronic.tech
+    - +.listenai.com
+    - +.allwinnertech.com
+    - +.nanocorechip.com
+    - +.rock-chips.com
+    - +.seeed.cc
+    - +.ymtc.com
+    - +.zxhgroup.com
+    - +.zs-jlc.com
+    - +.szlcsc.com
+    - +.sipeed.com
+    - +.maixhub.com
+    - +.southchip.com
+    - +.mthreads.com
+    - +.analog.com
+    - +.jlc-bbs.com
+    - +.jlc-3dp.com
+    - +.forface3d.com
+    - +.jlc-cad.com
+    - +.jlc-cam.com
+    - +.jlc-cnc.com
+    - +.jlc-dfm.com
+    - +.jlc-drm.com
+    - +.jlc-ecad.com
+    - +.jlc-erp.com
+    - +.jlc-fpc.com
+    - +.jlc-gw.com
+    - +.jlc-jh.com
+    - +.jlc-layout.com
+    - +.jlc-pcb.com
+    - +.jlc-smt.com
+    - +.jlc-zh.com
+    - +.jlc.com
+    - +.jlccad.com
+    - +.jlccam.com
+    - +.jlccnc.com
+    - +.jlcdfm.com
+    - +.jlcecad.com
+    - +.jlceda.com
+    - +.jlcerp.com
+    - +.jlcfa.com
+    - +.jlcops.com
+    - +.jlcsj.com
+    - +.jlcsmt.com
+    - +.lckfb.com
+    - +.oshwhub.com
+    - +.sanweihou.com
+    - +.sz-jlc.com
+    - +.iqilu.com
+    - +.ikanchai.com
+    - +.igao7.com
+    - +.idcquan.com
+    - +.icswb.com
+    - +.icpcw.com
+    - +.cctv4g.com
+    - +.hik-cloud.com
+    - +.hik-express.com
+    - +.hikiot.com
+    - +.hikmall.com
+    - +.hikvision.com
+    - +.eziot.com
+    - +.ezviz.com
+    - +.ys7.com
+    - +.skyworth.com
+    - +.skyworthbox.com
+    - +.skyworthdigital.com
+    - +.skyworthiot.com
+    - +.xiaopaitech.com
+    - +.coocaa.com
+    - +.coocaatv.com
+    - +.nubia.com
+    - +.redmagic.com
+    - +.ztedevices.com
+    - +.ztemall.com
+    - +.ztems.com
     - +.hxnews.com
+    - +.vancl.com
+    - +.vanclimg.com
+    - +.vcimg.com
+    - +.ihuman.com
+    - +.hongen.com
+    - +.wamawama.com
+    - +.wiwide.com
+    - +.hihonor.com
+    - +.hihonorcdn.com
+    - +.hihonorcloud.com
+    - +.honor.com
+    - +.honorfile.com
     - +.huxiucdn.com
+    - +.hupun.com
+    - +.newniu.com
+    - +.wanliniu.com
     - +.huxiu.com
+    - +.95015.com
+    - +.qianxin.com
+    - +.qianxincdn.com
+    - +.seclab.online
+    - +.tianshucup.com
     - +.huanqiu.com
+    - +.phpweblog.net
+    - +.rubyconfchina.org
+    - +.ejoy.com
+    - +.jinrishici.com
+    - +.kaihong.com
+    - +.oend.net
+    - +.openeuler.org
+    - +.openvela.com
+    - +.pingcode.com
+    - +.tipdm.org
+    - +.weboss.hk
+    - +.zuidaima.com
+    - +.asktug.com
+    - +.pingcap.com
+    - +.tidb.ai
+    - +.tidb.net
+    - +.tidbcloud.com
+    - +.tikv.org
+    - +.segmentfault.com
+    - +.sifou.com
+    - +.apipost.net
+    - +.baltamatica.net
+    - +.baltamatica.com
+    - +.iteye.com
+    - +.csto.com
+    - +.csdn.com
+    - +.csdn.net
+    - +.codechina.net
+    - +.kaifayun.com
+    - +.gitcode.com
+    - +.gitcode.net
+    - +.atomgit.com
+    - +.goproxy.io
+    - +.dengguobi.com
+    - +.houyicaiji.com
+    - +.jinglingbiaozhu.com
+    - +.ruby-china.org
+    - +.teachblog.net
+    - +.apifox.com
+    - +.blogjava.net
+    - +.cnblogs.com
+    - +.cnblogs.vip
+    - +.aardio.com
+    - +.cnweblog.com
+    - +.cppblog.com
+    - +.cnitblog.com
+    - +.cocos.com
+    - +.hiclc.com
+    - +.juejin.im
+    - +.xitu.io
+    - +.sxlcdn.com
+    - +.openmidas.com
+    - +.qq.design
+    - +.qqgamedesign.com
+    - +.tencent-cloud.com
+    - +.tencent.design
+    - +.tencentcloud.com
+    - +.tjstats.com
+    - +.wegamedeveloper.com
+    - +.weixinbridge.com
+    - +.weui.io
+    - +.coding.me
+    - +.coding.net
+    - +.cnb.cool
+    - +.cnb.space
+    - +.aixcoder.com
+    - +.nnthink.com
+    - +.hiascend.com
+    - +.teleows.com
+    - +.gneec.com
+    - +.gneec3.com
+    - +.gneec4.com
+    - +.gneec7.com
+    - +.harmonyos.com
+    - +.devui.design
+    - +.hikunpeng.com
+    - +.saasops.tech
+    - +.hikunpeng.net
+    - +.hisilicon.com
+    - +.owsgo.com
+    - +.huaweiapaas.com
+    - +.ubuntukylin.com
+    - +.openkylin.top
+    - +.frontjs.com
+    - +.tracup.com
+    - +.pgyer.com
+    - +.moark.com
+    - +.giteeusercontent.com
+    - +.oschina.net
+    - +.gitee.com
+    - +.gitee.io
     - +.huashangtop.com
     - +.dianzhenkeji.com
     - +.hndt.com
+    - +.hntv.tv
+    - +.yfcache.com
+    - +.yfcalc.com
+    - +.yfcdn.net
+    - +.yfcloud.com
+    - +.yfdts.net
+    - +.yfp2p.net
+    - +.yfscdn.net
+    - +.yunfancdn.com
+    - +.dingdachuxing.com
+    - +.dingdatech.com
+    - +.jintdev.com
+    - +.xiangbababus.com
+    - +.ishumei.com
+    - +.fengkongbao.com
+    - +.fengkongcloud.com
+    - +.tebiefuza.cloud
+    - +.laoban100.com
+    - +.shengyi.ai
+    - +.shengyizhuanjia.com
+    - +.yuanbei.biz
+    - +.linakesi.com
+    - +.lazycat.cloud
+    - +.heiyu.space
+    - +.fuwai.com
+    - +.yctdyy.com
+    - +.smuszh.com
+    - +.cd120.com
+    - +.cd120.info
+    - +.hnxzctec.com
+    - +.ba-hospital.com
+    - +.smzdm.com
+    - +.smzdmimg.com
+    - +.zdmimg.com
+    - +.zhidemai.com
+    - +.178.com
+    - +.ngabbs.com
+    - +.ngacn.cc
+    - +.lianjia.com
+    - +.ljcdn.com
+    - +.beckyroom.com
+    - +.bkzhibo.com
+    - +.ke.com
+    - +.calorietech.com
+    - +.gotokeep.com
+    - +.keep.com
+    - +.keepcdn.com
+    - +.hnol.net
+    - +.hf-aw.com
+    - +.huafengaw.com
+    - +.weathercn.com
     - +.icc.link
-    - +.ipanda.net
+    - +.ourl.co
     - +.gxxw.com
     - +.goodq.top
     - +.haowenti.net
     - +.admin5.com
     - +.ahcjw.com
     - +.ahcaijing.com
-    - +.xueqiu.com
+    - +.minapp.com
     - +.anhuinews.com
     - +.anhuiyun.com
     - +.askci.com
-    - +.snowballsecurities.com
-    - +.imedao.com
+    - +.ifanrx.com
+    - +.ifanrusercontent.com
     - +.bianews.com
-    - +.danjuanfunds.com
-    - +.aiganggu.com
+    - +.ifanr.in
+    - +.ifanr.com
     - +.bkeconomy.com
     - +.qianlong.com
     - +.btime.com
-    - +.oeeee.com
     - +.caiwennews.com
     - +.caixin.com
     - +.cankaoxiaoxi.com
     - +.ckxx.net
-    - +.nfzmy.com
-    - +.nfpeople.com
+    - +.coolbuy.com
+    - +.livechina.com
     - +.cbinews.com
     - +.cbndata.com
     - +.cbnweek.com
     - +.dtcj.com
     - +.yicai.com
     - +.ccidcom.com
-    - +.infzm.com
-    - +.southcn.com
+    - +.ipanda.net
     - +.tfcaijing.com
     - +.time-weekly.com
-    - +.nfnews.com
+    - +.ottcn.com
     - +.cctime.com
-    - +.minapp.com
-    - +.ifanrx.com
+    - +.ipanda.com
     - +.cheaa.com
     - +.chenshipin.com
-    - +.ifanrusercontent.com
-    - +.ifanr.in
+    - +.cctv.com
     - +.china.com
     - +.imgcdc.com
     - +.chinaaet.com
     - +.chinabyte.com
     - +.tianjimedia.com
     - +.yesky.com
-    - +.ifanr.com
+    - +.icntvcdn.com
     - +.chinapp.com
     - +.chnfund.com
     - +.cih-index.com
-    - +.coolbuy.com
     - +.cnfol.com
     - +.cnfolimg.com
     - +.cnhubei.com
     - +.hubeidaily.net
-    - +.xinmeng.info
     - +.cnledw.com
     - +.dramx.com
     - +.cnmo.com
@@ -4418,7 +4391,6 @@ payload:
     - +.cqliving.com
     - +.cqnews.net
     - +.cqsjb.com
-    - +.jwview.com
     - +.ctdsb.net
     - +.ctoutiao.com
     - +.cyol.com
@@ -4434,8 +4406,7 @@ payload:
     - +.dayoo.com
     - +.dili360.com
     - +.dutenews.com
-    - +.cnsimg.net
-    - +.chinaqw.com
+    - +.cmgadx.com
     - +.yundzh.com
     - +.dgtle.com
     - +.donews.com
@@ -4443,11 +4414,10 @@ payload:
     - +.dzwww.com
     - +.eastday.com
     - +.jfdaily.com
-    - +.chinanews.com
+    - +.chinaott.com
     - +.shobserver.com
-    - +.ynet.com
+    - +.chinalive.com
     - +.ebrun.com
-    - +.tmtsmartrun.com
     - +.egsea.com
     - +.stcn.com
     - +.expreview.com
@@ -4459,44 +4429,75 @@ payload:
     - +.gelonghui.com
     - +.gfan.com
     - +.guigu.org
-    - +.tmtsmartlife.com
-    - +.tivitv.com
-    - +.checkzeit.com
+    - +.cctvpic.com
     - +.gxxmt.com
     - +.gztv.com
     - +.heimadata.com
     - +.iheima.com
-    - +.72whys.com
-    - +.chaindd.com
     - +.ths123.com
     - +.hexun.com
-    - +.hnol.net
-    - +.tmtpost.com
-    - +.hntv.tv
-    - +.yunpan.aliyun.com
+    - +.ytocargo.com
+    - +.chinatranslation.net
+    - +.tingyun.com
+    - +.cpiccdn.com
+    - +.baicaf.com
+    - +.chanpay.com
+    - +.cloudpnr.com
+    - +.huifu.com
+    - +.cpicfunds.com
+    - +.daikuan.com
+    - +.dinpay.com
+    - +.dulupay.com
+    - +.heepay.com
+    - +.helipay.com
+    - +.hmhpay.com
+    - +.hnapay.com
+    - +.hsqh.net
+    - +.iboxpay.com
+    - +.joinpay.com
+    - +.keruyun.com
+    - +.lehuipay.com
+    - +.lianlian.com
+    - +.lianlianpay.com
+    - +.mucfc.com
+    - +.qudian.com
+    - +.rong360.com
+    - +.shengpay.com
+    - +.shfft.com
+    - +.shouqianba.com
+    - +.wosaimg.com
+    - +.umfintech.com
+    - +.umpay.com
+    - +.yeepay.com
+    - +.yohipay.com
+    - +.ysepay.com
+    - +.100ycdn.com
+    - +.admincdn.com
+    - +.y.qq.com
+    - +.news.yxrb.net
+    - +.tgk-wcaime.wahlap.com
+    - +.maimai.wahlap.com
+    - +.chunithm.wahlap.com
+    - +.music.qq.com
+    - +.kg.qq.com
     - +.yun.139.com
-    - +.mimo.xiaomi.com
-    - +.mimo.mi.com
+    - +.yunpan.aliyun.com
+    - +.media.paperclipclub.net
     - +.qianwen.aliyun.com
     - +.tongyi.aliyun.com
+    - +.mimo.xiaomi.com
+    - +.mimo.mi.com
     - +.hunyuan.tencent.com
     - +.yuanbao.tencent.com
     - +.yuanqi.tencent.com
     - +.chatterfly.tencent.com
     - +.marvis.qq.com
     - +.mirrors.yun-idc.com
-    - +.tgk-wcaime.wahlap.com
-    - +.music.qq.com
-    - +.news.yxrb.net
-    - +.y.qq.com
-    - +.maimai.wahlap.com
-    - +.chunithm.wahlap.com
-    - +.kg.qq.com
-    - +.media.paperclipclub.net
-    - +.jiasu.bohe.com
     - +.uu.163.com
-    - +.mnc015.mcc460.pub.3gppnetwork.org
+    - +.jiasu.bohe.com
     - +.lenovo.com.cdn.cloudflare.net
+    - +.mnc015.mcc460.pub.3gppnetwork.org
+    - +.meitustat.com
     - +.base.api.my7v.com
     - +.dc-conf-o.api.leiniao.com
     - +.dc-conf-t.api.leiniao.com
@@ -4506,11 +4507,48 @@ payload:
     - +.dc-ut.api.leiniao.com
     - +.qms-report-o.api.leiniao.com
     - +.qms-report-t.api.leiniao.com
-    - +.4008-517-517.cn
-    - +.mcd.cn
-    - +.mcdchina.net
-    - +.mcdonalds.com.cn
-    - +.starbucks.com.cn
+    - ntp.aliyun.com
+    - ntp1.aliyun.com
+    - ntp2.aliyun.com
+    - ntp3.aliyun.com
+    - ntp4.aliyun.com
+    - ntp5.aliyun.com
+    - ntp6.aliyun.com
+    - ntp7.aliyun.com
+    - time.amazonaws.cn
+    - time.izatcloud.net
+    - time.xtracloud.net
+    - izattime.qcomgeo2.com
+    - xtratime.qcomgeo2.com
+    - ntp.tencent.com
+    - ntp1.tencent.com
+    - ntp2.tencent.com
+    - ntp3.tencent.com
+    - ntp4.tencent.com
+    - ntp5.tencent.com
+    - +.cn.pool.ntp.org
+    - +.ntp.neu.edu.cn
+    - +.ntp.ntsc.ac.cn
+    - +.ntp.org.cn
+    - +.cf-china.info
+    - +.cf-ns.com
+    - +.cf-ns.net
+    - +.cf-ns.site
+    - +.cf-ns.tech
+    - +.cftest5.cn
+    - +.cftest6.cn
+    - +.cftest7.com
+    - +.cftest8.com
+    - +.cloudflare-cn.com
+    - +.cloudflareanycast.net
+    - +.cloudflarechina.cn
+    - +.cloudflarecn.net
+    - +.cloudflareglobal.net
+    - +.cloudflareinsights-cn.com
+    - +.cloudflareperf.com
+    - +.cloudflareprod.com
+    - +.cloudflarestaging.com
+    - +.cloudflarestoragegw.com
     - +.a2z.org.cn
     - +.amazonaws.cn
     - +.amazonaws.com.cn
@@ -4537,47 +4575,9 @@ payload:
     - +.amzndns-cn.cn
     - +.amzndns-cn.com
     - +.amzndns-cn.net
-    - +.meitustat.com
+    - +.4008-517-517.cn
+    - +.mcd.cn
+    - +.mcdchina.net
+    - +.mcdonalds.com.cn
+    - +.starbucks.com.cn
     - +.shuqistat.com
-    - +.cf-china.info
-    - +.cf-ns.com
-    - +.cf-ns.net
-    - +.cf-ns.site
-    - +.cf-ns.tech
-    - +.cftest5.cn
-    - +.cftest6.cn
-    - +.cftest7.com
-    - +.cftest8.com
-    - +.cloudflare-cn.com
-    - +.cloudflareanycast.net
-    - +.cloudflarechina.cn
-    - +.cloudflarecn.net
-    - +.cloudflareglobal.net
-    - +.cloudflareinsights-cn.com
-    - +.cloudflareperf.com
-    - +.cloudflareprod.com
-    - +.cloudflarestaging.com
-    - +.cloudflarestoragegw.com
-    - ntp.aliyun.com
-    - ntp1.aliyun.com
-    - ntp2.aliyun.com
-    - ntp3.aliyun.com
-    - ntp4.aliyun.com
-    - ntp5.aliyun.com
-    - ntp6.aliyun.com
-    - ntp7.aliyun.com
-    - time.amazonaws.cn
-    - time.izatcloud.net
-    - time.xtracloud.net
-    - izattime.qcomgeo2.com
-    - xtratime.qcomgeo2.com
-    - ntp.tencent.com
-    - ntp1.tencent.com
-    - ntp2.tencent.com
-    - ntp3.tencent.com
-    - ntp4.tencent.com
-    - ntp5.tencent.com
-    - +.cn.pool.ntp.org
-    - +.ntp.neu.edu.cn
-    - +.ntp.ntsc.ac.cn
-    - +.ntp.org.cn
