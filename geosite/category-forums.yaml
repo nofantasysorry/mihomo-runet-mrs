@@ -1,15 +1,15 @@
 payload:
     - bbs.boingboing.net
     - www.quora.com.cdn.cloudflare.net
-    - +.quora.com
-    - +.5ch.net
+    - +.18p2p.com
+    - +.8chan.moe
     - +.avsforum.com
     - +.disp.cc
     - +.doom9.org
     - +.eyny.com
     - +.gab.com
     - +.hydrogenaud.io
-    - +.habrastorage.org
+    - +.mewe.com
     - +.parler.com
     - +.pincong.rocks
     - +.questionablequesting.com
@@ -19,64 +19,10 @@ payload:
     - +.4cdn.org
     - +.4chan.org
     - +.4channel.org
-    - +.broadbandreports.com
-    - +.dslr.net
-    - +.dslreports.com
+    - +.ck101.com
+    - +.ckcdn.com
+    - +.ckck.fun
     - +.fanfiction.net
-    - +.livejournal.com
-    - +.livejournal.net
-    - +.dzen.ru
-    - +.dzeninfra.ru
-    - +.hkgolden.com
-    - +.hkgolden.media
-    - +.pimg.tw
-    - +.pixanalytics.com
-    - +.pixfs.net
-    - +.pixnet.cc
-    - +.pixnet.net
-    - +.pixnet.pro
-    - +.pixnet.tw
-    - +.pixplug.in
-    - +.habr.com
-    - +.soyjak.party
-    - +.soyjak.st
-    - +.5i01.com
-    - +.mobile01.com
-    - +.ptt.cc
-    - +.ptt2.cc
-    - +.ptt3.cc
-    - +.redditmail.com
-    - +.reddit.com
-    - +.redditblog.com
-    - +.reddithelp.com
-    - +.redditinc.com
-    - +.redd.it
-    - +.redditmedia.com
-    - +.redditspace.com
-    - +.redditstatic.com
-    - +.redditstatus.com
-    - +.linux.do
-    - +.8chan.moe
-    - +.mewe.com
-    - +.xda-cdn.com
-    - +.xda-developers.com
-    - +.xdaforums.com
-    - +.xdaimages.com
-    - +.2ch.hk
-    - +.2ch.life
-    - +.2ch.org
-    - +.2ch.su
-    - +.6park.com
-    - +.6parkbbs.com
-    - +.6parknews.com
-    - +.cool18.com
-    - +.popo8.com
-    - +.parkvv.com
-    - +.xwbo.com
-    - +.lih.kg
-    - +.lihkg.com
-    - +.reddituploads.com
-    - +.ldstatic.com
     - +.22112211.xyz
     - +.deepflood.com
     - +.nodeget.com
@@ -84,11 +30,6 @@ payload:
     - +.nodequality.com
     - +.nodeseek.com
     - +.nodeseek.org
-    - +.qr.ae
-    - +.18p2p.com
-    - +.quoracdn.net
-    - +.poe.com
-    - +.poecdn.net
     - +.maintracker.org
     - +.rutracker.cc
     - +.rutracker.cr
@@ -101,15 +42,74 @@ payload:
     - +.v2ex.co
     - +.v2ex.com
     - +.v2ex.pro
-    - +.2ch.net
-    - +.5ch.io
-    - +.dcard.tw
-    - +.ck101.com
-    - +.ckcdn.com
-    - +.ckck.fun
+    - +.2ch.hk
+    - +.2ch.life
+    - +.2ch.org
+    - +.2ch.su
+    - +.hkgolden.com
+    - +.hkgolden.media
+    - +.5i01.com
+    - +.mobile01.com
+    - +.redditmail.com
+    - +.reddit.com
+    - +.redditblog.com
+    - +.reddithelp.com
+    - +.redditinc.com
+    - +.redd.it
+    - +.redditmedia.com
+    - +.redditspace.com
+    - +.redditstatic.com
+    - +.redditstatus.com
+    - +.reddituploads.com
+    - +.soyjak.party
+    - +.soyjak.st
+    - +.6park.com
+    - +.6parkbbs.com
+    - +.6parknews.com
+    - +.cool18.com
+    - +.popo8.com
+    - +.parkvv.com
+    - +.xwbo.com
+    - +.lih.kg
+    - +.lihkg.com
+    - +.livejournal.com
+    - +.livejournal.net
+    - +.xda-cdn.com
+    - +.xda-developers.com
+    - +.xdaforums.com
+    - +.xdaimages.com
+    - +.habr.com
+    - +.habrastorage.org
     - +.dcard.cc
     - +.dcard.io
     - +.dcard.link
+    - +.dcard.tw
+    - +.broadbandreports.com
+    - +.dslr.net
+    - +.dslreports.com
+    - +.dzen.ru
+    - +.dzeninfra.ru
+    - +.linux.do
+    - +.ldstatic.com
+    - +.pimg.tw
+    - +.pixanalytics.com
+    - +.pixfs.net
+    - +.pixnet.cc
+    - +.pixnet.net
+    - +.pixnet.pro
+    - +.pixnet.tw
+    - +.pixplug.in
+    - +.ptt.cc
+    - +.ptt2.cc
+    - +.ptt3.cc
+    - +.qr.ae
+    - +.quora.com
+    - +.quoracdn.net
+    - +.poe.com
+    - +.poecdn.net
+    - +.2ch.net
+    - +.5ch.io
+    - +.5ch.net
     - +.reddit.app.link
     - +.pixinsight.com.tw
     - +.reddit.map.fastly.net

@@ -197,11 +197,11 @@ payload:
     - router.bt.ouinet.work
     - router.utorrent.com
     - +.nyaatracker.com
-    - +.anirena.com
+    - +.opentrackr.org
     - +.213891.xyz
     - +.adgk.net
-    - +.nnm-club.cc
-    - +.nnm-club.info
+    - +.all4nothin.net
+    - +.004430.xyz
     - +.arabp2p.net
     - +.augrains.com
     - +.bit-hdtv.com
@@ -230,13 +230,14 @@ payload:
     - +.legittorrents.info
     - +.mvgroup.org
     - +.mywaifu.best
-    - +.004430.xyz
-    - +.0123456789nonexistent.com
-    - +.all4nothin.net
+    - +.nnm-club.cc
+    - +.nnm-club.info
+    - +.anirena.com
     - +.ohys.net
-    - +.ololosh.space
+    - +.0123456789nonexistent.com
+    - +.opentor.org
     - +.opentracker.xyz
-    - +.opentrackr.org
+    - +.ololosh.space
     - +.peckservers.com
     - +.peerfect.org
     - +.pow7.com

@@ -2,8 +2,6 @@ payload:
     - DOMAIN-SUFFIX,applogcdn.com
     - DOMAIN-SUFFIX,extlog.snssdk.com
     - DOMAIN-SUFFIX,log.zijieapi.com
-    - DOMAIN-SUFFIX,analytics-sg.tiktok.com
-    - DOMAIN-SUFFIX,analytics.tiktok.com
     - DOMAIN-SUFFIX,volceapplog.com
     - DOMAIN,log3-applog-hl.fqnovel.com
     - DOMAIN,log3-applog.fqnovel.com
@@ -13,3 +11,5 @@ payload:
     - DOMAIN,rtlog3-applog.fqnovel.com
     - DOMAIN,rtlog5-applog-hl.fqnovel.com
     - DOMAIN,rtlog5-applog.fqnovel.com
+    - DOMAIN-SUFFIX,analytics-sg.tiktok.com
+    - DOMAIN-SUFFIX,analytics.tiktok.com
