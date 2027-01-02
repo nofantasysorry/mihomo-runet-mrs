@@ -1,19 +1,6 @@
 payload:
-    - +.apptracer.ru
-    - +.metrics.viqeo.tv
-    - sentry-ng.g.smailru.net
-    - srch-telemeter10.g.smailru.net
-    - sentry.dev-my.com
-    - sentry.dev-my.games
-    - sentry.rustore.ru
-    - sentry.viqeo.tv
-    - stats.dahlmessenger.com
-    - stats.dev.telega.info
-    - stats.rustore.ru
-    - stats.telega.info
-    - +.log.dzen.ru
-    - stats.vk-portal.net
-    - +.adobestats.io
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru
     - incoming.telemetry.mozilla.org
     - incoming-telemetry.thunderbird.net
     - +.appmetrica.yandex.com
@@ -34,17 +21,21 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
+    - +.apptracer.ru
+    - +.metrics.viqeo.tv
+    - sentry-ng.g.smailru.net
+    - srch-telemeter10.g.smailru.net
+    - sentry.dev-my.com
+    - sentry.dev-my.games
+    - sentry.rustore.ru
+    - sentry.viqeo.tv
+    - stats.dahlmessenger.com
+    - stats.dev.telega.info
+    - stats.rustore.ru
+    - stats.telega.info
+    - +.log.dzen.ru
+    - stats.vk-portal.net
     - sentry.hetzner.company
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
-    - sentry.iptv.rt.ru
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
@@ -60,3 +51,12 @@ payload:
     - rt.services.visualstudio.com
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.com
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
+    - +.adobestats.io
+    - sentry.iptv.rt.ru
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com

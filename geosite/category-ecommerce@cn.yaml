@@ -1,4 +1,8 @@
 payload:
+    - +.hm.com.cn
+    - +.miniso.cn
+    - +.minisohome.cn
+    - +.minsio.cn
     - +.just-do-it.cn
     - +.nike-shox.cn
     - +.nike.cn
@@ -19,6 +23,11 @@ payload:
     - +.nikerunclub.com.cn
     - +.nikerunning.com.cn
     - +.nikestore.cn
+    - +.booking.cn
+    - +.ikea.cn
+    - +.ingka-dt.cn
+    - +.ingka-internal.cn
+    - +.ingka-system.cn
     - +.adcommerce.cn
     - +.appforebay.cn
     - +.connectcommerce.cn
@@ -57,25 +66,16 @@ payload:
     - +.mobileinternational.com.cn
     - +.terapeak.cn
     - +.gucci.cn
-    - +.farfetch.cn
-    - +.farfetch.com.cn
-    - +.farfetch.net.cn
-    - +.ikea.cn
-    - +.ingka-dt.cn
-    - +.ingka-internal.cn
-    - +.ingka-system.cn
-    - +.miniso.cn
-    - +.minisohome.cn
-    - +.minsio.cn
-    - +.muji.com.cn
-    - +.adidas.cn
-    - +.adidas.com.cn
-    - +.adidasspecialtysports.cn
     - +.bestbuy.cn
     - +.bestbuy.com.cn
     - +.magnoliaav.com.cn
-    - +.hm.com.cn
+    - +.muji.com.cn
+    - +.farfetch.cn
+    - +.farfetch.com.cn
+    - +.farfetch.net.cn
     - +.shopee.cn
     - +.shopeesz.com
     - +.walmart.cn
-    - +.booking.cn
+    - +.adidas.cn
+    - +.adidas.com.cn
+    - +.adidasspecialtysports.cn

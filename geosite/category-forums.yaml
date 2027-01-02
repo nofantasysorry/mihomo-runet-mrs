@@ -16,40 +16,37 @@ payload:
     - +.safechat.com
     - +.sis001.com
     - +.spacebattles.com
-    - +.4cdn.org
-    - +.4chan.org
-    - +.4channel.org
-    - +.ck101.com
-    - +.ckcdn.com
-    - +.ckck.fun
-    - +.fanfiction.net
-    - +.22112211.xyz
-    - +.deepflood.com
-    - +.nodeget.com
-    - +.nodeimage.com
-    - +.nodequality.com
-    - +.nodeseek.com
-    - +.nodeseek.org
-    - +.maintracker.org
-    - +.rutracker.cc
-    - +.rutracker.cr
-    - +.rutracker.me
-    - +.rutracker.net
-    - +.rutracker.nl
-    - +.rutracker.org
-    - +.rutracker.wiki
-    - +.rutrk.org
+    - +.lih.kg
+    - +.lihkg.com
+    - +.linux.do
+    - +.ldstatic.com
+    - +.livejournal.com
+    - +.livejournal.net
     - +.v2ex.co
     - +.v2ex.com
     - +.v2ex.pro
-    - +.2ch.hk
-    - +.2ch.life
-    - +.2ch.org
-    - +.2ch.su
-    - +.hkgolden.com
-    - +.hkgolden.media
-    - +.5i01.com
-    - +.mobile01.com
+    - +.xda-cdn.com
+    - +.xda-developers.com
+    - +.xdaforums.com
+    - +.xdaimages.com
+    - +.ck101.com
+    - +.ckcdn.com
+    - +.ckck.fun
+    - +.dzen.ru
+    - +.dzeninfra.ru
+    - +.fanfiction.net
+    - +.dcard.cc
+    - +.dcard.io
+    - +.dcard.link
+    - +.dcard.tw
+    - +.pimg.tw
+    - +.pixanalytics.com
+    - +.pixfs.net
+    - +.pixnet.cc
+    - +.pixnet.net
+    - +.pixnet.pro
+    - +.pixnet.tw
+    - +.pixplug.in
     - +.redditmail.com
     - +.reddit.com
     - +.redditblog.com
@@ -61,8 +58,21 @@ payload:
     - +.redditstatic.com
     - +.redditstatus.com
     - +.reddituploads.com
-    - +.soyjak.party
-    - +.soyjak.st
+    - +.maintracker.org
+    - +.rutracker.cc
+    - +.rutracker.cr
+    - +.rutracker.me
+    - +.rutracker.net
+    - +.rutracker.nl
+    - +.rutracker.org
+    - +.rutracker.wiki
+    - +.rutrk.org
+    - +.4cdn.org
+    - +.4chan.org
+    - +.4channel.org
+    - +.2ch.net
+    - +.5ch.io
+    - +.5ch.net
     - +.6park.com
     - +.6parkbbs.com
     - +.6parknews.com
@@ -70,35 +80,6 @@ payload:
     - +.popo8.com
     - +.parkvv.com
     - +.xwbo.com
-    - +.lih.kg
-    - +.lihkg.com
-    - +.livejournal.com
-    - +.livejournal.net
-    - +.xda-cdn.com
-    - +.xda-developers.com
-    - +.xdaforums.com
-    - +.xdaimages.com
-    - +.habr.com
-    - +.habrastorage.org
-    - +.dcard.cc
-    - +.dcard.io
-    - +.dcard.link
-    - +.dcard.tw
-    - +.broadbandreports.com
-    - +.dslr.net
-    - +.dslreports.com
-    - +.dzen.ru
-    - +.dzeninfra.ru
-    - +.linux.do
-    - +.ldstatic.com
-    - +.pimg.tw
-    - +.pixanalytics.com
-    - +.pixfs.net
-    - +.pixnet.cc
-    - +.pixnet.net
-    - +.pixnet.pro
-    - +.pixnet.tw
-    - +.pixplug.in
     - +.ptt.cc
     - +.ptt2.cc
     - +.ptt3.cc
@@ -107,11 +88,30 @@ payload:
     - +.quoracdn.net
     - +.poe.com
     - +.poecdn.net
-    - +.2ch.net
-    - +.5ch.io
-    - +.5ch.net
-    - +.reddit.app.link
+    - +.2ch.hk
+    - +.2ch.life
+    - +.2ch.org
+    - +.2ch.su
+    - +.broadbandreports.com
+    - +.dslr.net
+    - +.dslreports.com
+    - +.22112211.xyz
+    - +.deepflood.com
+    - +.nodeget.com
+    - +.nodeimage.com
+    - +.nodequality.com
+    - +.nodeseek.com
+    - +.nodeseek.org
+    - +.soyjak.party
+    - +.soyjak.st
+    - +.habr.com
+    - +.habrastorage.org
+    - +.hkgolden.com
+    - +.hkgolden.media
+    - +.5i01.com
+    - +.mobile01.com
     - +.pixinsight.com.tw
+    - +.reddit.app.link
     - +.reddit.map.fastly.net
     - +.log.dzen.ru
     - +.ms.dzen.ru

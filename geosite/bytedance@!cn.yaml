@@ -9,13 +9,6 @@ payload:
     - +.capcutapi.com
     - +.capcutcdn-us.com
     - +.capcutstatic.com
-    - +.coze.com
-    - +.marscode.com
-    - +.trae.ai
-    - +.cici.com
-    - +.ciciai.com
-    - +.ciciaicdn.com
-    - +.dola.com
     - +.bytedapm.com
     - +.muscdn.com
     - +.musical.ly
@@ -60,3 +53,10 @@ payload:
     - +.ads.tiktok.com
     - +.analytics-sg.tiktok.com
     - +.analytics.tiktok.com
+    - +.coze.com
+    - +.marscode.com
+    - +.trae.ai
+    - +.cici.com
+    - +.ciciai.com
+    - +.ciciaicdn.com
+    - +.dola.com

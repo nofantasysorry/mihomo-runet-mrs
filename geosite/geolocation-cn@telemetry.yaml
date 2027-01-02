@@ -1,4 +1,5 @@
 payload:
+    - +.shuqistat.com
     - +.cloudflareinsights-cn.com
     - +.meitustat.com
     - +.base.api.my7v.com
@@ -10,4 +11,3 @@ payload:
     - +.dc-ut.api.leiniao.com
     - +.qms-report-o.api.leiniao.com
     - +.qms-report-t.api.leiniao.com
-    - +.shuqistat.com
